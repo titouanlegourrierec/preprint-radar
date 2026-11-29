@@ -4216,7 +4216,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-10-25"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "openalex",
@@ -4981,6 +4981,43 @@
    },
    "abs_url": "https://arxiv.org/abs/2412.10650",
    "pdf_url": "https://arxiv.org/pdf/2412.10650"
+  },
+  {
+   "arxiv_id": "2412.09220",
+   "announced": "2024-12-14",
+   "title": "USDRL: Unified Skeleton-Based Dense Representation Learning with Multi-Grained Feature Decorrelation",
+   "authors": [
+    "Wanjiang Weng",
+    "Hongsong Wang",
+    "Junbo Wang",
+    "Lei He",
+    "Guosen Xie"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "Accepted by AAAI 2025",
+   "journal_ref": null,
+   "venue": "AAAI 2025",
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Contrastive learning has achieved great success in skeleton-based representation learning recently. However, the prevailing methods are predominantly negative-based, necessitating additional momentum encoder and memory bank to get negative samples, which increases the difficulty of model training. Furthermore, these methods primarily concentrate on learning a global representation for recognition and retrieval tasks, while overlooking the rich and detailed local representations that are crucial for dense prediction tasks. To alleviate these issues, we introduce a Unified Skeleton-based Dense Representation Learning framework based on feature decorrelation, called USDRL, which employs feature decorrelation across temporal, spatial, and instance domains in a multi-grained manner to reduce redundancy among dimensions of the representations to maximize information extraction from features. Additionally, we design a Dense Spatio-Temporal Encoder (DSTE) to capture fine-grained action representations effectively, thereby enhancing the performance of dense prediction tasks. Comprehensive experiments, conducted on the benchmarks NTU-60, NTU-120, PKU-MMD I, and PKU-MMD II, across diverse downstream tasks including action recognition, action retrieval, and action detection, conclusively demonstrate that our approach significantly outperforms the current state-of-the-art (SOTA) approaches. Our code and models are available at https://github.com/wengwanjiang/USDRL.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2412.09220",
+   "pdf_url": "https://arxiv.org/pdf/2412.09220"
   },
   {
    "arxiv_id": "2412.10523",
@@ -6115,7 +6152,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -6244,7 +6281,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -8642,7 +8679,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -8706,7 +8743,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -9888,7 +9925,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -19616,7 +19653,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -26794,7 +26831,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -27936,7 +27973,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -28782,6 +28819,60 @@
    },
    "abs_url": "https://arxiv.org/abs/2411.17030",
    "pdf_url": "https://arxiv.org/pdf/2411.17030"
+  },
+  {
+   "arxiv_id": "2411.16785",
+   "announced": "2024-11-25",
+   "title": "MAGiC-SLAM: Multi-Agent Gaussian Globally Consistent SLAM",
+   "authors": [
+    "Vladimir Yugay",
+    "Theo Gevers",
+    "Martin R. Oswald"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)",
+    "Robotics (cs.RO)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Simultaneous localization and mapping (SLAM) systems with novel view synthesis capabilities are widely used in computer vision, with applications in augmented reality, robotics, and autonomous driving. However, existing approaches are limited to single-agent operation. Recent work has addressed this problem using a distributed neural scene representation. Unfortunately, existing methods are slow, cannot accurately render real-world data, are restricted to two agents, and have limited tracking accuracy. In contrast, we propose a rigidly deformable 3D Gaussian-based scene representation that dramatically speeds up the system. However, improving tracking accuracy and reconstructing a globally consistent map from multiple agents remains challenging due to trajectory drift and discrepancies across agents' observations. Therefore, we propose new tracking and map-merging mechanisms and integrate loop closure in the Gaussian-based SLAM pipeline. We evaluate MAGiC-SLAM on synthetic and real-world datasets and find it more accurate and faster than the state of the art.",
+   "affiliations": [
+    "University of Amsterdam"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Amsterdam"
+   ],
+   "institution_ids": [
+    "04dkp9463"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2411.16785",
+   "pdf_url": "https://arxiv.org/pdf/2411.16785"
   },
   {
    "arxiv_id": "2411.16061",
@@ -30585,7 +30676,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -40063,6 +40154,66 @@
    "pdf_url": "https://arxiv.org/pdf/2411.15024"
   },
   {
+   "arxiv_id": "2411.15016",
+   "announced": "2024-11-01",
+   "title": "MSSF: A 4D Radar and Camera Fusion Framework With Multi-Stage Sampling for 3D Object Detection in Autonomous Driving",
+   "authors": [
+    "Hongsi Liu",
+    "Jun Liu",
+    "Guangfeng Jiang",
+    "Xin Jin"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Robotics (cs.RO)"
+   ],
+   "comments": "T-TITS accepted, code avaliable",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "As one of the automotive sensors that have emerged in recent years, 4D millimeter-wave radar has a higher resolution than conventional 3D radar and provides precise elevation measurements. But its point clouds are still sparse and noisy, making it challenging to meet the requirements of autonomous driving. Camera, as another commonly used sensor, can capture rich semantic information. As a result, the fusion of 4D radar and camera can provide an affordable and robust perception solution for autonomous driving systems. However, previous radar-camera fusion methods have not yet been thoroughly investigated, resulting in a large performance gap compared to LiDAR-based methods. Specifically, they ignore the feature-blurring problem and do not deeply interact with image semantic information. To this end, we present a simple but effective multi-stage sampling fusion (MSSF) network based on 4D radar and camera. On the one hand, we design a fusion block that can deeply interact point cloud features with image features, and can be applied to commonly used single-modal backbones in a plug-and-play manner. The fusion block encompasses two types, namely, simple feature fusion (SFF) and multiscale deformable feature fusion (MSDFF). The SFF is easy to implement, while the MSDFF has stronger fusion abilities. On the other hand, we propose a semantic-guided head to perform foreground-background segmentation on voxels with voxel feature re-weighting, further alleviating the problem of feature blurring. Extensive experiments on the View-of-Delft (VoD) and TJ4DRadset datasets demonstrate the effectiveness of our MSSF. Notably, compared to state-of-the-art methods, MSSF achieves a 7.0% and 4.0% improvement in 3D mean average precision on the VoD and TJ4DRadSet datasets, respectively. It even surpasses classical LiDAR-based methods on the VoD dataset.",
+   "affiliations": [
+    "University of Science and Technology of China",
+    "Eastern Institute of Technology, Ningbo"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Science and Technology of China",
+    "Eastern Institute of Technology, Ningbo"
+   ],
+   "institution_ids": [
+    "04c4dkn09",
+    "036mbz113"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2411.15016",
+   "pdf_url": "https://arxiv.org/pdf/2411.15016"
+  },
+  {
    "arxiv_id": "2411.14974",
    "announced": "2024-11-01",
    "title": "3D Convex Splatting: Radiance Field Rendering with 3D Smooth Convexes",
@@ -44161,7 +44312,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -44787,6 +44938,101 @@
    },
    "abs_url": "https://arxiv.org/abs/2411.01411",
    "pdf_url": "https://arxiv.org/pdf/2411.01411"
+  },
+  {
+   "arxiv_id": "2411.01200",
+   "announced": "2024-11-01",
+   "title": "GarmentLab: A Unified Simulation and Benchmark for Garment Manipulation",
+   "authors": [
+    "Haoran Lu",
+    "Ruihai Wu",
+    "Yitong Li",
+    "Sijie Li",
+    "Ziyu Zhu",
+    "Chuanruo Ning",
+    "Yan Shen",
+    "Longzan Luo",
+    "Yuanpei Chen",
+    "Hao Dong"
+   ],
+   "primary_subject": "Robotics (cs.RO)",
+   "subjects": [
+    "Robotics (cs.RO)",
+    "Artificial Intelligence (cs.AI)",
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Human-Computer Interaction (cs.HC)"
+   ],
+   "comments": "NeurIPS 2024",
+   "journal_ref": null,
+   "venue": "NeurIPS 2024",
+   "cross_list_from": "cs.RO",
+   "html_url": "https://arxiv.org/html/2411.01200v1",
+   "abstract": "Manipulating garments and fabrics has long been a critical endeavor in the development of home-assistant robots. However, due to complex dynamics and topological structures, garment manipulations pose significant challenges. Recent successes in reinforcement learning and vision-based methods offer promising avenues for learning garment manipulation. Nevertheless, these approaches are severely constrained by current benchmarks, which offer limited diversity of tasks and unrealistic simulation behavior. Therefore, we present GarmentLab, a content-rich benchmark and realistic simulation designed for deformable object and garment manipulation. Our benchmark encompasses a diverse range of garment types, robotic systems and manipulators. The abundant tasks in the benchmark further explores of the interactions between garments, deformable objects, rigid bodies, fluids, and human body. Moreover, by incorporating multiple simulation methods such as FEM and PBD, along with our proposed sim-to-real algorithms and real-world benchmark, we aim to significantly narrow the sim-to-real gap. We evaluate state-of-the-art vision methods, reinforcement learning, and imitation learning approaches on these tasks, highlighting the challenges faced by current algorithms, notably their limited generalization capabilities. Our proposed open-source environments and comprehensive analysis show promising boost to future research in garment manipulation by unlocking the full potential of these methods. We guarantee that we will open-source our code as soon as possible. You can watch the videos in supplementary files to learn more about the details of our work. Our project page is available at: https://garmentlab.github.io/",
+   "affiliations": [
+    "CFCS, School of CS, PKU",
+    "School of EECS, PKU",
+    "Weiyang College, THU"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Peking University",
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "02v51f717",
+    "03cve4549"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2411.01200",
+   "pdf_url": "https://arxiv.org/pdf/2411.01200"
   },
   {
    "arxiv_id": "2411.00997",
@@ -45484,6 +45730,63 @@
    "pdf_url": "https://arxiv.org/pdf/2411.00683"
   },
   {
+   "arxiv_id": "2411.00485",
+   "announced": "2024-11-01",
+   "title": "LAM-YOLO: Drones-based Small Object Detection on Lighting-Occlusion Attention Mechanism YOLO",
+   "authors": [
+    "Yuchen Zheng",
+    "Yuxin Jing",
+    "Jufeng Zhao",
+    "Guangmang Cui"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2411.00485v1",
+   "abstract": "Drone-based target detection presents inherent challenges, such as the high density and overlap of targets in drone-based images, as well as the blurriness of targets under varying lighting conditions, which complicates identification. Traditional methods often struggle to recognize numerous densely packed small targets under complex background. To address these challenges, we propose LAM-YOLO, an object detection model specifically designed for drone-based. First, we introduce a light-occlusion attention mechanism to enhance the visibility of small targets under different lighting conditions. Meanwhile, we incroporate incorporate Involution modules to improve interaction among feature layers. Second, we utilize an improved SIB-IoU as the regression loss function to accelerate model convergence and enhance localization accuracy. Finally, we implement a novel detection strategy that introduces two auxiliary detection heads for identifying smaller-scale targets.Our quantitative results demonstrate that LAM-YOLO outperforms methods such as Faster R-CNN, YOLOv9, and YOLOv10 in terms of mAP@0.5 and mAP@0.5:0.95 on the VisDrone2019 public dataset. Compared to the original YOLOv8, the average precision increases by 7.1%. Additionally, the proposed SIB-IoU loss function shows improved faster convergence speed during training and improved average precision over the traditional loss function.",
+   "affiliations": [
+    "School of Electronics and Information, Hangzhou Dianzi University, Hangzhou, 310018, PR China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hangzhou Dianzi University"
+   ],
+   "institution_ids": [
+    "0576gt767"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2411.00485",
+   "pdf_url": "https://arxiv.org/pdf/2411.00485"
+  },
+  {
    "arxiv_id": "2411.00340",
    "announced": "2024-11-01",
    "title": "GAFusion: Adaptive Fusing LiDAR and Camera with Multiple Guidance for 3D Object Detection",
@@ -45768,7 +46071,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -50299,7 +50602,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -52874,7 +53177,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -55963,7 +56266,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -57580,7 +57883,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -60206,7 +60509,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -60524,7 +60827,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -65242,7 +65545,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -67276,7 +67579,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -67885,7 +68188,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -72583,7 +72886,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -74439,15 +74742,69 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Despite recent advancements in neural 3D reconstruction, the dependence on dense multi-view captures restricts their broader applicability. In this work, we propose ViewCrafter, a novel method for synthesizing high-fidelity novel views of generic scenes from single or sparse images with the prior of video diffusion model. Our method takes advantage of the powerful generation capabilities of video diffusion model and the coarse 3D clues offered by point-based representation to generate high-quality video frames with precise camera pose control. To further enlarge the generation range of novel views, we tailored an iterative view synthesis strategy together with a camera trajectory planning algorithm to progressively extend the 3D clues and the areas covered by the novel views. With ViewCrafter, we can facilitate various applications, such as immersive experiences with real-time rendering by efficiently optimizing a 3D-GS representation using the reconstructed 3D points and the generated novel views, and scene-level text-to-3D generation for more imaginative content creation. Extensive experiments on diverse datasets demonstrate the strong generalization capability and superior performance of our method in synthesizing high-fidelity and consistent novel views.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Peking University",
+    "Peng Cheng Laboratory",
+    "Chinese University of Hong Kong",
+    "Tencent",
+    "Hong Kong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     4
+    ],
+    null,
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Peng Cheng Laboratory",
+    "Chinese University of Hong Kong",
+    "Tencent",
+    "Hong Kong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "03qdqbt06",
+    "00t33hh48",
+    "00hhjss72",
+    "00q4vv597"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-11-29"
     },
     "institutions": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-11-29"
     }
    },
    "abs_url": "https://arxiv.org/abs/2409.02048",
@@ -75453,7 +75810,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -78597,7 +78954,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -80434,7 +80791,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -82468,7 +82825,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -94098,7 +94455,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -94804,7 +95161,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -101219,7 +101576,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -102317,7 +102674,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -104230,7 +104587,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -107051,7 +107408,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -109510,6 +109867,67 @@
    "pdf_url": "https://arxiv.org/pdf/2407.10649"
   },
   {
+   "arxiv_id": "2407.10142",
+   "announced": "2024-07-01",
+   "title": "PARE-Net: Position-Aware Rotation-Equivariant Networks for Robust Point Cloud Registration",
+   "authors": [
+    "Runzhao Yao",
+    "Shaoyi Du",
+    "Wenting Cui",
+    "Canhui Tang",
+    "Chengwu Yang"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "Accepted by ECCV 2025",
+   "journal_ref": null,
+   "venue": "ECCV 2025",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2407.10142v1",
+   "abstract": "Learning rotation-invariant distinctive features is a fundamental requirement for point cloud registration. Existing methods often use rotation-sensitive networks to extract features, while employing rotation augmentation to learn an approximate invariant mapping rudely. This makes networks fragile to rotations, overweight, and hinders the distinctiveness of features. To tackle these problems, we propose a novel position-aware rotation-equivariant network, for efficient, light-weighted, and robust registration. The network can provide a strong model inductive bias to learn rotation-equivariant/invariant features, thus addressing the aforementioned limitations. To further improve the distinctiveness of descriptors, we propose a position-aware convolution, which can better learn spatial information of local structures. Moreover, we also propose a feature-based hypothesis proposer. It leverages rotation-equivariant features that encode fine-grained structure orientations to generate reliable model hypotheses. Each correspondence can generate a hypothesis, thus it is more efficient than classic estimators that require multiple reliable correspondences. Accordingly, a contrastive rotation loss is presented to enhance the robustness of rotation-equivariant features against data degradation. Extensive experiments on indoor and outdoor datasets demonstrate that our method significantly outperforms the SOTA methods in terms of registration recall while being lightweight and keeping a fast speed. Moreover, experiments on rotated datasets demonstrate its robustness against rotation variations. Code is available at https://github.com/yaorz97/PARENet.",
+   "affiliations": [
+    "National Key Laboratory of Human-Machine Hybrid Augmented Intelligence, National Engineering Research Center for Visual Information and Applications, and Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University, China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Xi'an Jiaotong University"
+   ],
+   "institution_ids": [
+    "017zhmm22"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2407.10142",
+   "pdf_url": "https://arxiv.org/pdf/2407.10142"
+  },
+  {
    "arxiv_id": "2407.09646",
    "announced": "2024-07-01",
    "title": "Hamba: Single-view 3D Hand Reconstruction with Graph-guided Bi-Scanning Mamba",
@@ -110485,7 +110903,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -112580,6 +112998,69 @@
    "pdf_url": "https://arxiv.org/pdf/2407.02371"
   },
   {
+   "arxiv_id": "2407.02329",
+   "announced": "2024-07-01",
+   "title": "MIGC++: Advanced Multi-Instance Generation Controller for Image Synthesis",
+   "authors": [
+    "Dewei Zhou",
+    "You Li",
+    "Fan Ma",
+    "Zongxin Yang",
+    "Yi Yang"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "We introduce the Multi-Instance Generation (MIG) task, which focuses on generating multiple instances within a single image, each accurately placed at predefined positions with attributes such as category, color, and shape, strictly following user specifications. MIG faces three main challenges: avoiding attribute leakage between instances, supporting diverse instance descriptions, and maintaining consistency in iterative generation. To address attribute leakage, we propose the Multi-Instance Generation Controller (MIGC). MIGC generates multiple instances through a divide-and-conquer strategy, breaking down multi-instance shading into single-instance tasks with singular attributes, later integrated. To provide more types of instance descriptions, we developed MIGC++. MIGC++ allows attribute control through text & images and position control through boxes & masks. Lastly, we introduced the Consistent-MIG algorithm to enhance the iterative MIG ability of MIGC and MIGC++. This algorithm ensures consistency in unmodified regions during the addition, deletion, or modification of instances, and preserves the identity of instances when their attributes are changed. We introduce the COCO-MIG and Multimodal-MIG benchmarks to evaluate these methods. Extensive experiments on these benchmarks, along with the COCO-Position benchmark and DrawBench, demonstrate that our methods substantially outperform existing techniques, maintaining precise control over aspects including position, attribute, and quantity. Project page: https://github.com/limuloo/MIGC.",
+   "affiliations": [
+    "Zhejiang University",
+    "Harvard University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University",
+    "Harvard University"
+   ],
+   "institution_ids": [
+    "00a2xv884",
+    "03vek6s52"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2407.02329",
+   "pdf_url": "https://arxiv.org/pdf/2407.02329"
+  },
+  {
    "arxiv_id": "2407.02315",
    "announced": "2024-07-01",
    "title": "VFIMamba: Video Frame Interpolation with State Space Models",
@@ -114235,7 +114716,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -114565,7 +115046,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -119877,7 +120358,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -120821,7 +121302,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -121260,6 +121741,68 @@
    },
    "abs_url": "https://arxiv.org/abs/2406.07221",
    "pdf_url": "https://arxiv.org/pdf/2406.07221"
+  },
+  {
+   "arxiv_id": "2406.07119",
+   "announced": "2024-06-11",
+   "title": "T2S-GPT: Dynamic Vector Quantization for Autoregressive Sign Language Production from Text",
+   "authors": [
+    "Aoxiong Yin",
+    "Haoyuan Li",
+    "Kai Shen",
+    "Siliang Tang",
+    "Yueting Zhuang"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "Accepted by ACL 2024",
+   "journal_ref": null,
+   "venue": "ACL 2024",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2406.07119v1",
+   "abstract": "In this work, we propose a two-stage sign language production (SLP) paradigm that first encodes sign language sequences into discrete codes and then autoregressively generates sign language from text based on the learned codebook. However, existing vector quantization (VQ) methods are fixed-length encodings, overlooking the uneven information density in sign language, which leads to under-encoding of important regions and over-encoding of unimportant regions. To address this issue, we propose a novel dynamic vector quantization (DVA-VAE) model that can dynamically adjust the encoding length based on the information density in sign language to achieve accurate and compact encoding. Then, a GPT-like model learns to generate code sequences and their corresponding durations from spoken language text. Extensive experiments conducted on the PHOENIX14T dataset demonstrate the effectiveness of our proposed method. To promote sign language research, we propose a new large German sign language dataset, PHOENIX-News, which contains 486 hours of sign language videos, audio, and transcription texts.Experimental analysis on PHOENIX-News shows that the performance of our model can be further improved by increasing the size of the training data. Our project homepage is https://t2sgpt-demo.yinaoxiong.cn.",
+   "affiliations": [
+    "Zhejiang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "00a2xv884"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2406.07119",
+   "pdf_url": "https://arxiv.org/pdf/2406.07119"
   },
   {
    "arxiv_id": "2406.07050",
@@ -136550,7 +137093,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -137287,7 +137830,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -139235,7 +139778,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -147160,7 +147703,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -147419,7 +147962,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -147973,7 +148516,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -151230,7 +151773,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -151861,7 +152404,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -153738,6 +154281,83 @@
    "pdf_url": "https://arxiv.org/pdf/2405.17698"
   },
   {
+   "arxiv_id": "2405.17609",
+   "announced": "2024-05-01",
+   "title": "GarmentCodeData: A Dataset of 3D Made-to-Measure Garments With Sewing Patterns",
+   "authors": [
+    "Maria Korosteleva",
+    "Timur Levent Kesdogan",
+    "Fabian Kemper",
+    "Stephan Wenninger",
+    "Jasmin Koller",
+    "Yuhan Zhang",
+    "Mario Botsch",
+    "Olga Sorkine-Hornung"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Graphics (cs.GR)"
+   ],
+   "comments": "Accepted to ECCV 2024. Sept 4th, 2024: release of GarmentCodeData(v2)",
+   "journal_ref": null,
+   "venue": "ECCV 2024",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2405.17609v1",
+   "abstract": "Recent research interest in the learning-based processing of garments, from virtual fitting to generation and reconstruction, stumbles on a scarcity of high-quality public data in the domain. We contribute to resolving this need by presenting the first large-scale synthetic dataset of 3D made-to-measure garments with sewing patterns, as well as its generation pipeline. GarmentCodeData contains 115,000 data points that cover a variety of designs in many common garment categories: tops, shirts, dresses, jumpsuits, skirts, pants, etc., fitted to a variety of body shapes sampled from a custom statistical body model based on CAESAR, as well as a standard reference body shape, applying three different textile materials. To enable the creation of datasets of such complexity, we introduce a set of algorithms for automatically taking tailor's measures on sampled body shapes, sampling strategies for sewing pattern design, and propose an automatic, open-source 3D garment draping pipeline based on a fast XPBD simulator, while contributing several solutions for collision resolution and drape correctness to enable scalability. Project Page: https://igl.ethz.ch/projects/GarmentCodeData/",
+   "affiliations": [
+    "ETH Zurich, Rämistrasse 101, 8092 Zurich, Switzerland",
+    "TU Dortmund, August-Schmidt-Straße 1, 44227 Dortmund, Germany"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "ETH Zurich",
+    "TU Dortmund University"
+   ],
+   "institution_ids": [
+    "05a28rw58",
+    "01k97gp34"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2405.17609",
+   "pdf_url": "https://arxiv.org/pdf/2405.17609"
+  },
+  {
    "arxiv_id": "2405.17596",
    "announced": "2024-05-01",
    "title": "GOI: Find 3D Gaussians of Interest with an Optimizable Open-vocabulary Semantic-space Hyperplane",
@@ -154741,7 +155361,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -158900,7 +159520,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -167621,7 +168241,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -172027,7 +172647,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -172181,7 +172801,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -173950,7 +174570,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -179715,7 +180335,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -179959,7 +180579,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -181886,7 +182506,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -190196,7 +190816,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -191668,7 +192288,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -192559,6 +193179,64 @@
    "pdf_url": "https://arxiv.org/pdf/2403.16387"
   },
   {
+   "arxiv_id": "2403.16386",
+   "announced": "2024-03-25",
+   "title": "Dia-LLaMA: Towards Large Language Model-driven CT Report Generation",
+   "authors": [
+    "Zhixuan Chen",
+    "Luyang Luo",
+    "Yequan Bie",
+    "Hao Chen"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "10 pages",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2403.16386v1",
+   "abstract": "Medical report generation has achieved remarkable advancements yet has still been faced with several challenges. First, the inherent imbalance in the distribution of normal and abnormal cases may lead models to exhibit a biased focus on normal samples, resulting in unreliable diagnoses. Second, the frequent occurrence of common template sentences in the reports may overwhelm the critical abnormal information. Moreover, existing works focus on 2D chest X-rays, leaving CT report generation underexplored due to the high-dimensional nature of CT images and the limited availability of CT-report pairs. Recently, LLM has shown a great ability to generate reliable answers with appropriate prompts, which shed light on addressing the aforementioned challenges. In this paper, we propose Dia-LLaMA, a framework to adapt the LLaMA2-7B for CT report generation by incorporating diagnostic information as guidance prompts. Considering the high dimension of CT, we leverage a pre-trained ViT3D with perceiver to extract the visual information. To tailor the LLM for report generation and emphasize abnormality, we extract additional diagnostic information by referring to a disease prototype memory bank, which is updated during training to capture common disease representations. Furthermore, we introduce disease-aware attention to enable the model to adjust attention for different diseases. Experiments on the chest CT dataset demonstrated that our proposed method outperformed previous methods and achieved state-of-the-art on both clinical efficacy performance and natural language generation metrics. The code will be made publically available.",
+   "affiliations": [
+    "The Hong Kong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "00q4vv597"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2403.16386",
+   "pdf_url": "https://arxiv.org/pdf/2403.16386"
+  },
+  {
    "arxiv_id": "2403.10615",
    "announced": "2024-03-25",
    "title": "LightIt: Illumination Modeling and Control for Diffusion Models",
@@ -193266,7 +193944,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -197061,7 +197739,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -197299,7 +197977,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -197353,7 +198031,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -197652,7 +198330,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -202337,7 +203015,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -202948,7 +203626,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -204135,7 +204813,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -206596,6 +207274,76 @@
    },
    "abs_url": "https://arxiv.org/abs/2403.18346",
    "pdf_url": "https://arxiv.org/pdf/2403.18346"
+  },
+  {
+   "arxiv_id": "2403.18211",
+   "announced": "2024-03-01",
+   "title": "NeuroPictor: Refining fMRI-to-Image Reconstruction via Multi-individual Pretraining and Multi-level Modulation",
+   "authors": [
+    "Jingyang Huo",
+    "Yikai Wang",
+    "Xuelin Qian",
+    "Yun Wang",
+    "Chong Li",
+    "Jianfeng Feng",
+    "Yanwei Fu"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "Accepted by ECCV 2024",
+   "journal_ref": null,
+   "venue": "ECCV 2024",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2403.18211v1",
+   "abstract": "Recent fMRI-to-image approaches mainly focused on associating fMRI signals with specific conditions of pre-trained diffusion models. These approaches, while producing high-quality images, capture only a limited aspect of the complex information in fMRI signals and offer little detailed control over image creation. In contrast, this paper proposes to directly modulate the generation process of diffusion models using fMRI signals. Our approach, NeuroPictor, divides the fMRI-to-image process into three steps: i) fMRI calibrated-encoding, to tackle multi-individual pre-training for a shared latent space to minimize individual difference and enable the subsequent multi-subject training; ii) fMRI-to-image multi-subject pre-training, perceptually learning to guide diffusion model with high- and low-level conditions across different individuals; iii) fMRI-to-image single-subject refining, similar with step ii but focus on adapting to particular individual. NeuroPictor extracts high-level semantic features from fMRI signals that characterizing the visual stimulus and incrementally fine-tunes the diffusion model with a low-level manipulation network to provide precise structural instructions. By training with about 67,000 fMRI-image pairs from various individuals, our model enjoys superior fMRI-to-image decoding capacity, particularly in the within-subject setting, as evidenced in benchmark datasets. Our code and model are available at https://jingyanghuo.github.io/neuropictor/.",
+   "affiliations": [
+    "Fudan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Fudan University"
+   ],
+   "institution_ids": [
+    "013q1eq08"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2403.18211",
+   "pdf_url": "https://arxiv.org/pdf/2403.18211"
   },
   {
    "arxiv_id": "2403.18118",
@@ -210915,7 +211663,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -213354,6 +214102,82 @@
    "pdf_url": "https://arxiv.org/pdf/2403.11134"
   },
   {
+   "arxiv_id": "2403.11116",
+   "announced": "2024-03-01",
+   "title": "PhD: A ChatGPT-Prompted Visual hallucination Evaluation Dataset",
+   "authors": [
+    "Jiazhen Liu",
+    "Yuhan Fu",
+    "Ruobing Xie",
+    "Runquan Xie",
+    "Xingwu Sun",
+    "Fengzong Lian",
+    "Zhanhui Kang",
+    "Xirong Li"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "Accepted by CVPR 2025, Highlight",
+   "journal_ref": null,
+   "venue": "CVPR 2025",
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Multimodal Large Language Models (MLLMs) hallucinate, resulting in an emerging topic of visual hallucination evaluation (VHE). This paper contributes a ChatGPT-Prompted visual hallucination evaluation Dataset (PhD) for objective VHE at a large scale. The essence of VHE is to ask an MLLM questions about specific images to assess its susceptibility to hallucination. Depending on what to ask (objects, attributes, sentiment, etc.) and how the questions are asked, we structure PhD along two dimensions, i.e. task and mode. Five visual recognition tasks, ranging from low-level (object / attribute recognition) to middle-level (sentiment / position recognition and counting), are considered. Besides a normal visual QA mode, which we term PhD-base, PhD also asks questions with specious context (PhD-sec) or with incorrect context ({PhD-icc), or with AI-generated counter common sense images (PhD-ccs). We construct PhD by a ChatGPT-assisted semi-automated pipeline, encompassing four pivotal modules: task-specific hallucinatory item (hitem) selection, hitem-embedded question generation, specious / incorrect context generation, and counter-common-sense (CCS) image generation. With over 14k daily images, 750 CCS images and 102k VQA triplets in total, PhD reveals considerable variability in MLLMs' performance across various modes and tasks, offering valuable insights into the nature of hallucination. As such, PhD stands as a potent tool not only for VHE but may also play a significant role in the refinement of MLLMs.",
+   "affiliations": [
+    "Renmin University of China",
+    "Tencent"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Renmin University of China",
+    "Tencent"
+   ],
+   "institution_ids": [
+    "041pakw92",
+    "00hhjss72"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2403.11116",
+   "pdf_url": "https://arxiv.org/pdf/2403.11116"
+  },
+  {
    "arxiv_id": "2403.11085",
    "announced": "2024-03-01",
    "title": "m&m's: A Benchmark to Evaluate Tool-Use for multi-step multi-modal Tasks",
@@ -213990,7 +214814,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -215140,7 +215964,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -220960,7 +221784,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -232651,6 +233475,60 @@
    "pdf_url": "https://arxiv.org/pdf/2402.09181"
   },
   {
+   "arxiv_id": "2402.09066",
+   "announced": "2024-02-01",
+   "title": "Solid Waste Detection, Monitoring and Mapping in Remote Sensing Images: A Survey",
+   "authors": [
+    "Piero Fraternali",
+    "Luca Morandini",
+    "Sergio Luis Herrera González"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": null,
+   "journal_ref": "Waste Management 189 (2024) 88-102",
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "The detection and characterization of illegal solid waste disposal sites are essential for environmental protection, particularly for mitigating pollution and health hazards. Improperly managed landfills contaminate soil and groundwater via rainwater infiltration, posing threats to both animals and humans. Traditional landfill identification approaches, such as on-site inspections, are time-consuming and expensive. Remote sensing is a cost-effective solution for the identification and monitoring of solid waste disposal sites that enables broad coverage and repeated acquisitions over time. Earth Observation (EO) satellites, equipped with an array of sensors and imaging capabilities, have been providing high-resolution data for several decades. Researchers proposed specialized techniques that leverage remote sensing imagery to perform a range of tasks such as waste site detection, dumping site monitoring, and assessment of suitable locations for new landfills. This review aims to provide a detailed illustration of the most relevant proposals for the detection and monitoring of solid waste sites by describing and comparing the approaches, the implemented techniques, and the employed data. Furthermore, since the data sources are of the utmost importance for developing an effective solid waste detection model, a comprehensive overview of the satellites and publicly available data sets is presented. Finally, this paper identifies the open issues in the state-of-the-art and discusses the relevant research directions for reducing the costs and improving the effectiveness of novel solid waste detection methods.",
+   "affiliations": [
+    "Politecnico di Milano"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Politecnico di Milano"
+   ],
+   "institution_ids": [
+    "01nffqt88"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-11-29"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2402.09066",
+   "pdf_url": "https://arxiv.org/pdf/2402.09066"
+  },
+  {
    "arxiv_id": "2402.08680",
    "announced": "2024-02-01",
    "title": "Mitigating Object Hallucination in Large Vision-Language Models via Image-Grounded Guidance",
@@ -238017,7 +238895,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
@@ -254260,7 +255138,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-22"
+     "at": "2026-11-29"
     },
     "institutions": {
      "source": "ror",
