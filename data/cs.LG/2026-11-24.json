@@ -187,7 +187,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.31194v1",
+   "html_url": "https://arxiv.org/html/2611.31194v2",
    "abstract": "In this paper, we introduce Neurovascular Codes as shared EEG representations for fMRI generation. We first train a separate EEG encoder to predict each fMRI signal, learning target-specific temporal and spectral features from the same EEG window. After training, we freeze the encoders and project their concatenated hidden features into a shared neurovascular code. Conditioned on this code, stochastic interpolant transforms Gaussian noise into a vector of fMRI signals, allowing different responses to be sampled for the same EEG window. We evaluate our approach on eight public simultaneous EEG-fMRI datasets, including four resting-state and four task-based datasets with 61,646 volume-level pairs. Under within-subject and held-out-subject evaluation, our model improves average Pearson correlation over the strongest encoder baselines by 19.1% and 19.8%, respectively. The corresponding improvements over the strongest generator baselines are 18.8% and 47.9%. Beyond reconstruction accuracy, we also evaluate the generated signals using subject-identification classifiers trained on real fMRI. Our method achieves the highest mean accuracy among the evaluated generators. We hope that our work opens up new opportunities for cross-modal brain modeling.",
    "affiliations": [],
    "author_affiliations": null,
@@ -376,11 +376,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "29 pages, 2 figures, 4 tables. Code: https://github.com/rubentium/SparseAtt",
+   "comments": "30 pages, 3 figures. v2: corrected scope of several statements and training details in the appendix; conclusions unchanged. Code: https://github.com/rubentium/SparseAtt",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.31113v1",
+   "html_url": "https://arxiv.org/html/2611.31113v2",
    "abstract": "A training-time attention change is usually judged for zero-shot context extension against a dense baseline beyond the training length at the default temperature, τ= 1. The outcome depends on how miscalibrated the baseline is there: the share of perplexity it recovers when its logits are sharpened by one scalar. Under the standard recipe (fp32 master weights), an 8k-trained baseline is 8-15% miscalibrated at 30k in three seed-paired 365M twins; in one of them this makes the block-sparse-trained twin look 7% better, which calibration removes. In pure-bf16 training without master weights the miscalibration is several times larger: an AdamW step ($β_2 = 0.95$) on a gain initialised at 1.0 is below half the bf16 spacing at peak learning rates under $1.7×10^{-3}$, so gains never move (22 checkpoints), the baseline is 37-58% miscalibrated, and block-sparse pretraining, attention dropout and ALiBi look 6-35% better. Calibrating one temperature per model and length removes all three advantages, leaves ALiBi 5% behind RoPE and keeps part of the gain of a positive control, NTK-aware scaling. Unfreezing the gains reverses the block-sparse advantage at 365M and removes 71-89% of it at 1.2B. We recommend reporting extension results at calibrated temperatures and checking that normalisation gains moved.",
    "affiliations": [
     "Machine Learning and Optimization Laboratory, EPFL",
@@ -5248,7 +5248,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.29663v1",
+   "html_url": "https://arxiv.org/html/2611.29663v2",
    "abstract": "Teams enable serving features such as prefix caching, chunked prefill and speculative decoding after checking that benchmark accuracy is unchanged, because the engine documents them as exact. Accuracy is an aggregate, so a feature can hold it while flipping which requests are answered correctly. We serve one 4B instruction model in vLLM under nine single feature configurations and five replicas of a reference configuration, grade 3,380 requests from five benchmarks in every run, and compare each candidate with a restart floor (fresh process) and a scheduling floor (same requests in a different order). With default kernels every configuration keeps accuracy within one point, and the seven exact features flip the graded outcome of 1.47% (95% CI 1.13 to 1.85) to 1.78% (1.39 to 2.20) of requests, none above the scheduling floor of 1.72%, while the FP8 KV cache flips 3.36% (2.80 to 3.96), as many as FP8 weights. With batch invariant kernels all seven exact features, speculative decoding included, reproduce the reference text on every request, while the FP8 KV cache still flips 3.91% (3.28 to 4.53) of graded outcomes. A gate that compares against a single replica pair rejected an unchanged configuration, so we recommend certifying a serving change under batch invariant kernels, where the floor is zero, or against a scheduling floor measured from at least three replicas.",
    "affiliations": [
     "Independent Researcher"
@@ -9404,6 +9404,7 @@
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
     "Machine Learning (cs.LG)",
+    "Discrete Mathematics (cs.DM)",
     "Logic in Computer Science (cs.LO)",
     "Machine Learning (stat.ML)"
    ],
@@ -16090,7 +16091,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.SE",
-   "html_url": "https://arxiv.org/html/2611.30034v1",
+   "html_url": "https://arxiv.org/html/2611.30034v2",
    "abstract": "A tool router retrieves a few candidate tools per request and lets a language model choose. Methods that share experience across organizations add past requests about each tool to what the router retrieves. StableToolBench calls some of its test groups tests on \"unseen\" tools, yet the ToolBench instruction pool, which retrievers and experience-sharing methods learn from, contains every test query and labels every gold tool of the two single-tool groups among them. We release STUN-Bench (StableToolBench, Truly UNseen), a split whose experience pool has no item that labels or names 172 held-out tools. Unseen here means absent from shared experience and retriever training data, not from pretraining. On the split we find crowding: experience pooled from five simulated clients, added to an index of tool descriptions, outranks the descriptions of tools no client has used, which then often drop out of the candidate list. Under the Jina-v2 retriever, routing accuracy on held-out tools falls from 0.534 to 0.278. Retrievers trained for tool retrieval lose much less, and keeping experience in a separate index recovers most of the loss under Jina-v2. The split also reverses a conclusion: with every test tool labeled in the pool and our default leak filter applied, shared experience beats descriptions alone; on STUN-Bench it falls below them. The split, leak filter and evaluation harness are available at https://github.com/<org>/STUN-Bench.",
    "affiliations": [
     "Arizona State University"
@@ -20563,7 +20564,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AR",
-   "html_url": "https://arxiv.org/html/2611.28778v2",
+   "html_url": "https://arxiv.org/html/2611.28778v3",
    "abstract": "Compact, passive state-space macromodels of interconnects and power-delivery networks are essential for stable transient signal- and power-integrity simulations. However, conventional flows require costly per-layout full-wave electromagnetic (EM) simulations, while both traditional fitting and prior learning surrogates rely on post-hoc fitting or passivity perturbation that degrades accuracy without guaranteeing convergence. In this work, we propose an end-to-end macromodeling framework that learns directly in the passive space, mapping physical layout graphs to multi-order port-Hamiltonian (pH) macromodels. Specifically, our network encodes each layout graph into unconstrained matrix blocks and assembles them via a complete, prefix-nested pH parameterization that guarantees continuous-frequency passivity and stability by construction, yielding valid k-state macromodels via direct state slicing in one forward pass. To train all orders without reference realizations, we supervise the network directly on S-parameters through a progressive order-growth curriculum. Evaluated on 27k unseen test structures from a 270k-structure advanced-packaging dataset, our framework reduces mean S-parameter error by 42% on average (up to 65%) over established macromodeling tools fitted to ground-truth EM responses, achieves zero passivity violations across $459{,}000$ exported models, and accelerates macromodel generation by $11{,}000$--$39{,}000×$ (36–85~ms per layout).",
    "affiliations": [
     "College of Integrated Circuits and Micro-Nano Electronics",
@@ -23145,11 +23146,11 @@
     "Machine Learning (stat.ML)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "27 pages, 1 table",
+   "comments": "37 pages, 2 figures, 2 tables. v2: substantially extended, with new results; ancillary file with exact-arithmetic checks",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2611.28169v1",
+   "html_url": "https://arxiv.org/html/2611.28169v2",
    "abstract": "Suppose a selector sees a finite labelled dataset and chooses n of its rows, with repetition. Ordinary least squares is then fitted to the rows that were chosen, without weights, and the excess loss of the fit on the full dataset is measured in units of the optimal loss. Without further assumptions this ratio does not decay with n. We examine the problem for d features and rows of normalized leverage at most κ, and determine or bound the leading constants. A selector that must establish its rule before seeing the labels has an optimal worst-case ratio of dκ/n to leading order, whatever use it makes of the features. With scalar labels, a selector that sees the labels achieves a value between dκ/(2n) and $dκΛ_d/n$, where $Λ_d<1$ is the rounding constant of mean selection. For d≤4, the constant is then dκ/2, so that labels are worth exactly a factor of two there, and for one feature and m outputs it is $κΛ_m$. With two or more features the selector can change the proportions of the frequent rows and therefore reshape its own design matrix. We design a simplified optimization problem, which we call a game, that bounds the constant for datasets with exactly fitted frequent rows, then show that its value is at most one half of the gradient energy in several regimes, and that one half is exact along directions in which the frequent rows are rigid, such as an intercept. For grouped designs, in which reshaping amounts to the allocation of a common budget, the constant is 27d/128 up to an additive constant, compared with d without labels. Nevertheless, one half is not the constant in every dimension: we construct datasets of extremely high dimension and large leverage on which every selection has an excess ratio of at least $(e^{-1/2}-o(1)) dκ/n$, so that labels are worth at most a factor close to $\\sqrt e$ there.",
    "affiliations": [],
    "author_affiliations": null,
