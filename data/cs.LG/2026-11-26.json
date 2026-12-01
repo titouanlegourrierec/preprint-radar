@@ -21,11 +21,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "13 pages, 6 figures, 3 tables. Preprint",
+   "comments": "13 pages, 6 figures, 4 tables. Preprint",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.33162v1",
+   "html_url": "https://arxiv.org/html/2611.33162v2",
    "abstract": "Agentic benchmarks report a success rate that confounds distinct causes of failure: misreading the environment, never working out how components of the environment operates, operating the components in the wrong order, and failing to recover from a mistake, each of which calls for a different fix. We present an early preview of MultiNet v2.0-Gridworld - an interactive maze environment built for attribution rather than ranking. Four different types of mechanisms, namely key-door pairs, switch-gate pairs, distractors and decoys, and ordered combinations of these mechanisms, can be added, modified, or removed independently while the renderer, the action space, and the scoring function stay fixed. A breadth-first search over the joint state of position, facing direction, inventory, and mechanism state gives every instance an exact optimal action count, which sets its difficulty and grades unfinished episodes. We fix the evaluation protocol on 15 held-out mazes over 540 episodes, then evaluate three vision-language models on 50 mazes. They solve 6 of 150 episodes, 45 of the 50 mazes were not solved by any model, and no episode containing a switch-gate mechanism was solved.",
    "affiliations": [
     "Fig",
@@ -779,10 +779,9 @@
   {
    "arxiv_id": "2611.33257",
    "announced": "2026-11-26",
-   "title": "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks",
+   "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
    "authors": [
-    "Yuchen Song",
-    "Yangbin Chen"
+    "Yuchen Song"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -793,34 +792,16 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.33257v1",
+   "html_url": "https://arxiv.org/html/2611.33257v2",
    "abstract": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (TTR), the state matrix can be viewed as an online-learned regression model, where keys and values serve as inputs and targets respectively, and queries are used to read from the model. From this perspective, the effectiveness of state learning depends not only on the update rule but also on how the key-value learning pairs used for state updates are constructed. While existing work has largely focused on how the state is updated and organized, we investigate how the learning pairs used for state updates are constructed. To this end, we propose Sliding-Window Gated DeltaNet (SWGDN), which replaces short convolutions in Delta-Rule linear attention with sliding-window attention to perform content-dependent local aggregation of projected queries, keys, and values. Our experiments show that SWGDN makes the key-value pairs used in consecutive updates more similar in both GDN2 and KDA. In SWGDN, carrying information from the same token across updates can help the recurrent state reinforce a previously learned association. The local mixing strategy can be incorporated into any Delta-Rule-based linear attention architecture without changing its state update equations or chunkwise parallel algorithms. We apply this strategy to two Delta-Rule variants, GDN2 and KDA, and experimental results demonstrate that SWGDN outperforms the original Delta-Rule baseline across multiple benchmarks.",
-   "affiliations": [
-    "Xi’an Jiaotong-Liverpool University, Suzhou, China"
-   ],
-   "author_affiliations": [
-    [
-     0
-    ],
-    [
-     0
-    ]
-   ],
-   "institutions": [
-    "Xi’an Jiaotong-Liverpool University"
-   ],
-   "institution_ids": [
-    "03zmrmn05"
-   ],
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
-    },
-    "institutions": {
-     "source": "ror",
-     "at": "2026-11-26"
+     "at": "2026-12-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33257",
@@ -4503,7 +4484,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.34154v1",
+   "html_url": null,
    "abstract": "Amine-impregnated sorbents with the highest nominal CO2 capacity are frequently the least deployable, as amine beyond the pore-volume limit blocks active sites. Yet multi-objective Bayesian optimization (MOBO) for direct air capture (DAC) treats formulation search as unconstrained. We encode the pore-filling boundary as an explicit outcome constraint, c(x) = tanh(1 - phi_hat) - tau, and use it as a diagnostic instrument on a hand-curated, DOI-traceable benchmark of 618 solid-amine formulations from 43 publications. Unconstrained MOBO attains higher nominal capacity (3.639 +/- 0.815 vs. 2.964 +/- 0.728 mmol/g, p = 1.0e-11), but across 100 seeds 63.2% of its Pareto-optimal candidates violate the pore-filling boundary versus 39.3% under the constraint: it is rewarded for proposing candidates outside the pore-confined design regime. The constraint steers the front to lower loadings (55.8 vs. 65.2 wt%) and larger pores. The boundary is corroborated once apparatus effects are harmonized hierarchically: 77.8% of kinetic variance is between-laboratory, and pore filling carries a significant kinetic penalty (p = 0.002). Standard hypervolume over-credits feasibility-agnostic methods by 13.9-16.1% (vs. 11.1% constrained), and three surrogate-based analyses—the constrained front, a regeneration-energy third objective, and harmonized kinetics—consistently point to a conservative deployable window at pore filling phi_hat ~ 0.4-0.5 (45-55 wt% loading). The benchmark and associated analysis outputs accompany this submission.",
    "affiliations": [
     "Southern University of Science and Technology, Shenzhen, 518055, Guangdong, China"
@@ -10482,7 +10463,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "math.NA",
-   "html_url": "https://arxiv.org/html/2611.33549v1",
+   "html_url": "https://arxiv.org/html/2611.33549v2",
    "abstract": "We introduce FokasNets, a framework that combines Physics-Informed Neural Networks (PINNs) and operators (PINOs) with the Global Relation (GR) formulation of the Fokas method (also referred to as the Unified Transform), for mixed boundary problems. The general framework considers lifted representations of the neural network models, where the Dirichlet boundary conditions are imposed by construction and the neural network learns the interior correction. The Global Relation is used as an additional solve during training that provides the missing boundary conditions to the lifted neural network, making training more efficient and accurate in the interior and on the boundary. We develop the construction of FokasNets for elliptic and evolution PDEs (Fokas-PINNs), and the corresponding PDE solution operator problems (Fokas Operator Networks - FONets), using the Global Relation formulations for these PDE classes. Furthermore, we develop the necessary theoretical framework for FokasNets, including error and stability analysis and show that FokasNets are universal approximators. We provide comprehensive numerical experiments, using examples with manufactured solutions and literature benchmarks. Compared to standard PINNs and Physics-Informed DeepONets and their lifted versions, FokasNets achieve significant improvements in solution accuracy in the interior and boundaries, both for single PDEs and particularly for solution operators, where the improvement reaches multiple orders of magnitude and fixed threshold errors are reached faster during training.",
    "affiliations": [
     "Division of Applied Mathematics, Brown University, Providence, RI, USA",
@@ -12126,7 +12107,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2611.34014v1",
+   "html_url": "https://arxiv.org/html/2611.34014v2",
    "abstract": "Retrieve-and-correct policies typically refine the nearest retrieved demonstration chunk, the readout that works best when executed directly. We study what a demonstration memory should supply to the corrector instead and find that a smooth, softmax-weighted recall over the whole memory is a much better base. On ALOHA cube transfer (40 human demonstrations), soft recall is no better to execute alone than the nearest chunk; however, with keys, candidates, and training fixed, correcting it raises success by 22.4 points on fresh resets with new encoders and by 7.4 against a closed-loop-tuned top-1 corrector. On robomimic Square, it leads by 7.9 points with the two better operators and by 6.7 on a label-free draw of equal size. This gain holds on sparse, varied demonstrations under an action-aware key and leave-one-demonstration-out training, and fades or slightly reverses on dense, scripted, or generated data. Building on this finding, our hetero-associative visuomotor memory (HAVM, 14M parameters) trains offline in about five minutes, including a learned retrieval temperature β, and runs in 1.1 ms. Across six fresh ALOHA encoders, it reaches 76.4% within 24 s, comparable to a 264M Diffusion Policy trained for 6.7 h (78.8%) and ahead of ACT (71.7%) and fine-tuned VLAs (65.2-75.2%), while leading every 40-demonstration baseline within the benchmark's 8 s limit (74.6%; +6.5 over Diffusion Policy, +15.1 over ACT). On LIBERO, one 40-task memory reaches 92.2% and loses far less than SmolVLA to rewording; on a real SO-101 arm, it sustains 30 Hz control without stalling. Unlike pretrained foundation policies aimed at zero-shot generalization to unseen tasks and workspaces, HAVM trades broad out-of-distribution generalization for rapid adaptation to the available demonstrations.",
    "affiliations": [
     "Technical University of Munich"
@@ -12278,7 +12259,7 @@
   {
    "arxiv_id": "2611.34051",
    "announced": "2026-11-26",
-   "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+   "title": "KDA+: Understanding and Mitigating Recurrent State Instability",
    "authors": [
     "Xichong Zhang",
     "Xixuan Hao",
@@ -12304,7 +12285,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2611.34051v2",
+   "html_url": "https://arxiv.org/html/2611.34051v3",
    "abstract": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we propose \\model{}, employing symmetric erasure to ensure non-expansive state propagation and decay-regulated residual writing to preserve writing flexibility. Theoretically, we establish an O(√T) upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on ~1.6B parameter models show that \\model{} achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the recurrent setting and average accuracy across nine downstream tasks by 0.62 points in the hybrid setting.",
    "affiliations": [],
    "author_affiliations": null,
@@ -13048,7 +13029,7 @@
   {
    "arxiv_id": "2611.34373",
    "announced": "2026-11-26",
-   "title": "Under the Influence -- of What? A Controlled Evaluation of Influence Functions",
+   "title": "Under the Influence - of What? A Controlled Evaluation of Influence Functions",
    "authors": [
     "Johannes Gabriel Sindlinger",
     "Arzu Burcu Güven",
@@ -13064,7 +13045,7 @@
    "journal_ref": null,
    "venue": "EACL 2027",
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2611.34373v1",
+   "html_url": "https://arxiv.org/html/2611.34373v2",
    "abstract": "Influence functions are a promising way to identify which training examples are responsible for a model's output. However, so far empirical evaluations on LLM pretraining level only assumed that they work as intended. This is the first work to systematically evaluate whether the 'influential' examples actually have properties relevant to a language model output, based on re-training with controlled data splits. We investigate three prominent Hessian approximation methods (GradSim, TrackStar, K-FAC) in two settings (linguistic phenomena and factual knowledge) in GPT-2 type models (68M-5.6B training tokens). We find that on average, the `influential' examples are indeed relevant, but they do not always bear the target properties directly, and the ratio and kind of relevance varies by setting.",
    "affiliations": [
     "IT University of Copenhagen, Denmark"

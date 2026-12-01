@@ -2053,7 +2053,7 @@
   {
    "arxiv_id": "2611.37323",
    "announced": "2026-11-30",
-   "title": "INFCLIP: Unified Data Valuation for CLIP Pretraining via Influence-Inspired Scoring",
+   "title": "InfCLIP: Unified Data Valuation for CLIP Pretraining via Influence-Inspired Scoring",
    "authors": [
     "Nohyun Ki",
     "Hye Won Chung"
@@ -2066,7 +2066,7 @@
    "journal_ref": null,
    "venue": "NeurIPS 2026",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.37323v1",
+   "html_url": "https://arxiv.org/html/2611.37323v2",
    "abstract": "Effective data valuation is essential for machine learning, especially for CLIP pretraining, where models are trained on massive and inherently noisy image-text datasets. Existing CLIP data selection methods often combine heuristic signals such as alignment, target similarity, and diversity, but lack a unified principle for estimating sample contribution. This can lead to inconsistent performance across data regimes and obscures how each sample contributes to downstream performance. In this work, we propose INFCLIP, a principled influence-inspired approach for data selection in CLIP pretraining. INFCLIP estimates the contribution of each training sample to a target task by leveraging feature representations and temperature-rescaled softmax distributions, enabling efficient computation without retraining or access to model internals. This formulation provides a unified view of alignment, informativeness, uniqueness, and target relevance within a single framework. Empirically, INFCLIP consistently outperforms existing data selection methods across a wide range of benchmarks, including zero-shot evaluation on ImageNet and distribution-shifted datasets. We also show that Self-INFCLIP enables efficient training-set analysis, including noise detection and memorization-aware data assessment, without additional retraining.",
    "affiliations": [
     "School of Electrical Engineering, KAIST"
@@ -3164,11 +3164,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "14 pages, 7 figures, 11 tables. Manuscript submitted to the IEEE Journal of Biomedical and Health Informatics. Code: https://github.com/libowen0222/CLEAR-ECG",
+   "comments": "16 pages, 6 figures, 12 tables. Manuscript submitted to the IEEE Journal of Biomedical and Health Informatics. Code: https://github.com/libowen0222/CLEAR-ECG",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.37055v1",
+   "html_url": "https://arxiv.org/html/2611.37055v2",
    "abstract": "Wearable electrocardiogram (ECG) monitoring requires artifact removal that preserves morphology, avoids future samples, and exposes model intervention. We propose CLEAR, a causal 28,330-parameter framework combining four dilated temporal convolutions with a unidirectional gated recurrent unit. It jointly estimates residual noise, pointwise masks, three-state quality, noise context, and global artifacts, supporting waveform recovery and quality-guided pass, denoise, or discard decisions. Evaluation enforces patient-disjoint partitions and temporal noise separation, uses fixed test inputs across three seeds, and examines zero-fine-tuning transfer to three external databases. CLEAR achieved root-mean-square error of 0.3799 +/- 0.0008, signal-to-noise-ratio improvement of 8.46 +/- 0.03 dB, R-peak F1 of 0.9636 +/- 0.0006, and pointwise mask F1 of 0.8573 +/- 0.0056 on the fixed test, with external R-peak F1 ranging from 0.9565 to 0.9852 across three databases. Adapting only the 291-parameter quality head to human annotations raised quality macro F1 from 0.2444 to 0.8176 without changing denoising weights. A larger bidirectional comparator and a similarly compact U-Net achieved lower reconstruction error, while a power-line stress test exposed a failure mode. CLEAR provides an auditable balance among reconstruction, explanation, quality control, and resource constraints rather than claiming universally superior denoising accuracy.",
    "affiliations": [
     "Hangzhou Dianzi University, Hangzhou 310018, China"
@@ -5804,8 +5804,8 @@
    "announced": "2026-11-30",
    "title": "On the Low Rank Theory of Data Shapley: A Kernel Perspective",
    "authors": [
-    "Donghwan Rho",
     "Seungcheol Shin",
+    "Donghwan Rho",
     "Myungjoo Kang"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
@@ -5816,7 +5816,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.36228v1",
+   "html_url": "https://arxiv.org/html/2611.36228v2",
    "abstract": "Data Shapley offers a principled framework for data valuation, but remains costly to compute at scale. Although FreeShap avoids repeated model fine-tuning through kernel regression, evaluating many sampled coalitions remains computationally demanding. Low-rank kernel approximation offers a natural acceleration strategy, but its effect on individual Data Shapley values is poorly understood. We investigate how kernel approximation relates to prediction and Data Shapley. Our analysis shows that kernel approximation error controls errors in individual Data Shapley values, whereas predictive agreement alone does not guarantee Shapley agreement. Together with our experiments, these results indicate that eigendecomposition is more reliable than Nyström approximation for Data Shapley. Guided by this analysis, we propose LRFShap, which accelerates coalition evaluation using shared low-dimensional kernel features. Across three downstream tasks, LRFShap achieves performance comparable to FreeShap at suitable ranks, with speedups of up to 22x on data selection. Our code is available at https://github.com/Donghwan-Rho/lrfshap.",
    "affiliations": [
     "Department of Mathematical Sciences, Seoul National University, Seoul, South Korea",
@@ -5828,10 +5828,10 @@
    ],
    "author_affiliations": [
     [
-     1
+     0
     ],
     [
-     0
+     1
     ],
     [
      2,
@@ -7896,7 +7896,8 @@
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
-    "Machine Learning (cs.LG)"
+    "Machine Learning (cs.LG)",
+    "Optimization and Control (math.OC)"
    ],
    "comments": "51 pages, 3 figures, 7 tables",
    "journal_ref": null,
@@ -9283,7 +9284,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.35400v1",
+   "html_url": "https://arxiv.org/html/2611.35400v2",
    "abstract": "Neural networks often generalize remarkably well even when highly over-parameterized and perfectly interpolating the training data. Sharpness-Aware Minimization (SAM) improves generalization by seeking flat minima via a min-max optimization that minimizes loss in a local neighborhood. Despite empirical results, a rigorous theoretical understanding of SAM in interpolating neural networks remains limited. In this work, we study SAM for binary classification with shallow networks under a self-bounded loss and a neural network realizability assumption, which capture the ability of over-parameterized networks to interpolate while staying close to initialization.Using an algorithmic stability framework, we derive generalization error bounds that avoid the dimension-dependent factors typical of PAC-Bayesian analyses. For the full-batch SAM, we prove that when the network width is sufficiently large, the expected generalization gap is bounded by $O\\left(g(1/T)^2/n+1/T\\right)$, where g(ε) is the parameter deviation from the initialization needed to reach training loss ε, which implies the realizability, n is the sample size, and T the number of iterations. Under the additional NTK-separability condition and setting T=Θ(n), this bound simplifies to Õ(1/n), hiding polylogarithmic factors. We further apply the analysis to non-interpolating settings, where the bound involves the distance from initialization and the empirical risk of a reference point, and we discuss the analogous results for stochastic SAM and the expected average population loss.Our results provide a stability-based theoretical perspective on SAM's generalization in over-parameterized regimes and show that, with sufficient width, SAM achieves favorable sample-efficient rates while circumventing explicit dependence on the parameter count.",
    "affiliations": [
     "Center of Data Science, Zhejiang University, 310000, Hangzhou, China"
@@ -10372,7 +10373,7 @@
    "title": "Shot-budgeted Gibbs objective function-based training for QAOA as a sampler",
    "authors": [
     "Aurélien Commans",
-    "Jér\\emie Messud"
+    "Jérémie Messud"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -11512,7 +11513,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.34986v1",
+   "html_url": "https://arxiv.org/html/2611.34986v2",
    "abstract": "We examine how local geometry shapes interpretability by studying the tangent structure of the activation manifold of language models: we show that hidden states can be decomposed into linear and multidimensional components by projection onto the tangent space. Using this decomposition, we then show that linear components dominate the interpretable signature of the network. We then perform a similar decomposition of the recently proposed J-lens, to concentrate its on-manifold versus off-manifold data. We give a full analytic description of a tangent-native J-lens, and show that the normal contribution to the J-lens depends on the off-manifold extension of the network: in particular, the workspace readout can be changed arbitrarily subject to mild technical constraints, which could prevent a misaligned network from being detected. Empirically, we show that there is not a simple fix for this: the on-manifold Jacobian shows substantial cancellation in mid-to-late layers, and the J-lens outputs materially rely on their off-manifold projection.",
    "affiliations": [
     "DEVCOM Army Research Lab, Aberdeen, MD",
@@ -17754,7 +17755,7 @@
   {
    "arxiv_id": "2611.36050",
    "announced": "2026-11-30",
-   "title": "Minimal Confidence Interval for heavy-tailed means",
+   "title": "Optimal Rate Confidence Interval for Heavy-Tailed Means",
    "authors": [
     "Abhik Rana",
     "Sarvesh Ravichandran Iyer",
@@ -17766,11 +17767,11 @@
     "Machine Learning (stat.ML)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "66 pages, 8 figures, 9 tables",
+   "comments": "75 pages, 9 figures, 13 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2611.36050v1",
+   "html_url": "https://arxiv.org/html/2611.36050v2",
    "abstract": "We consider the classical problem of constructing a (1-δ)-valid confidence interval from i.i.d. observations of an unknown probability measure η under the heavy-tailed moment constraint $\\mathbb E_{η}|X|^{1+ε}≤B$. The natural statistic in this class is the moment-constrained Kullback--Leibler projection $KL_{\\inf}$, which also governs regret lower bounds in heavy-tailed bandits, error exponents of tests for the mean, and empirical likelihood. Existing anytime confidence intervals, such as contain a $2\\log(n +1)$ dependence on the sample size n. Relaxing the anytime requirement, we obtain sample size-free confidence intervals which are provably stable and optimal, in the sense that they match the lower bound asymptotically, and have optimal width $(\\log(1/δ)/n)^{\\min{1/2, ε/(1+ε)}}$. We employ a combinatorial argument, in contrast to Robbins-type regret minimization methods, to obtain bounds on the moment generating function of $nKL_{\\inf}$. These results extend to multiple constraints under mild conditions. Further, we use techniques from to improve the anytime confidence interval length to $O(\\log \\log n)$. Our experiments show that the resultant confidence intervals are considerably narrower than the existing interval estimation methods in most settings, and remain competitive with them in others.",
    "affiliations": [
     "SCDLDS",
@@ -18526,11 +18527,11 @@
     "Materials Science (cond-mat.mtrl-sci)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "Corrected an inadvertent omission of a co-author from the manuscript's author list to match the original submission metadata. The scientific content and results remain unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cond-mat.mtrl-sci",
-   "html_url": "https://arxiv.org/html/2611.35743v1",
+   "html_url": "https://arxiv.org/html/2611.35743v2",
    "abstract": "Controlling the pore-limiting diameter (PLD) of metal-organic frameworks (MOFs) requires connecting continuous pore geometry to discrete chemical assembly. We introduce CoFi-MOF, a coarse-to-fine framework that combines PLD-conditioned periodic diffusion, learned topology-aware structural realization, geometric verification and local linker editing. A Periodic U-DiT generates pore fields in a signed-distance-field latent space. A learned Constructor proposes building-block assignments, which are assembled and ranked by measured PLD. Multi-Edit-Former then proposes topology-preserving linker modifications, with reassembly and measurement determining the final structure. Under a fixed-upstream protocol with 25 measured realizations per attempt, CoFi-MOF achieves 86.20% Hit@0.5 across PLD targets of 3-7 angstroms, compared with at most 76.00% for the evaluated neural pipelines. CoFi-MOF concentrates chemically distinct candidates around each requested aperture, supplying measured shortlists for downstream physical validation and experimental selection. We also expand PORMAKE's carboxylate-based linker library and introduce MOF-Edit-DB, a resource of 138,771 framework records with 108,145 matched parent-edit comparisons. Together, these contributions support target-directed exploration of small-aperture MOFs and learning from measured structural edits.",
    "affiliations": [
     "University of Science and Technology of China (USTC), Hefei, China",
@@ -21882,9 +21883,16 @@
    "cross_list_from": "cs.NI",
    "html_url": "https://arxiv.org/html/2611.34960v1",
    "abstract": "Reliable and low-latency uplink connectivity in NR-V2X requires fast relay-link optimisation that scales with highly dynamic vehicular topologies. Although Mixed-Integer Linear Programming (MILP) yields optimal multi-hop configurations, its runtime scales rapidly with graph density, limiting real-time applicability. Although Mixed-Integer Linear Programming (MILP) yields optimal multi-hop configurations, its runtime scales rapidly with graph density, limiting real-time applicability. This paper presents a Learning-to-Optimise (L2O) framework based on Graph Isomorphism Networks (GINs) that approximates MILP relay decisions with near-constant inference latency. A dataset of 77,500 SUMO-GEMV2/Sionna V2X snapshots is labelled using a comprehensive MILP oracle that enforces flow, capacity, and cycle-prevention constraints. The GIN encoder extracts topology and radio-aware embeddings, which an edge classifier maps to relay-activation probabilities. Experimental results show that the proposed L2O model attains 0.8936 accuracy and 0.9110 recall at a 0.5 threshold, with recall increasing to 0.9704 at a relaxed 0.30 threshold, thereby preserving the MILP-selected multi-hop paths. Inference latency remains 3-8 ms, significantly outperforming MILP latency, which ranges from tens to hundreds of milliseconds. At the system level, L2O achieves a 5.84% connectivity improvement compared with 9.31% for MILP, while still operating in real time. These findings show that GIN-based L2O is a scalable, practical alternative to MILP for real-time relay selection in dense NR-V2X scenarios.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
    "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-01"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2611.34960",
    "pdf_url": "https://arxiv.org/pdf/2611.34960"
   },
@@ -21910,9 +21918,16 @@
    "cross_list_from": "q-bio.QM",
    "html_url": "https://arxiv.org/html/2611.34959v1",
    "abstract": "Motor-imagery EEG decoders usually rely on spatial filters, band powers or covariance matrices. A delay-augmented covariance matrix (ACM) adds short-lag dynamics to that object but grows quadratically with channel count and becomes hard to estimate from few trials. We show that projecting the delayed state onto a small fixed set of scalp-mesh modes makes the augmented covariance usable in that regime. Ten closed-form representations adapted from meteorology, quantum information, seismology, cosmology and related fields were benchmarked against four controls on three public datasets (BNCI2014-001, Lee2019-MI, PhysionetMI; 169 participants; 22, 62 and 64 channels) under leakage-safe within-session cross-validation. A raw six-delay ACM reached 0.910, 0.827 and 0.657 ROC-AUC, falling below broadband covariance (0.678) on the 64-channel Physionet cohort, where it carries 73,920 coordinates for 36 training trials per fold. The same delayed covariance compressed to twelve fixed modes ranked first on every dataset (0.912, 0.847, 0.735 versus 0.868, 0.834, 0.678 for broadband covariance) and beat raw ACM by 0.020 on Lee and 0.077 on Physionet. A fixed geometric basis also outperformed a learned one: twelve mesh modes (0.911, 0.849, 0.739) exceeded sixteen data-adaptive EOFs (0.895, 0.805, 0.711), with the gap widening as trials per session fell. On Physionet the compressed delayed covariance and two other delay-embedded features cleared Holm correction over all thirty candidate-dataset tests. A per-step ablation attributes the gain to the delay embedding and its modal compression, not to trace normalization: the trace-normalized density tangent and its trace-free variant perform equally. The transferable ingredient is therefore a fixed modal compression that renders a delay-augmented covariance estimable when trials are scarce, rather than any disciplinary analogy.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
    "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-01"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2611.34959",
    "pdf_url": "https://arxiv.org/pdf/2611.34959"
   },
@@ -21944,9 +21959,16 @@
    "cross_list_from": "cs.CL",
    "html_url": "https://arxiv.org/html/2611.34958v1",
    "abstract": "High-throughput Density Functional Theory (DFT) workflows are widely used in computational chemistry, materials science, and condensed matter physics, but large-scale runs still require substantial human intervention when calculations, workflow daemons, queues, or archival steps fail. LLM agents can help reduce this supervision, but our deployment experience shows that giving them direct control to launch, cancel, or modify jobs risks wasting expensive compute or human debugging time. Motivated by this, we introduce LeDFTBuddy, an agentic monitoring and build workflow that helps construct a deterministic self-healing control plane while keeping LLM agents outside the production hot path. LeDFTBuddy observes the workflow state through typed read-only tools, diagnoses unresolved incidents, writes issues and draft PRs, and routes proposed fixes through adversarial review and human approval before deployment. The multi-agent workflow helped build and harden a deterministic outer loop for common DFT workflow failures and provide a queue migration policy across computational infrastructure for stalled jobs. Across multiple hardware partitions and HPC centers, the outer loop observed 1,677 remote workflow errors, recovered 731 of them with deployed logic, backfilled 8,343 missing records, and ran 15 queue migrations without duplicate live executions. The main lesson is that agents are useful for finding missing policies, but state-changing recovery for large-scale scientific workflows should remain deterministic or human-approved.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
    "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-01"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2611.34958",
    "pdf_url": "https://arxiv.org/pdf/2611.34958"
   },
@@ -22032,9 +22054,34 @@
    "cross_list_from": "cs.NI",
    "html_url": "https://arxiv.org/html/2611.07487v2",
    "abstract": "Blockwise distillation methods for architecture search, such as DNA, DONNA, LANA and Puzzle, score each candidate replacement block in isolation and combine the scores additively. We ask at which budgets this additivity assumption fails, whether fine-tuning repairs the failure, what diagnoses it, and how it can be repaired cheaply. On DeiT-S, DeiT-B, Swin-T and Qwen2.5-0.5B with seven latency budgets each, an additive integer program trails a pairwise interaction-aware program after fine-tuning by at most 1.6 top-1 points on ImageNet-1k at the mildest budgets, but by up to 17.5 points, and a factor of 1.9 in perplexity, at aggressive ones. After 10,000 fine-tuning steps 3.3-9.9 points remain on DeiT, whereas on Swin-T the gap shrinks to at most about 1.8 points within 500 steps. In a learning-rate sweep with the standard 2,000 steps, 6.0-10.7 points remain on DeiT when each method's rate is chosen by its evaluation-set accuracy. An intervention that keeps the block library and only forbids more than two removals in any three adjacent layers shrinks the DeiT gap from 5.8-17.5 to 0.7-5.2 points, mostly by improving the additive solution: adjacent removals are a major failure pattern. Splitting the additivity error into a metric and a functional part, relative to additive logit changes, indicates where a cheap logit-sum predictor can be trusted. A hybrid search that ranks moves with this predictor and measures only the best needs no pair measurements and, after Holm adjustment, is significantly better than the pairwise program in 10 of 14 ImageNet-1k settings, with no statistically significant losses. An ablation shows that its ranking helps except at the most aggressive DeiT-B budget, where the predictor misleads and random ranking or ten-times-costlier evolution does better.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "Niigata University, Niigata, Japan"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Niigata University"
+   ],
+   "institution_ids": [
+    "04ww21r56"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-01"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-01"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2611.07487",
    "pdf_url": "https://arxiv.org/pdf/2611.07487"
   }

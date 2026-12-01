@@ -1722,7 +1722,7 @@
    "journal_ref": null,
    "venue": "WACV 2027 Workshop",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.27624v1",
+   "html_url": "https://arxiv.org/html/2611.27624v2",
    "abstract": "The floating roof of an oil storage tank rests on the stored liquid, so its depth below the rim measures how full the tank is. In optical overhead imagery, this depth appears only as the crescent shadow the rim casts on the roof, often a few pixels wide. Thin shadows are difficult to measure at overhead-image resolution, and nadir-based height conversions introduce errors in oblique views. Under a local affine camera, roof depth determines the rim-to-shadow displacement through the sun and camera geometry. We regress the boundaries as sub-pixel keypoints and invert this relation with a closed-form estimator that models oblique views. Available public tank datasets do not label roof position, so we introduce SynTank-25k, 24,987 physically based renders with exact roof, shadow and camera geometry. Using the oblique estimator, the keypoint pipeline reduces fill error by 22% relative to the segmentation baseline on SynTank-25k. On shadows narrower than 6 px, its error is also lower than that obtained by converting true binary masks. Our oblique estimator reduces the error of the nadir formula elevenfold at the steepest views. On 6,558 real NAIP tank crops defined by bounding boxes, about half of the fill estimates pass internal consistency checks; NAIP has no fill labels. Data and code will be released.",
    "affiliations": [
     "International Institute of Information Technology, Hyderabad 500 032, India"
@@ -4914,11 +4914,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Robotics (cs.RO)"
    ],
-   "comments": null,
+   "comments": "20 pages, including supplementary material",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.27187v1",
+   "html_url": "https://arxiv.org/html/2611.27187v2",
    "abstract": "Single-modality action-expert pretraining controls competition from visual shortcuts before vision--language--action (VLA) adaptation. Yet single-modality pretraining can impair the vision--language interactions needed for subsequent joint prediction. We construct a diagnostic model in which VA or LA pretraining can disable an initially active pathway for joint vision--language modeling. In this model, subsequent training with complete visual and language inputs cannot restore the pathway, even with unlimited adaptation. We therefore introduce Stochastic Context for Action Expert Pretraining (SCAP), a new action-expert pretraining stage that precedes full-input training. During this stage, visual and text tokens are randomly masked before entering the VLM. In this unified diagnostic model, SCAP can preserve the joint vision--language modeling pathway during pretraining and subsequent full-input training. Compared with direct full-input training, it can also reduce reliance on visual shortcuts and increase reliance on language instructions. SCAP consistently improves performance across four different VLA architectures. In real-robot experiments, it achieves 76.67% average success across three instruction-conditioned manipulation tasks, outperforming full-input pretraining by 25 percentage points.",
    "affiliations": [
     "Tongji University",
@@ -5564,7 +5564,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.27110v1",
+   "html_url": "https://arxiv.org/html/2611.27110v2",
    "abstract": "We are interested in developing a continually self-improving remote sensing agentic system. It should identify and address its capability gaps, retaining the resulting improvements to enhance performance on subsequent tasks. However, existing systems typically rely on fixed toolsets and confine their experience accumulation to re-orchestrating predefined capabilities, constraining both capability expansion and the transfer of improvements across tasks. As the infrastructure for agentic systems, the harness manages tools and workflow knowledge as editable, persistent resources outside the base model. These resources can therefore be updated and reused across tasks without additional post-training. Based on these observations, we propose RemoteEvolver, an external harness for remote sensing agents that drives tool and workflow evolution through execution feedback. With the base model parameters fixed, RemoteEvolver acquires missing specialized tools on demand and distills verified successful execution experience from individual tasks into agent skills that can be reused across tasks. The acquired tools and accumulated skills jointly support planning and execution on subsequent tasks. Experiments on Earth-Bench and OpenEarthAgent-Bench show that RemoteEvolver achieves average accuracy gains of 8.18 and 23.86 percentage points over its initial state when tools are fully available and partially missing. Under the same settings, it also outperforms the state-of-the-art methods by an average of 6.77 and 17.10 percentage points, respectively.",
    "affiliations": [
     "Southeast University",

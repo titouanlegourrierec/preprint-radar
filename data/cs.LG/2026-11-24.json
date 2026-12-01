@@ -2586,7 +2586,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.30325v1",
+   "html_url": "https://arxiv.org/html/2611.30325v2",
    "abstract": "Reinforcement learning with verifiable rewards (RLVR) has become a powerful approach for improving language-model reasoning, but its supervision is inherently sparse: a sequence-level verifier reward is propagated only through sampled trajectories and provides no direct signal for alternative actions. On-policy distillation (OPD) offers a complementary form of supervision by providing dense teacher feedback over the full next-token distribution, but this signal is not grounded in verified task outcomes. Simply co-optimizing the two objectives does not couple these signals: verifier feedback remains sparse and does not inform the dense teacher supervision. We introduce Verifiable On-Policy Distillation (VOPD), which transfers sparse verifier feedback into dense, verifier-grounded supervision. Our key observation is that the implicit-reward view of OPD places teacher supervision and verifier feedback in a common reward space while retaining a reward signal available for every next-token action. Under this view, VOPD projects verifier preference onto the teacher's implicit-reward direction and Rao--Blackwellizes the resulting signal over the full vocabulary, propagating verifier-grounded supervision to actions that were never sampled. The resulting objective can also be interpreted as adaptively extrapolating the distillation target according to teacher--verifier agreement. Across two teacher--student configurations and eight mathematical reasoning benchmarks, VOPD consistently improves both final performance and learning efficiency over vanilla OPD and other on-policy distillation baselines. Our code is available at https://github.com/juntongshi48/VOPD.",
    "affiliations": [
     "Stanford University",
@@ -3827,7 +3827,7 @@
   {
    "arxiv_id": "2611.30027",
    "announced": "2026-11-24",
-   "title": "Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow and How to Fix Them",
+   "title": "Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware",
    "authors": [
     "Jian Zhang"
    ],
@@ -3837,11 +3837,11 @@
     "Distributed, Parallel, and Cluster Computing (cs.DC)",
     "Performance (cs.PF)"
    ],
-   "comments": "31 pages. Code: https://github.com/thomaszhang2661/kv4-hopper",
+   "comments": "v2: revised. Adds K and V on FP8 tensor cores, kernel timing against XQA and FlashAttention-4 FP8, a three-GPU check, and 120K accuracy in vLLM. Correction: v1's serving gains (1.23-2.20x) measured 600-s bursts from an empty cache, not a sustained rate; v2 does not establish a sustained gain. 49 pages, 3 figures, 20 tables. Code: https://github.com/thomaszhang2661/kv4-hopper",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.30027v1",
+   "html_url": "https://arxiv.org/html/2611.30027v2",
    "abstract": "A 4-bit KV cache reads about half the bytes of FP8, but Hopper GPUs have no FP4 hardware and little instruction-issue capacity per byte of memory bandwidth, so 4-bit values must be decoded in software. On H200, vLLM's NVFP4 KV path (FlashInfer's decode) reaches 10-20% of memory bandwidth and is up to 1.7x slower than FP8. NVBit instruction counts show two causes: the kernels behind vLLM's 4-bit paths (FlashInfer NVFP4, Triton UltraQuant) execute 2-6x Hopper's issue budget per byte and serialize loading, decoding and matrix multiplies. Our Hopper-native decode kernel overlaps a TMA producer warp with two compute warpgroups, lays the cache out at write time so decoded values feed the tensor cores from registers, and swaps the matrix operands so small query groups need no padding. On H200 it reaches 67-75% of peak bandwidth at batch 32-128 and at all 11 shapes is 1.12-1.49x faster than the faster of XQA and FlashAttention-4's proposed native FP8. Inside vLLM, with an accuracy recipe (K mean removal and rotation, 4 BF16 sink tokens, BF16 layer 0), it decodes 1.12-1.64x faster per step on Llama-3.1-8B than vLLM's FlashInfer FP8 path at batch 8 and above (1.04-1.24x over FlashAttention-4's FP8), is level at batch 1, and holds 1.63x as many tokens. On one H200 under a reasoning-like request stream, the highest rate at which 99% of requests meet the latency targets is 1.23-1.32x FP8's on Llama-3.1-8B and 1.67-2.20x on Qwen2.5-72B, as the cache becomes the limit; prefill-heavy streams are worse (7% slower prefill). On five 7B-32B models, repeated runs show no significant accuracy difference from BF16 KV. In Qwen2-family models, whose reasoning variants collapse under FP8 KV, layer 0's key mean is almost entirely the key-projection bias identified by prior work, seen through RoPE and computable from the weights alone; keeping that layer in BF16 restores FP8 KV and, with K mean removal, 4-bit KV.",
    "affiliations": [
     "Northeastern University"
@@ -3883,11 +3883,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "17 Pages, 3 Figures, and 4 Tables",
+   "comments": "17 pages, 3 figures, 4 tables. v2: Refined terminology (replacing \"perceptron\" with \"artificial neuron\" and explicitly scoping drop-in replacement to observations associated with elapsed physical intervals Δt), clarified ZOH boundary notation and mixed-precision benchmarking setup",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.30025v1",
+   "html_url": "https://arxiv.org/html/2611.30025v2",
    "abstract": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks. DAWIN couples spatial projection with elapsed-time-dependent wave excitation and integrates it into a local complex state through closed-form damped evolution, avoiding numerical differential equation solvers. We show that DAWIN generalizes static sinusoidal and memoryless wave neurons on interval-augmented inputs, derive closed-form gradients, and establish bounded-input bounded-output stability for positive damping and sampling intervals bounded away from zero. An associative Triton prefix-scan implementation, DAWINLinear, uses FP32 accumulation and achieves O(log L) parallel depth for sequence length L. Across 11 parameter-matched tasks covering irregular oscillators, MuJoCo dynamics, pedestrian trajectories, and PhysioNet 2012 clinical sequences, DAWIN outperforms Neural CDE on 9 tasks and ReLU-MLP on 8. It achieves the lowest error on dense clinical dynamics (0.9531 NRMSE, winning across all 10 seeds) and ties for the best mortality prediction (0.9993 AUROC). Shuffling elapsed intervals increases error by 58.2%-77.4% on selected dynamics tasks, versus 0.06% on a time-irrelevant control, supporting reliance on physical timing. On NVIDIA B200 GPUs, parallel wave integration accelerates inference by up to 2,630 times over its serial implementation and reduces peak GPU memory by up to 97.6% relative to Mamba in the tested configurations.",
    "affiliations": [
     "Department of Computer Science and Information Technology, University of the District of Columbia, Washington, DC, USA",
@@ -12337,11 +12337,11 @@
     "Machine Learning (cs.LG)",
     "Numerical Analysis (math.NA)"
    ],
-   "comments": "15 pages, 4 figures, 7 tables",
+   "comments": "18 pages, 4 figures, 8 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CE",
-   "html_url": "https://arxiv.org/html/2611.31211v1",
+   "html_url": "https://arxiv.org/html/2611.31211v2",
    "abstract": "Physics simulation outputs increasingly come from solvers that no expert inspects, such as third-party packages in automated pipelines, programs written by large language models (LLMs), and learned surrogates. In earlier work on cardiac pulsed field ablation, we proposed that solvers return a certificate with their answers. The certificate consists of an admissible potential and an exactly charge-conserving current, and a small independent checker turns it into guaranteed error bounds against a written specification of the physics. Here, the same checker verifies the outputs of other solvers on the same problem. Specifically, FEniCSx computes both fields and receives the same bounds as our own solver. Five plausible bugs in a correct solver, one of them about 0.2% from the true impedance, all converge and pass a grid convergence study, yet the certificate rejects or refutes all five. Of three solvers written by LLMs, one is correct and certified to 0.1%, and one never solves the equation but converges. Neural networks that predict the coefficients of a reduced basis emit admissible fields and receive valid per-prediction bounds, at most 0.0021% wide inside their training range and 0.3-25% wide outside it, where 90% conformal intervals cover none of 14 tests. Untuned Fourier neural operators with free nodal outputs receive valid but uninformative bounds. On a uniform grid, interpolation onto the certificate grid limits them, and on the certificate grid, thin cells turn small nodal errors into large energy errors. Energy-norm training narrows the certified interval tenfold, and projecting the nodal-loss outputs onto the reduced basis narrows it by two to four orders of magnitude, still uninformative. The guarantee concerns the stated model and holds for any output, wherever its input lies. It is informative only when the output is accurate in energy on a grid that resolves the problem.",
    "affiliations": [
     "Dovelos Engineering"
@@ -12607,7 +12607,7 @@
   {
    "arxiv_id": "2611.31099",
    "announced": "2026-11-24",
-   "title": "NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly",
+   "title": "NoveltyGate: Robots Should Compute What They Haven't Seen",
    "authors": [
     "Lemeng Qi"
    ],
@@ -12620,7 +12620,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2611.31099v1",
+   "html_url": "https://arxiv.org/html/2611.31099v2",
    "abstract": "Flow-matching vision-language-action (VLA) models such as $π_{0.5}$ re-encode the camera images and the instruction with a 2B-parameter backbone at every control step, and the feed-forward layers of this prefix account for most of its compute. A natural way to save this compute is to send most tokens through a low-rank MLP and compute exactly only the tokens whose approximation error is large. We find that this intuition is wrong. Even a verifier that knows every token's exact error picks the wrong tokens, producing 1.3–1.7× larger action deviation than a simple test of whether a token's input is novel, that is, whether it falls outside the subspace seen during calibration. Large errors concentrate in tokens the policy relies on little, such as the third-person camera, while the novelty test favors the wrist camera, a view the action depends on heavily. We call this the error--reliance gap. Building on it, we propose NoveltyGate, a training-free method that routes each prefix token, once per layer and before any multiplication, to either a low-rank or the original MLP. Deciding once per layer instead of once per matrix product avoids moving wide intermediate tensors and keeps every shape static, so the whole prefix runs as a single CUDA graph. On LIBERO, NoveltyGate accelerates the $π_{0.5}$ prefix by up to 1.61×, stays 2.7–2.9× closer to the original policy than channel pruning and low-rank compression at equal compute, and preserves closed-loop task success.",
    "affiliations": [
     "Johns Hopkins University"
@@ -17507,11 +17507,11 @@
     "Robotics (cs.RO)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "45 pages. v2: corrected the equal-contribution and corresponding-author notes; one-column format",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2611.29646v1",
+   "html_url": "https://arxiv.org/html/2611.29646v2",
    "abstract": "Flow-based vision-language-action (VLA) models such as $π_0,π_{0.5}$ generate continuous action chunks by flow matching, and online reinforcement learning (RL) can improve them beyond supervised fine-tuning. Existing methods, such as Flow-GRPO and $π_{RL}$, optimize likelihood ratios of stochastic denoising transitions, which reweight the sampled actions by their advantages but do not use the distances between them. We propose JKO-GRPO, which augments Flow-GRPO with Wasserstein proximal steps, with two contributions: (1) At each state, we treat the group of sampled actions as an empirical distribution and formulate policy improvement as a Jordan-Kinderlehrer-Otto (JKO) step. We use a soft discrete c-transform to construct transport targets from group-relative advantages and combine shared-noise regression of the deterministic flow sampler onto these targets and combined with the clipped Flow-GRPO objective without Kullback-Leibler (KL) regularization. (2) We extend this approach to sequential VLA control through random-time branching: we select one or multiple action-chunk indices along old-policy trajectories and independently apply group-level JKO updates using candidate continuations from the corresponding states.",
    "affiliations": [
     "School of Mechanical Engineering, Department of Mathematics, Purdue University, West Lafayette, IN 47907, USA"
@@ -17997,7 +17997,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2611.29455v1",
+   "html_url": "https://arxiv.org/html/2611.29455v2",
    "abstract": "This paper presents PAWP-TTS, a compact non-autoregressive text-to-speech system for English, Nepali, and English-Nepali code-mixed speech at 24 kHz, with no language model at inference. Deterministic pronunciation knowledge lives in a rule- and lexicon-based bilingual frontend that preserves native Nepali contrasts and avoids Hindi phonology, so the network only models acoustics. Counting every learned inference tensor, including the waveform decoder, PAWP-1.5M (1,490,390 parameters, 5.98 MB) reaches 1.50% English and 1.75% Nepali character error rate under a single ASR recognizer, and 5.04% / 4.02% Nepali / English phoneme error rate (PER) on 600 untouched test utterances. Decoder-centric 281K-parameter models (1.1 MB) stay intelligible across three independent seeds, with equal-budget dense models (5.53 +/- 0.08% NE, 5.34 +/- 0.28% EN PER) outperforming K=2 cross-layer shared-basis models (6.35 +/- 0.11% NE, 6.57 +/- 0.47% EN PER). Fixing a frontend/label version mismatch nearly halved Nepali PER, more than any architectural or weight-level change. The paper then studies weight-space programming: inspection-guided, zero-training weight edits. Under strict controls (validation-only selection, one-shot test, paired bootstrap, matched random and same-parameter gradient baselines), edits show real selectivity (27:1 on word-boundary pauses with 96 weights; zero cross-lingual collateral inside language-gated residuals) but no accuracy gain beyond controls. Two apparent targets proved to be label or phonology artifacts. Code, ONNX graphs, and CC BY 4.0 weights are released.",
    "affiliations": [],
    "author_affiliations": null,
@@ -18316,11 +18316,11 @@
     "High Energy Physics - Experiment (hep-ex)",
     "Data Analysis, Statistics and Probability (physics.data-an)"
    ],
-   "comments": "26 pages, 14 figures, 14 tables. Submitted to Eur. Phys. J. C. Code: https://github.com/SamarjeetMalik/summary-representation-limits",
+   "comments": "33 pages, 15 figures, 16 tables. Submitted to Eur. Phys. J. C. Code: https://github.com/SamarjeetMalik/summary-representation-limits",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "astro-ph.HE",
-   "html_url": "https://arxiv.org/html/2611.29363v1",
+   "html_url": "https://arxiv.org/html/2611.29363v2",
    "abstract": "Machine-learning energy estimators for cosmic-ray arrays are usually trained on a few fitted shower parameters, not station signals. When their resolution stops improving, standard diagnostics cannot say whether a better model would help or the summary has run out of information. We use a five-step audit that compares trained models with a learner-independent estimate of the lowest error the summary allows (its squared-loss Bayes risk, or floor), tests which inputs add information and flags inputs merely computed from the fit. We apply it to public KASCADE simulations with three hadronic-interaction models (QGSJET-II-04, EPOS-LHC and SIBYLL-2.3d), to 13,848,509 measured KASCADE events and to simulated GRAPES-3 events. Within known energy decades below 10^16 eV, gradient boosting on nine reconstructed features is within 2.2% of the estimated floor under every estimator setting, so more capacity is not expected to gain more than about 2%. The floor is an estimate, accurate to about 1% in a semi-synthetic benchmark with intervals that under-cover, and not a bound on the true Bayes risk. Replacing reconstructed by true particle numbers removes 70 to 72% of the error variance below 10^15 eV and 24 to 26% between 10^16 and 10^17 eV on all three models, yet simulated station signals close about a tenth of that gap. On GRAPES-3, networks given images rendered from the fit do no better than the fit. In measured data, the mean muon size at fixed electron size lies within every model's proton-to-iron bracket and a label-free probe finds the muon channel used as in simulation; neither fixes the energy scale. Energy-labelled results are simulated.",
    "affiliations": [
     "Department of Computer Science and Engineering, Indian Institute of Technology Jodhpur, Jodhpur, India"
@@ -18593,7 +18593,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2611.29275v1",
+   "html_url": "https://arxiv.org/html/2611.29275v2",
    "abstract": "Video world models predict how a scene will evolve, and their sampled futures are increasingly used in place of the real one, from planning to simulation. These uses assume that the samples are aligned with real-world odds, with each future appearing among them as often as it would follow the same history in reality, yet current evaluations only score how real each sample looks. Testing this assumption on real driving data is hard for three reasons. Each recorded history has only one real future, so the true probabilities are unknown. Physical quantities must be read from video, where reading errors can look like model errors. Finally, the many possible analyses invite selective reporting. We introduce DriveOddsBench, a pre-registered benchmark that addresses all three. First, if the samples follow the real distribution, the rank of the real outcome among them is uniform in every history, so pooled ranks test them without probability labels. Second, one validated instrument reads the same quantities, such as the lead-vehicle gap and the ego motion, from the generated futures and from the real future, which first passes through the world model's autoencoder so that both are read alike. Third, all confirmatory analyses were frozen before any test clip was measured. We test eleven general and driving world models on 200 held-out Argoverse 2 histories in five scenario families, with 35,200 generated futures. None is aligned, and every model underestimates its uncertainty. The real outcome falls outside the range of all 16 samples in 28-61% of cases instead of the 11.8% expected under the real distribution. Five models are significantly skewed, in opposite directions, and the largest errors are in the ego motion. Nine models beat climatology without being aligned, and among these models neither type nor scale predicts which comes closest.",
    "affiliations": [
     "Department of Civil and Environmental Engineering, University of Wisconsin–Madison"
@@ -23252,7 +23252,7 @@
   {
    "arxiv_id": "2611.28109",
    "announced": "2026-11-24",
-   "title": "Green ACO: An Energy-Aware Ant Colony Optimisation for the MAX-SAT Problem with EI/J Scheduling and Thompson Sampling",
+   "title": "Green ACO: An Energy-Aware Ant Colony Optimization Framework for MAX-SAT",
    "authors": [
     "Maroua Ogab",
     "Nazim Abdeerhmane Aouni",
@@ -23271,7 +23271,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.NE",
-   "html_url": "https://arxiv.org/html/2611.28109v1",
+   "html_url": "https://arxiv.org/html/2611.28109v2",
    "abstract": "NP-hard combinatorial optimization problems demand heavy computation, and this raises real environmental concerns, especially in regions with carbon-intensive power grids. This paper presents Green ACO, an energy-aware Ant Colony Optimisation algorithm for the MAXIMUM SATISFIABILITY (MAX-SAT) problem. At its core is an Expected Improvement per Joule (EI/J) scheduler. At every iteration, it picks the operator that best balances expected quality gain against expected energy cost. Three operators feed the scheduler: WalkSAT, Focused Variable Neighbourhood Search, and Clause-Restart Greedy, ranging from cheap and surgical to aggressive and costly. An offline dual-regime profiling phase calibrates these operators before the search even begins, and, combined with Thompson sampling, this reduces uninformed early operator choices; online call-count warm-up still occurs. A pre-dispatch guard rejects calls when their estimated energy cost, with a safety multiplier, exceeds the remaining budget. Sparse pheromone updates, pheromone caching across budgets, and stagnation-based early stopping trim energy use further, without hurting solution quality. The framework also incorporates a budget predictor that estimates the energy budget required for unseen instances. On four hard MAX-SAT reference instances, Green ACO reaches an average quality of 98.44%. This beats the standard ACO baselines by close to 3 points, while using only 986 J against 4,171 to 6,610 J for the strongest competitors, a six-and-a-half-fold gain in quality per joule. Under the Algerian grid's carbon intensity, this cuts CO$_2$e emissions by approximately 85% compared with the most energy-hungry baseline.",
    "affiliations": [
     "Higher National School of Computer Science (ESI), Algiers, Algeria"
