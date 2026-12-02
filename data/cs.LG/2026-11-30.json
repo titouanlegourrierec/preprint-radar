@@ -404,11 +404,11 @@
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "40 pages, 4 figures, 5 tables",
+   "comments": "42 pages, 5 figures, 5 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.37841v1",
+   "html_url": "https://arxiv.org/html/2611.37841v2",
    "abstract": "The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is largely explained by their familiarity with widely used architectures. The evidence so far comes from few experiments on such architectures, and how far the ability generalizes to new networks and tasks remains unclear. We introduce the Weight Engineering Benchmark (WEBench), with 210 tasks in 56 families that cover 10 categories of operations for creating, modifying and analyzing networks. We deliberately focused on small networks so that failures cannot be attributed to scale. Each task family is hardened by varying one design factor at a time, to find where its pass rate declines. Every task has at least 3 instances, in many cases on different networks. We evaluated GPT-6-Astra (Astra) once on each instance in an agentic setup, with up to 90 replies and at most 50 runs of a network. Astra passed 1,218 of 1,461 scored instances (83%). It generalized to networks with rare sine or triangle-wave units and to sequences of a million steps, and it passed all 448 instances in which the weights alone determine the answer. Many of its successes can be explained by techniques that a human can follow and check, such as the Chinese remainder theorem, covariances solved from stored statistics, and exact proofs. Its generalization nevertheless has a clear limit. Astra failed in all 10 categories, and 8 of them contain tasks on which it failed the majority of the instances. Almost all of its failures arise where the weights were learned and the answer depends on real data that it cannot see. In the failures that we analyzed, it had acted on a wrong assumption without a check that could expose it. Task statements, weights and records of all attempts are at https://github.com/StanfordBioinformatics/WEBench.",
    "affiliations": [
     "Stanford Deep Data Research Center",
@@ -2200,7 +2200,7 @@
    "journal_ref": null,
    "venue": "KDD 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.37302v1",
+   "html_url": "https://arxiv.org/html/2611.37302v2",
    "abstract": "Tabular data is one of the most ubiquitous sources of information worldwide, spanning a broad spectrum of domains. The inherent heterogeneity makes generalizing across tables a fundamental bottleneck that has significantly hindered the development of Tabular Foundation Models (TFMs). Recently, in-context learning (ICL) has emerged as a promising solution for TFMs, leveraging a small set of contextual samples to facilitate cross-table inference. Existing ICL-based TFMs generally follow two distinct implementation paradigms: retrieval-augmented models and non-retrieval models. However, both paradigms suffer from extremely severe inherent limitations: retrieval-augmented models become overly reliant on highly homogeneous contexts, while non-retrieval models process the full context indiscriminately. Consequently, the inference pipeline becomes entangled with either informational redundancy or semantic noise. The overall performance of ICL-based TFMs remains critically constrained by the quality of context. To address these challenges, we propose TabDivER, a plug-and-play diversity-enhanced retrieval framework. Specifically, it first constructs a geometry-preserving retrieval space and builds an efficient index for fast candidate retrieval. It then reranks the candidates with a tabular-specific diversity-adaptive component, balancing query similarity with contextual diversity, thereby mitigating distributional bias in the context. Extensive experiments on four established TFMs across three benchmarks (CC18 with 72 tasks, CTR23 with 30 tasks, and Reg_num with 16 tasks) demonstrate that TabDivER consistently improves TFMs' performance on both classification and regression tasks.",
    "affiliations": [
     "China Agricultural University, Beijing, China",
@@ -2789,7 +2789,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.37142v1",
+   "html_url": "https://arxiv.org/html/2611.37142v2",
    "abstract": "Looped language models refine predictions through repeated hidden-state updates, but serial loops make inference costly. Can the effect of many loops be recovered with far fewer? We propose a paradigm in which a lightweight predictor uses the first native loop's output to estimate the final state for direct readout or the penultimate state for a final native loop to improve agreement with full-loop outputs. We provide conditions for reconstructing late states and a criterion for when to use the final native loop. On Looped GPT-BERT, keeping only the first and final loops lowers WikiText-2 loss and yields roughly a fivefold GPU forward speedup over the original twelve loops. Across four architectures, at most two native loops bring accuracy within three percentage points of the three-loop baseline in all 12 settings, with a 1.34–1.50× GPU forward speedup on text continuation when the final loop is retained. On a synthetic task for studying chain-of-thought performance, applying Inkling's final loop to a predicted state raises the number of correct answers from 77 to 115 out of 128. These results support using predictors with frozen pretrained looped models to reduce the number of loops with comparable or better performance.",
    "affiliations": [
     "Institute of Fundamental and Frontier Sciences, University of Electronic Science and Technology of China, Chengdu 611731, China",
@@ -2971,11 +2971,11 @@
     "Machine Learning (cs.LG)",
     "Distributed, Parallel, and Cluster Computing (cs.DC)"
    ],
-   "comments": "Accepted to WSDM 2027 Findings",
+   "comments": "Camera-ready version. Accepted to WSDM 2027 Findings",
    "journal_ref": null,
    "venue": "WSDM 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.37101v1",
+   "html_url": "https://arxiv.org/html/2611.37101v2",
    "abstract": "Federated low-rank adaptation enables practical fine-tuning of large models without sharing private data or communicating full model updates. In real deployments, clients may be assigned different LoRA ranks, but existing heterogeneous-rank methods largely treat this variation as a tensor-shape problem. Their rank-specific projections or reconstructions can quietly break a premise of federated averaging: clients should begin each round from the same effective function. Different ranks may instead induce different starting functions and incomparable adaptation coordinates, entangling rank artifacts and leading to uncontrolled parameter updates. We therefore propose FedRCA, a rank-conjugate adaptation protocol that restores a common function-space origin while preserving each client's assigned rank. A fixed spectral atom bank provides deterministic nested coordinates for heterogeneous clients. For each client, we initialize the rank-specific LoRA adapter from its spectral anchor and subtract the same anchor from the frozen base, so their sum preserves the shared effective model before local training. After training, the server averages the clients' effective-weight displacements from this common origin and broadcasts a compressed low-rank update for merging. The method requires no additional local training pass, leaves client ranks and uplink shapes unchanged, and controls the downlink payload through low-rank compression. Experiments across multiple models and datasets, data partitions, and heterogeneous-rank profiles demonstrate that FedRCA yields consistent gains over strong federated LoRA baselines.",
    "affiliations": [
     "Tsinghua University, Beijing, China"
@@ -4627,9 +4627,10 @@
     "Anaelia Ovalle",
     "Drew Proud",
     "Mart Bakler",
+    "Ben Batten",
     "Christopher Grimm",
     "Shomik Jain",
-    "Ben Batten",
+    "Aymen Kallala",
     "Nick Fram"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
@@ -4642,29 +4643,11 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.36611v1",
+   "html_url": "https://arxiv.org/html/2611.36611v2",
    "abstract": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight safety classifier that scores user requests and assistant responses across 14 harm categories in a single forward pass, reading no policy prompt and generating no text. We built ICG by pruning an in-house mixture-of-experts language model to 18 layers (28.7B total parameters, 3.2B active per token) and fine-tuning it on labeled conversations and soft targets distilled from a larger teacher model. Because ICG outputs continuous scores rather than written verdicts, teams can set a threshold to match their false-positive budget. On our Iris Safety Evaluations (ISE) benchmark, ICG achieves higher F1 than all seven open safeguard and general-purpose models we tested, reaching 88.8% on requests and 89.0% on responses while using about 2 to 14 times less compute per item. When each model may flag at most 5% of safe items, ICG catches 78.6% of harmful requests and 93.2% of harmful responses, ahead of 66.1% and 65.7% for the next best models; prompted reasoning models drop sharply under this limit because their verdict probabilities cluster near 0 or 1. Across ten public safety benchmarks filtered for agreement with our policy, ICG leads all specialized classifiers and matches much larger reasoning models at a fraction of their compute. We release ICG's weights under the Apache 2.0 license.",
-   "affiliations": [
-    "Reflection"
-   ],
+   "affiliations": null,
    "author_affiliations": null,
-   "institutions": [
-    "Reflection"
-   ],
-   "institution_ids": [
-    null
-   ],
-   "extractor": 24,
-   "provenance": {
-    "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
-    },
-    "institutions": {
-     "source": "ror",
-     "at": "2026-12-01"
-    }
-   },
+   "institutions": null,
    "abs_url": "https://arxiv.org/abs/2611.36611",
    "pdf_url": "https://arxiv.org/pdf/2611.36611"
   },
@@ -6650,7 +6633,7 @@
   {
    "arxiv_id": "2611.36054",
    "announced": "2026-11-30",
-   "title": "Aligned, yet distinct: Shared--Private Factorization of Multimodal Representations with Formal Guarantees",
+   "title": "Aligned, yet distinct: Shared-Private Factorization of Multimodal Representations with Formal Guarantees",
    "authors": [
     "Huyen Vo",
     "María Martínez-García",
@@ -6665,7 +6648,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.36054v1",
+   "html_url": "https://arxiv.org/html/2611.36054v2",
    "abstract": "Factorizing multimodal representations into shared and private (i.e., modality-specific) information requires capturing all and only cross-modal invariant information in the shared component, while preserving the remainder in private components. We introduce FAnchor, an end-to-end framework that achieves this factorization using lightweight adapters on pretrained embeddings and two complementary objectives. First, AnchorNCE aligns shared representations to a common anchor defined by their arithmetic mean, scaling linearly with the number of modalities. Importantly, it formally guarantees block-identifiability of the shared information, and allows for a fine-grained control of private-to-shared leakage with a single hyperparameter. Second, the private representations are optimized using a Matryoshka-like reconstruction loss with two terms: one that prioritizes reconstruction from the shared anchor alone, and another that refines the reconstruction by capturing modality-specific information in the private representations. Across controlled and real-world benchmarks, FAnchor achieves competitive or superior information preservation--leakage trade-offs over state-of-the-art methods, while improving robustness by nearly halving the retrieval rate of adversarial samples on RoCOCO.",
    "affiliations": [
     "Department of Computer Science, Saarland University, Germany",
@@ -7278,7 +7261,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.36001v1",
+   "html_url": "https://arxiv.org/html/2611.36001v2",
    "abstract": "Irregularly sampled multivariate time series record each channel at its own times, and whether and when a channel is measured carries information. We classify such records with a small model that processes the record as a sequence of measurement events. Every channel owns a slot that is written only when that channel is measured; it keeps exact running statistics of the channel, a decaying value vector and the time of its last measurement. Each measurement is compared with learned thresholds in its own channel's units before any cross-channel mixing, and a shared temporal state of decaying and rotating modes is carried over the actual elapsed time between measurements. On the five standard splits of the P19 sepsis benchmark, the model reaches a test AUPRC of 63.9 +/- 3.9, the highest published under this protocol (next: 62.3), and an AUROC of 91.6 +/- 2.2, equal to the best published value under this protocol, with 62,681 parameters trained on one CPU thread. Paired over the same splits, removing the temporal state and the decaying value vectors from the readout costs AUPRC on every split (6.7 points on average), and the model leads gradient-boosted trees fitted to the same per-channel statistics by 2.1 +/- 1.8 AUPRC points, on four of five splits (p = .063); an independent rerun on a second host leads them on all five (+2.6 +/- 1.4, p = .014). Those trees score AUROC 91.4 and AUPRC 61.8; among published five-split results only two deep models exceed them, each on one of the two metrics, which makes them a baseline the field should report. On PAMAP2 activity recognition the model reaches 97.8 +/- 0.7 accuracy with 46,316 parameters, behind the best published 98.3; on P12 mortality it reaches 87.1 AUROC, behind the best published 88.5. All results are research benchmark results on public retrospective data.",
    "affiliations": [
     "Hypersleep"
@@ -7411,7 +7394,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.35910v1",
+   "html_url": "https://arxiv.org/html/2611.35910v2",
    "abstract": "Temporal graph benchmarks reward models that keep the right evidence about who interacted with whom, and when. We present ClockRace, a family of temporal graph predictors whose state is a set of sparse records addressed by the entities, pairs and relations that later queries name. Each record holds a few numerical history values and a time reference. An interaction updates only the records it addresses, and a query brings the records of its source and its candidates to the query time. Candidate-specific causes read these records, a small learned map turns each read into a hazard, and the prediction is the race among the candidates: the probability that a candidate's clock fires first, which is a softmax over log-hazards. On link, heterogeneous and knowledge-graph tasks, training draws each race's competitors from the training data by the rule the benchmark uses to sample its negatives. On 14 datasets of TGB and TGB 2.0, covering node affinity, link prediction, and heterogeneous and knowledge-graph forecasting, the mean test score over five seeds exceeds the best posted test score on each of these leaderboards, as read on 24 November 2026, and every seed exceeds it. Margins range from +0.002 MRR on tkgl-polecat to +0.46 MRR on thgl-myket. The models use no per-node embeddings, train 2,039 to 81,178 parameters, and run on one CPU thread per seed, or one GPU for the 1.2-million-entity tkgl-wikidata.",
    "affiliations": [
     "Hypersleep"
@@ -10972,7 +10955,7 @@
   {
    "arxiv_id": "2611.35049",
    "announced": "2026-11-30",
-   "title": "Absolute or squared shortfalls, or a likelihood? Fitting criteria for value-based sorting compared on small reference sets",
+   "title": "On the choice of loss function in preference disaggregation for multiple criteria sorting with small reference sets",
    "authors": [
     "Yuqun Zhou",
     "Yuxi Piao",
@@ -10984,11 +10967,11 @@
     "Machine Learning (cs.LG)",
     "Methodology (stat.ME)"
    ],
-   "comments": "89 pages, 5 figures",
+   "comments": "105 pages, 7 figures",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.35049v1",
+   "html_url": "https://arxiv.org/html/2611.35049v2",
    "abstract": "Given examples of assignments to categories, UTADIS (UTilités Additives DIScriminantes) derives an additive value function and cut-off points, minimising total absolute underachievement. We consider instead minimising total squared underachievement, or maximising a proportional odds likelihood, for an equivalent value function. A margin is specified from each side of all cut-off points for both UTADIS and the problem with squares. Both use the same tuning range and may have cut-off points subsequently adjusted. A further variant adds ridge penalties to sums of absolute underachievement. Only the form of the value function is common to the likelihood. Results are therefore reported for the overall method. For QS university rankings, 4 other published examples and 6 sets of simulated data, least squares is on average 2.4 points better than UTADIS using 20 references for QS (5 criteria, 4 categories), and up to about 2.8 points better in simulations, without labelling errors. There is no improvement with substantial labelling error, and it is up to 9.2 points worse if 10% of observations are misclassified by 2 or more categories. However, for QS and the additive simulation, whose rules lie within the model family, similar performance is achievable without squaring, using the Chebyshev centre, with little effect from tuning. Adding ridge terms improves the absolute formulation to near best performance, but generally only for the smallest sizes. The proportional odds model, if tuned, is nearly always at least as accurate as least squares. For the smallest problems its superiority over least squares, without tuning, appears in the additive simulation but not for QS. Properties of the sum of squares objective indicate when it approximates least-squares fitting of category centres; this has a simple solution which is inappropriate here, and little improvement is possible with constraints.",
    "affiliations": [],
    "author_affiliations": null,
@@ -14157,7 +14140,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2611.37247v1",
+   "html_url": "https://arxiv.org/html/2611.37247v2",
    "abstract": "Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of this connectivity is actually necessary for downstream adaptation. We conduct a systematic empirical study of expert connectivity redundancy by sparsifying pretrained MoT policies during fine-tuning across multiple architectures and robot manipulation benchmarks. We find that substantial portions of dense expert connectivity can be removed while largely preserving downstream performance, and that different sparse masks with matched budgets achieve similar results, suggesting that no particular subset of expert connections is uniquely indispensable. Motivated by this flexibility, we introduce a structured pruning pattern that concentrates cross-expert connectivity in the early layers of the network. Using early-half fusion as a representative configuration, this design maintains comparable task success while enabling practical deployment simplifications, including truncation of unused conditioning layers and reduction of historical KV-cache storage in autoregressive policies. Deployment measurements further show reductions in loaded parameters, GPU memory, and per-chunk latency. Together, our results suggest that dense expert connectivity in pretrained MoT robot policies is substantially redundant, and that structured pruning provides a simple path toward more efficient deployment without training a new model from scratch.",
    "affiliations": [
     "University of California San Diego",
@@ -17370,7 +17353,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "math.OC",
-   "html_url": "https://arxiv.org/html/2611.36229v1",
+   "html_url": "https://arxiv.org/html/2611.36229v2",
    "abstract": "Column generation (CG) is a powerful framework for large-scale routing optimization that avoids exhaustive enumeration by iteratively solving master and pricing problems. However, its efficiency is constrained by two coupled bottlenecks: the labeling-based pricing problem spends substantial computation exploring labels and uncovering many redundant candidate columns, while only a small, complementary subset materially improves the master problem. We study CG with routing pricing subproblems solved by labeling algorithms and formulate label-extension ordering and column selection as two sequential decisions within a shared Markov decision process. We consider a practical setting that learns from rich pre-collected CG trajectories without solving CG online during training, using data generated by existing CG solvers. We propose Coupled-CG, a two-stage offline Q-learning framework with stage-specific conservative regularization that combines support-aware value learning for extension ordering, relation-conditioned marginal column selection, and coupled Bellman updates that propagate value across the two stages and successive CG iterations. Experiments on public CVRPTW benchmarks demonstrate substantial reductions in labeling effort and end-to-end CG runtime. Ablation studies quantify the additional gains from jointly learning the two decisions, while instance-level analyses identify the structural characteristics of instances that benefit most from Coupled-CG.",
    "affiliations": [
     "Lyles School of Civil and Construction Engineering, Purdue University, West Lafayette, IN, USA",
@@ -18583,7 +18566,7 @@
   {
    "arxiv_id": "2611.35712",
    "announced": "2026-11-30",
-   "title": "Looped Transformers: When Does Recurrence Pay Off?",
+   "title": "Looped Transformers: Architecture, Training, and Inference",
    "authors": [
     "Minh Le",
     "Truong Giang Doan",
@@ -18610,7 +18593,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2611.35712v1",
+   "html_url": "https://arxiv.org/html/2611.35712v2",
    "abstract": "Looped Transformers repeatedly apply shared layers or blocks to evolving hidden representations, enabling deeper computation without a proportional increase in model size and, in some architectures, flexible inference depths. Despite growing interest in looped Transformers, understanding when recurrent computation improves model quality or computational efficiency remains challenging due to the diversity of design choices and evaluation settings. In this paper, we present a unified analysis of looped Transformers for language modeling and NLP along three complementary design axes: architecture, training, and inference. Beyond organizing existing approaches, we synthesize theoretical and empirical evidence to identify common patterns, characterize trade-offs, and examine the conditions under which recurrent computation is beneficial. Our analysis highlights that the benefits of parameter sharing depend on resource constraints and evaluation metrics, while reductions in recurrent computation do not necessarily translate into practical efficiency gains. Building on these findings, we propose a framework for selecting and evaluating looped Transformers under application-specific constraints and illustrate its use through two deployment scenarios. We further identify open challenges and future research directions.",
    "affiliations": [
     "Georgia Institute of Technology"
@@ -19455,7 +19438,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2611.35558v1",
+   "html_url": "https://arxiv.org/html/2611.35558v2",
    "abstract": "Block-replacement compression of large language models distils cheaper replacements for every layer, searches for the combination that minimises a distillation objective measured before recovery, and then recovers the chosen model by fine-tuning. Within one pool of block-replacement candidates and a fixed recovery budget, we compare several selection signals, measured before and after a short recovery, with the candidates' downstream accuracy after full recovery. On Qwen2.5-1.5B (full fine-tuning and LoRA) and Qwen2.5-3B (LoRA), with nine kinds of searched structure at three latency budgets and task examples held out from every selection, the mean calibration KL that the search optimises is not significantly better than chance at ordering the strong candidates. On the 1.5B model, signals measured closer to the task decisions rank better, and zero-shot accuracy before recovery already orders the candidates; on the 3B model none of the pre-specified pre-recovery signals does. After 100 of the 2,000 recovery steps, zero-shot accuracy on held-out examples has the highest point estimate of ranking accuracy in all three settings, above the divergence and the training loss. An exploratory statistic, the concentration of the pre-recovery divergence on few tokens, also predicts the ranking and awaits independent confirmation. A surrogate corrected for compounding lowers the pre-recovery objective without improving the recovered model.",
    "affiliations": [
     "Graduate School of Science and Technology, Niigata University, Niigata, Japan",
@@ -21496,7 +21479,7 @@
   {
    "arxiv_id": "2611.34991",
    "announced": "2026-11-30",
-   "title": "Drift or Immaturity? Correcting for Maturity Matters, Learning a Young Cohort's Own Timing Rarely Helps",
+   "title": "Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps",
    "authors": [
     "Aaron Ontoyin Yin",
     "Kelvin Amoaba",
@@ -21511,11 +21494,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "51 pages, 5 figures, 32 tables. Code: https://github.com/Vela-Research/drift-or-immaturity",
+   "comments": "52 pages, 5 figures, 32 tables. Code: https://github.com/Vela-Research/drift-or-immaturity. v2: title punctuation and wording; pre-registered and exploratory results labelled separately; abstract and Section 6 clarified; small corrections",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.AP",
-   "html_url": "https://arxiv.org/html/2611.34991v1",
+   "html_url": "https://arxiv.org/html/2611.34991v2",
    "abstract": "Many outcomes, such as loan defaults or startup exits, take years to arrive, so the labels of recent cohorts are provisional. Because outcomes not yet observed count as negatives, recent rates look low and are easily mistaken for drift. We show that adaptive windows that compare recent with older data (Lepski's method) and the ADWIN drift detector, fed provisional labels, get worse with more data, settling on the youngest and most biased cohort even when nothing changes. Weighting cohorts by their expected maturity, the share of outcomes already observed, removes this failure and, with known maturities, is minimax-optimal up to a logarithmic factor. When cohorts differ in how fast outcomes arrive, corrections that assume one timing curve, such as the chain ladder of insurance reserving, can report change in the wrong direction. A cohort's own timing is identified from one snapshot in principle, but not knowing it multiplies the asymptotic variance of a young cohort's estimated rate by a factor set by its maturity and the shape of its early events, not by sample size: for a typical timing curve, two years into a seven-year horizon, matching the precision of known timing needs 58 times more data. We test these ideas on 4.2 million mortgages, where our pre-registered comparison was not significant, and 1.9 million patent applications, and in a pre-registered replication on 1.4 million small-business loans and 3.9 million federal civil cases. Labels corrected for maturity cut classifier error by 73% and 91% in the replication. Cohort-specific timing gave no gain our pre-declared test could detect in any data set, and a standard competing-risks hazard model was at least as accurate as our step-by-step estimator on three of the four data sets. Correcting for maturity matters most, and a young cohort is better served by the timing of older cohorts than by an estimate of its own.",
    "affiliations": [
     "Vela Research, San Francisco, USA",

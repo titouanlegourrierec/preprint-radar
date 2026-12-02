@@ -2078,7 +2078,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.34724v1",
+   "html_url": "https://arxiv.org/html/2611.34724v2",
    "abstract": "Physics-derived simulation can supplement scarce real-world LiDAR intensity measurements, but its effectiveness depends on the learning architecture and the amount of real training data available. We benchmark nine neural architectures for LiDAR intensity reconstruction from depth, semantic labels, incidence angle, and material reflectance, using real SemanticKITTI and synthetic VoxelScape range-image data. All models follow a fixed 20-epoch protocol; this controls the number of training passes, not the computational cost across architectures. We report mean absolute error (MAE), mean squared error (MSE), peak signal-to-noise ratio (PSNR), structural similarity (SSIM), inference timing, and spectral-energy agreement. We also evaluate four selected architectures with fixed-size training mixtures containing 0%, 1%, 5%, 10%, 20%, 50%, or 100% real frames. With real-only training, UNet-V2 achieves the best reported reconstruction metrics (MAE 0.234, MSE 0.140, PSNR 8.64 dB, and SSIM 0.647), followed by a denoising diffusion model (DDPM). In several mixtures containing 1–10% real data, DDPM achieves lower error and higher image-quality metrics than the evaluated deterministic alternatives, whereas UNet-V2 leads with 100% real data. Spectral analysis additionally reveals architecture-dependent discrepancies across frequency bands. These findings characterize reconstruction trade-offs under the stated data mixtures and fixed-epoch protocol, without establishing compute-matched superiority or isolating the diffusion objective from backbone differences.",
    "affiliations": [
     "Department of Computer Science, Texas State University, San Marcos, TX 78666, USA"
@@ -13047,7 +13047,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.33467v1",
+   "html_url": "https://arxiv.org/html/2611.33467v2",
    "abstract": "World models typically predict future observations in pixel or latent space, limiting their ability to directly represent true 3D scene evolution. We present SplatWAM (Splatting World Action Model), a generative world model that learns action-conditioned dynamics directly over compact 3D Gaussian primitives. A tokenizer SplatWAM-T first encodes a variable number of unposed views into a fixed budget of Gaussian tokens. A dynamics model SplatWAM-D then predicts future Gaussian states in a single forward pass per action, using log-Euclidean covariance coordinates and differentiable rendering supervision to facilitate learning in an explicit 3D space. Each predicted state can be rasterized from arbitrary viewpoints, enforcing a shared 3D representation across views by construction. On OGBench Scene, SplatWAM renders novel views 12x faster than video world models (~80 FPS on an RTX 5090) with up to 2.0 dB higher PSNR. We further introduce SplatWAM-P, a lightweight flow-matching policy head jointly trained with the dynamics model. Across 8 task suites, model-free Gaussian-token policies outperform pixel-based counterparts by up to 24.8 percentage points. SplatWAM-P improves over Latent Particle World Model (LPWM) by 12 percentage points and matches HIQL without a learned value function. On LIBERO, our ~1B model outperforms WorldVLA (~7B) and the robot-pretrained OpenVLA (~7B), while matching OpenVLA-OFT when both are trained without large-scale robot pretraining. Code and checkpoints will be released.",
    "affiliations": [
     "CVSSP, University of Surrey",
@@ -14137,7 +14137,7 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Project page: https://xiechun298.github.io/MotifFlow/; Code: https://github.com/xiechun298/MotifFlow",
+   "comments": "Project page: https://xiechun298.github.io/MotifFlow/ | Code: https://github.com/xiechun298/MotifFlow",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -14323,7 +14323,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.33358v1",
+   "html_url": "https://arxiv.org/html/2611.33358v2",
    "abstract": "In differential diagnosis (DDx), a clinician explains a diagnosis by the few findings that separate it from the alternatives. Medical image classifiers cannot yet explain themselves this way. Existing explanations are either faithful but spread over hundreds of concepts, or compact but leave part of each decision unexplained. We present DDxBasis, which explains a classifier on a frozen foundation encoder as a differential diagnosis in three steps. First, a concept bottleneck reads all patch tokens at every encoder layer using gated, second-order slot attention. A concept basis then regroups the concepts into two-pole axes, each a differential between groups of diagnoses. Finally, we read a differential diagnosis from each axis through the typical presentation of its poles, the pertinent findings of the case, and counterfactual edits of borderline cases. Across five medical datasets, DDxBasis is the most accurate frozen-encoder model and close to the best published domain-specific results. Because every concept adds its own evidence, its reproducible concept basis splits each decision exactly, at no cost in accuracy. Without ordered stage or concept labels, the axes recover cell lineages and rare subtypes, agree with dermatologists' structure annotations, and expose planted and real shortcuts.",
    "affiliations": [
     "Department of Biomedical Engineering, Johns Hopkins University, Baltimore, USA"
@@ -15930,7 +15930,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2611.34509v1",
+   "html_url": "https://arxiv.org/html/2611.34509v2",
    "abstract": "Latent world models plan in a compact latent space by predicting the outcomes of actions. Their planners judge a plan by the latent distance between its predicted end state and the goal image. We show that this distance fails in two distinct ways. First, it loses directional signal a few steps from the goal, causing distant goals to fail. Second, it weighs the robot arm over the manipulated object, causing manipulation to fail at contact. We measure both failures directly on recorded data by asking whether a lower latent distance corresponds to true progress toward the goal. Across five environments, six visual representations (including raw pixels and V-JEPA 2), and nine Meta-World tasks, this ranking test cleanly separates the two failures, and the graph distance to a goal predicts where closed-loop planning breaks down. Both failures share a single remedy: replacing the distant goal with a nearby target that lies on a recorded trajectory. We realize this principle with Graph Anchors, a training-free planner for frozen latent world models. It builds a sparse graph once over the model's own training frames and aims each planning step at a node a few moves ahead along the shortest path to the goal, keeping paths on recorded transitions wherever contact matters. On goals up to 400 steps away, Graph Anchors raise LeWM's success from 13% to 85% on PointMaze-Medium, from 8% to 87% on PointMaze-Large, and from 5% to 71% on Push-T, where stronger search toward the goal fails and where prior training-free planners break down under missing step horizons, subsampling shortcuts, or fragmented contact.",
    "affiliations": [
     "Department of Robotics and Mechatronics Engineering, University of Dhaka",
@@ -17457,7 +17457,7 @@
   {
    "arxiv_id": "2611.33309",
    "announced": "2026-11-26",
-   "title": "NeuroRefine: Six-Head MLP Content Conditioning and Qwen Refinement for Faithful fMRI Decoding",
+   "title": "NeuroRefine: Attribute-guided Reconstruction Of Viewed Images From fMRI",
    "authors": [
     "Runqi Xu",
     "Vince D. Calhoun"
@@ -17467,11 +17467,11 @@
     "Image and Video Processing (eess.IV)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "22 pages, 13 figures, 1 table",
+   "comments": "25 pages, 14 figures, 9 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "eess.IV",
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2611.33309v2",
    "abstract": "Reconstructing seen images from fMRI has advanced through diffusion models, but the current state-of-the-art Brain-IT pipeline still has a lossy bottleneck: its low-level branch outlines the figure well, yet the diffusion model that follows frequently mispaints colour, object identity and layout. We move one step backward and condition the refiner directly on the fMRI-derived low-level image, using six one-hidden-layer MLP heads (scene, main-subject category, count, colour, object, layout) to predict the content prompt that guides a frozen Qwen-Image-Edit-2511 model. On the 930 shared NSD concepts, scored with Brain-IT's own metric code on the same ground truth, NeuroRefine reaches a CLIP image cosine of 0.755 against 0.735 for Brain-IT enhanced and produces markedly sharper images, while the saturated 2-way identification is unchanged. The low-level image supplies an explicit spatial prior rather than a lossless layout: refinement trades some layout agreement (0.541 against 0.638) for semantic fidelity and texture. We then show that the standard panel is multi-factor: a high PixCorr can coexist with completely different content, so we read the low-level and semantic factors separately and quantify where they disagree. Finally, we trace the cortical sources of the prompt heads across subjects and report their causal lesion profile and the fMRI noise ceiling. Direction errors are left to future work.",
    "affiliations": [],
    "author_affiliations": null,
