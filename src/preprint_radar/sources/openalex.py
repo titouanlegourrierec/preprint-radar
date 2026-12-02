@@ -37,6 +37,11 @@ OPENALEX_INSTITUTIONS_URL = "https://api.openalex.org/institutions"
 OPENALEX_BATCH_SIZE = 50
 # OpenAlex allows 10 requests per second; stay well below.
 OPENALEX_DELAY_SECONDS = 0.25
+# The daily steps (`affiliations`, `countries`) have five minutes each: on 2026-12-02 OpenAlex
+# refused with a Retry-After of five minutes or more, and the step was killed waiting, which
+# made the run red. A longer wait gives up instead, the papers asked again at the next run.
+OPENALEX_DAILY_MAX_WAIT_SECONDS = 30.0
+OPENALEX_DAILY_MAX_ATTEMPTS = 2
 _ARXIV_DOI_PREFIX = "10.48550/arxiv."
 _DOI_URL_PREFIX = "https://doi.org/"
 # What separates the values and the filters of a filter parameter: a DOI holding one cannot

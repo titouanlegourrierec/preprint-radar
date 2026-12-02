@@ -1072,6 +1072,55 @@ def test_affiliations_asks_openalex_for_each_category(
     assert "**Affiliations from OpenAlex.** cs.CV:" in summary.read_text(encoding="utf-8")
 
 
+@pytest.mark.parametrize("command", ["affiliations", "countries"])
+def test_daily_openalex_steps_give_up_on_a_long_wait(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, command: str
+) -> None:
+    # On 2026-12-02 OpenAlex asked for five minutes or more, the steps' whole time: the run
+    # was red, killed waiting. The request gives up, the papers left for the next run (OPS-14).
+    calls: list[httpx.Request] = []
+
+    def handle_request(_: httpx.HTTPTransport, request: httpx.Request) -> httpx.Response:
+        calls.append(request)
+        return httpx.Response(429, headers={"Retry-After": "300"})
+
+    def ask(client: HttpClient) -> None:
+        with pytest.raises(FetchError, match="429"):
+            client.get_text(OPENALEX_WORKS_URL)
+
+    def update_openalex_affiliations(
+        _: PaperStore, category: str, client: HttpClient, *, today: date
+    ) -> OpenAlexReport:
+        assert today
+        ask(client)
+        return OpenAlexReport(category=category, asked=1, found=0)
+
+    def update_countries(
+        _: PaperStore, category: str, client: HttpClient, *, refresh: bool
+    ) -> CountriesReport:
+        assert not refresh
+        ask(client)
+        return CountriesReport(
+            category=category,
+            institutions=1,
+            asked=1,
+            placed=0,
+            nowhere=0,
+            failed=1,
+            papers=1,
+            papers_placed=0,
+        )
+
+    monkeypatch.setattr(httpx.HTTPTransport, "handle_request", handle_request)
+    monkeypatch.setattr("preprint_radar.cli.update_openalex_affiliations", update_openalex_affiliations)
+    monkeypatch.setattr("preprint_radar.cli.update_countries", update_countries)
+    store = PaperStore(tmp_path / "data")
+    store.save("cs.CV", [Paper(arxiv_id="2609.00001", announced=date(2026, 9, 25), title="T", authors=())])
+
+    assert main([command, "--data-dir", str(store.root)]) == 0
+    assert len(calls) == 1
+
+
 def _user_agents(monkeypatch: pytest.MonkeyPatch) -> list[tuple[str, str]]:
     """The host and User-Agent of each request, which gets an empty answer."""
     calls: list[tuple[str, str]] = []

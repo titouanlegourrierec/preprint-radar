@@ -78,7 +78,11 @@ from preprint_radar.sources.arxiv_listing import validate_category
 from preprint_radar.sources.arxiv_oai import OAI_DELAY_SECONDS, OAI_TIMEOUT_SECONDS
 from preprint_radar.sources.github import GITHUB_DELAY_SECONDS
 from preprint_radar.sources.huggingface import HUGGINGFACE_DELAY_SECONDS
-from preprint_radar.sources.openalex import OPENALEX_DELAY_SECONDS
+from preprint_radar.sources.openalex import (
+    OPENALEX_DAILY_MAX_ATTEMPTS,
+    OPENALEX_DAILY_MAX_WAIT_SECONDS,
+    OPENALEX_DELAY_SECONDS,
+)
 from preprint_radar.sources.ror import ROR_DELAY_SECONDS
 from preprint_radar.sources.semantic_scholar import S2_ANONYMOUS_DELAY_SECONDS, S2_DELAY_SECONDS, api_key
 from preprint_radar.steps import format_counts
@@ -1137,12 +1141,22 @@ def _run_institutions(args: argparse.Namespace) -> int:
     return 0
 
 
+def _openalex_daily_client() -> HttpClient:
+    """OpenAlex for a step of minutes: a refusal asking for a long wait gives up (OPS-14)."""
+    # Only arXiv gets the contact; the other services get the bare User-Agent.
+    return HttpClient(
+        user_agent=DEFAULT_USER_AGENT,
+        min_interval=OPENALEX_DELAY_SECONDS,
+        max_attempts=OPENALEX_DAILY_MAX_ATTEMPTS,
+        max_wait=OPENALEX_DAILY_MAX_WAIT_SECONDS,
+    )
+
+
 def _run_affiliations(args: argparse.Namespace) -> int:
     store = PaperStore(args.data_dir)
     categories: list[str] = args.categories or store.categories()
     today = datetime.now(tz=UTC).date()
-    # Only arXiv gets the contact; the other services get the bare User-Agent.
-    with HttpClient(user_agent=DEFAULT_USER_AGENT, min_interval=OPENALEX_DELAY_SECONDS) as client:
+    with _openalex_daily_client() as client:
         for category in categories:
             line = format_openalex_report(update_openalex_affiliations(store, category, client, today=today))
             console.print(line)
@@ -1209,8 +1223,7 @@ def _run_code(args: argparse.Namespace) -> int:
 def _run_countries(args: argparse.Namespace) -> int:
     store = PaperStore(args.data_dir)
     categories: list[str] = args.categories or store.categories()
-    # Only arXiv gets the contact; the other services get the bare User-Agent.
-    with HttpClient(user_agent=DEFAULT_USER_AGENT, min_interval=OPENALEX_DELAY_SECONDS) as client:
+    with _openalex_daily_client() as client:
         for category in categories:
             report = update_countries(store, category, client, refresh=args.all)
             line = format_countries_report(report)

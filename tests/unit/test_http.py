@@ -98,6 +98,58 @@ def test_a_refusal_says_how_long_to_wait() -> None:
     assert (caught.value.status, caught.value.retry_after) == (403, 7.0)
 
 
+def test_a_longer_wait_than_allowed_gives_up_at_once() -> None:
+    # OpenAlex on 2026-12-02: a step of five minutes was killed waiting (OPS-14).
+    calls: list[httpx.Request] = []
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        calls.append(request)
+        return httpx.Response(429, headers={"Retry-After": "300"})
+
+    sleeps: list[float] = []
+    with (
+        HttpClient(transport=httpx.MockTransport(handle), max_wait=30.0, sleep=sleeps.append) as client,
+        pytest.raises(FetchError, match="429") as caught,
+    ):
+        client.get_text("https://api.openalex.org/works")
+    assert (len(calls), sleeps, caught.value.retry_after) == (1, [], 300.0)
+
+
+def test_waits_within_the_allowed_one_are_kept_and_backoffs_capped() -> None:
+    responses = iter(
+        [
+            httpx.Response(429, headers={"Retry-After": "20"}),
+            httpx.Response(503),
+            httpx.Response(503),
+            httpx.Response(200, text="ok"),
+        ]
+    )
+    sleeps: list[float] = []
+    transport = httpx.MockTransport(lambda _: next(responses))
+
+    with HttpClient(transport=transport, backoff=10.0, max_wait=30.0, sleep=sleeps.append) as client:
+        assert client.get_text("https://api.openalex.org/works") == "ok"
+    # The server's 20 s, then the backoff (20 s, 40 s capped at 30 s).
+    assert sleeps == [20.0, 20.0, 30.0]
+
+
+def test_transport_errors_wait_within_the_allowed_wait() -> None:
+    attempts: list[httpx.Request] = []
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        attempts.append(request)
+        if len(attempts) == 1:
+            raise httpx.ConnectTimeout("slow", request=request)
+        return httpx.Response(200, text="ok")
+
+    sleeps: list[float] = []
+    with HttpClient(
+        transport=httpx.MockTransport(handle), backoff=60.0, max_wait=5.0, sleep=sleeps.append
+    ) as client:
+        assert client.get_text("https://api.openalex.org/works") == "ok"
+    assert sleeps == [5.0]
+
+
 @pytest.mark.parametrize(
     ("retry_after", "wait"),
     [

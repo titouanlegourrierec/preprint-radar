@@ -215,6 +215,12 @@ If it comes back every week, raise `GITHUB_DELAY_SECONDS` (3 s) in the GitHub so
 *Archive* (`countries`, UX-40): OpenAlex refused or broke a request. The next run asks
 again; meanwhile the map counts those papers in no country.
 
+**Signal.** `more than %.0fs: giving up` (a warning, after an HTTP 429 of `api.openalex.org`)
+in *Ask OpenAlex for the affiliations* or *for the countries*: OpenAlex refused and asked to
+wait longer than those steps' 30 s (OPS-14). The request gives up, the papers or institutions
+are asked again at the next run, and the run stays green. Every day: OpenAlex limits the
+runners' address, see whether it asks for a key.
+
 **Signal.** `The former countries.json does not load` (a warning): the file was broken,
 so every institution is asked for again (about 90 requests).
 

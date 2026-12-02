@@ -88,7 +88,8 @@ class HttpClient:
             html = client.get_text("https://arxiv.org/list/cs.CV/recent")
     """
 
-    def __init__(
+    # Keyword-only settings, each with its default: callers name the one or two they change.
+    def __init__(  # noqa: PLR0913
         self,
         *,
         min_interval: float = 0.0,
@@ -96,6 +97,7 @@ class HttpClient:
         timeout: float = DEFAULT_TIMEOUT_SECONDS,
         max_attempts: int = DEFAULT_MAX_ATTEMPTS,
         backoff: float = DEFAULT_BACKOFF_SECONDS,
+        max_wait: float = MAX_RETRY_AFTER_SECONDS,
         transport: httpx.BaseTransport | None = None,
         rate_limiter: RateLimiter | None = None,
         sleep: Callable[[float], None] = time.sleep,
@@ -108,6 +110,9 @@ class HttpClient:
             timeout: Request timeout, in seconds.
             max_attempts: Attempts per request when the server signals a transient failure.
             backoff: Delay before the first retry, doubled after each attempt.
+            max_wait: Longest wait before a retry. A server asking (``Retry-After``) for
+                longer ends the request at once (``FetchError``): a step with minutes of its
+                own leaves the work for the next run rather than be killed waiting.
             transport: Custom transport, mainly useful for testing.
             rate_limiter: Custom rate limiter; overrides ``min_interval``.
             sleep: Sleep function used between retries, injectable for testing.
@@ -121,6 +126,7 @@ class HttpClient:
         self._rate_limiter = rate_limiter or RateLimiter(min_interval)
         self._max_attempts = max_attempts
         self._backoff = backoff
+        self._max_wait = max_wait
         self._sleep = sleep
         self._http = httpx.Client(
             timeout=timeout,
@@ -220,8 +226,9 @@ class HttpClient:
                 # Timeouts and dropped connections are as transient as a 503.
                 if attempt == self._max_attempts:
                     raise FetchError(f"Request to {url} failed: {exc}") from exc
-                logger.warning("%s for %s; retrying in %.0fs", type(exc).__name__, url, delay)
-                self._sleep(delay)
+                wait = min(delay, self._max_wait)
+                logger.warning("%s for %s; retrying in %.0fs", type(exc).__name__, url, wait)
+                self._sleep(wait)
                 delay *= 2
                 continue
             except httpx.HTTPError as exc:
@@ -232,7 +239,17 @@ class HttpClient:
                 raise NotFoundError(f"Not found: {response.url}", status=status)
             if status not in RETRYABLE_STATUS_CODES or attempt == self._max_attempts:
                 break
-            wait = _retry_after(response) or delay
+            asked = _retry_after(response)
+            if asked is not None and asked > self._max_wait:
+                logger.warning(
+                    "HTTP %d for %s; it asks to wait %.0fs, more than %.0fs: giving up",
+                    status,
+                    response.url,
+                    asked,
+                    self._max_wait,
+                )
+                break
+            wait = asked or min(delay, self._max_wait)
             logger.warning("HTTP %d for %s; retrying in %.0fs", status, response.url, wait)
             self._sleep(wait)
             delay *= 2
