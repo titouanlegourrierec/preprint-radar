@@ -29,17 +29,50 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Radiologists' visual attention can supervise medical image learning, but how reader panel composition affects its value remains untested. We evaluated GazeRIB (Gaze-guided Radiologist-Informed Blackout), which masks unviewed regions during training and uses unmasked images at inference. Eight experts repeatedly read the same 80 chest X-rays (CXRs). We compared individual readers with three-, five- and eight-reader panels across seven architectures and 10 seeds, evaluating 910 models on a separate 2,897-CXR cohort for four-class severity prediction. Every panel improved macro F1 over the no-gaze baseline by 5.33-7.47 percentage points (pp; Bonferroni-adjusted p < 0.007); no individual reader reached significance on this endpoint. Three readers captured 73-80% of the eight-reader gain in macro F1, the area under the receiver-operating-characteristic curve (ROC-AUC) and the area under the precision-recall curve (AU-PRC). On external validation without retraining, all four panels improved ROC-AUC on SIIM-FISABIO-RSNA by +1.93 to +4.24 pp (p <= 0.004); on MIMIC-Eye no panel differed significantly from baseline, whereas the single-reader average declined (-1.40 pp, p = 0.008). Reader composition therefore influenced performance, although transfer depended on the cohort.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Georgia Institute of Technology",
+    "Emory University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Georgia Institute of Technology",
+    "Emory University"
+   ],
+   "institution_ids": [
+    "01zkghx44",
+    "03czfpz43"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-02"
+     "at": "2026-12-02"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-02"
+     "at": "2026-12-02"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.42152",
@@ -992,17 +1025,38 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Average segmentation accuracy and model count do not reveal whether models fail on the same cases. We present CoFailMed, an audit of correlated failures in pretrained-encoder pools for medical segmentation. Across five 2D tasks, we evaluate 11 public pretrained encoders (a controlled sample, not a census) using frozen features and separately trained 1×1 readouts with four seeds per encoder. Shared-checkpoint pairs have the highest mean per-case Dice correlation. An expanded 17-encoder analysis shows that distinct checkpoints within the same encoder family remain more correlated than cross-family pairs. At the pooled 33rd-percentile Dice threshold, four-member pools drawn from distinct encoders have mean effective sizes of 1.56-2.92, estimated from failure correlations in pools with enough failures and passes per member. In the primary pool, richer readouts and fine-tuning narrow the Dice-correlation gap between pairs sharing a checkpoint (or the DINOv2-B/S release) and all other pairs. Yet dependence between different encoders can increase, and fine-tuning does not consistently increase effective pool size at 33rd-percentile thresholds recomputed for each training recipe. A smaller between-group gap can coexist with greater dependence. Pool evaluation should therefore report absolute dependence and threshold-specific effective size alongside accuracy and nominal pool size. The CoFailMed release provides aligned per-case traces, analysis scripts and study code to reproduce the central audit results.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Gwangju Institute of Science and Technology",
+    "Seoul National University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Gwangju Institute of Science and Technology",
+    "Seoul National University"
+   ],
+   "institution_ids": [
+    "024kbgz78",
+    "04h9pn542"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-02"
+     "at": "2026-12-02"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-02"
+     "at": "2026-12-02"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.41790",
@@ -5236,17 +5290,105 @@
    "cross_list_from": "eess.IV",
    "html_url": null,
    "abstract": "Whole-slide image classifiers are usually developed within one hospital and often go untested at unseen hospitals. We assembled 5,036 haematoxylin-and-eosin-stained gastric slides from five Korean hospitals, scanned at 20x and 40x, and compared multiple-instance learning aggregators under leave-one-hospital-out validation on frozen pathology foundation-model features. A hierarchical patch-region-slide graph aggregator (CHIME-MIL) with site alignment and two-scale fusion reached a mean area under the receiver operating characteristic curve (AUC) of 0.837, above six conventional attention and transformer aggregators trained without these steps. Under a matched recipe it did not exceed attention-based pooling, and global max pooling given the same alignment and fusion was better (AUC 0.855, P = 0.0002). The alignment, which subtracts each hospital's mean feature vector without labels, onboarded a new hospital from ten unlabelled slides and cost 0.002 AUC without held-out-hospital data, but its accuracy gains were small and inconsistent. The model had low top-label calibration error (0.053) but under-confident malignancy probabilities, and removing its most-attended patches lowered the malignancy probability far more than removing random patches. With these features, more complex aggregators did not improve discrimination; what a deployable system adds is label-free onboarding, calibration checks and auditable evidence.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Inje University",
+    "Dankook University Hospital",
+    "Ewha Womans University",
+    "Ewha Womans University Seoul Hospital",
+    "Keimyung University Dongsan Medical Center",
+    "Keimyung University Dongsan Hospital",
+    "CHA University Bundang Medical Center",
+    "CHA University",
+    "Yonsei University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7
+    ],
+    null,
+    [
+     6,
+     7
+    ],
+    [
+     0
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     8
+    ]
+   ],
+   "institutions": [
+    "Inje University",
+    "Dankook University Hospital",
+    "Ewha Womans University",
+    "Ewha Womans University Seoul Hospital",
+    "Keimyung University Dongsan Medical Center",
+    "Keimyung University Dongsan Hospital",
+    "CHA University Bundang Medical Center",
+    "CHA University",
+    "Yonsei University"
+   ],
+   "institution_ids": [
+    "04xqwq985",
+    "05v0qpv28",
+    "053fp5c05",
+    "059k49c26",
+    "035r7hb75",
+    "04xxe0935",
+    "04nbqb988",
+    "04yka3j04",
+    "01wjejq96"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-02"
+     "at": "2026-12-02"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-02"
+     "at": "2026-12-02"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.41328",

@@ -2609,9 +2609,19 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Whether the experts of sparse Mixture-of-Experts (MoE) language models specialize by domain is debated. We study OLMoE-1B-7B with disjoint biomedical, legal and general-text corpora, using two saliency scores, activation rate and REAP. We test layer-wise routing divergence against a resampled noise floor, prune experts by domain at ratios from 2% to 50%, and ablate routing-defined expert groups against matched controls. Biomedical and legal routing diverge from general text and from each other in every layer. Under uniform allocation, removing 25% of the experts by a domain's own ranking raises in-domain perplexity by only 7% to 15% over the unpruned model, whereas random pruning raises it by about 52%. Accuracy holds up less well. It shows no clear loss up to 12.5% to 16% removal in most cases, but at 25% it is 7 to 13 points below the unpruned model, so a small perplexity increase does not guarantee task accuracy. In both ablation designs, removing a domain's own expert group raises its perplexity 2 to 15 times more than removing matched controls. Physical pruning reduces memory nearly in proportion to the experts removed, without changing per-token compute.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.01722",
    "pdf_url": "https://arxiv.org/pdf/2612.01722"
   },
@@ -3955,9 +3965,19 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Applying machine learning (ML) correctly requires many interdependent decisions, and subtle errors such as data leakage can silently inflate reported performance, placing rigorous ML beyond many domain researchers and burdening experienced practitioners. Code-based resources require programming, most graphical tools support few tasks and algorithms, and commercial cloud platforms are costly, opaque, and often incompatible with data-privacy constraints. Here we present QuadML, an open-source, no-code desktop application for classification, regression, survival (time-to-event) analysis, and clustering of tabular data in one guided graphical workflow, from automated quality screening and cleaning through preprocessing, training, and tuning to evaluation, interpretation, and reporting. A task-aware combinatorial search covers up to 36,000 pipeline configurations per run for classification, 28,800 for regression, 10,080 for survival analysis, and 4,590 for clustering, each tuned over its own parameters and hyperparameter space. In supervised tasks, every in-pipeline preprocessing step is fitted within cross-validation, and each configuration's best candidate is refit on the training partition and evaluated, without refitting, on held-out test and, optionally, external data. QuadML reports task-appropriate metrics and publication-ready figures, exposes the full results table rather than a single winner, leaves model choice to the analyst, and explains supervised models with different interpretability methods designed for each task. Every configuration is saved with its settings, hyperparameters, metrics, plot data, and, for supervised tasks, fitted pipeline. Of the 28 comparable tools, only four support survival analysis, and none offer all four tasks in one no-code workflow. We illustrate QuadML performance with 25 case studies per task (100 different datasets from different data sources).",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.01423",
    "pdf_url": "https://arxiv.org/pdf/2612.01423"
   },
@@ -4423,9 +4443,19 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Mixture-of-Experts (MoE) architectures increase model capacity while activating only a subset of parameters for each token. LatentMoE revisits this design by moving expert computation and communication to a lower-dimensional latent space, but its factorized expert path can become unstable at large scale. We observe that LatentMoE's effective expert weights are low-rank matrix products with factors shared across experts. This connects LatentMoE to low-rank pretraining of dense Transformers, where Spectron (Janson et al., 2026b) stabilizes training by controlling the spectral norm of updates to the effective weight matrices through learning-rate adaptation. This motivates a natural extension of Spectron to LatentMoE that accounts for the sharing of factors across experts. Across the three model scales, our extension reduces held-out validation perplexity relative to Muon by 1.4%, 1.5%, and 1.3% at 0.4B-A0.1B, 1.4B-A0.3B, and 2.5B-A0.5B, respectively. In elevated-learning-rate stress tests, Muon's loss spikes coincide with growing effective expert-update norms and internal activations, while Spectron better controls both quantities and exhibits no loss spikes of comparable magnitude over the same interval, suggesting greater robustness to learning-rate selection. Compared to Muon with Kimi K3's architectural stabilizers, Spectron achieves competitive perplexity at the scales considered without requiring modifications to the forward computation.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.01316",
    "pdf_url": "https://arxiv.org/pdf/2612.01316"
   },
@@ -8110,9 +8140,19 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "While recent tabular synthesis models have achieved remarkable performance, the standard framework for evaluating these models has remained too simple. In fact, the use of overly sanitized evaluation datasets has created a misleading appearance that synthetic tabular data is nearly at parity with real-world data. This misguided impression quickly falls apart when models are evaluated on more challenging datasets. We introduce the StruggleTab benchmark, comprising seven datasets containing three challenging characteristics common in real-world data: (1) text, (2) feature imbalance and (3) strict invariants. Our audit of 5 leading tabular synthesis models (TabDLM, Tabby, TabDiff, ICL, CTGANP) on StruggleTab evaluation metrics reveals many failure modes including high dimensionality, sequence lengths and more. Concerning results include easy distinguishability from non-synthetics (average 87% score on C2ST) and all 5 models receiving a negative $R^2$ score in the standard downstream utility metric (Machine Learning Efficacy) on the financial Limit Order Book task. StruggleTab raises the empirical standards for tabular synthesis, highlighting the need for architectures compatible with real-world heterogeneity.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.00511",
    "pdf_url": "https://arxiv.org/pdf/2612.00511"
   },
@@ -10100,9 +10140,19 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Neurodegenerative diseases such as Alzheimer's disease (AD) and frontotemporal dementia (FTD) exhibit substantial biological and clinical heterogeneity, complicating diagnosis, subtype characterization, and prediction of disease progression. We introduce PatientSpace, a multimodal graph-based latent representation framework designed to model neurodegenerative disease heterogeneity using T1-weighted MRI and FDG-PET. PatientSpace is built upon a structured variational autoencoder that integrates multimodal neuroimaging features while organizing patients within a latent space constrained by age, diagnosis, and a consistency regularization term encouraging similarity between neuroimaging phenotypes. This design enables the construction of an interpretable patient graph in which neighborhood relationships reflect biological similarity. Applied to cohorts of cognitively normal individuals, AD, and FTD patients, PatientSpace revealed multiple disease clusters associated with distinct neuroimaging patterns and clinical severity. Diagnostic classification achieved performance comparable to state-of-the-art deep learning models, while graph-based neighborhood inference enabled prediction of structural volumes, metabolic activity, and cognitive severity. Projection of mild cognitive impairment (MCI) subjects from an independent cohort further showed that cluster membership was associated with differential risks of dementia conversion and distinct longitudinal trajectories. Together, these results demonstrate that PatientSpace provides an interpretable framework linking multimodal neuroimaging representations to disease subtypes, patient-level characterization, and progression modeling in neurodegenerative disorders.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.00036",
    "pdf_url": "https://arxiv.org/pdf/2612.00036"
   },
@@ -10981,9 +11031,19 @@
    "cross_list_from": "cs.CV",
    "html_url": null,
    "abstract": "Pulmonary embolism (PE) is a severe cardiovascular condition that requires prompt and accurate diagnosis to prevent life-threatening complications. Computed tomography pulmonary angiography (CTPA) is the primary imaging modality for PE diagnosis. However, the manual analysis of CTPA scans remains challenging due to high anatomical variability, low contrast, and limited annotated data. Recent advances in deep learning (DL) have shown promise in automating CTPA image segmentation for PE boundary extraction. However, challenges remain, associated with the small size of PE and the associated class imbalance within CTPA scans, as well as with the generalization capability that is affected by limited available annotations. In this work, we introduce a DL-based segmentation method that integrates a novel loss function variant, the adaptive level-set (ALS) loss, which encompasses spatial and boundary information. The ALS loss aids the model to cope with the small size of PE and the associated class imbalance within CTPA images, whereas it acts as an inherent noise filtering mechanism and strengthens generalization capability. The experimental evaluation, conducted on public PE datasets, demonstrates that the proposed method achieves enhanced segmentation performance and generalization capability, when compared to state-of-the-art methods.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.02171",
    "pdf_url": "https://arxiv.org/pdf/2612.02171"
   },
@@ -11193,9 +11253,19 @@
    "cross_list_from": "physics.flu-dyn",
    "html_url": null,
    "abstract": "The entrained droplet fraction e is a key closure for pressure-drop, film-thickness and dry-out predictions in annular flow. Machine-learning (ML) models for e report high accuracy, but they are usually validated with random train/test splits in which measurements from the same experimental campaign appear on both sides, a leakage that can overstate performance in a new facility. We reproduce, from its public supplementary data, the 8-6-1 artificial neural network (ANN) of Aliyu et al. (2023), trained on 1367 vertical-flow measurements from 29 studies, and extend it with modern regressors, campaign-wise validation and uncertainty quantification. Five empirical correlations scatter widely (best $R^2=0.06$, RMSE =0.28) and the ANN is much better: over ten random 80/10/10 splits the re-implemented network reaches test $R^2=0.878±0.045$, below the reported $R^2=0.97$, which could not be reconstructed because the feature scaling was not reported. Repeated measurements bound any deterministic model at $R^2≤0.986$. Log-scaled inputs with larger, seed-averaged networks, or a Gaussian process (GP) with per-input length scales, reduce the randomly cross-validated RMSE to 0.060 ($R^2=0.956$). However, when whole experimental sources are held out, every model degrades to RMSE 0.27-0.38, no better than the best correlation, and neither physics-hybrid residual learning nor monotonic constraints closes the gap. The GP's nominal 95% intervals still contain 94.9% of the measurements on unseen sources, but only by widening to a mean width of 0.992, so the model signals when it is extrapolating. Notebooks, data and a reproducibility checklist are openly available. Random validation is therefore insufficient for entrained-fraction modeling; group-wise validation and uncertainty quantification should become standard practice for ML closures in multiphase flow.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.02131",
    "pdf_url": "https://arxiv.org/pdf/2612.02131"
   },
@@ -16736,9 +16806,19 @@
    "cross_list_from": "cs.CR",
    "html_url": null,
    "abstract": "Pretrained large language models (LLMs) have demonstrated significant potential for cybersecurity analytics; however, evolving threat behaviors and shifting data distributions can undermine their reliability following deployment. Most existing adaptation methods require continual parameter updates, whereas retrieval-based in-context learning typically assumes that historical demonstrations remain representative over time. To overcome these challenges, Adapt-ICL is introduced as an inference-time adaptation framework that integrates Temporal Global Memory Evolution with Memory-Conditioned Hybrid Retrieval, while maintaining a frozen pretrained LLM backbone. Adapt-ICL is evaluated on the EMBER2024 malware benchmark using six general-purpose and cybersecurity-specific LLMs. Experimental results indicate that Adapt-ICL surpasses existing ICL-based approaches on Accuracy across all six LLMs and on Macro-F1 for five of the six, reduces the performance gap with continual fine-tuning, and sustains stable performance across sequential temporal intervals. These results underscore the effectiveness of memory-guided inference-time adaptation for robust cyber threat classification in non-stationary operational environments.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.00300",
    "pdf_url": "https://arxiv.org/pdf/2612.00300"
   },
@@ -16974,9 +17054,19 @@
    "cross_list_from": "cs.HC",
    "html_url": null,
    "abstract": "Specific phobias are highly prevalent and impose substantial individual and socioeconomic burden. Although exposure-based cognitive behavioral therapy is effective, it remains underutilized and resource-intensive due to high therapist workload. To address these challenges, machine learning was investigated to predict individual fear responses as a basis for automated, personalized exposure stimuli selection. We applied machine learning to predict fine-grained fear ratings to visual stimuli in 241 spider-fearful individuals (29,908 ratings), focusing on Tabular In-Context Learning (TabICL), a foundation model that incorporates individual calibration ratings without requiring retraining. To assess clinical feasibility, we examined how predictive accuracy improves with increasing calibration data and whether performance is maintained when restricting calibration to low-intensity stimuli to avoid distressing pre-therapy exposure, or when using a small set of readily available predictors, such as age and questionnaire-based spider fear severity. Individual calibration substantially improved predictive accuracy, with marked gains from just 5-10 ratings. These gains were preserved when restricting calibration to low-intensity stimuli or using only a small set of readily available predictors. Benefits of low-intensity calibration were also observed in an independent holdout cohort, supporting generalization to unseen individuals. Explainability analyses identified visual stimulus properties as the strongest predictor, followed by spider-fear severity. These findings demonstrate that TabICL accurately predicts individual fear responses using minimal, low-intensity pre-assessments, reducing clinical burden without requiring costly retraining or distressing pre-treatment exposure. This provides a foundation for AI-assisted tools supporting clinicians in planning and personalizing exposure therapy.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.00115",
    "pdf_url": "https://arxiv.org/pdf/2612.00115"
   },
@@ -17786,9 +17876,31 @@
    "cross_list_from": "cs.AI",
    "html_url": null,
    "abstract": "Long-context clinical AI systems can miss relevant patient history when prior admissions fall outside the active reasoning context. In ICU monitoring, this can cause early vital-sign drift to appear nonspecific even when it resembles a prior deterioration pattern. SMARtCARE addresses this gap through a four-state clinical decision-support architecture: Stable, Meta-cognitive, Assisted, and Regulated (Revoked). Rather than automatically retrieving prior records, SMARtCARE uses a lossy six-channel fingerprint of the patient's prior trajectory. When current drift matches that fingerprint and the prior record is absent from context, the system raises a Meta-cognitive escalation for clinician review; full retrieval occurs only through clinician action in the Assisted state. A patient-identity guard is designed to enforce correct attribution across data loading, logging, and audit layers. Evaluation combines a synthetic Monte Carlo study that validates the state-transition logic and estimator stability, not clinical performance, with real-data runs on both the MIMIC-III and MIMIC-IV Clinical Database Demos. On MIMIC-III, one prior-pattern recurrence was identified among 14 two-admission patients; on MIMIC-IV, the same pipeline produced no fingerprint matches among 9 two-admission patients, which illustrates a key limitation of a fixed canonical pattern library. Across both runs all logged decisions were fully traceable and correctly attributed. The results support SMARtCARE as a traceable, privacy-aware mechanism for surfacing middle-context risk; they are not a clinical efficacy claim.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "University of Washington"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Washington"
+   ],
+   "institution_ids": [
+    "00cvxb145"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-02"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2609.31763",
    "pdf_url": "https://arxiv.org/pdf/2609.31763"
   },
