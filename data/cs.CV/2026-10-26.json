@@ -307,14 +307,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.32948v1",
    "abstract": "Objective: To develop a unified vision-language model for prompt-conditioned quantitative ultrasound measurement that addresses the mismatch between continuous measurement targets and discrete token-based numerical prediction. Methods: This article presents HAD-VLM, a hybrid autoregressive-diffusion framework that combines autoregressive text generation with continuous measurement prediction within a shared backbone. Visual prompt tuning adapts the vision encoder to ultrasound images. A diffusion process predicts a five-component representation comprising caliper endpoint coordinates and measurement length. A post-processing strategy combining the proposed coordinate-length consistency mechanism with ensemble prediction is introduced to refine measurement estimates. We evaluate four echocardiographic measurement tasks on EchoNet-LVH, with additional assessments of medical question answering and X-ray vertebral measurement. Results: HAD-VLM achieves mean absolute errors of 1.36, 2.77, 3.05, and 1.16 mm for IVSd, LVIDd, LVIDs, and LVPWd, respectively, reducing errors by 21.4-37.6% relative to the Vicuna-based autoregressive baseline. It also outperforms fine-tuned Qwen3-VL and direct MLP regression across all four tasks. Medical question answering performance is preserved on the evaluated dataset. For X-ray vertebral measurement, HAD-VLM reduces mean absolute error from 11.4 to 6.7 pixels. Conclusion: Integrating autoregressive language generation with diffusion-based continuous prediction improves quantitative medical image measurement while retaining prompt-conditioned task flexibility. Significance: HAD-VLM provides a unified approach to combining language interaction with anatomically grounded numerical prediction for quantitative medical image analysis.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Hong Kong",
+    "Shenzhen Luohu People's Hospital",
+    "Guangdong Provincial People's Hospital"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Hong Kong",
+    "Shenzhen Luohu People's Hospital",
+    "Guangdong Provincial People's Hospital"
+   ],
+   "institution_ids": [
+    "02zhqgq86",
+    "04bpt8p43",
+    "045kpgw45"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32948",
@@ -2300,14 +2341,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.32500v1",
    "abstract": "While wide-angle lenses provide an expanded field of view (FoV), they exhibit severe nonlinear distortion near image boundaries, unnaturally stretching people in these regions. Existing methods mostly focus on facial regions, require high computational costs, and lack temporal modeling, resulting in incomplete full-body rectification, impractical real-time deployment, and noticeable inter-frame shakes. To tackle these issues, we propose FastVC, an efficient full-body video rectification framework driven by distortion-aware spatiotemporal learning. Grounded in lens physics, FastVC introduces a distortion-aware thin-plate spline (DA-TPS) module that nonlinearly remaps control points into a peripheral-dense layout, enabling more accurate geometric fitting without additional computational cost. We further develop a dual-level spatiotemporal learning scheme for causal and stable video rectification. At the model level, neighborhood spatiotemporal attention (NST) aggregates local context and selectively fuses historical features with low overhead. At the optimization level, sparse spatiotemporal supervision applies spatial alignment only to anchor frames, decoupling frame-wise accuracy from temporal stability. Besides, we contribute the first benchmark dataset for wide-angle full-body video correction. Extensive experiments show that FastVC achieves state-of-the-art rectification fidelity and visual stability at 57.0 FPS.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "City University of Macau"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "City University of Macau"
+   ],
+   "institution_ids": [
+    "04gpd4q15"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32500",
@@ -2856,14 +2929,83 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.32433v1",
    "abstract": "Video reasoning requires understanding how events unfold over time, yet videos with accurate temporal annotations are expensive to collect. Self-play offers an alternative by letting a model generate and solve its own tasks without manual annotation. However, existing video self-play methods train on fixed sets of recorded videos, so they cannot alter the underlying event dynamics and rely on noisy pseudo-labels derived from the model's own outputs, such as majority voting, that risk reinforcing shared model errors. To overcome these limitations, we introduce Tempo-Zero, a self-improvement framework that closes a loop of executable environments, execution-verified self-play, and environment evolution, where executing a program renders a video with the ground-truth option and interval of every question. A single policy plays both Questioner and Solver, proposing questions and answering them with timestamped evidence lines, and is trained on execution-grounded rewards instead of model consensus. The Solver's performance steers a curriculum over tasks and difficulty levels, and the policy selects rule changes that enrich the event dynamics of later rounds. Despite being trained solely on simple programs, without supervised fine-tuning or external video data which prior methods typically require, Tempo-Zero outperforms the base models and recent self-play baselines on average across twelve real-world video benchmarks at different model scales, with particularly strong gains on temporal grounding tasks. Project page: https://alchemist-jo.github.io/tempo-zero/",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Monash University",
+    "Jingdong",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "Communication University of China",
+    "Lancaster University",
+    "Griffith University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     5
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Monash University",
+    "Jingdong",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "Communication University of China",
+    "Lancaster University",
+    "Griffith University"
+   ],
+   "institution_ids": [
+    "02bfwt286",
+    "01dkjkq64",
+    "034t30j35",
+    "022c3hy66",
+    "04facbs33",
+    "04f2nsd36",
+    "02sc3r913"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32433",
@@ -3245,14 +3387,56 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.32381v3",
    "abstract": "Continuous visual world simulation requires coupling evolving scene geometry with temporally persistent appearance. We present UniWorld, a unified framework that integrates depth trajectories and reference appearance within a shared video generation model. The central design maintains visual and geometric histories on a common timeline. Noise-aligned overlapping continuation places generated history at the prescribed sampling noise level and commits only newly generated latents. Rolling depth latent state preserves the corresponding geometric controls, incrementally reads newly available geometry, and keeps the conditioning fixed within each sampling window. Together, these mechanisms ensure exact preservation of latent history while bounding the active depth state by the window size. We evaluate continuous generation, paired history interventions, and long-horizon behavior across diverse scene categories. The same generator supports estimated, native, and on-demand simulator depth, while cached and incremental execution paths produce bitwise-identical outputs. Appearance changes and geometric control branches operate through the same interface without modifying committed history. The measured steady-state DiT execution path achieves real-time generation throughput, demonstrating the efficiency of UniWorld for continuous visual world simulation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Fudan University",
+    "China Telecom",
+    "Jilin University",
+    "Nanjing University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Fudan University",
+    "China Telecom",
+    "Jilin University",
+    "Nanjing University"
+   ],
+   "institution_ids": [
+    "013q1eq08",
+    "03jgnzt20",
+    "00js3aw79",
+    "01rxvg760"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32381",
@@ -3877,14 +4061,73 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.32294v1",
    "abstract": "We make some OlmoEarth embeddings. To do this, we train a new model: OlmoEarth v1.3. OlmoEarth v1.3 is designed to condense multimodal, multitemporal remote sensing data into a single digestible 64 or 128-dimensional vector. OlmoEarth v1.3 produces state-of-the-art embeddings. In addition, OlmoEarth v1.3 is a strong encoder backbone -- competitive with OlmoEarth v1 and v1.2 -- while requiring 18% and 53% of the GPU hours to train, respectively. We use OlmoEarth v1.3 to compute global, annualized 10m embeddings, which we release under the OlmoEarth artifact license.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Allen Institute"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Allen Institute"
+   ],
+   "institution_ids": [
+    "03cpe7c52"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32294",
@@ -4666,7 +4909,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32233",
@@ -5935,7 +6178,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.31979",
@@ -6766,7 +7009,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.31765",
@@ -6847,14 +7090,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.31734v1",
    "abstract": "A live esports broadcast needs a director who chooses which camera goes on air and a caster who talks over that choice, every second and without knowing what comes next. Streaming video language models have learned to commentate, but only over a broadcast that a human director has already produced. We study live broadcast production, in which a model receives the raw camera of every player and must both direct and commentate from the past alone. We present DirCast, a single streaming video language model that does both. Every second it scans all cameras at low resolution, decides with a hold-or-switch director whether and where to cut, and reads the chosen camera at high resolution before it speaks. Its context keeps what went on air and what was said and lets the other views expire, which bounds the cost of a stream of any length. We build a dataset of 27 professional Dota 2 matches with a camera for every hero, the human director's choices and the casters' commentary. DirCast directs better than rule-based and zero-shot directors including GPT-5, and its commentary wins 29.2 percent of comparisons against GPT-4o under the Proact-VL protocol, against 19.4 percent for the strongest of eleven streaming commentators that watch the human broadcast.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Tokyo",
+    "Georgia Institute of Technology",
+    "Peking University",
+    "Institute of Science Tokyo"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     2,
+     3
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    null
+   ],
+   "institutions": [
+    "University of Tokyo",
+    "Georgia Institute of Technology",
+    "Peking University",
+    "Institute of Science Tokyo"
+   ],
+   "institution_ids": [
+    "057zh3y96",
+    "01zkghx44",
+    "02v51f717",
+    "05dqf9946"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.31734",
@@ -6964,7 +7248,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32890",
@@ -7138,14 +7422,28 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2610.32666v1",
    "abstract": "Achieving accurate, real-time lane-keeping control during high-speed cornering on large-curvature roads while ensuring robust vehicle stability is a critical challenge in autonomous driving. To address this challenge, this study developed a robust offset-free model predictive control (OF-MPC) framework for vision-based autonomous vehicle lane-keeping. The regulation problem in this framework is solved using several algorithms. Numerical simulation results indicated that the interpolation-tube-based constrained iterative linear quadratic regulator (itube-CILQR) algorithm outperformed solvers based on the standard Interior Point Optimizer (IPOPT) and Operator Splitting Quadratic Program (OSQP), achieving a mean computation time of less than 5 ms. The itube-CILQR algorithm was then used for vehicle control in vision-based lane-keeping experiments in a simulation environment to quantify the perceptual uncertainty of a visual perception model (multitask UNet). This quantification was performed using the OF-MPC framework for traffic scenes that were not encountered during model training. Overall, the developed OF-MPC framework and the proposed method for characterizing the perceptual uncertainty of a visual perception system in unseen environments can contribute to the future development of advanced autonomous driving systems.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "National Yang Ming Chiao Tung University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "National Yang Ming Chiao Tung University"
+   ],
+   "institution_ids": [
+    "00se2k293"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32666",
@@ -7685,14 +7983,49 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2610.32177v1",
    "abstract": "Humans reason about the physical world by flexibly combining different forms of inference as a problem unfolds. Achieving this flexibility is a major open challenge in AI: capabilities often remain separated across specialized models, limiting how they can be composed and jointly adapted to a task. We introduce Ψ-0.6, a unified vision-language world model that adaptively composes perception, language, geometry, and simulation within a shared reasoning process we call streams of thought. These streams interleave images, text, and explicit representations of geometry and motion, all of which the model can generate and interpret through a shared token interface. Ψ-0.6 surpasses leading open-weight models zero-shot on multi-view spatial reasoning, with further gains from reasoning through geometric intermediates. It also supports counterfactual simulation: generating and interpreting imagined scenes to determine, for example, whether moving an object would obstruct a pathway. Reinforcement learning from task feedback jointly optimizes the selection, generation, and use of intermediate representations, improving visual question-answering accuracy with gains that transfer to unseen benchmarks. Ψ-0.6 offers a path toward adaptive physical reasoning -- not only predicting the physical world but also choosing the representations through which to reason.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Stanford University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Stanford University"
+   ],
+   "institution_ids": [
+    "00f54p054"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.32177",
@@ -7937,7 +8270,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.31892",
@@ -8329,14 +8662,77 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2610.31762v1",
    "abstract": "What visual representation should a navigation policy act on? Navigation policies built on vision foundation models largely leave representation design to the encoders' pretraining objectives. We present RepresentNav, a navigation foundation model built on a self-constructed representation space: a visual representation constructed by the policy's own objectives from vision foundation models. RepresentNav builds this space with Representation Residuals, a compact three-layer transformer that attends over features spanning the full depth of multiple complementary vision foundation models, so that the policy learns to see what it needs for navigation. In the same space it dreams what it wants: before every action a latent chain-of-thought predicts the representation of the scene a moment ahead. The dream is trained end-to-end with the policy as a joint-embedding predictive architecture (JEPA), with a next-representation prediction loss and a regularizer on its targets. RepresentNav sets a new state of the art on VLNVerse, VLN-CE R2R, EVT-Bench, and two point-goal benchmarks, and its gains carry over to a physical robot amid clutter and moving people. On VLNVerse fine-grained, RepresentNav achieves 83.80% success, outperforming the previous state of the art by 20.05 percentage points, and on EVT-Bench distracted tracking it reaches 85.5% with a single camera (+10.1). With the same encoders, the self-constructed space clearly outperforms concatenating their outputs and learns to weight their layers unevenly, and a dream in it cuts collisions by a quarter. A single dreamed latent decodes into the depth, semantics, and 3D occupancy of the scene a moment ahead, more accurately than pretrained encoders applied to the real future frame, although occupancy is never supervised, and the rollout tracks the robot's own motion over the next second: the dream emerges as a compact latent world model.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "University of London",
+    "University College London"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "University of London",
+    "University College London"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "04cw6st05",
+    "02jx3x895"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.31762",

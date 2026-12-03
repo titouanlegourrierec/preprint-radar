@@ -87,14 +87,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.10538v1",
    "abstract": "As we move through the world and carry out everyday tasks, we encounter objects that may become relevant only later. We are capable of recalling where we left something or what was inside a container, even without knowing we would need it later. Here, we study how an embodied assistant can build a similar memory from egocentric videos, by observing a person's day-to-day activities. We present Ledger, a persistent 3D object memory that combines object locations, their histories, and contextual descriptions. It associates observations across the recording and retains objects after they leave the view, including those the person never touches. It clusters each object's observations by resting locations and records a move only after repeated evidence, reducing the effect of localization noise. Short descriptions preserve details such as an object's contents or supporting surface. It saves these records to later answer spatial questions without having to access the original images or video. Our memory raises HD-EPIC accuracy from 29.7% to 42.6%, UCS-Bench accuracy from 33.8% to 38.5% and localizes Ego4D objects with a 0.99 m median error on returned predictions. Our analyses identify complementary roles for temporal persistence, contextual descriptions, and retrieval. Our study on 100 stitched streams of multiple scenes each further exposes failures in both retrieval and construction. Per-scene construction partially recovers the performance lost across scene changes compared to that of single scene streams.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Johns Hopkins University",
+    "Johns Hopkins University Applied Physics Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Johns Hopkins University",
+    "Johns Hopkins University Applied Physics Laboratory"
+   ],
+   "institution_ids": [
+    "00za53h95",
+    "029pp9z10"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.10538",
@@ -1069,14 +1098,79 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.10342v1",
    "abstract": "Recent single-stage 3D generative models commonly adopt VecSet representations, encoding 3D shapes as unordered sets of latent tokens. However, compared with two-stage methods that provide explicit positional guidance, these models must implicitly infer token positions throughout denoising, limiting their generation quality. We observe that, despite the absence of explicit positional conditioning, VecSet tokens retain recoverable spatial correspondences. Building on this observation, we propose Position Forcing, a position-based self-conditioning framework. During denoising, Position Forcing recovers token positions from the current clean latent estimate, quantizes them at progressively finer resolutions according to the denoising stage, and feeds the resulting positional encodings back into the diffusion Transformer. This progressively refined positional feedback provides spatial guidance at a granularity appropriate to each denoising stage, guiding shape generation along a coarse-to-fine trajectory and substantially improving generation quality without a separate position generation stage. Experiments demonstrate that Position Forcing achieves strong performance among single-stage 3D generative methods and outperforms several competitive multi-stage approaches.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nankai University",
+    "Chinese University of Hong Kong",
+    "Tencent",
+    "Key Laboratory of Materials Modification by Laser, Ion and Electron Beams",
+    "Fudan University",
+    "Shanghai Innovation Institute",
+    "University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     6
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Nankai University",
+    "Chinese University of Hong Kong",
+    "Tencent",
+    "Key Laboratory of Materials Modification by Laser, Ion and Electron Beams",
+    "Fudan University",
+    "Shanghai Innovation Institute",
+    "University of Hong Kong"
+   ],
+   "institution_ids": [
+    "01y1kjr75",
+    "00t33hh48",
+    "00hhjss72",
+    "038beqt86",
+    "013q1eq08",
+    "01fatbw66",
+    "02zhqgq86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.10342",
@@ -1448,14 +1542,138 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.10288v2",
    "abstract": "Large-scale egocentric human interaction data is becoming an important source of physical supervision for embodied learning, yet video alone leaves the contact and pressure that characterize physical interaction unrecorded. Recent visual-tactile datasets provide this missing supervision, but their synchronized tactile data remain far smaller in volume than human video. Moreover, the largest resources often merge recordings from different sensors or annotation procedures, which makes the effect of data scale difficult to isolate. We therefore introduce TouchScale, a 500-hour dataset of contact-rich human interaction recorded with a single unified wearable setup. Its approximately 2K predefined task descriptions span everyday activities and structured manipulation, and each recording temporally aligns egocentric RGB-D video with wrist RGB video and dense full-hand bimanual tactile measurements. Compared with prior tactile data, training on the full TouchScale raises zero-shot contact IoU on data from an unseen tactile sensor from 0.134 to 0.383. Pretraining a visual encoder on TouchScale also yields the highest action recognition accuracy on three benchmarks among the compared visual-tactile datasets. Used for visual-tactile mid-training of a robot policy, TouchScale improves the average real-world success rate across four contact-rich manipulation tasks from 22.5% to 57.5%. With the sensor and collection protocol held fixed, both zero-shot tactile prediction and robot success show an overall upward trend as more TouchScale data is used. These results suggest that human visual-tactile data collected at scale with consistent sensing benefits both perception and robot manipulation. We will publicly release TouchScale, including all synchronized visual-tactile recordings and reconstructed object models, to support future research on scalable visual-tactile learning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Google DeepMind",
+    "Texas A&M University",
+    "Northwestern University",
+    "Carnegie Mellon University",
+    "Stanford University",
+    "Microsoft",
+    "Yale University",
+    "Nvidia",
+    "University of Liverpool",
+    "University of Washington",
+    "Georgia Institute of Technology",
+    "University of California, Berkeley"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     2
+    ],
+    null,
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     9
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     9
+    ],
+    [
+     2
+    ],
+    [
+     4
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     9
+    ],
+    [
+     7,
+     4
+    ],
+    null,
+    [
+     10,
+     11
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Google DeepMind",
+    "Texas A&M University",
+    "Northwestern University",
+    "Carnegie Mellon University",
+    "Stanford University",
+    "Microsoft",
+    "Yale University",
+    "NVIDIA",
+    "University of Liverpool",
+    "University of Washington",
+    "Georgia Institute of Technology",
+    "University of California, Berkeley"
+   ],
+   "institution_ids": [
+    "00971b260",
+    "01f5ytq51",
+    "000e0be47",
+    "05x2bcf33",
+    "00f54p054",
+    "00d0nc645",
+    "03v76x132",
+    "03jdj4y14",
+    "04xs57h96",
+    "00cvxb145",
+    "01zkghx44",
+    "01an7q238"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.10288",
@@ -2476,14 +2694,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.10133v2",
    "abstract": "Real-world low-quality images suffer from complex mixed degradations, including but not limited to noise, blur, atmospheric effects, etc. Recent agentic methods usually model real-world image restoration (Real-IR) as a sequential tool calling problem over task-specific single-degradation restoration models. This paradigm, however, is fundamentally limited because complex real-world degradations cannot be cleanly undone degradation by degradation, and the tool used for task-specific models caps the capability of the agent system. In this work, we present HarnessIR, an agentic framework for Real-IR by harnessing a multimodal foundation model (MFM) as the executor. HarnessIR consists of five stages: perception and diagnosis, on-demand tool invocation, prompt composition, execution, and verification-driven refinement. Unlike prior agentic Real-IR methods that rely on tool chains assembled from task-specific models, HarnessIR feeds the restoration requirements, the perceptual diagnosis, and the evidence into an MFM that performs restoration in a single pass, followed by verification stages to determine whether the result warrants further processing. Under our harness, off-the-shelf MFMs handle restoration tasks remarkably well, achieving state-of-the-art results on the widely used MiO100 synthetic benchmark. More importantly, by exploiting the strong generalization ability of MFMs, HarnessIR delivers compelling restoration quality on challenging real-world scenes where previous agentic IR systems often struggle. Codes is available at https://github.com/PolyU-VCLab/HarnessIR.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong Polytechnic University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong Polytechnic University"
+   ],
+   "institution_ids": [
+    "0030zas98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.10133",
@@ -3503,14 +3756,56 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.09849v1",
    "abstract": "Selecting synthetic degradations for dense prediction requires an estimate of their training utility, the generalization gain they bring under a finite training budget. Clean and degraded twins share content and labels, suggesting a score based on how much short training reduces the excess error caused by degradation. However, this gap can also shrink when clean performance deteriorates. Measuring the improvement on degraded images alone avoids that confound, but it still credits progress that the same amount of clean training would have produced. We propose the controlled Reducible Degradation Gap (cRDG) for regions defined by degradation type and severity. From a common checkpoint, cRDG runs two budget-matched probes that differ only in one augmentation slot, which holds either a synthetic degradation or a clean augmentation. The score is the gain on held-out degraded images relative to the clean-control probe. Clean harm is a separate feasibility constraint. cRDG reveals a correctable severity band in which training on the degradation yields high controlled gain under the available budget, and the band moves with the predictor, the starting checkpoint, and the training budget. Curation of Reducible Bands (\\method) uses cRDG to select synthetic data without changing the predictor. On semantic segmentation and salient object detection, \\method{} improves representative predictors under matched synthetic-data budgets and training schedules, extends to existing data-generation pipelines, and preserves clean performance. Code and supporting materials will be publicly released.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tsinghua University",
+    "Nanyang Technological University",
+    "Yale University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Tsinghua University",
+    "Nanyang Technological University",
+    "Yale University"
+   ],
+   "institution_ids": [
+    "03cve4549",
+    "02e7b5302",
+    "03v76x132"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09849",
@@ -3891,14 +4186,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.09807v1",
    "abstract": "Camouflaged object detection requires pixel-accurate masks, but obtaining such annotations is slow and costly, making synthetic training images an attractive alternative. Under a fixed generation budget, however, it remains unclear which real-image regions to target for synthetic data generation. We study an uncertainty-guided generation strategy that clusters the unlabelled real images, identifies clusters on which the model is least certain, allocates synthetic generation toward those clusters, and iteratively retrains the model. Across 103 training runs, uncertainty-based targeting does not outperform random allocation. Five independent controls further show that this null result is not an artifact: targeted training sets are measurably different from random sets, but the difference is explained by concentrating the generation budget rather than by where uncertainty is concentrated, as every concentration rule we test reproduces the effect and, on boundary accuracy, so does aiming at the clusters the model was most certain about. Separately, we find substantial data contamination in CHAMELEON, with 50 of its 76 images duplicated from training data despite the standard overlap check reporting zero overlap. Together, these results show that, under a fixed synthetic-data budget, budget concentration, not uncertainty-based targeting, accounts for the observed training-set effects.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Manipal Academy of Higher Education"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Manipal Academy of Higher Education"
+   ],
+   "institution_ids": [
+    "02xzytt36"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09807",
@@ -3929,14 +4241,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.09802v1",
    "abstract": "Concept-based vision models represent images through an intermediate layer of human-inspectable concepts, so what a model relies on can be traced to those concepts. However, those models are often limited to fixed categories or depend on language to define their concepts. We introduce DisParQ (Discrete Parts with Quantized attributes), a method that learns spatially grounded, discrete concept representations from a powerful frozen vision-only self-supervised backbone. It requires no class labels and no language supervision. Each image patch is assigned to exactly one concept from a learnable prototype dictionary, and only a sparse subset of concepts may activate per image. To capture how each concept varies across images (e.g., the type of a \"wheel\"), we learn continuous residuals alongside the concepts and then quantize them into discrete attributes. A spatial decoder reconstructs the backbone's representation from the concepts and attributes alone, so successful reconstruction means that the discrete representation preserves the backbone's information. We evaluate DisParQ across seven datasets, from general recognition (ImageNet, PartImageNet, Places) to fine-grained benchmarks (CUB, Cars, Dogs, Flowers). We show that DisParQ closely matches its frozen DINOv2 teacher on ImageNet linear probing (83.2% top-1), achieves higher concept consistency than language-aligned models, remains competitive on fine-grained recognition, and enables cross-category part-based retrieval.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Jagiellonian University",
+    "Max Planck Institute for Informatics"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Jagiellonian University",
+    "Max Planck Institute for Informatics"
+   ],
+   "institution_ids": [
+    "03bqmcz70",
+    "01w19ak89"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09802",
@@ -4232,7 +4579,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09761",
@@ -5786,14 +6133,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.09498v1",
    "abstract": "Clinical vision models are often deployed as frozen black boxes with no access to internals, retraining, or ground truth at inference time. We introduce SpatialUQ, a post-hoc uncertainty method using only output probabilities. It measures the Jensen-Shannon divergence between the global prediction and the mean of five fixed spatial crops in six deterministic forward passes. The premise is simple, trustworthy predictions are spatially consistent. On NIH ChestX-ray14 (DenseNet-121, $N{=}25{,}596$), our Multicrop Uncertainty Score (MUS) reaches 0.784 failure-detection AUC versus 0.664 for MC-Dropout ($p{<}10^{-6}$) at one-fifth the compute, with native calibration ($SCE{=}0.049$ vs.\\ 0.127 for $ℓ_1$), the best-calibrated among methods above 0.78 AUC. A supervised fusion of MUS with entropy, confidence, and $ℓ_1$ reaches 0.832, outperforming a five-member ensemble (0.813). MUS scales with model quality, reaching 0.899 with BiomedCLIP (ρ= 0.846), while this relationship remains meaningful in-distribution (ρ= 0.523) but breaks down under severe distribution shift (VinBigData, ρ= 0.027). MUS is well-suited to diffuse findings but is less dependable for small focal lesions such as nodules. Code and experimental materials are publicly available at https://huggingface.co/datasets/kawsher11/SpatialUQ.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "North Pacific International University of Bangladesh",
+    "Towson University",
+    "University of Asia Pacific"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "North Pacific International University of Bangladesh",
+    "Towson University",
+    "University of Asia Pacific"
+   ],
+   "institution_ids": [
+    "003dr2d22",
+    "044w7a341",
+    "03dk4hf38"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09498",
@@ -6840,14 +7216,57 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.09397v1",
    "abstract": "Cine cardiovascular magnetic resonance (CMR) analysis relies on multi-frame sequences capturing the full cardiac cycle. However, standard multi-frame acquisition depends heavily on electrocardiogram (ECG) gating and repeated breath-holds, posing challenges in uncooperative populations, resource-limited settings, and temporally corrupted datasets. Existing methods that synthesize full cardiac sequences either rely on explicit ECG signals to parameterize myocardium function, or employ deformable registration without physiological constraints, failing to faithfully reproduce clinically relevant dynamic metrics such as ejection fraction (EF) and ventricular contraction magnitude. We present PhaseFlow, a unified generative framework that overcomes both limitations. PhaseFlow estimates a non-linear cardiac phase signal directly from the input sequence via a segmentation-derived left-ventricular (LV) area curve, capturing the asymmetric dynamics of systole and diastole without any ECG dependency. At inference, this phase signal is provided by a pathology-specific template, informing phase-specific frame generation. A rectified flow model conditioned on the phase and slice position synthesizes the full cardiac motion trajectory in the latent space, decoded into a diffeomorphic displacement field that warps end-diastole pixel intensities directly, eliminating the reconstruction blur often accompanying the variational autoencoder. On the ACDC benchmark, PhaseFlow achieves superior physiological fidelity and image realism, with best LV volume curve $R^2$, structural similarity (SSIM) and generative quality (FID) among all baselines. Ablation studies confirm that each proposed component contributes measurably to the overall performance.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harvard University",
+    "Johns Hopkins University",
+    "Gordon Center for Medical Imaging",
+    "Massachusetts General Hospital"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2,
+     3
+    ]
+   ],
+   "institutions": [
+    "Harvard University",
+    "Johns Hopkins University",
+    "Gordon Center for Medical Imaging",
+    "Massachusetts General Hospital"
+   ],
+   "institution_ids": [
+    "03vek6s52",
+    "00za53h95",
+    "004y4rj95",
+    "002pd6e78"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09397",
@@ -7121,7 +7540,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09344",
@@ -7330,14 +7749,35 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.09328v1",
    "abstract": "Multi-subject image generation requires rewards that verify whether requested attributes, actions, and relations hold for the specified reference subjects. Subject presence alone does not establish that the correct subjects participate in a requested interaction. We present reference-bound Visual Jev rewards that turn these visual decisions into generator training signals. Each subject-related question receives a positive label only when the requested condition and the relevant reference identities hold jointly. We construct fixed questions offline, train a Qwen3.5-4B verifier with binary supervision, and directly read Yes probabilities from its language-model head. Their mean supplies a GRPO reward while retaining individual judgments for inspection. Using 200 MICo-150K training tasks and 30 updates, the framework raises a GPT-5.4 composite score from 41.78 to 52.50 on a manually selected 897-task MICo-Bench subset; direct 27B rewards yield 51.84. Each reward is tested in one GRPO run, and offline human evaluation does not establish a statistically significant advantage over direct scoring. The study provides an initial implementation and evaluation of Visual Jev as a reference-bound reward for multi-subject image generation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beijing University of Posts and Telecommunications"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Beijing University of Posts and Telecommunications"
+   ],
+   "institution_ids": [
+    "04w9fbh59"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09328",
@@ -7576,14 +8016,58 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.09275v1",
    "abstract": "Although spiking neural networks (SNNs) provide an energy-efficient alternative to artificial neural networks (ANNs), their application to remote sensing image dehazing remains limited. A key challenge arises from the coupling between haze-induced high-frequency attenuation and discrete spike thresholding. This interaction suppresses weak responses and fundamentally limits the recovery of edges, textures, and fine details in spiking dehazing models. To address this challenge, we propose the Efficiently Modulated Spiking Neural Network (EM-SNN), a dedicated spiking framework tailored to remote sensing image dehazing. EM-SNN integrates a statistics-driven Threshold-Modulated Leaky Integrate-and-Fire (TM-LIF) neuron to adaptively compensate for haze-induced contrast compression, together with a Spike Sobel Modulation (SSM) module that enhances structural cues and reduces depth-wise attenuation during spiking feature propagation. By jointly modulating activation scales and structural representations, EM-SNN improves dehazing performance while preserving the inherent event-driven sparsity of SNNs. Experiments on HRSD, RICE, RRSHID, and SateHaze1K demonstrate that EM-SNN achieves competitive dehazing performance while consuming only one quarter of the energy of the strong ANN baseline SFRDP-Net.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhongnan University of Economics and Law",
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "Yunnan University",
+    "National Institute of Natural Hazards",
+    "Wuhan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhongnan University of Economics and Law",
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "Yunnan University",
+    "National Institute of Natural Hazards",
+    "Wuhan University"
+   ],
+   "institution_ids": [
+    "04yqxxq63",
+    "0258gkt32",
+    "0040axw97",
+    "02za3pt35",
+    "033vjfk17"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09275",
@@ -8281,14 +8765,48 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.09125v1",
    "abstract": "Reference-based object compositing inserts or replaces an object using a background image, a reference image, and a 2D compositing mask. These inputs guide appearance and placement but leave the completed scene's geometry implicit, which can distort object structure or alter the surroundings. Our Depth-to-RGB (D2R) framework predicts composite depth for a scene not yet observed in the RGB inputs. It learns reference-conditioned corrections to a frozen depth estimator using encoder features of paired completed scenes as targets. The unchanged decoder maps the corrected representation to the intended scene's depth, which a separately trained renderer holds fixed during RGB synthesis. Under matched architecture and training, encoder-feature supervision reduces OOD Stage-1 AbsRel by 31.4% relative to decoded-depth supervision. We also introduce AnyInsertion++ with paired in-distribution and category-disjoint splits to evaluate generalization beyond compositing training categories. The complete D2R system leads 12 open-source and 3 closed-source baselines in estimator-derived geometry and photometric quality on both paired splits. On category-disjoint data, D2R reduces AbsRel by 43.7% and improves PSNR by 2.4 dB over the matched RGB baseline. Across three unpaired benchmarks, D2R leads both identity metrics and reduces mean CLIP reference cosine distance by 55% relative to the strongest baseline. Project page: https://shjo-april.github.io/Depth2RGB/",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Seoul National University",
+    "Adobe Systems"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Seoul National University",
+    "Adobe"
+   ],
+   "institution_ids": [
+    "04h9pn542",
+    "059tvcg64"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09125",
@@ -8924,14 +9442,47 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.08978v1",
    "abstract": "Streaming 3D reconstruction requires more than a sequence of geometric predictions: it requires a persistent scene state that can incorporate new evidence and remain renderable as observations arrive. Latent spatial tokens offer a promising representation for this purpose, but constructing them from an image collection leaves open how to maintain them online, where each observation may both revisit known regions and reveal new content. We introduce S2Tok, a feed-forward framework that maintains a size-adaptive, persistent scene state from uncalibrated image streams. Its central idea is to distinguish updates to the existing representation from selective expansion. A spatially informed transformer integrates each incoming observation with the persistent scene tokens, while a learned admission module selectively expands the representation to limit redundant storage. A hierarchical decoder and Gaussian head convert the evolving state into non-pixel-aligned 3D Gaussians, enabling novel-view rendering without caching previous frames. Experiments across four benchmarks demonstrate competitive streaming rendering quality with compact Gaussian representations. These results support latent spatial tokens as a persistent computational state for online 3D reconstruction, combining learned scene updates with explicit Gaussian rendering.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Illinois Urbana-Champaign",
+    "Purdue University West Lafayette",
+    "University of California, Berkeley"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "University of Illinois Urbana-Champaign",
+    "Purdue University West Lafayette",
+    "University of California, Berkeley"
+   ],
+   "institution_ids": [
+    "047426m28",
+    "02dqehb95",
+    "01an7q238"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.08978",
@@ -9065,14 +9616,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.08941v1",
    "abstract": "Language-guided panoramic video generation benefits various downstream applications, such as interactive 3D scene exploration, virtual reality experiences, and embodied agent training. Existing panoramic generators follow predefined trajectories, and interactive world models act through low-level actions in perspective views. We propose SPW-Nav, a streaming panoramic world model that understands movement instructions and streams one minute of 2K 360-degree video in real time from a single panorama. SPW-Nav interprets each instruction in the previously generated panorama as camera motion. Spherical rotation decoupling applies rotation exactly on the sphere, pose-aligned conditioning keeps translation inputs bounded over long streams, and a multi-term memory with a few-step generator continues the scene as instructions change. We also build SPW-NavSet, panoramic videos with camera trajectories and verified instructions. Driven by language, SPW-Nav outperforms prior panoramic generators in camera-following accuracy and video quality, and supports on-the-fly instruction switching.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Institute of Science Tokyo"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Institute of Science Tokyo"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "05dqf9946"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.08941",
@@ -9406,14 +9998,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2610.08813v1",
    "abstract": "X-ray image-based Radiology Report Generation (RRG) constitutes a critical research direction within medical artificial intelligence, with great potential to alleviate clinicians' diagnostic workload and shorten patient waiting periods. Despite substantial advances over recent years, the field faces evident bottlenecks stemming from insufficient standardized benchmarks and inadequate domain adaptation of generic large models. Notably, the newly released CheXpert Plus dataset is provided without accompanying baseline implementations and evaluation results, which impedes standardized training, quantitative evaluation and fair comparison among follow-up algorithms. To mitigate this limitation, we establish a comprehensive benchmark encompassing prevailing X-ray report generation models and Large Language Models on CheXpert Plus. This benchmark delivers a reliable comparative foundation for upcoming methods and enables researchers to rapidly identify state-of-the-art approaches within this domain. Beyond benchmark construction, we rethink X-ray RRG under the paradigm of large models and propose a novel framework termed MambaXray-PRB. Our framework improves report generation performance and enhances model interpretability via multi-stage large-model pre-training and multi-modal Chain-of-Thought reasoning. The pipeline consists of three successive phases: self-supervised auto-regressive modeling, X-ray-report contrastive learning, and post-training optimization for reasoning and report generation. Extensive experiments on IU X-ray, MIMIC-CXR, and CheXpert Plus datasets validate the effectiveness of MambaXray-PRB for radiology report generation. The source code of this paper is available on https://github.com/Event-AHU/Medical_Image_Analysis",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Anhui University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Anhui University"
+   ],
+   "institution_ids": [
+    "05th6yx34"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.08813",
@@ -9453,14 +10083,80 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2610.10528v1",
    "abstract": "Real-time robot control demands enough visual history to infer motion and task progress, but processing that history can delay action. We present Long-WAM, a model-system framework for scaling the context of causal world-action models under real-time control constraints. Our central finding is that access to history is not the same as using it: longer histories pay off far more when the video foundation is pretrained autoregressively (AR). We first learn causal prediction from robot and egocentric videos without action labels, then preserve this history-to-future structure during world-action adaptation. On RoboCasa GR-1, increasing context from 0.0 to 19.2 seconds raises success from 63.3% to 78.7%, whereas a bidirectionally pretrained initialization shows no net gain; robot-domain AR pretraining further raises peak success on GR-1 and LIBERO-Long. Long-WAM also achieves the best results among compared methods on LIBERO-Long, RoboTwin 2.0, and DOMINO. Streaming observation encoding, asynchronous execution, and hardware-specific acceleration enable deployment on RTX 5090, DGX Spark, and Jetson AGX Thor without dropping future prediction; on RTX 5090, each action chunk, including future-video latent prediction, takes 107.4 ms. Real-time deployment on Unitree G1 and YAM supports dynamic and long-horizon manipulation, including 95% success on dynamic cup stacking, where Pi0.5 and Fast-WAM succeed in none of 20 trials. As a memory-informed executor, Long-WAM also complements higher-level planning in composite tasks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Hong Kong",
+    "Massachusetts Institute of Technology",
+    "University of California San Diego",
+    "Nvidia"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    null,
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ]
+   ],
+   "institutions": [
+    "University of Hong Kong",
+    "Massachusetts Institute of Technology",
+    "University of California San Diego",
+    "NVIDIA"
+   ],
+   "institution_ids": [
+    "02zhqgq86",
+    "042nb2s44",
+    "0168r3w48",
+    "03jdj4y14"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.10528",
@@ -10025,7 +10721,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.10201",
@@ -10285,14 +10981,43 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2610.09718v1",
    "abstract": "Vision-Language-Action (VLA) models acquire broad manipulation capabilities via large-scale pretraining, yet eliciting them through language requires fine-grained alignment between instructions and physical interactions. Existing robot demonstrations typically provide only coarse task descriptions, omitting how actions are executed, including which gripper acts, which object is contacted, and how it is grasped and moved. We introduce YUBI-STAG, a framework for Spatio-Temporal Annotation and Grounding that automatically enriches manipulation demonstrations with interaction-rich semantics to align pretrained VLAs with fine-grained manipulation language. Combining contact-object segmentation with vision-language models, YUBI-STAG annotates object identities, attributes and states, per-gripper actions, bimanual coordination, and spatially grounded interactions. To address YUBI-STAG's reliance on localized sequences and multi-stage VLM inference, we distill it into YUBI-VLM. YUBI-VLM directly recovers action structure and annotations from raw, unsegmented video in few inference calls and operates from wrist views alone. We evaluate both frameworks on YUBI-STAG-Bench across temporal, semantic, and spatial grounding tasks. YUBI-VLM retains much of YUBI-STAG's annotation accuracy with fewer inference calls and shorter runtime while generalizing to unseen manipulations. Finally, post-training VLA policies on these annotations aligns them with fine-grained language and contact-aware structure. Bimanual experiments demonstrate improved performance and instruction following, including control over object identity, acting gripper, target location, and spatial relations absent from original labels.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Tokyo",
+    "Institute of Science Tokyo"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "University of Tokyo",
+    "Institute of Science Tokyo"
+   ],
+   "institution_ids": [
+    "057zh3y96",
+    "05dqf9946"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09718",
@@ -10665,14 +11390,60 @@
    "cross_list_from": "cs.GR",
    "html_url": "https://arxiv.org/html/2610.09304v1",
    "abstract": "Facial movements convey subtle and important information that is critical for human social communication. Optical methods for face capture are difficult or impossible to use when the face is occluded by head-mounted devices (HMDs), such as VR headsets. Even with a clear line of sight, such methods raise privacy concerns and require head-mounted capture rigs that offset cameras and lighting from the face. We show that high-density surface electromyography (HD-sEMG) provides a viable non-optical alternative that addresses these challenges. We measured 64 EMG channels, using two textile EMG grids, with 32 from the forehead (typically occluded by an HMD) and 32 from the side of the face. EMG data were digitized at 2048 Hz and filtered. Facial movements were simultaneously recorded and used to estimate 478 3D facial landmarks using MediaPipe's Face Landmarker. A major challenge in such multimodal recordings is synchronizing EMG and video data, which have different sampling frequencies and independent clocks. We developed a novel synchronization method using analog audio bursts that is capable of sub-millisecond synchronization. We also developed a staged fitting method that fits a recent high-resolution parametric head model (GNM), with 253 identity blendshapes and 383 expression blendshapes, to the MediaPipe landmarks as participants performed different facial expressions. We trained a deep neural network comprising per-grid spatial encoders followed by a dilated temporal convolutional network (TCN) to predict blendshape parameters from HD-sEMG signals at 100 Hz. Once trained, the network can predict expression blendshapes solely from HD-sEMG recordings. The output can be rendered using standard real-time blendshape animation methods. We demonstrate the methods using recordings from 25 participants, and direct expression transfer to a variety of human faces and non-human characters.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of British Columbia",
+    "Google",
+    "Imperial College London",
+    "Vital Mechanics Research"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "institutions": [
+    "University of British Columbia",
+    "Google",
+    "Imperial College London",
+    "Vital Mechanics Research"
+   ],
+   "institution_ids": [
+    "03rmrcq20",
+    "00njsd438",
+    "041kmwe10",
+    "01r5g1358"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09304",
@@ -11021,14 +11792,55 @@
    "cross_list_from": "cs.CR",
    "html_url": "https://arxiv.org/html/2610.09027v1",
    "abstract": "Modern language model systems operate autonomously over increasingly long contexts containing untrusted text and images. Can an adversarial input continue to steer a model even after that input is removed from its context? We show that attacks can be trained to persist through the key/value (KV) cache of subsequent tokens, allowing adversarial influence to outlive direct access to its source.We consider the Visual Memory Injection (VMI; Schlarmann and Hein, 2026) attack setting, in which an adversarial image that stays in the context plants a hidden backdoor: the model behaves normally until a chosen trigger elicits an attacker-chosen response. We first demonstrate persistence in this setting with optimized soft prompts, which remain effective after we mask the prompt from attention. We then introduce Persistent Visual Memory Injection (P-VMI), which optimizes images to preserve this adversarial behaviour after they are masked from attention. These attacks persist over conversations substantially longer than those used during optimization. On Qwen3-VL-8B-Instruct, P-VMI achieves up to approximately 90% target success in its strongest configuration and remains effective under a stricter removal setting that exposes the image only on the first turn. A cache-swap ablation localizes the persistent influence to the KV cache. Finally, we show that these attacks can be trained to survive compaction that retains the KV cache of a summary generated by the same model, demonstrating that adversarial behaviour can persist in cached state without continued access to its source.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "ServiceNow",
+    "Université de Montréal",
+    "Technical University of Munich",
+    "McGill University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "ServiceNow",
+    "Université de Montréal",
+    "Technical University of Munich",
+    "McGill University"
+   ],
+   "institution_ids": [
+    "05xr0bc04",
+    "0161xgx34",
+    "02kkvpp62",
+    "01pxwe438"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.09027",
@@ -11318,14 +12130,40 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2610.08823v1",
    "abstract": "Continual Graph Learning (CGL) aims to incrementally learn from graph-structured data while preserving knowledge acquired from previous tasks. A major challenge in this setting is catastrophic forgetting, where learning new tasks degrades performance on previously learned ones. Hierarchical Prototype Networks (HPNs) address this problem through a prototype-based memory mechanism that avoids storing historical data, but their reliance on linear feature extractors limits their ability to exploit graph topology, while point-based prototypes often lead to inefficient prototype growth on structurally diverse graphs. In this work, we propose HCPN-GCN, a graph-aware extension of HPN that replaces the original linear feature extractors with Graph Convolutional Networks (GCNs) and introduces cone-based prototypes with a diversity regularization objective. The proposed design produces richer graph-aware representations while compactly modeling the embedding space, reducing prototype proliferation without sacrificing discriminability. Experimental results on six continual graph learning benchmarks demonstrate that HCPN-GCN consistently improves average classification accuracy over the original HPN and representative continual learning baselines while maintaining near-zero forgetting. Furthermore, our analysis shows that the proposed model learns substantially richer class-level prototype hierarchies using approximately 30× fewer atomic prototypes than the original HPN, providing a more compact and effective memory representation for continual graph learning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Universidade Federal de Ouro Preto"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Universidade Federal de Ouro Preto"
+   ],
+   "institution_ids": [
+    "056s65p46"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2610.08823",

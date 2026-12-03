@@ -6264,7 +6264,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02443v1",
+   "html_url": "https://arxiv.org/html/2612.02443v2",
    "abstract": "We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world videos, they require costly per-sequence optimization; conversely, feed-forward alternatives enable efficient inference, but learn only from synthetic 4D assets and do not recover the object's camera-space motion, limiting their robustness on real videos. To bridge this gap, 4DAnything adapts a pretrained single-image 3D generative model to video by introducing cross-frame information sharing during generation and decoding to reason about the complete object and its motion, and extends data-driven training to real-world videos reconstructed offline by test-time optimization. First, we preserve the pretrained 3D prior knowledge and reuse the model's self-attention to attend across frames, so that per-frame shape, appearance, and camera-space transformation stay coherent over time and regions visible in one frame inform those occluded in others. Second, the pretrained decoder is adapted to aggregate per-frame latents into a single set of canonical Gaussians and deformations, producing one consistent object with geometry and appearance correspondence across the video. Finally, to learn from diverse real-world data, we run test-time optimization offline to obtain large scale 4D pseudo-ground truth from videos in-the-wild, and use online direct preference optimization to score 4DAnything's own samples, reducing errors inherited from the pseudo-ground truth. Our method demonstrates state-of-the-art reconstruction performance on diverse sequences with complex motion, occlusions, and scene clutter, outperforming prior work on both synthetic and in-the-wild benchmarks. We will publicly release our code, model and data.",
    "affiliations": [
     "Carnegie Mellon University"
@@ -6302,11 +6302,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Project page: https://uni3d-proj.github.io/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02440v1",
+   "html_url": "https://arxiv.org/html/2612.02440v2",
    "abstract": "Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-of-the-art reconstruction models typically rely on datasets with geometry and camera annotations, which are costly to obtain, while novel-view generation models similarly require calibrated multi-view data, restricting their ability to learn from raw video collections. We present Uni3D, a unified multi-view reconstruction and generation framework for scalable visual geometry learning. Uni3D unifies these two tasks in a single model: a shared visual backbone produces per-view geometry tokens and learnable camera tokens, which are decoded by point and camera heads when 3D supervision is available, and consumed by the view synthesis branch when only video is available. An asymmetric attention mask routes information from reference views to target views, enabling the synthesis branch to be conditioned on cameras predicted by the reconstructor itself. Uni3D can therefore be trained jointly on labeled multi-view reconstruction datasets and unlabeled videos without camera annotations. Experiments show that unified training improves both reconstruction and novel-view generation over task-specific models, and that unlabeled videos provide effective supervision for scaling visual geometry learning.",
    "affiliations": [
     "Carnegie Mellon University"
@@ -7441,7 +7441,7 @@
    "journal_ref": null,
    "venue": "NeurIPS 2026",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02234v1",
+   "html_url": "https://arxiv.org/html/2612.02234v2",
    "abstract": "Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pre-scanned 3D scene. Image-based methods produce only static poses. We propose a training-free pipeline that synthesizes scene-aware human-scene interaction (HSI) motion from a single RGB image and a free-form text prompt, with no HSI-specific training and no pre-scanned 3D scene. The key observation is that every needed capability already exists as a frozen foundation model: the bottleneck is composition, not capability. Our method, ENACT, uses a vision-language model (VLM) for high-level reasoning. The VLM parses the input image and prompt into one structured keyframe per sentence, listing the action verb, the body part, the target object, a six-bin contact yaw, an image-edit prompt, and a foot-grounding flag. The keyframe then drives seven frozen specialists: a monocular 3D model for the scene point cloud, an open-vocabulary segmenter for object localization, a single-view mesh reconstructor for object geometry, an instruction-following image editor for a synthetic interaction image, an image-conditioned human-mesh recoverer for pose initialization, a 2D-grounded 3D contact predictor for object affordance, and a constraint-conditioned motion diffusion model for motion synthesis. Per-keyframe contact poses are optimized under a whole-body diffusion prior, and the motion diffusion model connects successive keyframes into one continuous motion. ENACT achieves the lowest mean and maximum scene penetration and foot sliding among all baselines on a standard HSI benchmark, despite using the least input. It also generalizes to synthetic dataset and in-the-wild phone images, including chained multi-step interactions.",
    "affiliations": [
     "Machine Learning Lab, IIIT Hyderabad",
@@ -8855,9 +8855,9 @@
    "announced": "2026-12-02",
    "title": "CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search",
    "authors": [
-    "Li Huang",
-    "Eric Tao",
     "Minhao Sun",
+    "Eric Tao",
+    "Li Huang",
     "Liyan Liu",
     "Zhijing Wu",
     "Xiaohan Yu",
@@ -8878,30 +8878,30 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02042v1",
+   "html_url": "https://arxiv.org/html/2612.02042v2",
    "abstract": "Multimodal search agents gather evidence from the open web and reason over incomplete observations. While recent benchmarks heavily involve image retrieval and inspection, visual evidence often serves as a superficial component rather than a driver for compositional or cross-modal validation reasoning. As a result, agents can succeed without intensive reasoning, leaving intermediate inference untested. To bridge this gap, we introduce CruxSearch, a benchmark of 223 tasks featuring a Reasoning-in-the-Loop design that demands intensive reasoning throughout the search process. The benchmark spans four task families: Correction, Reduction, Clue Unification, and X-View Closure. These tasks respectively involve correcting factual image edits through web-based verification, narrowing candidate sets via visual constraints, connecting independent clues through shared entities or events, and aligning complementary views. Experiments across 19 proprietary and open-source models show that current agents remain far from solving reasoning-intensive multimodal search, with even the top-performing Claude-Opus-5.5 achieving only 62.78% accuracy. These results underscore persistent challenges in iterative visual seeking, candidate refinement, and cross-modal verification.",
    "affiliations": [
-    "Huawei",
-    "Beijing Institute of Technology"
+    "Beijing Institute of Technology",
+    "Huawei"
    ],
    "author_affiliations": null,
    "institutions": [
-    "Huawei",
-    "Beijing Institute of Technology"
+    "Beijing Institute of Technology",
+    "Huawei"
    ],
    "institution_ids": [
-    null,
-    "01skt4w74"
+    "01skt4w74",
+    null
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2026-12-03"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-02"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.02042",
@@ -9300,7 +9300,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02015v1",
+   "html_url": "https://arxiv.org/html/2612.02015v2",
    "abstract": "Robotic interaction involves interpreting descriptions of a target relative to different objects and reference frames, yet recognizing one valid description does not establish complete recognition. We introduce CoSpatial-Bench to evaluate relational completeness in vision-language models (VLMs), requiring them to select all and only valid descriptions of one target from a supplied candidate set spanning different spatial relations and reference objects. Valid descriptions must answer the question under the applicable reference frame, with all material claims supported by visual evidence. Across 13 VLMs, the highest exact-match accuracy on the original (Base) benchmark is 33.13% in our main evaluation setting. On 53.9% of multi-answer Base questions, Gemini 3.8 Flash selects only valid descriptions but omits other valid ones. Equal exact-match scores also conceal different balances of omissions and false selections. A six-model diagnostic study finds that omissions persist under caption-supported retries; qualitative analyses of recorded model explanations reveal unsupported spatial inferences, disregarded conditions, and added semantic restrictions. These omission and false-selection patterns motivate Penalized Error-Free Coverage (PEFC), a training reward that credits error-free coverage while penalizing false selections. We construct a separate training corpus for a GRPO reward comparison on Qwen3.5-4B. PEFC improves complete-set recognition and error-free coverage while reducing false selections relative to Exact Match and Error-Free Coverage rewards. Our codes are available at https://github.com/zhouzjj/CoSpatial-Bench.",
    "affiliations": [
     "Harbin Institute of Technology (hit.edu.cn)",
@@ -10357,7 +10357,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01875v1",
+   "html_url": "https://arxiv.org/html/2612.01875v2",
    "abstract": "Video language models (Video-LLMs) are becoming increasingly important for understanding and reasoning about visual information, supporting applications such as video question answering, video captioning, and event recognition. While they have become increasingly capable of recognizing objects, scenes, and individual actions in videos, understanding how these events unfold over time remains challenging. In particular, they often struggle to distinguish a video from the same video played backwards, revealing a weakness in their ability to capture temporal directionality. We observe that Video-LLMs encode temporal direction information in their intermediate hidden representations, yet fail to reliably express it in their predictions. To address this, we employ temporal reversal as a source of counterfactual supervision: by considering a video alongside its exact reversal, we encourage the model to distinguish predictions associated with the correct temporal ordering from those associated with the opposite ordering. We propose time-reversal on-policy distillation (TRoD), which trains a student to selectively amplify the direction-sensitive component of a frozen teacher's predictions while retaining their shared, direction-invariant information, without requiring directional labels, external rewards, or architectural changes. We provide theoretical analysis to explain how TRoD improves temporal directionality and demonstrate its effectiveness across multiple Video-LLMs, improving the average score across eight temporal benchmark measures.",
    "affiliations": [
     "Indian Institute of Technology Dhanbad",
@@ -13173,7 +13173,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01465v1",
+   "html_url": "https://arxiv.org/html/2612.01465v2",
    "abstract": "Recent video generators produce visually compelling clips but remain unreliable at following compositional instructions involving multiple interacting elements. One key contributing factor is prompt-form sensitivity: semantically equivalent prompts can elicit substantially different responses from the same frozen generator. Existing methods either rewrite prompts without observing the generated video or diagnose each video without storing reusable repair experience in an explicit external memory. We introduce Memoria, a memory-augmented framework that exploits recurring repair patterns across related failure conditions by formulating test-time prompt repair as cross-sample experience accumulation. Memoria uses temporally localized diagnosis, induces condition-qualified experience from before--after repair evidence, and consolidates repeatedly supported directions into memory rules while withholding conflicting evidence. At inference, it applies only rules whose conditions match a newly diagnosed failure. Across T2V and I2V benchmarks, Memoria consistently improves compositional instruction following, with relative gains of up to 16.8% and 26.0%, respectively, over the state-of-the-art prompt enhancement baseline.",
    "affiliations": [],
    "author_affiliations": null,
@@ -14031,7 +14031,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01347v1",
+   "html_url": "https://arxiv.org/html/2612.01347v2",
    "abstract": "Accurate ultrasound biometry underpins fetal growth assessment and cardiac measurement. It requires landmarks that are localized precisely. These landmarks must also form consistent measurement geometry across images. Vision foundation models provide strong general-purpose features, but turning them into reliable measurement tools requires adapting them to the structured outputs of each clinical task. In this paper, we present CoG-Bio, which adapts a frozen DINOv3 foundation encoder into a single multi-task system for nine ultrasound biometry tasks spanning fetal, cardiac and vascular anatomy. Two low-rank adaptations of this encoder, a merge-refined predictor (MRP) and an independently adapted predictor (IAP), are trained with distinct histories and supervision weights, so that they produce complementary landmark configurations. For each image, the view disagreement of each predictor under fixed flip and crop policies sets a bounded fusion weight shared by all landmarks. Conditional shape repair corrects outlying endpoints, and caliper projection enforces the geometry defined by the annotation schema. On 2,384 development images, consistency weighting reduces task-macro mean radial error (MRE) from 26.40 to 26.16 pixels relative to equal averaging, and geometric correction further reduces it to 25.69 pixels. On the 1,281-image released nine-task benchmark, which played no role in selecting candidate configurations, the final system achieves 23.67 pixels, compared with 24.20 for MRP and 24.07 for equal averaging. Ablations and qualitative analyses isolate the contribution of each stage and identify where stable, geometrically valid predictions still fail, marking where human review remains necessary. Code is available at https://anonymous.4open.science/r/CoG-Bio-FF88/",
    "affiliations": [
     "School of Electronics and Communication Engineering, Sun Yat-sen University, Shenzhen, China",
@@ -19319,11 +19319,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "CoRL 2026, Project website: \\url{https://xyz1206.github.io/GSWAM/",
+   "comments": "CoRL 2026, Project page: https://xyz1206.github.io/GSWAM/",
    "journal_ref": null,
    "venue": "CoRL 2026",
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.01342v1",
+   "html_url": "https://arxiv.org/html/2612.01342v2",
    "abstract": "World action models (WAMs) provide a promising learning paradigm for robotic manipulation by jointly modeling future observations and robot actions. However, most existing methods operate in 2D image spaces, making it difficult to explicitly capture spatial scene dynamics, maintain cross-view geometric consistency, and effectively align visual observations with robot actions. To address this, we propose GSWAM, a world action model based on 3D Gaussian Splatting (3DGS), which jointly models scene dynamics and robot actions in a unified 3D space. We first compress 3DGS scenes into geometrically consistent latent representations using a Gaussian variational autoencoder (GSVAE). Furthermore, we align scenes and actions within a shared 3D-anchored space, enabling GSWAM to explicitly model the joint distribution between 3D scene dynamics and robot actions. Based on this representation, we design a 3D-anchor-based spatial diffusion transformer to model spatial interactions between scenes and actions. To accommodate their different generative characteristics, we further employ decoupled flow timesteps for the two modalities, allowing the model to jointly learn scene-action generation and action-conditioned future scene prediction. Experiments on both simulated and real-world robotic manipulation tasks demonstrate that GSWAM outperforms representative existing methods in both action generation and future scene prediction.",
    "affiliations": [
     "Harbin Institute of Technology, Shenzhen",
@@ -19635,7 +19635,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.01086v1",
+   "html_url": "https://arxiv.org/html/2612.01086v2",
    "abstract": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present Contact-WAM, a 10.5B-parameter unified world action model that jointly predicts the future appearance, 3D geometry, semantic features and touch of a scene together with actions. To give touch its own capacity, a tactile expert is connected to a shared transformer through a Mixture of Transformers, and touch remains an optional input. To train it at scale, we curate visuotactile demonstrations from open-source datasets through our filtering pipeline, mid-train Contact-WAM on 1,354 hours of multi-embodiment data, and continue training it on contact-rich data with diverse tactile sensors. To reduce the latency of generating actions, Contact-WAM is trained with an ODE decoder that generates each action chunk in a single forward pass, 4.3x faster than few-step flow decoding. With a single checkpoint for all tasks, Contact-WAM reaches 90.3% on UniVTAC and 77.1% on OpenViTac, outperforming prior methods that train a separate policy for each task. On UniVTAC, the ODE decoder also raises success over flow decoding of the same model from 82.2% to 90.3%. In the real world, Contact-WAM succeeds in 90% of USB and 80% of Ethernet insertions against 23% and 13% for $π_{0.5}$, and removing touch lowers its success to 30% and 27%.",
    "affiliations": [
     "Northeastern University",

@@ -102,14 +102,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.19236v1",
    "abstract": "Objective: Incomplete navigation of anatomy during ureteroscopic kidney stone surgeries can contribute to repeat interventions. While skilled surgeons have lower reintervention rates, there are no objective metrics to quantify scope-navigation performance to evaluate when a trainee becomes skilled. This work aims to recover ureteroscope trajectories from endoscopic video and derive navigation metrics to quantify differences in skill. Methods: We propose RAUL, a reference-assisted reconstruction framework for recovering ureteroscope trajectories from ureteroscope videos only in phantoms. For each phantom, we use a slow, high-quality reference exploration video to generate a reference reconstruction. We localize subsequent exploration videos against this reference. We evaluate localization accuracy against electromagnetically tracked scope pose. We compute navigation metrics from phantom exploration trajectories to compare surgical residents across experience levels. Results: The proposed reference-assisted framework achieves a mean translation root mean square error of 0.5 ±0.1 mm across 9 phantoms. Compared to standard Structure-from-Motion (SfM), the proposed pipeline increases frame-wise localization coverage from 50.5 ±14.9% to 86.1 ±7.2% of all video frames. The reconstructed trajectories revealed significant differences between high- and low-experience trainees in established navigation metrics. Conclusion: RAUL enables substantially more complete recovery of ureteroscope trajectories from videos compared to standard SfM pipelines, enabling trajectory-based skill assessment without additional tracking equipment. Significance: To the best of our knowledge, this is the first use of video-only recovery of ureteroscope trajectories without external tracking sensors for skill assessment, supporting scalable automated assessment of ureteroscopy navigation skill.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Vanderbilt University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Vanderbilt University"
+   ],
+   "institution_ids": [
+    "02vm5rt34"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.19236",
@@ -443,14 +475,94 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.19444v2",
    "abstract": "Fine-grained evaluation of glomerular pathology must distinguish normal glomeruli from abnormalities such as global and segmental glomerulosclerosis, obsolescent, ischemic, solidified, disappearing, and atubular glomeruli. Supervised classification requires labeled examples of every category, which is impractical when subtypes are rare or absent from the training cohort. One-class anomaly detection offers an alternative by modeling normal data and scoring deviations, allowing previously unseen abnormalities to be detected. We use the frozen residual U-Net backbone of Omni-Seg, pretrained to segment structurally normal renal primitives without abnormal-subtype labels. We propose NoRDeC (Normal-Reference Detection and Characterization), a framework combining Mahalanobis normal-reference scoring with layer-wise representation analysis to determine whether and where glomerular pathology is encoded, how spatial aggregation affects detection, and whether abnormalities alter inter-layer relationships differently. Using glomerular images from two institutions, we evaluate backbone layers and aggregation strategies, compare NoRDeC with PaDiM and PatchCore, and analyze representations using centered kernel alignment (CKA). Layer 4 with Center-70 aggregation achieved a pooled AUROC of 0.926±0.013. NoRDeC achieved the highest AUROC in six of seven abnormality categories and in the pooled analysis, while CKA suggested subtype-dependent changes in inter-layer relationships not captured by anomaly scores alone. The normal-reference model is fitted using only normal glomeruli; abnormality labels are used for configuration selection, evaluation, and grouping in the representation analysis. These results show that a frozen renal feature extractor can support both detection and representation-level characterization of glomerular abnormalities without using abnormal examples to fit the detector.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Cornell University",
+    "Cornell Tech",
+    "Sichuan University",
+    "Johns Hopkins University",
+    "Vanderbilt University",
+    "Weill Cornell Medicine",
+    "University of Regensburg",
+    "New York University",
+    "Vanderbilt University Medical Center"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6
+    ],
+    [
+     4
+    ],
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     5
+    ],
+    [
+     5
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5
+    ]
+   ],
+   "institutions": [
+    "Cornell University",
+    "Cornell Tech",
+    "Sichuan University",
+    "Johns Hopkins University",
+    "Vanderbilt University",
+    "Weill Cornell Medicine",
+    "University of Regensburg",
+    "New York University",
+    "Vanderbilt University Medical Center"
+   ],
+   "institution_ids": [
+    "05bnh6r87",
+    "04qscbg47",
+    "011ashp19",
+    "00za53h95",
+    "02vm5rt34",
+    "02r109517",
+    "01eezs655",
+    "0190ak572",
+    "05dq2gs74"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.19444",
@@ -1434,7 +1546,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.19716",
@@ -1746,7 +1858,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.19767",
@@ -1786,7 +1898,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.19793",
@@ -2446,14 +2558,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.19911v1",
    "abstract": "3D grounding aims to localize target entities in complex scenes from natural language and plays a fundamental role in embodied perception and spatial reasoning. However, existing approaches mostly rely on feature similarity or direct matching, making it difficult to connect natural-language intent with the implicit semantic and geometric structures hidden in billion-scale urban point clouds. We reformulate city-scale 3D grounding as structured constraint reasoning, where description semantics are organized into computable cross-modal constraints over open-vocabulary 3D entities, attributes, and spatial relations. We present CitySTAR, a training-free framework for reasoning-driven urban 3D grounding. CitySTAR lifts raw billion-scale urban point clouds into a query-ready scene graph of open-vocabulary 3D instances, with CodeLLM-driven tools supplying multimodal evidence for node attributes and 3D spatial relations. It then models target-context topology with paired hypergraphs and performs bidirectional topology verification for structural disambiguation. Finally, a Reflective Cross-modal Grounding module integrates topology consistency and candidate-centered 2D visual evidence to make decisions over a metric-aware 3D context graph. To further support this setting, we introduce CitySTAR-3D, an enhanced benchmark that improves semantic coverage, instance completeness, bounding-box fidelity, and spatial-relation complexity in city-scale 3D grounding. Extensive experiments show that CitySTAR consistently improves open-world urban 3D grounding while maintaining strong interpretability and generalization.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "00q4vv597"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.19911",
@@ -2741,14 +2888,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.19990v1",
    "abstract": "The high visual-token load in multimodal large language models (MLLMs) motivates training-free pruning to reduce later-layer computation, but under a fixed budget, pruning must preserve query-relevant evidence while avoiding redundancy. Existing methods rank tokens, diversify selected subsets, or optimize coverage without using a shared per-visual query utility to weight both visual targets and candidate representatives. We introduce QCPruner, which makes both roles query-conditioned through bilateral utility weighting. Using keyword-matched query anchors, QCPruner fuses two cross-modal cues into utility and applies it to both visual targets and candidate representatives within visual-affinity-based coverage. The resulting nonnegative facility-location objective is monotone and submodular, retains the standard (1-1/e) greedy guarantee, and requires no model training or parameter updates. Across LLaVA-1.5, LLaVA-NeXT, LLaVA-Video, and Qwen2.5-VL, QCPruner achieves the highest average relative performance among evaluated complete-system pruning methods at every reported token budget. At 32 of 576 tokens on LLaVA-1.5-7B, it retains 96.1% of unpruned performance, versus 93.9% for the strongest evaluated baseline. At 256 of 1296 tokens on Qwen2.5-VL-7B, the corresponding values are 96.7% and 92.5%.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Guizhou University",
+    "Shanghai Ocean University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Guizhou University",
+    "Shanghai Ocean University"
+   ],
+   "institution_ids": [
+    "02wmsc916",
+    "04n40zv07"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.19990",
@@ -3010,14 +3192,27 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.20066v1",
    "abstract": "Event cameras offer high temporal resolution and motion sensitivity for tiny UAV detection, yet distant targets generate sparse and fragmented events that are easily overwhelmed by clutter and ego-motion. Existing methods mainly rely on dense event representations or local sparse spatiotemporal modeling, resulting in redundant computation or fragmented modeling of motion continuity across distant asynchronous events. To address this limitation, we introduce serialized motion evidence accumulation, which treats motion continuity as an ordered evidence propagation process. Specifically, the same event stream is organized into locality-preserving spatiotemporal paths and chronology-preserving temporal paths through the latent complementary serializations. Based on this principle, we propose PointEvent, a lightweight event-wise state-space framework that alternates serialized scans across the complementary orders, progressively consolidating fragmented motion evidence beyond fixed local neighborhoods. A high-resolution event branch preserves fine-grained target responses, while compact context modulation suppresses interference. Experiments demonstrate that PointEvent achieves SOTA with the fewest parameters and fastest measured inference among the compared methods. Code: https://github.com/wzz-z/PointEvent",
-   "affiliations": [],
+   "affiliations": [
+    "Nanjing University of Science and Technology",
+    "Xiamen University"
+   ],
    "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "institutions": [
+    "Nanjing University of Science and Technology",
+    "Xiamen University"
+   ],
+   "institution_ids": [
+    "00xp9wg62",
+    "00mcjh785"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20066",
@@ -3306,14 +3501,64 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.20147v1",
    "abstract": "Cortical hypometabolism measured by Fluorodeoxyglucose Positron Emission Tomography (FDG-PET) is a highly sensitive biomarker for dementia diagnosis. However, high costs, radiation exposure, and limited accessibility constrain its clinical utility. While cross-modal synthesis from Magnetic Resonance Imaging (MRI) offers a promising alternative, existing volumetric generation methods do not explicitly account for the highly folded cortical geometry, where disease-related patterns predominantly reside. To address this, we introduce a novel surface-based diffusion bridge framework DB-SUiT for MRI-to-PET translation that operates natively on the cortical manifold. A conditional Spherical U-shaped vision Transformer (SUiT) is specifically designed to model the intricate cross-modal relationships while preserving surface topology. It combines spherical convolutional encoders for multi-scale surface feature extraction with bottleneck Transformers to capture long-range spatial dependencies, while incorporating demographic and subcortical conditions to refine the synthesis. Evaluated on two datasets, including subjects with different dementia types, DB-SUiT demonstrates high-fidelity synthesis that substantially outperforms other baselines. In automated dementia classification, synthesized PET surfaces improve performance over MRI by 14.2% and PET volumes by 11.3%, approaching the performance of real PET surfaces. In a blinded reader study, synthetic PET achieved 85.5% diagnostic accuracy, compared with 75.8% for MRI and 95.2% for real PET. This further demonstrates cross-cohort and cross-pathology generalization, as the model was evaluated without retraining on an external cohort that included a dementia subtype not represented during training. Our code is available at https://github.com/ai-med/DB-SUiT.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Munich Center for Machine Learning",
+    "TUM Klinikum",
+    "Technical University of Munich"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "institutions": [
+    "Munich Center for Machine Learning",
+    "TUM Klinikum",
+    "Technical University of Munich"
+   ],
+   "institution_ids": [
+    "02nfy3535",
+    "02ps4xr82",
+    "02kkvpp62"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20147",
@@ -3777,14 +4022,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.20245v1",
    "abstract": "Automated yoga analysis requires both accurate pose classification and interpretable feedback on pose execution. However, existing methods often rely on a single visual prediction, struggle to distinguish visually similar poses, and treat pose classification and correction as separate tasks. To address these limitations, we propose SAGE-Yoga, a unified coarse-to-fine framework for yoga pose classification and joint-level correction from a single RGB image. Inspired by how yoga instructors assess posture using multiple complementary cues, SAGE-Yoga first employs a bagging-based ensemble of complementary visual backbones to generate a ranked set of candidate pose classes. Additionally, a margin-based gating mechanism preserves confident visual predictions while invoking geometric verification only for ambiguous cases. Moreover, once the final pose class is determined, SAGE-Yoga retrieves a medoid reference pose and compares the observed joint angles with class-specific distributions to identify misaligned joints. Finally, these deviations are translated into actionable corrective feedback. Empirically, experiments on the Yoga-82 dataset show that the visual ensemble achieves 89.0% Top-1 accuracy, while the complete framework improves performance to 90.7% Top-1 accuracy and 90.1% Macro-F1. These results demonstrate that combining complementary visual evidence with selective geometric verification improves fine-grained pose classification while enabling interpretable, joint-level correction.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Vietnam National University Ho Chi Minh City",
+    "Ho Chi Minh City University of Science"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Vietnam National University Ho Chi Minh City",
+    "Ho Chi Minh City University of Science"
+   ],
+   "institution_ids": [
+    "00waaqh38",
+    "05jfbgm49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20245",
@@ -3808,14 +4091,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.20248v1",
    "abstract": "Deploying a deep object detector in a new setting is limited less by architecture than by the cost of annotating data from that setting. Active learning lowers the cost by choosing which images to label, and the choice is only as good as the signal used to score an unlabeled image. That signal is usually the class posterior, which is cheap but poorly calibrated, or the disagreement across several models or several stochastic passes, which is better but multiplies inference over a pool far larger than the labeled set. We propose a signal richer than the posterior yet still read from one forward pass of one network. A supervised contrastive term added to the training objective shapes a per-object embedding space in which distance encodes class membership, and an unlabeled detection is scored by how far it lies from the region occupied by its predicted category, weighted by its confidence. The criterion needs no ensemble, no auxiliary predictor and no repeated inference, and its entire cost is 2.89M parameters, an increase of 8.3% over a bare detector. On PASCAL VOC and MS-COCO it beats the posterior of the same detector in every round in which a selection is made, by up to 1.08% mAP50 against run to run deviations of 0.02% to 0.18%, and it stays competitive with ensemble and Monte Carlo dropout criteria costing three to fifty forward passes per unlabeled image. Experiments use the single-stage detector under which the compared criteria report their results, so that the selection decision is isolated from the strength of the detector.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Melbourne",
+    "Jimei University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Melbourne",
+    "Jimei University"
+   ],
+   "institution_ids": [
+    "01ej9dk98",
+    "03hknyb50"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20248",
@@ -3839,14 +4142,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.20262v1",
    "abstract": "Nearly every acquisition function for active object detection shares one arrangement, in that the model being improved is also the model being interrogated. We depart from it. In generative verification an independent generative model re-derives the label of a detection from the pixels inside its predicted box, and the disagreement between the two becomes the acquisition signal. Two properties follow from the arrangement itself rather than from any tuning. A displaced box, a box on background and a correct box carrying the wrong label all yield a crop that fails verification, so the failure modes arrive already combined in one scalar and the hand-weighted classification and localization terms of existing criteria are no longer needed. And because the verifier never observes the detector confidence, confidently wrong detections score highest, although a self-derived signal reads them as uninteresting and they are the costliest to leave unlabeled. We build the verifier as a conditional diffusion model whose diffusion target is a label representation rather than an image. Its reverse process is stochastic, so repeated generations return a distribution whose concentration reports how firmly the evidence determines the label, where a classifier returns a single point estimate. On PASCAL VOC and MS-COCO the signal outperforms output-uncertainty, feature-geometry, perturbation and ensemble criteria, gaining about one mAP50 point per round on MS-COCO, with its largest margins in the early rounds where confident detector errors are most common.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Melbourne",
+    "Jimei University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Melbourne",
+    "Jimei University"
+   ],
+   "institution_ids": [
+    "01ej9dk98",
+    "03hknyb50"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20262",
@@ -4225,7 +4548,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20340",
@@ -4305,7 +4628,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20348",
@@ -4335,14 +4658,47 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.20377v1",
    "abstract": "Autonomous driving involves coupled decision-making and scene evolution under multi-mode uncertainty. To capture this coupling and uncertainty, we introduce MM-Future, a world-action model that generates multiple paired scene-action hypotheses and models bidirectional interaction within each pair. Each hypothesis is initialized from a structured action prior and an independent future scene source, which are then co-evolved through a modality-aware diffusion Transformer. To support efficient multi-mode rollout, MM-Future compresses multi-view video into planning-oriented representations, dubbed MM-Tokens. Finally, a future-conditioned proposal scorer ranks trajectory candidates by shared history context and their paired predicted future. On NAVSIM navtest, MM-Future achieves 94.0 PDMS and 91.5 EPDMS, while attaining a 32.3 HD-Score in zero-shot closed-loop evaluation on HUGSIM. Ablations show consistent improvements over both single-mode and action-only variants, validating the benefit of multi-mode joint world-action modeling.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sun Yat-sen University",
+    "Beihang University",
+    "University of Science and Technology of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    null,
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Sun Yat-sen University",
+    "Beihang University",
+    "University of Science and Technology of China"
+   ],
+   "institution_ids": [
+    "0064kty71",
+    "00wk2mp56",
+    "04c4dkn09"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20377",
@@ -4653,7 +5009,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20475",
@@ -4926,7 +5282,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20589",
@@ -5303,7 +5659,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-03"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20700",
@@ -6410,14 +6766,38 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2609.19863v1",
    "abstract": "Navigation world models plan by foresight, predicting the future that each candidate action sequence produces and selecting the best, rather than mapping observations to actions directly. Unlike urban settings where a predicted scene is a sufficient proxy, off-road navigation hinges on the robot--terrain interaction, so the prediction must cover not only what the camera will see but what the robot will feel. However, existing scene-focused models do not predict how much the robot will slip, tilt or shake along a planned trajectory. Proprioception captures these dynamics directly and, when used as input, improves the prediction of the physical future. We present Feel-WM, the first off-road navigation world model that conditions on proprioception and predicts what the robot will feel alongside what the camera will see. The physical future takes the form of a future proprioceptive state and a failure risk, both learned from the robot's own experience without human labels. The planner rolls out the physical future alongside the scene and weighs the predicted failure risk against goal similarity in a separable score. Experiments on real off-road data and in simulation demonstrate that Feel-WM outperforms visual-only navigation world models in open-loop planning and closed-loop rough-terrain navigation across wheeled and legged platforms. Deployed on a Husky on mountain trails, Feel-WM plans onboard, predicts rough ground ahead and steers around it, completing courses that an end-to-end policy fails.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Seoul National University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "Seoul National University"
+   ],
+   "institution_ids": [
+    "04h9pn542"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.19863",
@@ -7149,14 +7529,52 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2609.20680v1",
    "abstract": "Scalable machine learning in challenging underwater environments is strongly limited by the lack of labeled real-world training data. This data is often expensive and laborious to gather, making large-scale real-world data challenging to gather and curate. However, simulated data can help close the gap, enabling many learning-based tasks for underwater perception. In this work, we extend OceanSim, an IsaacSim-based underwater perception simulator, with a Synthetic Data Generation (SDG) pipeline for training models to be used in underwater scenarios. The proposed pipeline enables users to generate large, automatically labeled, photorealistic datasets with configurable scene appearance, structure, and sensor settings. We evaluate the pipeline on a real-world sea urchin detection task and study how different forms of synthetic scene variation affect sim-to-real performance. Based on these experiments, we discuss findings on our results, main limitations of the current pipeline and identify future directions for improving underwater rendering fidelity, scene diversity, and the evaluation of sim-to-real generalization. The open-source code can be found at https://github.com/umfieldrobotics/OceanSim.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Michigan"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Michigan"
+   ],
+   "institution_ids": [
+    "00jmfr291"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-03"
+     "source": "openalex",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.20680",

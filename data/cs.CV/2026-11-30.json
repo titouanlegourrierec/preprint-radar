@@ -1908,7 +1908,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.37688v2",
+   "html_url": "https://arxiv.org/html/2611.37688v3",
    "abstract": "Video-text representation learning has shown promising capabilities in many multi-modal applications. Current methods follow the de-facto vision-text alignment during pre-training, allowing a shared representation. However, video-text alignment methods train on coarse-grained text description, resulting in weak representations for detailed, fine-grained descriptions. While some approaches tried to incorporate long captions for learning fine-grained representations, they only rely on a global video-text alignment, failing to effectively capture such fine-grained details. To address this issue, we propose ViFCLIP, a video-text model trained with fine-grained video-text alignment. Our model integrates learnable frame-tokens, allowing a fine-grained visual representation beyond the global video representation. We also adopt a subcaption sampling strategy that generates diverse and multi-granular fine-grained textual supervision extracted from detailed captions. Finally, our fine-grained alignment method relies on a token-to-token interaction where each subcaption is aligned with its most similar frame-token. Our model shows SOTA results on many zero-shot text-to-video retrieval datasets against prior video-text dual encoders and MLLM models. Project page: https://uliege-viulab.github.io/vifclip.",
    "affiliations": [
     "University of Liège",
@@ -8322,7 +8322,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.36849v1",
+   "html_url": "https://arxiv.org/html/2611.36849v2",
    "abstract": "Spatial intelligence is not merely egocentric, but fundamentally intersubjective: it emerges where our perceived world and the unseen worlds of other agents seamlessly interlock. We introduce SpatialToM, a benchmark for embodied spatial theory of mind, where agents must reconstruct others' mental states from spatial perspectives, observation histories, and goal-directed actions. SpatialToM organizes 14 task types into three hierarchical tiers: (L0) Perception, reasoning about perspective and visibility; (L1) Cognition, attributing and integrating others' knowledge and beliefs; and (L2) Action, leveraging these inferences for guidance and multi-agent coordination. Built in VirtualHome, SpatialToM comprises 1,172 questions grounded in agents' distinct perceptual, cognitive and active experiences. Evaluation of state-of-the-art VLMs reveals that explicit memory and denser observations offer selective gains in spatial grounding and knowledge attribution, but remain vulnerable to perceptual errors and belief reconstruction failures. Oracle physical records improve accuracy from 61.1% to 87.1%, yet models still struggle with belief uncertainty, spatial-temporal reasoning, and collaborative actions. These findings expose a gap between perceiving the world and understanding the minds that inhabit it.",
    "affiliations": [
     "Stanford University",
@@ -8655,9 +8655,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36766v2",
    "abstract": "Test-time reinforcement learning (RL) adapts a vision-language model (VLM) to a new distribution using only unlabeled questions, typically by rewarding the answer that most of the model's samples agree on. This works on multiple-choice questions, where the prompt lists candidate answers, but often fails on open-ended ones, where the model must produce the answer itself: a correct answer the model already samples can lose the vote to a frequent mistake, and RL then reinforces the mistake. On six ImageNet and DomainNet distribution shifts, this agreement reward lowers open-ended recognition accuracy below the unadapted model on five shifts for Qwen2.5-VL-7B and on all six for InternVL3.5-8B. We instead reward each answer by combining how often it is sampled with the score of a learned judge: a LoRA adapter on the same frozen VLM that checks each candidate against the image and question. Even without test-time RL, the source-trained judge improves answer selection over majority voting on every recognition shift and VQA benchmark for both models. As an RL reward, it beats the agreement reward on all six recognition shifts and eight VQA benchmarks, including benchmarks it never saw, by 17.4 (recognition) and 9.8 (VQA) points on average for Qwen and 15.6 and 8.2 for InternVL. A judge trained once on labeled source data is thus a more reliable reward for test-time RL than agreement, and the adapted model needs no judge at inference. Code is available at github.com/ParsaKhani/test_time_RL (https://github.com/ParsaKhani/test_time_RL).",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "Temple University, Philadelphia, USA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Temple University"
+   ],
+   "institution_ids": [
+    "00kx1jb78"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-03"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-03"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2611.36766",
    "pdf_url": "https://arxiv.org/pdf/2611.36766"
   },
@@ -15284,7 +15309,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.35802v1",
+   "html_url": "https://arxiv.org/html/2611.35802v2",
    "abstract": "A scooter observes traffic from a low viewpoint that tilts through turns, with nearby road users visible beside and behind the rider. We introduce Indi2Go, a dataset of Indian mixed traffic collected from an electric scooter equipped with six calibrated external RGB cameras covering the front, sides, and rear. From approximately nine hours of raw recordings, we curate 1,080 scenes from 69 independent recordings, comprising 59,657 timestamped six-camera keyframes and 1.43 million images including intermediate sweeps. The dataset pairs these observations with camera calibration, timestamped ego poses estimated from GPS, IMU, and visual--inertial odometry, and recording-disjoint training, validation, and test splits. On 1,736 test windows from 14 held-out recordings, a multilayer perceptron using two seconds of offline ego-pose history reduces three-second average displacement error from 3.684m for constant velocity to 3.327m. A pose-history classifier attains 0.643 macro-F1 for lateral-motion anticipation, compared with 0.394 for the constant-turn-rate velocity baseline. We benchmark 2D object detection on 200 scenes with human-verified bounding boxes across 38 classes. We also evaluate monocular depth consistency against a road-plane reference and zero-shot transfer of car-trained detection and planning models.",
    "affiliations": [],
    "author_affiliations": null,
@@ -16036,7 +16061,7 @@
    "title": "PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types",
    "authors": [
     "Hiroki Hasegawa",
-    "Hasuka Katanox"
+    "Hasuka Katano"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
@@ -16046,7 +16071,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.35713v1",
+   "html_url": "https://arxiv.org/html/2611.35713v2",
    "abstract": "Deep denoisers achieve high accuracy under the noise they were trained on. However, on a vehicle camera, the noise changes in type and level during a drive. These denoisers can degrade outside their training noise, so covering more conditions requires more data or retraining. We propose PERSTAT, a training-free statistical optimization method that achieves stable, competitive accuracy across noise conditions rather than the best accuracy under one condition. PERSTAT stacks the latest frames into a tensor and measures the noise of the current frame against the past reference, the noise-free frames just before it. It then repairs impulse-corrupted color channels from the intact channels of each pixel, shrinks in closed form the noise along the least-variance color direction of the past frames, and applies total variation bounded by the measured noise. Across 15 noise conditions on Boreas, PERSTAT achieves the smallest worst-case PSNR gap to the best method (8.18 dB), whereas the other 16 methods have gaps of at least 10.54 dB. Experiments on KITTI show that, in front of frozen driving and detection models, PERSTAT preserves the most decisions and detections averaged over Gaussian and impulse noise. Under Gaussian noise alone, however, it detects fewer objects than most learned methods.",
    "affiliations": [
     "Graduate School of Science and Technology",
@@ -16076,11 +16101,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-03"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-01"
+     "at": "2026-12-03"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35713",
@@ -19921,7 +19946,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.35179v1",
+   "html_url": "https://arxiv.org/html/2611.35179v2",
    "abstract": "Promptable segmentation models can identify and delineate objects from text descriptions alone. However, even domain-adapted models remain vulnerable to seemingly minor distribution shifts (e.g., different imaging protocols or target structures). We first investigate segmentation errors under such distribution shifts and find that they are often subtle, arising from calibration errors or slight misinterpretations of text prompts. Our analysis shows that, in many cases, a single click is sufficient to correct these errors, demonstrating how cross-modal guidance can overcome limitations of text-only prompting. Based on these observations, we introduce Cross-Modal Activation Steering (CMAS) for few-shot adaptation of promptable segmentation models. Rather than introducing the cost and burden of additional expert clicks at inference time, we derive cross-modal steering vectors from activation differences induced by adding a click to the text prompt. The inference itself remains text-only, and applies the derived steering vectors to the model's activations. With only five annotated images, CMAS improves performance by up to 27.1 Dice points across six datasets compared to text-only inference. We demonstrate that cross-modal steering generalizes across datasets and models, supports bidirectional transfer between text and point prompts, and enables test-time adaptation. Together, these results establish cross-modal steering as a general paradigm for adapting promptable segmentation models without parameter updates.",
    "affiliations": [
     "CISPA Helmholtz Center for Information Security"
