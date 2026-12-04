@@ -7275,11 +7275,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "12 pages, 1 figure, 7 tables. Code: https://github.com/Hypersleep-ai/channel-memories",
+   "comments": "14 pages, 1 figure, 7 tables. Affiliation: http://Hypersleep.ai. v3 dates the literature comparison (3 December 2026, OpenReview included) and adds a DBGL variant above our single-split P19 AUROC. v2 separated published results that use externally pretrained encoders from those trained on the benchmark alone. Code: https://github.com/Hypersleep-ai/channel-memories",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.36001v2",
+   "html_url": "https://arxiv.org/html/2611.36001v3",
    "abstract": "Irregularly sampled multivariate time series record each channel at its own times, and whether and when a channel is measured carries information. We classify such records with a small model that processes the record as a sequence of measurement events. Every channel owns a slot that is written only when that channel is measured; it keeps exact running statistics of the channel, a decaying value vector and the time of its last measurement. Each measurement is compared with learned thresholds in its own channel's units before any cross-channel mixing, and a shared temporal state of decaying and rotating modes is carried over the actual elapsed time between measurements. On the five standard splits of the P19 sepsis benchmark, the model reaches a test AUPRC of 63.9 +/- 3.9, the highest published under this protocol (next: 62.3), and an AUROC of 91.6 +/- 2.2, equal to the best published value under this protocol, with 62,681 parameters trained on one CPU thread. Paired over the same splits, removing the temporal state and the decaying value vectors from the readout costs AUPRC on every split (6.7 points on average), and the model leads gradient-boosted trees fitted to the same per-channel statistics by 2.1 +/- 1.8 AUPRC points, on four of five splits (p = .063); an independent rerun on a second host leads them on all five (+2.6 +/- 1.4, p = .014). Those trees score AUROC 91.4 and AUPRC 61.8; among published five-split results only two deep models exceed them, each on one of the two metrics, which makes them a baseline the field should report. On PAMAP2 activity recognition the model reaches 97.8 +/- 0.7 accuracy with 46,316 parameters, behind the best published 98.3; on P12 mortality it reaches 87.1 AUROC, behind the best published 88.5. All results are research benchmark results on public retrospective data.",
    "affiliations": [
     "Hypersleep"
@@ -7408,11 +7408,11 @@
     "Machine Learning (cs.LG)",
     "Social and Information Networks (cs.SI)"
    ],
-   "comments": "13 pages, 1 figure, 5 tables. Code: https://github.com/Hypersleep-ai/clockrace-tgb",
+   "comments": "17 pages, 1 figure, 6 tables. Affiliation: http://Hypersleep.ai. v3 corrects Section 6 for Temporal Sheaf Neural Networks (OpenReview 8lOW2elyUS): ClockRace leads the strongest comparable published result on 7 of 14 datasets, not 8. Adds the DyNA-Mixer authors' strict-cutoff tgbn-trade rerun and the PRISM follow-up. Code: https://github.com/Hypersleep-ai/clockrace-tgb",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.35910v2",
+   "html_url": "https://arxiv.org/html/2611.35910v3",
    "abstract": "Temporal graph benchmarks reward models that keep the right evidence about who interacted with whom, and when. We present ClockRace, a family of temporal graph predictors whose state is a set of sparse records addressed by the entities, pairs and relations that later queries name. Each record holds a few numerical history values and a time reference. An interaction updates only the records it addresses, and a query brings the records of its source and its candidates to the query time. Candidate-specific causes read these records, a small learned map turns each read into a hazard, and the prediction is the race among the candidates: the probability that a candidate's clock fires first, which is a softmax over log-hazards. On link, heterogeneous and knowledge-graph tasks, training draws each race's competitors from the training data by the rule the benchmark uses to sample its negatives. On 14 datasets of TGB and TGB 2.0, covering node affinity, link prediction, and heterogeneous and knowledge-graph forecasting, the mean test score over five seeds exceeds the best posted test score on each of these leaderboards, as read on 24 November 2026, and every seed exceeds it. Margins range from +0.002 MRR on tkgl-polecat to +0.46 MRR on thgl-myket. The models use no per-node embeddings, train 2,039 to 81,178 parameters, and run on one CPU thread per seed, or one GPU for the 1.2-million-entity tkgl-wikidata.",
    "affiliations": [
     "Hypersleep"
@@ -18147,7 +18147,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2611.35966v1",
+   "html_url": "https://arxiv.org/html/2611.35966v2",
    "abstract": "Earth observation imagery serves environmental, climate, and humanitarian work at global scale, but turning it into actionable insights often takes specialist pipelines and large amounts of compute. Foundation models aim to provide one reusable backbone generalizing across tasks. Clay v1.5 is an open (Apache-2.0), 311M-parameter ViT-L/8 masked autoencoder for Earth observation. It is conditioned on band wavelengths and ground sample distance (GSD), so one frozen checkpoint embeds optical and SAR band combinations across resolutions. It was pretrained on 72.1M 256x256 pixel chips from seven public collections (LINZ, NAIP, Sentinel-1/2, Landsat 8/9 L1 and L2, and MODIS). The Clay project released it in November 2024 without a technical report until this one. We document the released model and its two-stage training. We evaluate the model on 43 benchmarks (0.1-300 m GSD, 2-21 bands). We take classification scores from an independent leaderboard, run Clay v1.5's segmentation through the same harness, and run the tasks the leaderboard does not cover ourselves. General RGB backbones lead on RGB scenes. Multi-temporal Sentinel models lead on seasonal crop, land-cover, and tree-genus tasks, where Clay is weakest. Clay's median score on the leaderboard's 15 classification datasets is 98% of the best model, and its median over all 43 benchmarks is 94%. With a frozen linear probe, it leads two 0.1-1 m segmentation tasks, where models with multi-scale decoders score higher. We close with four lessons from two years of use, on decoders, readout and cross-sensor alignment, dimensionality reduction, and probe choice.",
    "affiliations": [],
    "author_affiliations": null,

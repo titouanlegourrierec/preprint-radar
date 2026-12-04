@@ -2382,7 +2382,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01811v1",
+   "html_url": "https://arxiv.org/html/2612.01811v2",
    "abstract": "Modern machine learning models for financial time series forecasting, e.g. DeepLOB, leverage ad hoc architectures, characterized by strong inductive biases, to achieve state-of-the-art performance. We show that the architectural tailoring can be avoided, with minimal performance losses, by deploying appropriate NAS (Neural Architecture Search) techniques on LSTM (Long Short-Term Memory) models. The result of this novel paradigm is a machine learning framework capable of working on diverse kinds of financial time series data (e.g. top-of-the-book data, full LOB, etc.) without any adjustments. Furthermore, our benchmarking efforts employ the lens of classification-with-rejection, that to the best of the authors' knowledge has not been used before in this context, despite its relevance for it.",
    "affiliations": [
     "Department of Physics and Astronomy, University of Florence",
@@ -3130,7 +3130,7 @@
   {
    "arxiv_id": "2612.01625",
    "announced": "2026-12-02",
-   "title": "Learning to Reason More Implicitly Improves Explicit Reasoning on Harder Problems",
+   "title": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
    "authors": [
     "Yupei Du",
     "Yuekun Yao",
@@ -3148,7 +3148,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01625v1",
+   "html_url": "https://arxiv.org/html/2612.01625v2",
    "abstract": "Large language models (LLMs) trained on chain of thoughts (CoT) of simpler problems often struggle with harder problems that require extrapolating familiar reasoning steps to longer horizons. We analyze how Transformers use an increasingly longer CoT and identify two challenges: to predict the next step, a model needs to retrieve relevant results from earlier positions and infer omitted results needed for the current step. On harder problems, both become more challenging: longer CoTs make retrieval harder, and give models more opportunities to skip needed intermediate steps. We propose to address both challenges by training models to reason implicitly from incomplete CoTs. Concretely, we introduce step dropout (SeDo), which trains models on both complete CoTs and CoTs with randomly omitted steps. Complete CoTs teach models the individual reasoning steps, while incomplete CoTs encourage them to perform several of these steps in a single forward pass. As a result, SeDo trains models to infer omitted steps when needed and encourages them to retrieve existing earlier steps more accurately. Across five models and four tasks, SeDo makes implicit multi-step reasoning substantially easier to learn and improves generalization to harder problems. Our analyses show that SeDo indeed mitigates both challenges: given complete and correct CoT prefixes, SeDo models retrieve earlier intermediate results more accurately and predict later steps better; and when a needed intermediate result is absent, they compute it internally and then use it for later steps. Finally, we show that more implicit computation improves explicit reasoning beyond SeDo: in looped LLMs, more loops improve single-step accuracy within a CoT, even on calculations they solve perfectly in isolation with one loop.",
    "affiliations": [
     "Saarland University, Saarland Informatics Campus",
@@ -8441,7 +8441,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.00454v1",
+   "html_url": "https://arxiv.org/html/2612.00454v2",
    "abstract": "The Linear Representation Hypothesis (LRH) holds that concepts are encoded along linear directions in the activation space of pretrained models. It was formulated for semantic concepts in natural language, where a concept and its negation define a natural axis. Chemical properties are more complex because they are determined by valence, ring systems, scaffold symmetries and synthesizability constraints. As such, a single global direction cannot control these properties across the entire expanse of chemical space. We argue that property control in chemical language models is better described as locally linear because the representation manifold is curved, so a linear direction is valid only within a limited neighborhood, and different structural families require different directions. We test this directly and find that the angle between local steering directions increases systematically as the chemical similarity between their molecular neighborhoods decreases, across datasets and properties. This motivates ChemSteer, which uses spectral co-clustering to partition molecules into locally linear regions and latent dimensions into incoherent subspaces simultaneously, extracts a steering direction within each region, and superposes them into a single global vector with exactly zero interference. We validate on QM9, ZINC250K, MOSES and ChEMBL. ChemSteer increases QED to 0.92–0.95, reduces synthetic accessibility to ≈1.5, and steers effectively toward higher LogP, without retraining or fine-tuning.",
    "affiliations": [
     "Department of Computer Science, University of California, Santa Barbara, Santa Barbara, CA 93106"
@@ -10462,7 +10462,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.02437v1",
+   "html_url": "https://arxiv.org/html/2612.02437v2",
    "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these fuzzy decision problems: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only 37.1-69.1% of the utility gap to an approximate oracle upper bound, and models tend to converge on similar conventional strategies even when higher-scoring ones exist in the environment. More broadly, environments like these could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
    "affiliations": [],
    "author_affiliations": null,

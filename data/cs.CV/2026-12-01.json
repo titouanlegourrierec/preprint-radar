@@ -6399,7 +6399,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.41659v1",
+   "html_url": "https://arxiv.org/html/2611.41659v2",
    "abstract": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9862,7 +9862,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.41108v1",
+   "html_url": "https://arxiv.org/html/2611.41108v2",
    "abstract": "Reusing transformer blocks through loops can improve pretrained models without updating their weights. However, useful loops require coordinated choices about which blocks repeat, how hidden states evolve, and when computation is reused. We introduce Evolving Loop Programs (ELP), an offline LLM-based method for discovering executable inference programs with favorable quality–compute trade-offs. The search jointly edits loop structure, state-update dynamics, and execution controls, including sampling schedules, guidance, and intermediate-state reuse. The LLM writes diagnostic code and combines observations of model behavior with accumulated development evaluations to guide these edits. We retain nondominated programs for different operating priorities, then freeze their code and parameters. During deployment, these programs execute their loops without further calls to the search LLM. Experiments span image, video, and text using separately searched programs. For images, diffusion transformers trained with and without loops achieve better quality–compute trade-offs. A selected RAE program improves GenEval and DPG-Bench with a 5.19× FLOPs speedup over standard unlooped inference. On Looped-DiT, both improve at equal or lower compute than native inference with matched sampling steps. For video, frozen programs improve long-video consistency across LongLive and Self-Forcing without weight updates. To the best of our knowledge, this is the first empirical validation of training-free transformer-block looping in pretrained video world models. For text, programs improve aggregate reasoning accuracy on Qwen3-4B. Our code will be released.",
    "affiliations": [
     "School of Software Engineering, Huazhong University of Science and Technology",
@@ -10840,7 +10840,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.40970v2",
+   "html_url": "https://arxiv.org/html/2611.40970v3",
    "abstract": "Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as dino.txt operate only on RGB inputs, ignoring the rich spectral information captured by EO sensors. Moreover, we show that existing multispectral (MS) EO VLMs perform no better with MS than with RGB inputs alone. To address this, we propose LEO, a multispectral EO VLM. We first train an MS visual backbone aligned with DINOv3 during pretraining, so that its MS features can be interpreted by the frozen dino.txt text encoder without any image-text alignment. We then adapt only the vision-side class projection heads on MS image-text pairs, improving zero-shot classification while preserving dense capabilities. Optionally, a patch loss derived from land-cover maps adds dense guidance, yielding LEO${}_{LC}$. On seven MS open-vocabulary semantic segmentation and zero-shot classification datasets, LEO outperforms the best competing method trained without auxiliary semantic guidance by 7.8 points and DOFA-CLIP, the best competing method trained with it, by 3.1 points, while gaining 5.2 points from MS over RGB inputs. LEO${}_{LC}$ further extends this lead.",
    "affiliations": [],
    "author_affiliations": null,
@@ -13187,7 +13187,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.40744v1",
+   "html_url": "https://arxiv.org/html/2611.40744v2",
    "abstract": "Understanding basketball tactics requires reasoning about how coordinated actions and defensive responses shape a possession. Such reasoning also requires assessing tactical execution separately from scoring outcomes, since a favorable opportunity may end in a miss while a disrupted play may still score. However, existing sports benchmarks provide limited assessment of these requirements and rarely pair anticipation with retrospective analysis of the same possession. We introduce BasketTactics, a benchmark comprising 1,968 basketball possessions and 39,954 question-answer pairs. Given video prefixes ending at task-specific observation cutoffs, models predict actions, tactics, and possession outcomes, identify participating players, and justify predictions using only observed evidence. Using complete videos of the same possessions, models reconstruct offensive and defensive execution, assess tactical objective attainment separately from scoring outcomes, and provide diagnoses and adjustment recommendations. Evaluation of ten zero-shot multimodal large language models and one fine-tuned variant reveals difficulties in anticipating possession development and reconstructing offensive and defensive execution. Error analysis identifies incomplete evidence in predictive explanations and visual perception errors in retrospective reviews. BasketTactics advances evaluation of tactical reasoning by connecting anticipation with execution analysis beyond the final score.",
    "affiliations": [
     "Beijing University of Technology",
@@ -17247,7 +17247,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.40308v1",
+   "html_url": "https://arxiv.org/html/2611.40308v2",
    "abstract": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the image, while others arrive at that answer primarily through language priors. Answer-consensus rewards do not distinguish between them. Our key insight is that visual dependence should be tested on the evidence each response actually uses rather than on the image as a whole: attention indicates where a response’s reasoning looks, and occluding only those regions while keeping the rest of the image reveals whether that reasoning needs them. We propose Visual-Dependence Reward (ViDeR), which augments answer consensus with a response-specific measure of sensitivity to visual evidence. Rather than perturbing the entire image, ViDeR uses each response’s reasoning-token attention to identify candidate evidence and selectively occludes the corresponding regions. It then scores the same response under the original and occluded images, measuring the attention-weighted decrease in token likelihood. This score estimates how strongly the response depends on the selected visual evidence and modulates its answer-frequency reward. Consequently, responses with identical final answers can receive different learning signals, without requiring answer labels or region annotations. Across eight benchmarks and six backbones, ViDeR achieves the highest average benchmark score on each backbone among the evaluated methods.",
    "affiliations": [
     "Hefei University of Technology",
@@ -20793,7 +20793,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.39740v1",
+   "html_url": "https://arxiv.org/html/2611.39740v2",
    "abstract": "Current vision-language models (VLMs) achieve strong spatial understanding of what they see, yet fall far behind humans in fine-grained spatial reasoning, which requires imagining beyond what is seen. Inspired by the cognitive reasoning chain in which humans mentally construct a 3D representation of the scene, operate on it, and reason from it for further action, we ask whether VLMs construct, operate on, and use internal 3D representations. Existing benchmarks score only the final outcome, while representation-level diagnostic studies mainly probe object positions in static scenes, leaving open whether these representations are operable at a fine granularity. To this end, we propose SpatialProbe, a representation-level diagnostic framework that follows this cognitive reasoning chain to probe a VLM’s hidden states in three dimensions (construction, operation, and use) at increasing granularity from position to orientation and geometry. We further build SpatialProbe-Bench, which pairs a diagnostic set that directly evaluates a specific property for fine-grained spatial reasoning in the internal representations with a closed-loop planning set that requires the same reasoning property for success. Our experiments test and analyze a diverse set of VLMs. We find that the finer the 3D property, the earlier the internal 3D representations of VLMs break, both at an earlier step of this cognitive reasoning chain and at an earlier representation along inference from the input to the answer. These findings highlight the importance of operable internal 3D representations for fine-grained spatial reasoning.",
    "affiliations": [
     "Johns Hopkins University",
@@ -21404,7 +21404,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.39682v1",
+   "html_url": "https://arxiv.org/html/2611.39682v2",
    "abstract": "Vision-Language-Action policies typically retain pretrained language components, yet on finite, recurring task inventories the role of that retention is rarely tested directly. Action training itself can erode the competence a pretrained backbone contributes, and what remains often fails to transfer under meaning-preserving paraphrases. We therefore build the opposite end of the design space: instructions remain, but no pretrained language-side component is loaded. SimVLA 2.0 loads no language model, text encoder, or token embedding: a fixed, parameter-free mapping indexes randomly initialized embeddings learned solely from action supervision, and a joint action Transformer conditions a continuous action head on the embeddings and the pretrained vision encoder’s features. Across seven benchmark evaluations spanning six manipulation domains, it remains within the range of recent language-pretrained systems—LIBERO 96.4%, LIBERO-PRO 96.5% under semantic instruction perturbations, CALVIN ABC→D a 4.24 mean chain length, WidowX 91.7%, Google Robot 82.0%, and RoboTwin 2.0 Easy/Hard 94.0%/87.2%. On the BEHAVIOR-1K Public Validation split, SimVLA 2.0 achieves a Q-Score of 0.2450. Ablations separate the sources of performance: instruction conditioning is essential, pretrained token embeddings provide no consistent advantage over action-trained codes, and strong visual pretraining remains important.",
    "affiliations": [
     "Frontier Robotics",
@@ -22717,7 +22717,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.39456v2",
+   "html_url": "https://arxiv.org/html/2611.39456v3",
    "abstract": "Video event localization usually has only video-level labels, while events occupy a small fraction of each positive video. Existing methods either iterate on clip pseudo-labels, which accumulates errors, or rely on autoregressive MLLM generation, which is slow and often requires fine-tuning. We find that when events occur, the joint activations of frozen MLLM neurons exhibit low-dimensional event response patterns. After whitening with reference statistics, background dilution rescales but does not rotate the event directions, so video-level labels suffice to recover them. We propose NERVE (NEuron Readout of Video Events), which reads neuron activations in a single forward pass and obtains an event subspace in closed form by contrasting pool-level second-order statistics. A linear projection then yields event scores, with no pseudo-labels, tuning, or text generation. With a 2B backbone, NERVE matches or outperforms much larger MLLM-based methods on video anomaly detection, generalizes to four other event localization tasks and multiple MLLM families, and runs in real-time streaming mode. Scoring uses only the current clip, enabling causal inference without accessing future frames and keeping the per-clip readout cost independent of video length.",
    "affiliations": [
     "Sun Yat-sen University"
@@ -25682,11 +25682,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Project Page: https://yj7082126.github.io/vggt_forall/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.38954v1",
+   "html_url": "https://arxiv.org/html/2611.38954v2",
    "abstract": "Scene affordances describe where and how an environment can be interacted with, yet existing methods typically rely on high-fidelity 3D scans. To solve this, we introduce VGGT-$\\forall$, a feed-forward framework that jointly reconstructs scene geometry and discovers affordances from uncalibrated RGB images alone. Our key insight is that representations from 3D reconstruction provide preliminary spatial and semantic cues that can be developed into affordance predictions. We provide an affordance decoder that combines spatial localization with semantic reasoning, using surface-level supervision and cross-view consistency to recover coherent affordance instances. For scan-based evaluation, we further introduce VGGT-$\\forall^{\\dagger}$ that uses VGGT-$\\forall$ predictions to guide localized segmentation. Experiments demonstrate that VGGT-$\\forall$ substantially outperforms adapted baselines on image-reconstructed geometry, while VGGT-$\\forall^{\\dagger}$ surpasses the strongest published SceneFun3D Task 1 baseline while processing less than 20% of scan points, highlighting both accessible 3D affordance discovery and efficient scan-assisted refinement.",
    "affiliations": [
     "Institute of Artificial Intelligence",
@@ -29579,11 +29579,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Update appendix with convergence plot",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.38522v1",
+   "html_url": "https://arxiv.org/html/2611.38522v2",
    "abstract": "Diffusion models trained in semantic latent spaces converge much faster than pixel-space models, but rely on decoders that limit fine details. We attribute this gap to the denoising target at high noise: the posterior mean of pixels is blurry, whereas that of self-supervised features forms a semantic prototype that preserves content. Motivated by this observation, we propose Detour , a pixel-space flow that follows frozen DINOv2 features at high noise before transitioning to pixels at low noise. A single network trained with a unified velocity loss learns semantics near noise and fine details near data, while sampling follows a pixel-space ODE without an encoder or decoder. On ImageNet, with the same network and 20 training epochs, Detour reduces FID-10k from 92.8 to 38.8 compared to standard pixel flow, achieving FID-50k scores of 1.43 at $256{×}256$ and 1.59 at $512{×}512$ with longer training. The path requires no class labels and extends naturally to text-to-image generation: with matched networks, Detour achieves comparable text alignment with 1.5× fewer training iterations. A 3.3B model achieves GenEval / DPG-Bench scores of 0.88 / 87.4 at $1024{×}1024$ and 0.90 / 87.8 at $512{×}512$, outperforming the compared pixel-space models at both resolutions while preserving fine textures and rendered text that semantic-latent decoders may lose. Code are available at https://github.com/quandao10/detour-flow.",
    "affiliations": [
     "Rutgers University",
@@ -30645,8 +30645,8 @@
    "authors": [
     "Hongjin Chen",
     "Liangwei Qin",
-    "Shaojie Ren",
     "Weicheng Feng",
+    "Shaojie Ren",
     "Jingwen Sun",
     "Zezhi Liu",
     "Liang Xu",
@@ -30665,13 +30665,13 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2611.41729v2",
+   "html_url": "https://arxiv.org/html/2611.41729v3",
    "abstract": "Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given historical egocentric observations and a language instruction, its code front end synthesizes and visually refines a scene program against observed views before planning a collision-free path toward the instructed target. This code front end drives two interchangeable back ends: frozen video generators guided by structural proxies and 3D Gaussian Splatting for direct novel-view synthesis. In benchmark evaluation on Target-Bench, NavCWM lifts a frozen video renderer from 0.277 to 0.503 in weighted overall score, achieving state-of-the-art training-free performance and surpassing the fine-tuned reference. The same scene code and proxies also transfer zero-shot to two additional frozen video renderers with comparable results. Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and outdoor scenes, pairing executable spatial memory with Gaussian splatting outperforms episodic memory in long-horizon planning and enables instruction-driven data generation. To our knowledge, NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots.",
    "affiliations": [
     "Harbin Institute of Technology",
     "Zhongguancun Academy",
-    "University of the Chinese Academy of Sciences",
     "Shandong University",
+    "University of the Chinese Academy of Sciences",
     "University of Science and Technology of China",
     "Nankai University",
     "Tsinghua University"
@@ -30685,10 +30685,10 @@
      0
     ],
     [
-     1,
      2
     ],
     [
+     1,
      3
     ],
     [
@@ -30720,8 +30720,8 @@
    "institutions": [
     "Harbin Institute of Technology",
     "Zhongguancun Academy",
-    "Chinese Academy of Sciences",
     "Shandong University",
+    "Chinese Academy of Sciences",
     "University of Science and Technology of China",
     "Nankai University",
     "Tsinghua University"
@@ -30729,8 +30729,8 @@
    "institution_ids": [
     "01yqg2h08",
     null,
-    "034t30j35",
     "0207yh398",
+    "034t30j35",
     "04c4dkn09",
     "01y1kjr75",
     "03cve4549"
@@ -30739,11 +30739,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-03"
+     "at": "2026-12-04"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-03"
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41729",

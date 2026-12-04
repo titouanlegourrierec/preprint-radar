@@ -71,14 +71,53 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.09185v1",
    "abstract": "Multi-label chest X-ray classification has attracted considerable attention in recent years, with the effective use of visual representations and clinical semantic knowledge playing an important role. This study proposes a framework that combines unimodal representations from RAD-DINO with vision--language representations from BioViL-T for the classification of 14 labels in the MIMIC-CXR-JPG dataset. The RAD-DINO and BioViL-T embeddings and their combined representation are refined separately in latent space before being normalized and fused across the three branches. In addition to improving classification performance, the study aims to clarify the role of each embedding source and the degree to which they complement one another. Experiments show that RAD-DINO outperforms BioViL-T when used independently, whereas early fusion further improves the results, indicating that the two embedding sources contain complementary information. The best-performing model achieves a mean AUROC of 0.840 and an mAP of 0.467. Ablation analysis shows that hybrid fusion provides consistent and statistically significant improvements over early fusion when each embedding source is refined in latent space, suggesting that fusion effectiveness depends on the quality of the representation supplied by each branch. However, the study has only been evaluated internally on MIMIC-CXR-JPG; its generalizability to data from other healthcare institutions therefore remains to be validated. The source code is available at: https://anonymous.4open.science/r/mimic-report-C210/.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Vietnam National University Ho Chi Minh City",
+    "Ho Chi Minh City University of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    null
+   ],
+   "institutions": [
+    "Vietnam National University Ho Chi Minh City",
+    "Ho Chi Minh City University of Technology"
+   ],
+   "institution_ids": [
+    "00waaqh38",
+    "04qva2324"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.09185",
@@ -735,14 +774,90 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.09424v1",
    "abstract": "Longitudinal characterization of multiple sclerosis (MS) lesions remains constrained by the lack of frameworks capable of establishing consistent instance-level correspondences across time. Conventional segmentation approaches produce semantic lesion masks at each visit and therefore fail to capture the complex instance temporal patterns associated with lesion appearance, disappearance, splitting, or merging. This study presents a comparative evaluation of five strategies for automated tracking of spinal cord MS lesions in longitudinal MRI data from a multi-site cohort. The investigated strategies rely either on deformable registration or on a spinal anatomical reference system, and encompass overlap-based matching, coordinate-based Hungarian algorithm, gradient-boosted classification, and Siamese model classification. Tracking accuracy is quantified using instance-level true positives, false positives, and false negatives, allowing to assess the presence of one-to-many and many-to-one associations. Results show best performance for the registration-based overlap method. This study provides the first systematic analysis of lesion-instance correspondence in the spinal cord and outlines the strengths and limitations of registration-based and registration-free paradigms for longitudinal MS assessment. The code is available at http://github.com/ivadomed/longitudinal-sc-ms-lesion-tracking .",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Polytechnique Montréal",
+    "TUM Klinikum",
+    "Technical University of Munich",
+    "University of British Columbia",
+    "University of Calgary",
+    "University of Toronto",
+    "Université de Montréal",
+    "University of Alberta"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     3
+    ],
+    [
+     7
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Polytechnique Montréal",
+    "TUM Klinikum",
+    "Technical University of Munich",
+    "University of British Columbia",
+    "University of Calgary",
+    "University of Toronto",
+    "Université de Montréal",
+    "University of Alberta"
+   ],
+   "institution_ids": [
+    "05f8d4e86",
+    "02ps4xr82",
+    "02kkvpp62",
+    "03rmrcq20",
+    "03yjb2x39",
+    "03dbr7087",
+    "0161xgx34",
+    "0160cpw27"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.09424",
@@ -1646,14 +1761,60 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.09737v1",
    "abstract": "Test-Time Adaptation (TTA) enhances the robustness of models against distribution shifts but faces two critical challenges: error accumulation from noisy pseudo-labels and catastrophic forgetting of source knowledge. Uncertainty-based approaches designed to mitigate error accumulation often yield overconfident or computationally expensive estimates, while strategies intended to prevent forgetting via prototype replay rely on static representations that easily become misaligned as the model adapts. To address these issues, this paper proposes a novel framework, Distilling Image Prototype for Guided Test-Time Adaptation (DIPTTA). The core of the proposed approach is the introduction of a Distill Image Prototype (DIP), a compact set of synthetic images that serves as a dynamic and regenerative anchor of source knowledge. This prototype enables a dynamic feature replay mechanism that continuously generates feature prototypes aligned with the current state of the model, thus effectively preventing catastrophic forgetting. Furthermore, the DIP anchors a source-calibrated uncertainty estimation method, which provides a less biased measure of sample reliability by leveraging stable source knowledge, thereby robustly suppressing error accumulation. Extensive experiments on multiple benchmarks demonstrate that DIPTTA significantly outperforms state-of-the-art methods, particularly under severe domain shifts. The source code is available at https://github.com/LiwenWang919/DIPTTA.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Anhui University",
+    "University of Sassari",
+    "University of Warwick",
+    "University of Nottingham",
+    "University of Nottingham Malaysia Campus"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     0,
+     4
+    ]
+   ],
+   "institutions": [
+    "Anhui University",
+    "University of Sassari",
+    "University of Warwick",
+    "University of Nottingham",
+    "University of Nottingham Malaysia Campus"
+   ],
+   "institution_ids": [
+    "05th6yx34",
+    "01bnjbv91",
+    "01a77tt86",
+    "01ee9ar58",
+    "04mz9mt17"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.09737",
@@ -2003,14 +2164,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.09876v1",
    "abstract": "Dense change detection in remote sensing requires vision-language models (VLMs) to compare bi-temporal images and generate accurate pixel-level masks. Existing VLMs are largely confined to change captioning outputs, and the few that produce pixel-level masks still rely on external decoders or flat text-as-mask serialization, which are less effective for small and fragmented changes. We introduce QUAKE-CD, a framework that recasts dense change prediction as syntax-verifiable structured generation. QUAKE-CD represents binary change masks as grammar-constrained quadtree token sequences, making the masks compact, syntactically checkable, and deterministically decodable within an autoregressive generation space. We further construct QUAKE-CoT, which pairs these sequences with chain-of-thought traces grounded in visual evidence, and jointly optimizes textual reasoning and spatial dense prediction through a progressive curriculum followed by grammar-gated dual-reward RL. On QUAKE-CoT, QUAKE-CD achieves 78.31% accumulated F1, outperforming decoder-based and flat text-as-mask VLMs while producing more faithful bi-temporal reasoning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Wuhan University",
+    "Peking University",
+    "Shanghai Artificial Intelligence Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Wuhan University",
+    "Peking University",
+    "Shanghai Artificial Intelligence Laboratory"
+   ],
+   "institution_ids": [
+    "033vjfk17",
+    "02v51f717",
+    "03wkvpx79"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.09876",
@@ -2209,7 +2408,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-04"
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.09895",
@@ -2490,7 +2689,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-04"
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.10001",
@@ -3403,14 +3602,58 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.10317v1",
    "abstract": "Streaming talking-head generation produces each frame as its driving audio arrives, yet fidelity and efficiency have so far pulled in opposite directions: end-to-end methods condition a video diffusion model on audio directly and achieve high quality but only at large scale, while cheaper two-stage methods generate an intermediate motion representation and trail in fidelity. We argue the cost of the former lies in the target of fusion: the video latent is dominated by identity, appearance and background, none of which audio bears on, so coupling audio to every pixel blurs detail and wastes capacity. We instead fuse conditions in a low-dimensional identity-disentangled motion space, routing audio and motion captions by their temporal granularity, and generate motion latents with a small causal autoregressive transformer that a pretrained diffusion renderer turns into video. Conditions thus control video transitively, and high fidelity no longer requires a large backbone. Streaming this decomposition needs both models to be causal, and the exposure-bias problem could be solved by self-forcing given a bidirectional teacher. But there is no such teacher in motion space. Our decoupled self-forcing distillation resolves both models under one frozen teacher: conditioned on motion, it distills the renderer into a block-causal student; unconditionally, it scores rendered rollouts against real videos, supervising motion by the video it produces. This lifts the fidelity ceiling from the motion generator onto the stronger renderer. The two models run as parallel causal streams, reaching 15.4 FPS at 1.3 s latency with no quality degradation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "Ant Group"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "Ant Group"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "00g5w7n47"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.10317",
@@ -4472,14 +4715,47 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.10518v1",
    "abstract": "fMRI foundation models increasingly aggregate heterogeneous data across brain states, cohorts, and acquisition settings, yet pretraining domains are commonly treated as a flat mixture and downstream tasks are adapted independently. We study whether measured learning relations can organize both stages without modifying the backbone. During pretraining, a lightweight Brain-DiT proxy estimates difficulty and directed facilitation across ten fMRI domains, yielding a priority-guided cumulative domain curriculum combined with high-to-low-noise timestep scheduling and joint consolidation. During adaptation, controlled first- and higher-order transfer across fifteen tasks constructs a directed taskonomy, from which budgeted integer programming (BIP) selects directly supervised source tasks and target-specific routes. The joint priority-domain and high-to-low-timestep curriculum reduces v-NMSE, PSD-NMSE, and FC-MSE by 6.5%, 16.3%, and 10.5%, respectively, relative to uniform sampling over both dimensions, and shows strong downstream performance across six in- and out-of-domain tasks. The taskonomy reveals asymmetric, target-dependent transfer, while exploratory sealed-test evaluation shows larger descriptive gains for BIP policies when higher-order route spaces are available than for matched random controls. Together, these findings support organizing fMRI pretraining and adaptation by measured learning relations rather than treating domains and tasks as independent flat sets.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Southern University of Science and Technology",
+    "University of Warwick"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Southern University of Science and Technology",
+    "University of Warwick"
+   ],
+   "institution_ids": [
+    "049tv2d57",
+    "01a77tt86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.10518",
@@ -4605,7 +4881,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-04"
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.10540",
@@ -5003,14 +5279,58 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2609.09250v2",
    "abstract": "A verifier for robot policies reads a candidate behavior and returns a score for how well it did, used both to evaluate vision-language-action policies and to train them. Verifiers range from success detectors and reward models to runtime monitors, safety filters, and temporal-logic specifications. We survey roughly 150 verifiers and compare them along two properties. Availability is how much a verdict costs, how early in a rollout the verdict arrives, and how often a verdict can be asked for. Availability rises as verdicts get cheaper, earlier, and denser. Credibility is how much a high score tells us about the task. Credibility falls as the judgment becomes gameable and self-serving. We group the verifiers by who supplies the judgment: human verifiers, rule-based and formal verifiers, learned and pretrained verifiers, and model-intrinsic verifiers. Across the four families, we find that credibility falls as availability rises. Regardless of who supplies the judgment, there is no free checker. We then examine what validates a verifier itself, and how much a high score tells us. Three measures appear in the literature: agreement with human labels, the performance of the policy it trains, and behavior under reward hacking. We close with nine metrics that make a verifier claim checkable, and coordinates for the verifiers still to be built.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University",
+    "City University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University",
+    "City University of Hong Kong"
+   ],
+   "institution_ids": [
+    "00a2xv884",
+    "03q8dnn23"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.09250",
@@ -5658,14 +5978,46 @@
    "cross_list_from": "stat.ML",
    "html_url": "https://arxiv.org/html/2609.10084v1",
    "abstract": "Generalized zero-shot learning (GZSL) has emerged as an important paradigm for visual recognition systems that must generalize to classes that were not observed during training. Traditional GZSL techniques are limited by their applicability to a relatively small number of such unseen classes, scalability beyond which is challenging due to its well-known misclassification bias towards classes observed during training. In this work, we investigate the GZSL paradigm through the lens of zero-shot handwritten word recognition over extremely large vocabularies. We propose a statistical approach to rectifying this bias, which views any classical GZSL feature learner as a black box mechanism whose intrinsic bias in identifying the training status (seen vs. unseen) of a typical data point we aim to correct, similar to an out of distribution inferential problem. Our method leverages a simple two-stage hierarchical architecture, combining a classical GZSL blackbox in the first stage and an ensemble of lightweight Monte Carlo bias-correctors in the second. Once debiased, the classification of test data is undertaken only restricted to its predicted training status via well-founded statistical methods (eg nearest neighbour, logistic regression and random forests). We achieve relative accuracy improvements of over 20% in the classification of unseen words compared to established techniques. A key outcome is that word recognition over large scale vocabularies is amenable to a much lower dimensional representation (~15 dimensions). Our approach is underpinned by mathematical analysis that captures the essence of the statistical approach to bias correction. Our approach to bias rectification can be combined in a turn-key fashion with any classical GZSL learner as a blackbox, thereby suggesting a wide scope of applicability of this method for a wide variety of GZSL implementations in different domains.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "National University of Singapore",
+    "Østfold University of Applied Sciences",
+    "Indian Statistical Institute"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "National University of Singapore",
+    "Østfold University of Applied Sciences",
+    "Indian Statistical Institute"
+   ],
+   "institution_ids": [
+    "01tgyzw49",
+    "04gf7fp41",
+    "00q2w1j53"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.10084",
@@ -6143,14 +6495,55 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2609.10522v1",
    "abstract": "Foundation vision-language models (VLMs) exhibit broad intelligence about the world, yet translating this intelligence into robot control remains challenging. We present Show-Harness, an Embodied Harness that enables VLMs to \"play\" robots through a compact semantic interface linking intent to action. Show-Harness exposes discrete semantic action units that VLMs can naturally reason over, while embodiment-specific interpreters deterministically ground them into local robot actions, keeping the VLM directly responsible for fine-grained physical decisions. Through the same interface, Show-Harness demonstrates the feasibility of (1) directly unlocking closed-source frontier VLMs for zero-shot robot control, and (2) adapting small-scale open-source VLMs for low-cost deployment with just a few GPU-hours of fine-tuning. We further develop GUMI (GUI Manipulation Interface), which extends the same semantic action space to GUI-based demonstration collection, allowing humans and agents to \"play\" robots across embodiments without specialized teleoperation hardware. Extensive experiments show that Show-Harness-equipped VLM agents generalize robustly across tasks, embodiments, and environments, outperforming representative agentic and VLA paradigms. These results suggest that the right interface can unlock substantial embodied capability from foundation VLMs, without requiring additional model capacity or costly embodiment-specific pretraining.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "National University of Singapore"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "National University of Singapore"
+   ],
+   "institution_ids": [
+    "01tgyzw49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
+     "source": "openalex",
+     "at": "2026-12-04"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.10522",

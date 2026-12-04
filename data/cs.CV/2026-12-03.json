@@ -666,11 +666,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Project page with video: https://tum-vision.github.io/OrthoSLAM/",
+   "comments": "Project page: https://tum-vision.github.io/OrthoSLAM/ Code: https://github.com/tum-vision/OrthoSLAM/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.04261v1",
+   "html_url": "https://arxiv.org/html/2612.04261v2",
    "abstract": "Accurate six-degree-of-freedom localization is essential for unmanned aerial vehicle navigation when satellite positioning is unreliable. Prior work has addressed this problem by matching live images against geographically referenced orthophotos. Co-registered digital surface models (DSMs) provide height-aligned 3D anchor positions that enable perspective-n-point camera localization. Misaligned, coarse, inaccurate, or out-of-date DSM data can corrupt this camera localization. We propose OrthoBA, a sliding-window bundle adjustment estimator that jointly estimates georeferenced camera poses and landmark heights without a DSM. We examine weak tilt constraints on flat ground and show how inertial and relative altitude measurements can constrain both orientation and vertical drift. We then build OrthoSLAM on top of this back end and sensor constraints to enable online localization and sparse mapping, using the orthophoto as the sole reference map. With an approximate initial pose, the system achieves near-meter horizontal accuracy and higher joint pose recall than all baselines without a DSM input across 10 synthetic and 26 real flights. With OrthoSLAM, we extend aerial localization and sparse mapping to areas without a high-resolution surface model.",
    "affiliations": [
     "Technical University of Munich",
@@ -1617,8 +1617,8 @@
    "authors": [
     "Dionysios Kritharoulas",
     "Arkady Zgonnikov",
-    "Farzeen Munir",
-    "Ville Kyrki"
+    "Ville Kyrki",
+    "Farzeen Munir"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
@@ -1628,7 +1628,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.04146v1",
+   "html_url": "https://arxiv.org/html/2612.04146v2",
    "abstract": "Driver gaze models can provide cues about which parts of a driving scene are relevant to the ongoing task by estimating where drivers direct their visual attention. Recent work has made substantial progress in estimating gaze within observed scenes, while anticipating future driver attention from observed video remains comparatively underexplored. Such anticipation could provide driver-assistance systems with an earlier indication of scene regions that may become relevant before the driver attends to them. To address this gap, we propose GazeAhead, a multi-horizon model that predicts future spatial gaze distributions from egocentric video observed only up to the present, without access to future frames, gaze history, or auxiliary driving signals. GazeAhead adapts driving-pretrained predictive video representations and combines temporal self-attention with recurrent latent forecasting to model gaze across successive future horizons within a single network. Evaluation on BDD-A, TrafficGaze, and DR(eye)VE shows a 9-16% reduction in KL divergence relative to the strongest baseline, alongside best or tied-best correlation and similarity across anticipation horizons (0.5s to 1.8s). Stratifying test samples by Jensen--Shannon divergence between current and future gaze distributions shows that these improvements persist across gaze-change levels, with larger relative gains in correlation and similarity when gaze changes substantially.",
    "affiliations": [
     "Department of Cognitive Robotics, Delft University of Technology, The Netherlands",
@@ -1660,11 +1660,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-03"
+     "at": "2026-12-04"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-03"
+     "at": "2026-12-04"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.04146",
@@ -3926,7 +3926,7 @@
   {
    "arxiv_id": "2612.03822",
    "announced": "2026-12-03",
-   "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+   "title": "3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video",
    "authors": [
     "Dongge Yu",
     "Yuran Wang",
@@ -3959,7 +3959,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.03822v1",
+   "html_url": "https://arxiv.org/html/2612.03822v2",
    "abstract": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executable and learnable, we cast it as an inverse problem: given a text description and, optionally, frames sampled from a reference video, recover an effect tree, a closed-vocabulary program that a deterministic executor compiles into a native effect in Unreal Engine, Unity, or Godot. Because the tree is a supervised target, a render-in-the-loop data engine can recombine a small set of tutorial effects into a large corpus of paired trees, videos, and descriptions, on which we fine-tune an open LLM to write trees under a grammar constraint. We further introduce VFX-Bench, a benchmark that judges only the rendered video against per-prompt checklists, so that tree-writing models, coding agents, and retrieval are compared on the same footing. Every output of our model compiled and rendered in UE, and fine-tuning recovers several times more of the elements in held-out effects than the untuned backbone. Frontier agents that write effect trees match their own native agents or even exceed them, in about a quarter of the model time, and deliver every prompt, while our small model still trails such agents by a wide margin.",
    "affiliations": [
     "Peking University",
@@ -7873,7 +7873,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.03383v1",
+   "html_url": "https://arxiv.org/html/2612.03383v2",
    "abstract": "End-to-end document layout analysis jointly performs element localization and reading-order prediction (ROP) within a single forward pass and has attracted attention for its simplicity and efficiency. ROP, as a critical subtask, arranges layout elements into an intended sequence with human reading conventions. Existing methods model it in a single flat manner -- as one global permutation, or as a single global relative relation over all element pairs -- collapsing order evidence of different scopes onto one plane. However, reading order is not a single flat relation but a structured one spanning different scopes and semantic levels. We therefore rethink reading-order formulation in end-to-end layout analysis and characterize it hierarchically with two relations -- a local direct-successor and a global relative relation -- capturing local step-by-step continuity and global overall ordering, and thread this local-global dual-relation principle through task formulation, model architecture, and decoding. Building on this, we propose D$^2$RO, a hierarchical dual-relation framework on a purely visual, query-based analyzer: it jointly predicts both relations from shared element queries and coordinates local paths with global order via a Successor-to-Relative (S2R) module, while a four-point box supports relation reasoning under real-world distortions. Across one original and five real-world scenarios, three difficulty levels, and four recognition backends, D$^2$RO consistently attains the lowest reading-order Edit Distance, with its advantage widening as complexity grows -- the Edit Distance reduction over the prior best method rising from 18.99% on Easy to 41.38% on Hard; it also adapts to diverse recognition models and improves their parsing performance.",
    "affiliations": [],
    "author_affiliations": null,
@@ -10799,7 +10799,7 @@
     "Image and Video Processing (eess.IV)"
    ],
    "comments": "Accepted manuscript. Published in Journal of Visual Communication and Image Representation. 21 pages, 18 figures, 10 tables. Project page: https://toyotafrc.github.io/FoVE-Proj/",
-   "journal_ref": null,
+   "journal_ref": "J. Vis. Commun. Image Represent. 122 (2027) 105022",
    "venue": null,
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2612.03142v1",
@@ -11135,7 +11135,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.03107v1",
+   "html_url": "https://arxiv.org/html/2612.03107v2",
    "abstract": "This paper studies animal re-identification (Re-ID), an emerging problem closely related to person Re-ID but significantly more challenging due to the diversity of species and the large variations in environment and pose. To facilitate research in this domain, we introduce OpenAnimals, a flexible and extensible codebase tailored for animal Re-ID. Built on OpenAnimals, we conduct a comprehensive revisiting study of representative person Re-ID methods, including BoT, AGW, SBS, and MGN, and evaluate their transferability on animal Re-ID benchmarks such as HyenaID, LeopardID, SeaTurtleID, and WhaleSharkID. Our results show that while some techniques transfer reasonably well, many do not, highlighting substantial differences between the two tasks. Motivated by these findings, we propose ARBase++, a strong Base model for Animal Re-identification that consolidates insights from extensive experiments into an efficient and reproducible baseline. Extensive experiments under unified domain-specific and cross-domain protocols show that ARBase++ consistently outperforms representative person ReID baselines and provides a strong, efficient reference model for future animal Re-ID research. Code will be available at https://github.com/hshustc/OpenAnimals.",
    "affiliations": [
     "School of Artificial Intelligence, Beijing Normal University, Beijing 100875, China",
@@ -11270,7 +11270,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.03102v1",
+   "html_url": "https://arxiv.org/html/2612.03102v2",
    "abstract": "Looped transformers reuse one block across depth, but they still traverse it in one direction. Making such a model bidirectional is harder than it looks: reversing the token order between passes, the way a bi-LSTM does, is close to a no-op, because self-attention is permutation-equivariant and both passes then compute the same function. What breaks the symmetry is masking. We run the shared stack forward under a prefix mask and backward, in reverse block order, under a suffix mask, so that every token receives a prefix summary and a suffix summary, and concatenate the two pooled states in a bi-LSTM read-out. At matched FLOPs this model carries 3.6× fewer parameters than a ViT and reaches \\mainCifarOurs% on CIFAR-10, against \\mainCifarVit% for the ViT and \\mainCifarCnn% for a compute-matched ResNet. The masked second sweep is worth \\ablUniGap\\ points over unidirectional looping, while transposed weights and swapped query/value roles both fall short of plain weight tying. On a synthetic underwater-restoration probe it lands within 0.5 dB of a compute-matched UNet; on polyp segmentation and two MedMNIST datasets the same pattern holds, with BLF the most parameter-efficient encoder and never the most accurate. We make no claim of state-of-the-art accuracy: at this compute scale the convolutional prior still wins on every dataset, and what bidirectionality buys is parameter efficiency rather than accuracy. The contribution is a cheap way to give a looped transformer two directions, plus an explanation of why the obvious version of it fails.",
    "affiliations": [
     "Independent Researcher"
@@ -14607,7 +14607,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02624v1",
+   "html_url": "https://arxiv.org/html/2612.02624v2",
    "abstract": "Diffusion models underpin state-of-the-art image and video generation, but their iterative sampling remains expensive. Many caching methods offset the cost of repeated network evaluations by reusing or skipping network outputs, at the price of error that accumulates and samples that drift from their uncached counterparts. We show that the network outputs already computed during sampling can also correct much of this drift, by re-integrating the skipped steps once the next output arrives. We call this hindsight integration (HINT), a training-free correction that plugs into any step-skipping caching method and adds at most 1.4% to generation time. Building on HINT, we introduce HintCache, a caching method that uses the correction to skip more network evaluations, with one tunable hyperparameter and no per-model calibration. On eight image and video models under Euler and multistep solvers, HINT improves each of seven existing caching methods on LPIPS, PSNR and SSIM, reducing LPIPS distance to uncached outputs by up to 77%. HintCache outperforms all seven, with a median 1.5 to 7.2x lower LPIPS at the same speed-up, and runs up to 7x faster than uncached sampling.",
    "affiliations": [
     "NVIDIA"

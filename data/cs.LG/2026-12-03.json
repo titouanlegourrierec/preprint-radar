@@ -1321,7 +1321,7 @@
   {
    "arxiv_id": "2612.04070",
    "announced": "2026-12-03",
-   "title": "Starling: Real-Time Venue Crowd Forecasting from Weekly Patterns and Live Readings",
+   "title": "Starling: Real-Time Venue Crowd Forecasting with Gradient-Boosted Trees and Live Readings",
    "authors": [
     "Jayden Bansal"
    ],
@@ -1329,7 +1329,7 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "24 pages, 12 figures, 18 tables",
+   "comments": "21 pages, 14 figures, 17 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -2621,7 +2621,7 @@
   {
    "arxiv_id": "2612.03672",
    "announced": "2026-12-03",
-   "title": "Neural Scaling Laws in Quadratic Neural Networks",
+   "title": "Neural Scaling Laws and Feature Learning in Quadratic Neural Networks",
    "authors": [
     "Miaowen Dong",
     "Longde Huang",
@@ -2635,7 +2635,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.03672v2",
    "abstract": "Solvable random-feature models reproduce the power-law scaling of the test loss with model size N and dataset size T, but they are linear in their parameters, so their features cannot change during training. We study the simplest extension that learns features: a quadratic random-feature model, in which a random meta-feature adds a term quadratic in the parameters and lets the effective features adapt to the data. To compute its test loss we introduce a diagrammatic framework for random-matrix averages, complementary to that of Maloney, Roberts and Sully, and derive the leading feature-learning correction in closed form. For clean labels, feature learning changes the prefactor of the scaling law but not its exponents; whether it helps or hurts depends on the ratio T/N, the spectral decay of the data and the choice of meta-feature, and it can make parameters and data no longer interchangeable. Numerical experiments confirm these predictions, which carry over to real images: on MNIST and CIFAR-10, the correction matches that of Gaussian inputs with the same covariance.",
    "affiliations": [],
    "author_affiliations": null,
@@ -3098,7 +3098,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.03585v1",
+   "html_url": "https://arxiv.org/html/2612.03585v2",
    "abstract": "Fine-tuning adapts pretrained large language models (LLMs) to specific tasks and domains, but full-parameter fine-tuning requires substantial GPU memory and computational resources. Low-Rank Adaptation (LoRA) addresses this limitation by freezing pretrained weights and learning lightweight low-rank matrices. QLoRA further reduces memory requirements by quantizing the frozen model weights to 4-bit precision while maintaining trainable LoRA adapters. However, fine-tuning large quantized models are still constrained by GPU memory capacity. Layer-Streamed QLoRA addresses this challenge by keeping only a subset of model layers in GPU memory at a time and transferring layers between CPU and GPU as they are needed during the forward and backward passes. This reduces peak GPU memory use, at the cost of additional data-transfer overhead. We compare standard QLoRA and layer-streamed QLoRA on twelve configurations from the Phi-3, Qwen3, and Qwen3.5 families, spanning 0.6B to 32B parameters and fine-tuned on Dolly-15k. Ten configurations used the same GPU for both methods; the two largest standard runs used a second GPU. Across the twelve model configurations, benchmark scores are closely matched but not identical: the largest standard-versus-streamed gaps are 0.0099 on GSM8K and 0.0026 on MMLU, with no consistent direction favoring either method. Initial run final evaluation loss relative differences remain below 0.003, while logits and trained checkpoints are not numerically identical. We observed that streaming lowers peak GPU memory in every configuration, at the cost of 1.05× to 4.99× longer training on the same GPU, while retaining similar performance. This illustrates the possibility of training larger LLM models using lower computational resources.",
    "affiliations": [
     "E.K. Solutions Pte. Ltd"
@@ -4357,7 +4357,7 @@
   {
    "arxiv_id": "2612.03180",
    "announced": "2026-12-03",
-   "title": "Grokking Is a High-Overlap, High-Capacity Regime of Ordinary Training",
+   "title": "Algebraic Generalization through Coherent Bridges: Grokking as a Delayed Regime",
    "authors": [
     "Mian Wang"
    ],
@@ -4365,11 +4365,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "8 pages, 4 figures",
+   "comments": "11 pages, 3 figures, 8 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.03180v1",
+   "html_url": "https://arxiv.org/html/2612.03180v2",
    "abstract": "In the original modular-arithmetic setting, Grokking is the delayed acquisition of held-out targets after a neural network has interpolated its training set while fitted training behavior is retained. This trajectory has two conditions: dense relational overlap allows ordinary shared-parameter updates to reach held-out targets, and sufficient model capacity allows those targets to be acquired without displacing previously fitted targets. We test this account across a frozen 3x3x3 factorial matrix (27 runs, 30,000 updates each) holding sample count (4,656) and every single-symbol frequency strictly identical across three relational-mixing levels, three Transformer widths (64, 96, 128), and three seeds. All 27 runs reach exact training interpolation. Exact 100-step state replays produce 6,827 upward and 6,829 downward held-out boundary crossings (median positive single-step fraction 0.4987; telescoping error <= 3.81e-6). Reducing relational mixing lowers median final held-out accuracy from 99.98% to 11.90%, delaying or preventing persistent 50% acquisition in all 9/9 matched pairs. Increasing width from 64 to 128 reduces the median training-loss-to-held-out-gain ratio eightfold, from 0.2372 to 0.0295 (7/9 matched pairs), while width-64 models still acquire held-out targets through more frequent capability exchange. Relational overlap therefore determines whether new targets are acquired, and model capacity determines whether old targets are retained. Grokking is the joint high-overlap, sufficient-capacity regime of ordinary training.",
    "affiliations": [
     "Wuhan Polytechnic University"
@@ -7295,11 +7295,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "10 pages, comments welcome",
+   "comments": "v2. (Dec 2) 10 pages, Camera-ready version, accepted to IEEE BigData 2026 6th Workshop on Knowledge Graphs and Big Data, comments welcome v1. (Oct 22) 10 pages, comments welcome",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02458v1",
+   "html_url": "https://arxiv.org/html/2612.02458v2",
    "abstract": "Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem of verifying that the two representations, a natural-language (NL) source and a formal-language (FL) library, are equivalent. We model the pairing as a bipartite knowledge graph (KG) whose cross-edges, labeled formalizes, link NL statement(s) to the corresponding FL declaration(s). We study the recovery and generation of these cross-edges as a link-prediction problem. Recovery predicts human-labeled cross-edges between existing NL-FL corpora; generation is autoformalization of NL that produces these cross-edges together with the formal declarations. These problems are particularly challenging as they may be sparse and many-to-many: a statement may be split into several declarations, a declaration may serve several statements, and many vertices may have no counterpart. We leverage community-developed projects with labeled LaTeX (NL) and Lean (FL) cross-edges to train a model combining gradient-boosted edge scores, a global assignment that may leave a statement unmatched, and deferral of uncertain edges to an LLM. Across six projects, our pipeline improves edge precision and $F_1$ over an LLM-only baseline at less than half of its API cost, and it transfers to improved formalization of research mathematics.",
    "affiliations": [
     "Department of Mathematics, University of California, Los Angeles, Los Angeles, USA",
@@ -7710,7 +7710,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.04210v1",
+   "html_url": "https://arxiv.org/html/2612.04210v2",
    "abstract": "We develop a novel error analysis framework for neural network-based nonparametric functional regression based on an anchored tensor representation. The anchored tensor representation expresses the regression functional through interactions among basis scores and allows interactions of arbitrarily high order. Decay in the collective strength of interactions involving tail scores controls truncation error. Limiting the number of rapidly varying factors within each product controls the cost of approximating the retained terms. Under these conditions, we construct ReLU networks with bounded coefficients that allocate more resolution to factors whose approximation errors have greater effects on the output. The excess risk decreases polynomially with sample size for unbounded sub-Gaussian functional inputs. The excess risk upper and lower bounds match up to logarithmic factors in the sample size. A data-driven complexity-penalized least-squares selector is developed to attain the same polynomial excess risk rate without knowing the factor smoothness or interaction decay indices. We illustrate the theory with classical functional regression models including functional additive model, functional quadratic regression model, score-based functional ANOVA regression model. Simulations numerically justify the developed error rate in a comparative manner, and the adaptive estimator achieves competitive accuracy in predicting wheat protein content from near-infrared spectra.",
    "affiliations": [
     "Department of Biostatistics, City University of Hong Kong",
@@ -14002,7 +14002,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.02466v1",
+   "html_url": "https://arxiv.org/html/2612.02466v2",
    "abstract": "Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507), a simulated patient with known damage. Removing seven experts and one attention head lowered the probability of the correct name, given the concept's definition, most for rare words while comprehension stayed intact, the frequency effect of SD, and made naming rely more on a cue giving the name's first two letters. Removing four attention heads impaired choosing which of two words goes with a probe word when the wrong word was close in meaning. Applied only where the model writes its answer, this lesion made misleading cues more costly while correct cues helped as before, the semantic control deficit of SA. Size-matched random lesions produced neither pattern. In an exploratory second model, Phi-3.5-MoE, sets with both effects emerged, although only its retrieval set matched the main model on the other tasks. The lesions missed the associative naming errors and larger cue benefit of SA, and only a lesion optimized toward a damaged semantic hub made the same concepts fail in naming and comprehension, the profile of lost knowledge, and then only weakly. In this model, word retrieval and semantic control depend on separable components, and a frequency effect and cue benefit can arise with intact knowledge. Failing the same concepts across tasks and gaining little from cues remain the candidate markers of lost knowledge.",
    "affiliations": [],
    "author_affiliations": null,
