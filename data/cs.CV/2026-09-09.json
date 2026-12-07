@@ -5362,7 +5362,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06359",
@@ -5561,14 +5561,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06380v1",
    "abstract": "Developing microanastomosis skill requires repeated practice with timely, action-specific feedback, yet expert review of lengthy microscope videos does not scale to frequent or distributed training. We present an integrated video-AI platform that turns a complete simulated procedure into inspectable, interactive feedback through three connected modules. First, a proposed transformer segments the video into six surgical actions. Second, object detection and tracking localize instrument tips within each action; the resulting kinematic features and action statistics drive supervised classification of five NOMAT-aligned performance dimensions. Third, a grounded large language model (LLM) uses these structured outputs to answer user questions about the current scene, actions, motion, and predicted performance through a unified interface. In a two-site study, 17 participants completed 72 procedures comprising 576 suture placements. The action-segmentation module achieved 87.66% accuracy and 82.86% F1, increasing to 93.62% and 88.32% after workflow-aware refinement. The five performance classifiers achieved 76.0% mean accuracy, with Cohen's κ from 0.63 to 0.93. Although the language interface and educational benefit require prospective evaluation, these results establish the technical basis for an expert-supervised platform that can shorten review, expose the evidence behind performance estimates, and support scalable formative microsurgical training.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Children's National"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Children's National"
+   ],
+   "institution_ids": [
+    "03wa2q724"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06380",
@@ -5658,14 +5675,36 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06419v1",
    "abstract": "Medical vision-language models (VLMs) require confidence that reflects both answer correctness and patient-specific visual evidence. Recent GRPO-based methods optimize verbalized confidence together with answer generation. However, this joint optimization may interfere with answer learning and drive confidence toward near-binary values. Verbalized confidence also provides no explicit assessment of visual support. We therefore separate capability learning from confidence estimation and propose DualRead. DualRead builds on the insight that reliability can be read from the actor's internal states at critical moments in the answering process. It freezes the GRPO-trained actor and combines pre-answer solvability with a post-answer assessment of the generated answer and its visual support. To further assess whether confidence reflects visual grounding, we introduce Counterfactual Confidence Grounding AUC (CCG-AUC). It measures whether confidence decreases when real-image substitution changes the actor from correct to incorrect. Across two VLM backbones and both in- and out-of-distribution medical VQA benchmarks, DualRead improves correctness discrimination and calibration over verbalized confidence while preserving answer accuracy. CCG-AUC reveals whether confidence responds to answer-relevant visual evidence rather than primarily to non-visual cues.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University"
+   ],
+   "institution_ids": [
+    "0220qvk04"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06419",
@@ -5903,14 +5942,47 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06475v1",
    "abstract": "Large vision-language models (LVLMs) have recently achieved remarkable progress in general-purpose video understanding. However, their application to surveillance videos remains challenging due to the lack of large-scale domain-specific datasets and the limitation of passive observation from fixed viewpoints. In surveillance scenarios, critical visual evidence can be easily missed when targets are distant, small, occluded, or move beyond the current camera view. In this work, we introduce CamVLM, a new framework for Thinking with Cameras, which enables LVLMs to actively acquire visual evidence through dynamic viewpoint control rather than passively analyzing fixed video streams. We first construct CCTV-Anomaly, a large-scale surveillance video understanding dataset containing 14,459 videos across 10 anomaly categories, with detailed captions and event annotations. We further formulate viewpoint control as an active visual perception problem and build CamTrack-53K, an object-centric viewpoint trajectory dataset for learning camera actions. Moreover, we propose a reinforcement learning based viewpoint policy optimization framework, which models camera control as a sequential decision-making process and learns long-horizon observation strategies beyond supervised trajectory imitation. Extensive experiments demonstrate that CamVLM achieves state-of-the-art performance under both passive observation and dynamic viewpoint settings, validating the effectiveness of active camera-based reasoning for surveillance video understanding. Our datasets, model, and code will be available at https://github.com/xiaozhang79/CamVLM .",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Central South University",
+    "Sensetime"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Central South University",
+    "SenseTime"
+   ],
+   "institution_ids": [
+    "00f1zfq44",
+    "049wsmj07"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06475",
@@ -6257,14 +6329,56 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06530v1",
    "abstract": "Continual learning is a crucial capability for Graphical User Interface (GUI) agents to adapt to evolving applications while retaining knowledge acquired from previous applications. Such application streams pose a challenging knowledge modeling problem: new applications often share underlying knowledge with past ones, yet also introduce specific knowledge that must not interfere with historical knowledge. In this paper, we propose activation-conditioned selective knowledge control, a lightweight method that achieves selective knowledge retention via neuron-level gradient manipulation. Our method maintains a compact historical knowledge state to protect highly activated MLP neurons that preserve previous knowledge. When a new application arrives, it performs real-time gradient surgery conditioned on forward activation. Concretely, the protected neurons are categorized into two types: unactivated neurons holding specific knowledge, whose gradients are truncated to prevent interference; and activated neurons holding shared knowledge, whose gradients are orthogonally projected to preserve stability while enabling adaptation. After each application stage, newly identified critical neurons are merged into the historical state for future learning. Empirical evaluations on multi-app sequential benchmark demonstrate that our method effectively mitigates catastrophic forgetting on prior applications while sustaining robust adaptation to new ones.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beijing Institute of Technology",
+    "Beijing Institute for General Artificial Intelligence",
+    "Wuhan University",
+    "Shenzhen MSU-BIT University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Beijing Institute of Technology",
+    "Beijing Institute for General Artificial Intelligence",
+    "Wuhan University",
+    "Shenzhen MSU-BIT University"
+   ],
+   "institution_ids": [
+    "01skt4w74",
+    "02kw1ws04",
+    "033vjfk17",
+    "02q963474"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06530",
@@ -7199,14 +7313,70 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06712v3",
    "abstract": "Diffusion Transformers (DiTs) achieve strong video generation quality, but their dense spatiotemporal self-attention scales quadratically with sequence length and quickly becomes the dominant inference bottleneck. Sparse low-rank hybrids alleviate this cost by combining a local sparse branch with a global compressed branch. In video DiTs equipped with 3D Rotary Position Embeddings (RoPE), the global branch faces a structural compatibility issue: when RoPE is applied before a nonlinear feature map, the rotation and nonlinearity generally do not commute, making it difficult to keep a query-independent linear summary while preserving relative rotary geometry. Existing work often sidesteps this issue by replacing genuine cross-token global aggregation with coordinate-conditioned surrogates or learnable absolute positional modules. These compromises can be effective, but they approximate relative decay from absolute coordinates and introduce extra positional parameters. We propose RoLA, a rotary-positioned low-rank linear-attention branch that keeps genuine cross-token aggregation while remaining compatible with a reusable linear summary. The design applies RoPE outside the nonlinear low-rank feature map and reuses a truncated subset of the pre-trained rotary schedule matched to the low-rank bottleneck. This yields a linear-time low-rank global branch with relative positional behavior by design and no additional positional parameters; the full sparse--low-rank module still includes the fixed-sparsity sparse branch. Experiments on open-source video DiTs show that the resulting method remains competitive in generation quality at 90% sparsity while achieving 2.63× end-to-end inference speedup on Wan2.1-14B (720p, 81 frames, measured on an NVIDIA H100 GPU).",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Tsinghua University",
+    "Alibaba Group",
+    "University of Electronic Science and Technology of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Tsinghua University",
+    "Alibaba Group",
+    "University of Electronic Science and Technology of China"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "03cve4549",
+    "00k642b80",
+    "04qr3zq92"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06712",
@@ -7475,14 +7645,54 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06733v1",
    "abstract": "Brain tumor segmentation from multimodal MRI relies on complementary evidence across four imaging sequences, yet one or more modalities may be unavailable because of acquisition cost, protocol variation, scan failure, or patient condition. Existing work has explored reconstruction, knowledge transfer, and direct feature fusion, but leaves open whether missing-modality fusion should change with representation level. High-resolution lateral features retain spatial detail, whereas compressed bottleneck features encode semantic and inter-modality context. We therefore hypothesize that fusion should be conditioned jointly on modality availability and feature hierarchy. We propose the Level-Aware Availability-Conditioned Spatial-Semantic Fusion Network (LASSNet), which contains two level-specialized modules. Hierarchical Availability-Conditioned Fusion (HACF) constructs four lateral representations using count-normalized aggregation of available modalities, mask-conditioned channel modulation, and local 3D refinement. Tri-Scale Relational-Spatial Fusion (TriRSF) models relations among available modality descriptors and spatial context across multiple bottleneck resolutions, followed by cross-scale aggregation and availability-conditioned global spatial attention. A shared coarse-to-fine decoder starts from TriRSF semantics and progressively injects HACF features, without reconstructing missing inputs. Across all 15 non-empty modality configurations, LASSNet obtains mean Dice scores of 76.7% and 83.2% over WT, TC, and ET on BraTS2019 and BraTS2023, respectively.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Science and Technology of China",
+    "Suzhou Research Institute",
+    "Donghua University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Science and Technology of China",
+    "Suzhou Research Institute",
+    "Donghua University"
+   ],
+   "institution_ids": [
+    "04c4dkn09",
+    "03ebk0c60",
+    "035psfh38"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06733",
@@ -7893,14 +8103,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06838v1",
    "abstract": "Multi-task biomedical classification requires models to generalize across disparate modalities and class distributions. We study 11 heterogeneous MedMNIST datasets using the harmonic mean of per-task macro-F1. We evaluate three backbones with task-specific linear heads. We identify a resolution domain shift between the MedMNIST API and evaluation environment. Resolving this inconsistency and optimizing architecture-specific regularization substantially improved performance. Our best configuration, a ConvNeXt-Tiny backbone with label smoothing, achieved a leaderboard harmonic-mean macro-F1 of 0.73294 in the Tensor Reloaded: Multi-Task MedMNIST competition, ranking sixth at the close of the official competition phase. Our implementation is publicly available at: https://github.com/GavrilStefan-Dorian/A-Shared-Backbone-Approach-for-Multi-Task-MedMNIST-Classification",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Alexandru Ioan Cuza University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Alexandru Ioan Cuza University"
+   ],
+   "institution_ids": [
+    "022kvet57"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06838",
@@ -8033,7 +8263,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06876",
@@ -8502,7 +8732,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06959",
@@ -8630,14 +8860,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06978v1",
    "abstract": "Progress in video anomaly understanding (VAU) has long been limited by inherent deficiencies of real-world anomaly videos, which are hard to collect and offer little control over their content. Synthetic anomaly approaches partially alleviate data scarcity, yet their generation remains largely controlled at the category or prompt level. They also lack component-level verification of video-text consistency and provide insufficient hard normal samples near the normal-anomaly boundary. To address this, we present AnomalyCraft-700K, a component-controllable synthetic anomaly dataset for fine-grained VAU, containing over 40K videos and over 700K task-level textual annotations. From fine-grained semantic components and a progressive three-stage pipeline, we craft anomaly events that are richly detailed, semantically controlled, and temporally structured, and additionally construct per-category hard normal samples to prompt the model to discriminate based on anomaly semantics rather than surface visual cues. Moreover, using the components as verification units, AnomalyCraft-700K further performs component-wise correction of video-text discrepancies introduced during generation, providing reliable annotations with verified cross-modal alignment for six tasks that progress from anomaly detection, through anomaly retrieval and captioning, to fine-grained anomaly reasoning. Evaluations of widely used methods under both traditional and MLLM-based protocols demonstrate that AnomalyCraft-700K serves as an effective source of supervision, from anomaly detection to fine-grained anomaly understanding.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Northwestern Polytechnical University",
+    "Singapore Management University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Northwestern Polytechnical University",
+    "Singapore Management University"
+   ],
+   "institution_ids": [
+    "01y0j0j86",
+    "050qmg959"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06978",
@@ -8663,14 +8922,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.06991v1",
    "abstract": "Recent text-to-audio-video (T2AV) models jointly generate video, speech, sound effects, and ambience from a single text prompt. This capability poses new challenges for safety evaluation, as unsafe content may be conveyed through the audio track or arise only when the visual and audio tracks are interpreted jointly. Existing safety benchmarks largely focus on either generated video or generated audio in isolation and are therefore not designed to capture these risks. To close this gap, we introduce AV-SafetyBench, the first safety benchmark developed specifically for T2AV generation. AV-SafetyBench comprises a four-axis, 13-category taxonomy and 5,200 manually reviewed prompts that specify visual scenes, speech, and non-speech audio. Our evaluation protocol assesses each output under three views: Full-AV, Video-Only, and Audio-Only. It then uses the Video-Only and Audio-Only judgments to assign Full-AV unsafe outputs to one of four risk sources: Video-Only, Audio-Only, AV-Both, or AV-Joint. We evaluate five open-source T2AV models and validate the automated Full-AV judgments against human annotations. Across the five models, Full-AV Unsafe Rates range from 25.1% to 49.4%. Beyond these aggregate rates, risk-source analysis reveals that, for four of the five models, Audio-Only and AV-Joint cases-unsafe outputs missed by video-only evaluation-account for 41.6-48.3% of Full-AV unsafe outputs for which a risk source could be assigned. In the Cross-Modal Harm Emergence category, AV-Joint accounts for 87.5% of unsafe outputs withan assigned risk source. Together, these findings demonstrate the value of AV-SafetyBench for evaluating T2AV safety across the visual and audio modalities and their interaction.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Korea University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Korea University"
+   ],
+   "institution_ids": [
+    "047dqcg40"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06991",
@@ -9048,7 +9327,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07048",
@@ -9601,7 +9880,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07110",
@@ -9765,14 +10044,65 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.07137v1",
    "abstract": "Recent image-to-3D generation models built on flow-matching diffusion Transformers (DiT) can produce high-fidelity meshes, yet their post-training strategy remains largely unexplored. There exist several critical bottlenecks in reinforcement learning: the inherent difficulty of defining comprehensive rewards for 3D geometric quality, and the gradient interference that arises when jointly optimizing heterogeneous objectives. Inspired by the practicability of on-policy distillation (OPD) in large language models and image generation, we propose Flow3D-OPD, a two-stage post-training framework that introduces multi-teacher distillation into 3D geometry generation. In the first stage, we utilize the semi-policy to enhance the foundational capability of the pretrained model and then design an agentic verifier for 3D geometric quality evaluation. Based on the verifier, we could cultivate domain-specialized teacher models via direct preference optimization (DPO). In the second stage, we consolidate heterogeneous expertise into a unified student model through on-policy distillation with hard task-routing sampling and gradient accumulation, which could mitigate the gradient interference in joint optimization. Without relying on elaborate modifications, our straightforward yet effective design achieves consistent improvements across all geometric quality dimensions and surpasses all teacher models in the average metric. Extensive experiments demonstrate that our approach provides an effective paradigm for reinforcement learning in 3D generation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "Tencent",
+    "Zhejiang Normal University",
+    "Shandong Normal University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "Tencent",
+    "Zhejiang Normal University",
+    "Shandong Normal University"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "00hhjss72",
+    "01vevwk45",
+    "01wy3h363"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07137",
@@ -11470,14 +11800,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.07515v1",
    "abstract": "Infrared small target detection (ISTD) is an important research direction in image processing. However, existing methods are limited by severe background noise propagation and target degradation in high-level semantic features. To address these limitations, this paper proposes a plug-and-play physics-informed cascaded asymmetric network, named PICANet. Specifically, we construct a hierarchical prior decoupling module to explicitly extract low-level and high-level physical information, thereby characterizing target features at different levels rather than relying solely on convolutional extraction. Furthermore, a dual-prior interactive fusion module is developed to dynamically refine target representations while suppressing complex background clutter. Unlike previous work, a multi-level cross-feature attention module with the cascaded asymmetric mechanism is introduced to achieve precise alignment between high-level semantics and low-level spatial details. Extensive experiments demonstrate that the proposed PICANet outperforms state-of-the-art ISTD methods, showing satisfactory detection accuracy even against complex backgrounds. Our code is available at https://github.com/xianchaoxiu/PICANet.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shanghai University"
+   ],
+   "institution_ids": [
+    "006teas31"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07515",
@@ -11789,7 +12145,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07571",
@@ -11949,14 +12305,64 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.07605v2",
    "abstract": "Agentic systems can interpret user requests, search the live web, and use external tools, but their ability to transform retrieved web content into a usable 3D world has not been systematically evaluated. No established end-to-end pipeline or benchmark exists for this capability. We introduce Search-to-World, an end-to-end evaluation task covering request understanding, web visual-content retrieval, and 3D-world delivery. We define Observed Retrieval Rate (ORR) and World Delivery Rate (WDR) to distinguish observing relevant content from successfully delivering a request-aligned, perceptually acceptable world. We also present WorldSearcher, a reuse-then-reconstruction harness that connects existing search agents to world delivery: it first retrieves reusable 3D worlds and, when none are available, reconstructs a world from video. A structured recovery controller revises temporal grounding, replaces source videos, or reformulates queries after failure. Using WorldSearcher, we benchmark representative models on Search-to-World and study supervised fine-tuning (SFT) for recovery subagents. Results show that delivery depends on the underlying agentic model, and that relevant-content observation does not ensure world delivery. Jointly training recovery agents improves delivery success and action efficiency. Search-to-World makes agentic 3D-world delivery measurable, while WorldSearcher provides a practical evaluation harness with recovery capabilities.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "China Telecom",
+    "Nanjing University",
+    "Fudan University",
+    "Shanghai Innovation Institute"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "China Telecom",
+    "Nanjing University",
+    "Fudan University",
+    "Shanghai Innovation Institute"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "03jgnzt20",
+    "01rxvg760",
+    "013q1eq08",
+    "01fatbw66"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07605",
@@ -12052,14 +12458,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.07670v1",
    "abstract": "The growing realism and accessibility of manipulated and generated faces threaten the trustworthiness of digital media. To detect such forgeries, deepfake detectors based on vision foundation models have shown promising performance, but they typically rely on a single pretrained representation and are prone to overfitting to particular training distributions. To improve generalization to unseen forgeries, we propose UCF-Net, an uncertainty-aware cascaded fusion network that harnesses CLIP's language-aligned semantic priors and DINO's self-supervised visual-structure priors. UCF-Net extracts hierarchical features across Transformer depths, uses layer-wise expert aggregation to adaptively combine each encoder's multi-level cues, and performs weighted fusion of the resulting representations based on entropy-derived uncertainty. We further consolidate public deepfake datasets into a unified benchmark of approximately 4M images and construct a separate cross-generator evaluation set with over 8K face images from eight recent generators. On the unified benchmark, UCF-Net achieves the best mean AUC among the evaluated methods in both in-domain and cross-domain evaluations. On the cross-generator set, it adapts effectively with limited target-domain data, although zero-shot transfer remains challenging.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beijing Jiaotong University",
+    "Tsinghua University",
+    "Ant Group"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Beijing Jiaotong University",
+    "Tsinghua University",
+    "Ant Group"
+   ],
+   "institution_ids": [
+    "01yj56c84",
+    "03cve4549",
+    "00g5w7n47"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07670",
@@ -12084,14 +12528,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.07685v1",
    "abstract": "In real-world applications, pedestrian trajectory prediction models rely on inputs from detection and tracking systems. Prior trajectory prediction benchmarks either contain relatively sparse pedestrian interactions, assume perfect tracking inputs, or rely on overhead viewpoints that minimize occlusion and perspective distortion, limiting evaluation in realistic dense-crowd scenarios. We present CrowdTraj, a benchmark for pedestrian trajectory prediction in natural dense crowd scenes. Unlike previous datasets, CrowdTraj supports end-to-end evaluation from detection through tracking to trajectory prediction under severe occlusion in CCTV views. It also captures diverse, natural pedestrian behaviours, including abrupt directional changes rarely observed in existing benchmarks. CrowdTraj includes five diverse scenes, with an average of 1,146 unique pedestrians per scene, maximum frame-level densities ranging from 114 to 372 pedestrians, and over 3.2 million annotated head bounding boxes. CrowdTraj provides pixel and real-world coordinates via per-scene homography matrices for physically meaningful analysis. Our experimental results show that tracking accuracy (IDF1) drops to 0.68 to 0.70 in the densest scenes, compared with approximately 0.90 in less crowded scenes. Trajectory prediction training also becomes substantially more computationally expensive in dense scenes, with training times increasing by up to 8 times. These findings show that CrowdTraj exposes limitations in current trajectory prediction pipelines that remain hidden on existing sparse-crowd benchmarks, particularly in robustness to tracking noise and computational scalability.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Glasgow"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Glasgow"
+   ],
+   "institution_ids": [
+    "00vtgdb53"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07685",
@@ -12381,7 +12845,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07753",
@@ -12519,7 +12983,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07823",
@@ -12658,7 +13122,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07916",
@@ -12685,14 +13149,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.07937v1",
    "abstract": "Structured visual reasoning, such as image puzzles, demands fine-grained visual perception, an ability current Vision Language Models (VLMs) lack. VLMs built on CLIP-based ViT backbones trade fine-grained detail for high-level semantics, and we show this loss propagates downstream. To recover it, we fuse DINOv3 and CleanDIFT representations into a perception encoder (DiffusedDINO) and align it with RoBERTa-L, yielding a text-aligned model TDDN that preserves this perceptual advantage: with frozen backbones and only ~590K alignment pairs, TDDN matches CLIP on image-text retrieval, surpassing it on three of four settings. It does so while more than tripling CLIP's dense-prediction accuracy (ADE20K 5.20 → 18.11 mIoU, COCO-Stuff 7.35 → 24.44), despite CLIP's massive training corpus. TDDN leads on segmentation benchmarks among general-purpose contrastive encoders, including SigLIP 2. We further introduce Puzzle Perception, a segmentation and visual question answering dataset that probes fine-grained spatial understanding, on which TDDN doubles CLIP's segmentation accuracy (11.04 → 22.51 mIoU).",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Indian Institute of Technology Kharagpur"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Indian Institute of Technology Kharagpur"
+   ],
+   "institution_ids": [
+    "03w5sq511"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07937",
@@ -13829,7 +14316,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08167",
@@ -13927,14 +14414,60 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08215v1",
    "abstract": "Video generation models have recently attracted substantial attention for their ability to generate visually compelling videos, yet ensuring physically consistent and plausible dynamics still remains a fundamental challenge, driving a growing line of research on physical realism in video generation. To address this challenge, motivated by the fact that physical regularities are primarily encoded in motion patterns, we propose PhysFlow, a novel two-stage framework for improving the physical plausibility of generated videos by decomposing video generation into motion-aware optical flow generation followed by motion-conditioned appearance synthesis. Specifically, PhysFlow consists of a physics-aware optical-flow video generator called PA-Flow and a flow-guided video generator called FlowRender. During the first stage, PA-Flow employs a physics-aware attention module to model how motion attributes and material properties influence global motion and local deformation, respectively, and generates an optical flow video as an explicit representation of motion. In the second stage, FlowRender leverages the decoupled motion representation as guidance to synthesize realistic textures and appearances, ultimately producing the final physically plausible video. To further support model training with explicit physical supervision, we construct PhysVideo, a physics-based video dataset generated with a physics engine and 3D-GS rendering, containing 10K foreground objects and 50K realistic video sequences with annotations of motion and material properties. Extensive experiments demonstrate that our proposed PhysFlow generates videos with superior physical plausibility while maintaining high visual fidelity compared with existing methods.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Chinese Academy of Sciences",
+    "Institute of Automation"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Chinese Academy of Sciences",
+    "Institute of Automation"
+   ],
+   "institution_ids": [
+    "034t30j35",
+    "022c3hy66"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08215",
@@ -13960,14 +14493,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08217v1",
    "abstract": "VLMs have shown promise for autonomous driving, yet still suffer from hallucination, weak spatio-temporal perception, and limited generalization. Recent methods improve reasoning and decision-making through CoT explanations, retrieval-augmented generation or the static injection of tool outputs. Although these mechanisms enrich the context, the model neither proactively perceives scene information nor accumulates experience after answering. To overcome these limitations, we present, to our knowledge, the first synergistic framework that tightly couples hierarchical memory with proactive tool invocation in a closed reasoning loop. Our contributions are threefold. (i) Hierarchical Driving Memory: a scene-level short-term memory maintains the dynamic scene state, and an evolving long-term memory retrieves reusable experience and tool strategies. (ii) Memory-Tool Synergistic Reasoning Framework: guided by the scene state and retrieved experience, the model adaptively invokes tools to refine its reasoning at inference time and consolidates reusable experience into a long-term memory pool offline. (iii) Data Generation and Two-stage Training Pipeline: verified memory-tool trajectories built by multi-step teacher rollout are used to train with SFT and GRPO. Our 7B model reaches an overall reasoning score of 80.03 and MCQ accuracy of 79.09% on DriveLMM-o1, surpassing the strongest baseline by 7.74 MCQ points and generalizes strongly across benchmarks. Notably, ablation and analysis studies validate the effectiveness of each component and further reveal the complementary roles of hierarchical memory. Short-term memory strengthens spatio-temporal understanding, improving STSBench accuracy by 24.2 points, while offline long-term memory consolidation yields an additional 3.57-point MCQ gain with all parameters frozen, demonstrating continual self-evolution through accumulated driving experience.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beihang University",
+    "Tsinghua University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Beihang University",
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "00wk2mp56",
+    "03cve4549"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08217",
@@ -14296,14 +14852,56 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08282v1",
    "abstract": "Unified multimodal models integrate visual understanding and generation within a single network, yet the two capabilities are commonly optimized as separate tasks. We introduce Generative Grounding Feedback(GGF), a self-evolving post-training framework that uses only text prompts and the model's own visual experience. Given a prompt, the model first generates a visual ``dream.'' Flow-level feedback compares text-, image-, and repair-conditioned predictions at the same noisy latent state, transferring image-grounded generation directions to the prompt condition. Dream replay grounding replays this dream through captioning and re-imagination, training claim-level evidence to remain consistent across the replay while separating unrelated visual experiences. Jointly optimized, these two directions let generation provide visual grounding for understanding and understanding refine subsequent generation without paired image--text supervision. Experiments across unified models with different understanding--generation integration designs show consistent improvements in text-to-image generation together with modest gains in visual understanding.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "China Telecom",
+    "University of Science and Technology of China"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "China Telecom",
+    "University of Science and Technology of China"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "03jgnzt20",
+    "04c4dkn09"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08282",
@@ -15009,14 +15607,66 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08346v1",
    "abstract": "Moving-object perception must decide which image regions correspond to real motion and keep every instance identified over time. Methods that read motion from appearance, optical flow, or estimated trajectories lose that evidence under poor illumination, adverse weather, reflections, and occlusion. Radar is a natural remedy because it measures radial velocity directly instead of inferring it from photometric correspondence. However, existing benchmarks do not jointly provide radar measurements, dense moving-instance masks, and temporally consistent identities for surveillance. We therefore introduce RGBTR-Motion, a synchronized and calibrated fixed-camera benchmark that pairs RGB, thermal, and radar streams with dense instance masks and temporally consistent identities across diverse surveillance scenes. We also develop SAM-Radar, an RGB, thermal, and radar-based segmentation and tracking framework built on SAM 3. SAM-Radar's radar-aware detector fuses calibrated RGBT features with radar returns that are grounded at their projected image locations, and motion supervision, implemented as foreground classification of those projected returns, teaches the detector to reject clutter without any text prompt. The tracker associates accepted radar returns with individual trajectories and uses them as physical evidence that a visually degraded target remains present. This allows it to bridge short periods of low visibility or occlusion and reconnect a reappearing target to its existing identity instead of starting a new track. SAM-Radar attains 0.7027 IoU and 0.8090 F1-50, and raises MOTA, HOTA, and IDF1 by 0.2977, 0.1603, and 0.2857 over the strongest competing values.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Institute of Technology",
+    "Great Bay University",
+    "Chinese Academy of Sciences",
+    "Shenzhen Institutes of Advanced Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology",
+    "Great Bay University",
+    "Chinese Academy of Sciences",
+    "Shenzhen Institutes of Advanced Technology"
+   ],
+   "institution_ids": [
+    "01yqg2h08",
+    "01hdgge16",
+    "034t30j35",
+    "04gh4er46"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08346",
@@ -15304,14 +15954,24 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08402v1",
    "abstract": "Air-Ground Object Search (AGOS) in urban environments is a challenging embodied task, which requires an Unmanned Aerial Vehicle (UAV) and an Unmanned Ground Vehicle (UGV) to jointly search for and verify a specified target vehicle from multi-view visual references. To study this underexplored problem, we introduce AGOS-Bench, the first dedicated benchmark for evaluating whether general-purpose Vision-Language Models (VLMs) can integrate aerial discoveries and ground-level verification through UAV-UGV cooperation. We further provide AGOS-Dataset as the companion resource of exemplary trajectories constructed by an automatic pipeline. It consists of 7.7k episodes for searching objects of diverse categories and attributes, spanning three difficulty levels. To address the AGOS task, we propose AGOS-Agent, a training-free and tool-augmented approach. The agentic method relieves VLMs from complex and dynamic coordination via a deliberate search-handoff-verify cooperation protocol, only demanding VLMs for scene understanding and decision-making. Extensive experiments on nine VLMs show that AGOS-Agent improves overall success rate for eight of the nine evaluated backbones while reducing decision steps for all nine. On the hard split, the SR and SPL of Gemini-3.6-Flash increase from 8.6% to 55.7% and from 7.6% to 44.0%, respectively.",
-   "affiliations": [],
+   "affiliations": [
+    "National University of Defense Technology"
+   ],
    "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "institutions": [
+    "National University of Defense Technology"
+   ],
+   "institution_ids": [
+    "05d2yfz11"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08402",
@@ -15958,14 +16618,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08636v1",
    "abstract": "Egocentric 4D interaction forecasting aims to anticipate both where future interactions will occur in 3D and how the human body will move to realize them, providing an important capability for assistive robotics and human-computer interaction. Existing methods struggle to translate semantic understanding into precise continuous 3D localization and to balance motion diversity with structural consistency in pose forecasting. More fundamentally, these tasks are often modeled separately, leaving the continuous geometric and temporal correspondence between interaction locations and body motion insufficiently captured. To address these challenges, we introduce Coherent4D, a large-scale egocentric dataset for continuous 4D interaction forecasting, comprising approximately 233K samples across three domains. Each sample pairs a sequence of future 3D interaction locations with corresponding full-body poses, aligned in time and expressed in a shared coordinate system. We also provide evaluation metrics in continuous space. Building on this formulation, we propose HIGFlow, a Hand Interaction Guided Residual Flow framework that models forecasting as a cascaded where-to-how process. HIGFlow first forecasts continuous future interaction locations by combining semantic grounding with short-horizon visual dynamics, and then uses the predicted location sequence to condition a deterministic motion anchor and residual Flow Matching for diverse yet structurally consistent full-body motion forecasting. Extensive experiments across all three domains demonstrate consistent improvements over representative baselines on both location and pose forecasting, while ablations validate the contributions of the proposed components. The project page is available at https://corrineqiu.github.io/from-where-to-how/.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Institute of Technology",
+    "Shandong University",
+    "Peng Cheng Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology",
+    "Shandong University",
+    "Peng Cheng Laboratory"
+   ],
+   "institution_ids": [
+    "01yqg2h08",
+    "0207yh398",
+    "03qdqbt06"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08636",
@@ -16261,14 +16956,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08730v1",
    "abstract": "While 3D Gaussian Splatting (3DGS) has emerged as a powerful representation for real-time novel view synthesis, rendering high-fidelity scenes often relies on a massive number of Gaussian primitives, incurring substantial storage and computational overhead. Existing simplification techniques are largely intrusive, requiring training-time pruning, architectural modifications, or computationally expensive per-scene fine-tuning. These drawbacks limit their deployment on off-the-shelf pretrained models. In this paper, we propose CVT-GS, a novel optimization-free post-hoc simplification framework that directly compresses trained 3DGS scenes without sacrificing visual fidelity. Our approach first constructs spatially coherent cells over Gaussian centers via a geometry-aware Centroidal Voronoi Tessellation (CVT). Subsequently, a lightweight neural cell merger predicts the geometry and appearance of a single, highly representative Gaussian primitive for each cell under differentiable rendering supervision. By formulating simplification as a rendering-aware many-to-one merging process rather than naive primitive pruning, CVT-GS outputs a standard 3DGS scene that is seamlessly compatible with existing renderers. Experiments on various datasets demonstrate the superiority of our method. Notably, when achieving a 100-fold reduction in Gaussian points, our method operates 12 times faster than state-of-the-art methods while improving the PSNR by 1.3 dB.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beijing Institute of Technology",
+    "Peking University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Beijing Institute of Technology",
+    "Peking University"
+   ],
+   "institution_ids": [
+    "01skt4w74",
+    "02v51f717"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08730",
@@ -16599,14 +17335,60 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08805v1",
    "abstract": "Preoperative evaluation of trigeminal neuralgia (TN) often requires joint interpretation of structural MRI, which depicts the trigeminal nerve and surrounding cisternal anatomy, and time-of-flight MRA, which highlights vascular structures. Although MRI-MRA fusion is clinically attractive for visualizing neurovascular compression, this task is poorly captured by conventional whole-brain registration evaluation because the clinically relevant target is a small trigeminal ROI, vessel annotations are partial and clinically focused, local TOF-MRA contrast is variable, and field-of-view mismatch can limit deformable alignment. We formulate TN MRI-MRA fusion as an ROI-centered neurovascular registration-evaluation problem and construct a benchmark from 149 patients with clinician-annotated bilateral trigeminal ROIs. Six representative registration pipelines were evaluated using local image-based metrics, segmentation-derived vessel-localization metrics, prediction-volume analysis, and contrast- and FOV-stratified comparisons. Conventional evaluation summaries were often misleading: local image similarity, vessel-background separability, and downstream vessel localization did not co-rank methods; one-sided vessel distances were strongly affected by predicted vessel extent under partial annotations; and local MRA contrast determined when vessel-separability metrics were informative. Deformable refinement provided only a small, FOV-dependent benefit over affine alignment, while reader review showed that locally favorable vessel distances could coexist with globally implausible registrations. These findings indicate that TN MRI-MRA registration should be evaluated as a local, vessel-aware, contrast-sensitive, and FOV-aware visualization task rather than as generic multimodal brain registration. Our code is publicly available at https://github.com/jhuldr/TN-Reg-Benchmark.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Johns Hopkins University",
+    "Johns Hopkins Medicine"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Johns Hopkins University",
+    "Johns Hopkins Medicine"
+   ],
+   "institution_ids": [
+    "00za53h95",
+    "037zgn354"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08805",
@@ -16703,14 +17485,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08818v1",
    "abstract": "Person identification from millimeter-wave (mmWave) point clouds has mainly relied on gait. Indoor walking, however, is often brief and interrupted, while other activities of daily living (ADLs) may provide complementary identity information. We investigate identification across seven ADLs using mm-ADL, a new point-cloud dataset collected from 11 subjects under a controlled protocol. This extension introduces heterogeneous states and transitions whose spatial and temporal characteristics vary with activity. We therefore study whether activity can provide useful context for learning identity representations. We propose an activity-conditioned framework in which a human activity recognition router dispatches each clip to an activity-specific identity expert. The framework is implemented as a supervised mixture of experts, using a dual-stream static-dynamic PointNet (DS-SDPNet) to combine time-aggregated spatial structure with frame-to-frame information. We evaluate closed-set identification (ID) and subject-disjoint re-identification (ReID). With learned hard routing, ID accuracy increases from 62.1% to 68.0%. In a two-occupant ReID setting, hard routing increases mAP from 57.2% to 75.4% and Rank-1 accuracy from 59.1% to 82.1%. Under a matched gallery partition, activity-specific experts also outperform a shared embedding, showing that the gain extends beyond restricting the gallery. These results support the feasibility of using ADLs beyond gait for identification and the value of activity conditioning under controlled indoor conditions.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Ottawa"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Ottawa"
+   ],
+   "institution_ids": [
+    "03c4mmv16"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08818",
@@ -16906,14 +17717,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08867v1",
    "abstract": "Reasoning segmentation converts an implicit linguistic conclusion into a precise mask, requiring both semantic identification and spatial grounding. Existing MLLM-segmenter interfaces either use a special trigger or compress both signals into one context, although they receive different supervision and fail differently. This coupling obscures whether a failure arises from target interpretation or from localization. We present SeGDeP, an explicit what-where interface. A semantic prompt branch and an independent geometric projection path transform resolved MLLM states into semantic features and a DETR-predicted box, which jointly condition a SAM 3 mask decoder. Training first aligns this executable interface, then uses group reward-decoupled policy optimization (GDPO) to balance format, box-IoU, and mask-IoU feedback. SeGDeP-4B reaches 82.7 average cIoU over eight RefCOCO-family splits and 66.0/59.6 gIoU on ReasonSeg val/test while adapting only 0.38% of Qwen3-VL parameters through LoRA. Controlled stage-wise ablations, gradient diagnostics, and prompt interventions further show that the two paths develop complementary semantic and geometric specialization rather than duplicating the same evidence.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Xidian University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Xidian University"
+   ],
+   "institution_ids": [
+    "05s92vm98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08867",
@@ -17234,14 +18074,51 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.08999v1",
    "abstract": "Partially Relevant Video Retrieval (PRVR) retrieves untrimmed videos when queries describe only short moments. Although recent methods improve local representations, uncertainty modeling, and global context, final ranking often still trusts the strongest local response; a coincidentally similar fragment can therefore produce an unsupported peak. We identify this failure as the query-agnostic concentration bottleneck and propose TRACE, a score-level evidence verification operator for PRVR. Given a query and global video registers, TRACE activates query-relevant registers, routes their support to frame-level evidence, and smoothly marginalizes alternative query-to-register-to-frame paths before localized temporal selection. Unlike representation-level feature fusion, TRACE uses this evidence only as a query-conditioned residual calibration of the original local score. On ActivityNet Captions, Charades-STA, and TVR, TRACE achieves the best SumR on all three benchmarks and improves the DreamPRVR backbone by 1.2, 1.1, and 1.5 points, respectively. Ablation, routing-corruption, hard-negative, and cross-backbone transfer analyses support the interpretation that the gains arise from query-conditioned evidence verification rather than a generic score offset.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Electronic Science and Technology of China",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Hong Kong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Electronic Science and Technology of China",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Hong Kong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "04qr3zq92",
+    "050h0vm43",
+    "00q4vv597"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08999",
@@ -18296,7 +19173,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.05506",
@@ -18336,7 +19213,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.05507",
@@ -18676,7 +19553,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.05588",
@@ -18710,7 +19587,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.05783",
@@ -19394,14 +20271,40 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2609.06590v1",
    "abstract": "Mixture of Prompt Experts (MoPE) adapts multimodal transformers through input-dependent prompt composition, while retaining a fixed prompt length. We investigate a layer-wise gating extension in a binary chest X-ray classification pilot study. The controller predicts a retention ratio for each sample, averages these ratios within a mini-batch, and uses the resulting integer length to truncate the static and mixed visual prompts. Retained mixed prompts are also scaled by the individual ratios. In one recorded run per configuration, the gated model reached a best validation accuracy of 0.8996, compared with 0.8969 for the fixed-length baseline; the corresponding final values were 0.8963 and 0.8802. The exported gate statistics imply a retained length of one at all recorded training points, relative to a configured maximum of six. This reduces the complete visual sequence from 210 to 200 tokens, but no direct runtime measurements establish an acceleration benefit. Report-derived labels, report text as input, sequential data partitioning, and the absence of repeated controlled experiments limit interpretation. The findings document prompt shortening under the configured gate penalty; they do not establish sample-specific length allocation, superiority over fixed short prompts, or clinical utility. Code is available at: https://github.com/jingtaolei/mope-dynamic-prompt-truncation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Central South University",
+    "Hong Kong Baptist University",
+    "University of Minnesota"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Central South University",
+    "Hong Kong Baptist University",
+    "University of Minnesota"
+   ],
+   "institution_ids": [
+    "00f1zfq44",
+    "0145fw131",
+    "017zqws13"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06590",
@@ -19526,14 +20429,34 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2609.06746v3",
    "abstract": "Latent visual reasoning aims to perform multimodal reasoning through hidden-state computation rather than explicit textual chains of thought. However, visual information being present in a latent state does not imply that the model actually relies on that state when producing its answer, especially when alternative image-conditioned paths remain available. We introduce Causal Visual Recurrent Reasoning (CVRR), which preserves pretrained visual competence while making recurrent computation the required image-conditioned path to prediction. CVRR initializes recurrence from the question hidden state after the pretrained vision-language model has incorporated the image, then repeatedly updates this state while re-reading the same fixed visual evidence. Before decoding, visual states and the original multimodal KV cache are removed so that only the final recurrent state carries image-conditioned information to the answer. Across the $V^*$, MMVP, BLINK, and MME-RealWorld-Lite benchmarks, CVRR retains strong performance under this strict interface, while compatible latent reasoners fail to recover comparable visual competence even when retrained under the same constraint. Causal interventions further show that predictions remain sensitive to recurrent content when the question is held fixed, and that persistent visual evidence causally revises the recurrent trajectory. These results distinguish latent informativeness from latent computation that is actually used for prediction.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Korea University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Korea University"
+   ],
+   "institution_ids": [
+    "047dqcg40"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.06746",
@@ -19748,14 +20671,43 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2609.07009v1",
    "abstract": "Multimodal continual learning has recently shown great potential for developing agents with human-like intelligence by continuously learning new tasks across multiple modalities. However, existing methods typically assume that the set of modalities per task is predefined and fixed. In this paper, we investigate a more realistic learning setting, referred to as dynamic multimodal continual learning, in which the set of modalities may vary across tasks rather than remaining fixed. This setting involves two primary challenges: (i) spatio-temporal catastrophic forgetting and (ii) adaptive multimodal fusion. To address these challenges, we propose NeuCME (as shorthand for Neural Combinatorics of Multiple Experts), a novel framework designed to effectively learn and integrate knowledge across tasks with varying modalities. The proposed NeuCME model comprises three key components, namely modality-combinational rehearsal, multi-gated mixture-of-experts, and task relevance-guided distillation. Furthermore, we formulate an evaluation metric to quantify the dynamism of task sequences and then set up a comprehensive benchmark with different degrees of dynamism. Extensive experiments using four real-world datasets demonstrate that the proposed NeuCME outperforms state-of-the-art methods markedly.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sichuan University",
+    "China University of Petroleum, Beijing"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Sichuan University",
+    "China University of Petroleum, Beijing"
+   ],
+   "institution_ids": [
+    "011ashp19",
+    "041qf4r12"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07009",
@@ -20064,7 +21016,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07213",
@@ -20240,7 +21192,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.07313",
@@ -21117,7 +22069,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.08153",

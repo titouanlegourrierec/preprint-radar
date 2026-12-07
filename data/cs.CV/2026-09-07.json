@@ -22,14 +22,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.04276v1",
    "abstract": "Vision-language models (VLMs), such as CLIP, have achieved strong performance across multimodal tasks by aligning visual and textual representations in a shared embedding space. As VLMs are increasingly used for high-stakes domains, failure prediction becomes critical for risk-aware deployment and human intervention. Existing failure prediction methods typically rely on confidence scores or auxiliary classifiers. Although these methods are effective on predicting VLM failures, they provide limited interpretability. In this work, we investigate the use of Sparse Autoencoders (SAEs) for interpretable failure prediction in VLMs. We formulate failure prediction as a classification task over sparse SAE latent activations and introduce a three-stage failure-aware training pipeline that encourages the learned latent directions to remain interpretable while becoming more informative for failure prediction. Our experiments show that the resulting framework outperforms the evaluated baselines in failure prediction. Further analysis suggests that failure-aware training encourages SAE latent directions to capture more class-specific concepts. We also use the SAE to provide a concept-level analysis of how model representations change during failures, revealing a shift from class-specific concepts toward more ambiguous or style-related concepts. Finally, we explore how the learned SAE latent directions can support runtime failure recovery.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Wayne State University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Wayne State University"
+   ],
+   "institution_ids": [
+    "01070mq45"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.04276",
@@ -1581,14 +1601,44 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.04709v1",
    "abstract": "Text-guided diffusion editing raises disinformation concerns, making reliable image provenance essential. While watermarks are commonly used for this purpose, most methods carry a fixed ID that cannot explain what was changed and which prompt produced it. Furthermore, under open-source white-box access, attackers can easily locate and remove watermarks added as separate modules. Targeting this setting, we propose AngelFingerprint, a novel watermarking framework ensuring edit traceability, explainability, and white-box stealthiness. It integrates a LoRA into the diffusion model to embed the editing prompt's CLIP text embedding directly into the model's weights. An extractor then recovers this embedding from the image pixels alone. This semantic payload explains the edit, while the weight-integrated design makes it hard to detect and isolate even under full white-box access. Two techniques make this possible: a velocity-alignment anchor that preserves edit quality, and a specially designed frequency filter that keeps the watermark imperceptible yet recoverable and robust. On the MagicBrush dataset, our extractor achieves 86% top-1 accuracy in a 200-way prompt retrieval, versus 20% for prompt inversion.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "National Taiwan University",
+    "National Institute of Informatics"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "National Taiwan University",
+    "National Institute of Informatics"
+   ],
+   "institution_ids": [
+    "05bqach95",
+    "04ksd4g47"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.04709",
@@ -1617,14 +1667,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.04716v1",
    "abstract": "Visual counting is commonly formulated at the instance level, aiming to estimate how many objects of a queried category appear in an image. However, real-world counting often involves higher-level semantic units formed by multiple instances, such as a bunch of grapes, a stack of plates, or a pair of shoes. This exposes a key limitation of existing counting formulations, which mainly focus on what to count, while largely overlooking at which semantic unit to count. We introduce Group-Individual Object Counting (GIC), a new setting that requires models to count both individual objects and semantic groups within a unified framework. To support this new task, we present BunchCount, a real-world benchmark with 1,330 images, 89,254 individual annotations, and 11,065 group annotations. BunchCount provides paired individual-group annotations within the same image and explicitly records containment relations between each group and its constituent individuals. Experiments on BunchCount show that current advanced counting models perform well on individual instances but fail to count semantic groups more accurately. To mitigate semantic granularity conflict, we propose a counting-unit guided relational counting framework, which exploits group-individual containment relations to regularize cross-granularity representations during training. Our method substantially improves group-level counting while better preserving individual-level counting ability, establishing a strong baseline for counting beyond instances.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Huazhong University of Science and Technology",
+    "Shanghai Artificial Intelligence Laboratory",
+    "University of Liverpool"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Huazhong University of Science and Technology",
+    "Shanghai Artificial Intelligence Laboratory",
+    "University of Liverpool"
+   ],
+   "institution_ids": [
+    "00p991c53",
+    "03wkvpx79",
+    "04xs57h96"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.04716",
@@ -2867,14 +2955,54 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.04911v2",
    "abstract": "Interactive visual world models must distinguish observation from physical intervention. Camera motion reveals new surfaces, whereas intervention changes object motion, contact, and deformation. Current video world models are largely driven by appearance priors and often lose physical or spatial consistency over long horizons. We present TourPhysics, an online framework initialized from a single image and a declarative physical configuration. TourPhysics extends PhysOmni, our ACM Multimedia 2026 work, from finite physics-grounded video synthesis to persistent exploration and manipulation. TourPhysics combines deterministic simulation with video generation while assigning separate roles to simulator state, geometric evidence, generator controls, and appearance memory. For each action, the simulator computes a finite physical and camera trajectory before the corresponding observation is generated. Accepted observations publish the terminal state and update the appearance memory and subsequent generator controls, while the committed state and simulator geometry remain fixed throughout synthesis and retry. We further separate the simulator geometry used for projection and visibility from the relative depth used to condition the generator. A reference-anchored memory retrieves accepted static appearance through geometric cross-view correspondence and incorporates it through a bounded residual that reverts to the native path when no valid correspondence exists. On simulator-defined camera tours and object manipulations, TourPhysics follows prescribed camera and object trajectories more closely than the evaluated baselines, preserves the input scene, and reduces appearance drift during long-horizon revisits.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Fudan University",
+    "China Telecom",
+    "Nanjing University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Fudan University",
+    "China Telecom",
+    "Nanjing University"
+   ],
+   "institution_ids": [
+    "013q1eq08",
+    "03jgnzt20",
+    "01rxvg760"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.04911",
@@ -4034,14 +4162,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.05174v1",
    "abstract": "Explainability is increasingly seen as a crucial requirement in AI-based medical diagnosis, particularly in safety-critical clinical decision-making. Most existing explainability methods in healthcare operate in a post-hoc manner and are predominantly designed for unimodal data, which limits their applicability in increasingly prevalent multimodal diagnostic settings. This paper addresses the problem of self-explainable multimodal diagnosis by formulating it within the information bottleneck (IB) framework. We propose a unified learning paradigm that jointly optimizes predictive performance and modality-specific explainability by identifying the most informative elements inside each modality that contribute to diagnostic decisions. To enable tractable and stable optimization, we employ a matrix-based Renyi's α-order entropy functional under the assumption of sufficiently expressive encoders. Extensive experiments on representative medical datasets spanning heterogeneous modalities demonstrate that the proposed method consistently achieves strong diagnostic performance, including an absolute accuracy improvement of 9.1 percentage points on the iCTCF dataset. Moreover, the learned explanations provide transparent and modality-aware insights into feature relevance, thereby improving both the explainability and generalization.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Leiden University",
+    "Vrije Universiteit Amsterdam",
+    "Purdue University West Lafayette",
+    "University of Oslo",
+    "UiT The Arctic University of Norway"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "institutions": [
+    "Leiden University",
+    "Vrije Universiteit Amsterdam",
+    "Purdue University West Lafayette",
+    "University of Oslo",
+    "UiT The Arctic University of Norway"
+   ],
+   "institution_ids": [
+    "027bh9e22",
+    "008xxew50",
+    "02dqehb95",
+    "01xtthb56",
+    "00wge5k78"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.05174",
@@ -4114,7 +4283,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.05210",
@@ -5078,14 +5247,59 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.05416v2",
    "abstract": "We study the problem of generating a compositional 3D representation of a cluttered scene containing hundreds of objects. The goal is to represent the scene as a collection of individual object meshes placed in a shared world frame, as required by downstream applications such as gaming, AR/VR, simulation, and robotics. This task is challenging in densely cluttered scenes, where objects heavily occlude one another and each view reveals only a fraction of their geometry. Geometry-based approaches typically reconstruct the scene as a single representation and leave incomplete geometry in occluded regions, while existing compositional methods with generative priors are largely limited to relatively simple scenes. We show that complex scenes with hundreds of objects can instead be generated compositionally by adapting a strong single-object 3D generative prior to multi-view observations. We instantiate this paradigm with Pixal3D, extending it with a multi-view conditioning pathway that grounds object generation in multiple posed observations. Although the model is finetuned entirely on single objects in canonical space, it generalizes to large scenes with severe occlusion without any scene-level training, demonstrating the feasibility and scalability of this paradigm. We further introduce UE-MeshyScene, a photorealistic benchmark of densely cluttered scenes with hundreds of objects, per-object annotations, and ground-truth meshes. Across single-object, controlled multi-object, and UE-MeshyScene evaluations, our method consistently outperforms prior approaches, with larger gains as scene complexity and occlusion increase. Finally, we demonstrate broader applicability by converting generated 3DGS worlds, such as Marble and HY-World 2.0, into compositional mesh scenes.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Tokyo"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Tokyo"
+   ],
+   "institution_ids": [
+    "057zh3y96"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.05416",
@@ -5577,14 +5791,34 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2609.04277v1",
    "abstract": "Vision-language-action (VLA) policies have shown strong potential for general-purpose robotic manipulation, but they can still fail unpredictably during long-horizon execution, making reliable failure detection essential for safe deployment. Existing methods either rely on visual models that typically detect failures only after erroneous actions have occurred, or use lightweight proactive detectors trained on VLA internal representations. However, these proactive methods are often supervised with trajectory-level labels, causing normal pre-failure behavior in unsuccessful trajectories to be incorrectly labeled as failure. This supervision mismatch introduces label noise and limits both trajectory-level detection accuracy and precise timestamp-level failure localization. In this work, we study fine-grained timestamp-level VLA failure detection while addressing the cost of dense annotation. We propose a data-efficient framework that first leverages unlabeled VLA action chunks to construct action-derived weak supervision signals, capturing abnormal patterns such as inconsistent consecutive chunks, frozen or idle actions, and aggressive random motions. We then use active learning to select only the most uncertain trajectories for timestamp-level annotation and fine-tune the detector with these informative labels. Experiments across multiple VLA policies show that our method improves both timestamp-level and trajectory-level failure detection performance.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Wayne State University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Wayne State University"
+   ],
+   "institution_ids": [
+    "01070mq45"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.04277",
@@ -6138,7 +6372,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.04545",

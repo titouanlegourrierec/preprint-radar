@@ -36,14 +36,75 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06918v3",
    "abstract": "Vision-language-action models are typically built on a simple premise: perception is first compressed by visual encoders, and action reasoning begins only afterwards. Yet manipulation often hinges on precisely the visual signals most vulnerable to this abstraction, e.g., local geometry, boundaries, depth, and subtle state changes. This raises a fundamental question: should action policies inherit a fixed visual endpoint, or directly access evolving visual computation? We introduce NEO-VLA, a structurally encoder-free vision-language-action framework. Images are tokenized by lightweight patch convolutional layers and evolve jointly with language throughout the backbone, allowing a flow-matching action expert to draw from instruction-conditioned visual representations at different depths. This simple change reveals a consistent pattern. Native architectures outperform encoder-based counterparts under controlled comparisons; full fine-tuning reduces but does not erase the gap, and additional scale alone cannot recover it. More strikingly, layer-wise probing shows that the action-critical signals often peak well before the final visual representation. Across diverse manipulation settings and distribution shifts, NEO-VLA consequently achieves stronger and more robust control. Together, these results suggest that embodied control benefits from access to visual representations across the computational hierarchy, rather than a fixed encoder output.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanyang Technological University",
+    "Sensetime"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    null,
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nanyang Technological University",
+    "SenseTime"
+   ],
+   "institution_ids": [
+    "02e7b5302",
+    "049wsmj07"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06918",
@@ -835,14 +896,35 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06796v1",
    "abstract": "Few-step distillation offers efficient generation with diffusion and flow models, but preserving quality with only a few sampling steps remains challenging. Distribution-matching methods via score distillation provide a strong foundation, yet they rely on accurately tracking the student's changing distribution. At intermediate generation steps in few-step sampling, student-score estimation can be difficult, and commonly used estimators may describe a different distribution from the one used to update the student. Flow matching allows a more flexible approach to supervision through velocity fields constructed from the student's sampling process. Building on this perspective, we introduce Velocity Adversarial Distillation (VAD), which uses a learned critic to compare student and teacher fields and turn their disagreement into feedback for learning. VAD unifies score distillation, Fisher-based matching, and moment matching, also explaining existing heuristic MMD updates and delivering new training objectives. We further develop VA-TDM, which follows trajectory distribution matching: providing supervision for partial denoising along the student trajectory. Beyond this, VA-TDM combines transition-aware online velocity learning and dual-form VAD supervision across intermediate student transitions. Extensive results show that VA-TDM is powerful for learning few-step generators, achieving state-of-the-art four-step performance in both text-to-image and text-to-video generation across various backbones and scaling effectively to 33B MiniMax-H3. In particular, our VA-TDM-H3 notably outperforms the few-step Fast-H3 and is closer to the original many-step H3 according to human preference.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology",
+    "Chinese University of Hong Kong, Shenzhen"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology",
+    "Chinese University of Hong Kong, Shenzhen"
+   ],
+   "institution_ids": [
+    "00q4vv597",
+    "02d5ks197"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06796",
@@ -1268,14 +1350,138 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06728v1",
    "abstract": "Streaming video understanding requires models to repeatedly decide whether to respond or continue observing. Recently, Group Relative Policy Optimization (GRPO) has been applied to this setting, with existing approaches emphasizing reward design while retaining a single trajectory-level advantage across turns. Such shared credit can reinforce redundant replies after earlier successes and discourage useful follow-ups after earlier failures. We propose TurnWise, a turn-level GRPO framework that aligns learning with individual streaming decisions. TurnWise addresses the mismatch between trajectory-level feedback and turn-level interaction, promoting informative responses and reducing redundancy. Specifically, turn-level credit assignment uses silence-completed prefix scoring to construct group-relative advantages from each decision's remaining return, separating its learning signal from earlier rewards. Turn-mean policy optimization averages token losses within each turn and then across turns, giving response and waiting decisions equal weight regardless of output length. These complementary designs improve streaming policy learning without a learned critic or additional rollouts. Extensive experiments show our method outperforms prior RL approaches for streaming video understanding.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Fudan University",
+    "Jingdong",
+    "Shanghai Innovation Institute",
+    "Shanghai Artificial Intelligence Laboratory",
+    "Stanford University",
+    "Peking University",
+    "Hong Kong University of Science and Technology",
+    "University of Tokyo",
+    "University of Hong Kong",
+    "Chinese University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     9
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Fudan University",
+    "Jingdong",
+    "Shanghai Innovation Institute",
+    "Shanghai Artificial Intelligence Laboratory",
+    "Stanford University",
+    "Peking University",
+    "Hong Kong University of Science and Technology",
+    "University of Tokyo",
+    "University of Hong Kong",
+    "Chinese University of Hong Kong"
+   ],
+   "institution_ids": [
+    "013q1eq08",
+    "01dkjkq64",
+    "01fatbw66",
+    "03wkvpx79",
+    "00f54p054",
+    "02v51f717",
+    "00q4vv597",
+    "057zh3y96",
+    "02zhqgq86",
+    "00t33hh48"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06728",
@@ -1306,14 +1512,67 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06701v1",
    "abstract": "Deep learning methods for pathology are constrained by the limited availability and high cost of large-scale pixel-level annotations. Synthetic data can alleviate this limitation, but existing pipelines often lack reliable quality control and remain weakly connected to downstream analysis. To address these issues, we propose a three-stage framework that integrates automated data screening, generative representation learning, and efficient adaptation to downstream tasks. First, we develop a pathology agent system to assess image quality and filter samples, resulting in TCGA-200K, a dataset containing 217,030 pathology patches selected from the public TCGA repository. Second, we train a generative model on the screened data. In addition to image synthesis, its backbone learns structural and semantic representations that can be transferred to downstream tasks. Third, we adapt the pretrained generative backbone to semantic segmentation using a lightweight task-specific head. We further introduce PathSeg-380K, a semantic segmentation dataset with expert annotations for approximately 380,000 cells across 12 cell types. Experiments on multiple pathology datasets show that the proposed framework achieves state-of-the-art segmentation performance. Our code is publicly available at https://github.com/script-Yang/Agent-GenPath.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "University of Hong Kong",
+    "Sun Yat-sen University",
+    "Sun Yat-sen Memorial Hospital",
+    "Imperial College London"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "University of Hong Kong",
+    "Sun Yat-sen University",
+    "Sun Yat-sen Memorial Hospital",
+    "Imperial College London"
+   ],
+   "institution_ids": [
+    "050h0vm43",
+    "02zhqgq86",
+    "0064kty71",
+    "01px77p81",
+    "041kmwe10"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06701",
@@ -2240,14 +2499,117 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06471v1",
    "abstract": "Radiologists interpret computed tomography (CT) scans by jointly determining what a finding represents and where it lies in three-dimensional (3D) anatomy. However, CT models have treated CT interpretation and 3D segmentation as separate tasks, leaving textual findings spatially unverifiable and overlooking potential synergy between clinical understanding and spatial perception. Here we present HoloCT, a generalist 3D foundation model unifying CT interpretation and voxel-level segmentation by jointly modelling whole-volume context and fine-grained anatomical detail, providing 3D masks as evidence. We curated HoloDATA, comprising 195,921 CT scans from 73 public datasets and six clinical cohorts, with 6.2 million instruction dialogues and 2.8 million CT-mask pairs. Across 346 tasks spanning segmentation, lesion screening, visual question answering, and report generation on 61 internal and 12 external datasets, HoloCT outperformed specialist and foundation models. In multicentre validation across 11,455 clinical CT scans from five hospitals, HoloCT outperformed competing models in lesion segmentation and report generation by 18.2 and 15.3 points. It also achieved 85.1% mean accuracy in screening thyroid tumours and colon lesions, exceeding all four participating radiologists in a retrospective reader study. Further analyses revealed bidirectional semantic-spatial synergy: language-guided segmentation delineated unseen anatomical structures and lesions as well as diffuse free-text findings, outperforming the leading approach by 22.1 points, whereas prompting the model to generate corresponding 3D masks alongside its textual outputs significantly improved interpretation performance. HoloCT shows that clinical understanding and spatial perception can be learned together within a single foundation model and offers a path towards more accurate and reliable CT analysis.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Alibaba DAMO Academy",
+    "Tsinghua University",
+    "First Affiliated Hospital Zhejiang University",
+    "Peking University",
+    "Sir Run Run Shaw Hospital",
+    "Zhejiang University",
+    "Fudan University",
+    "Zhongshan Hospital",
+    "Ningbo University Affiliated Hospital",
+    "Guizhou Provincial People's Hospital"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     8
+    ],
+    [
+     8
+    ],
+    [
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "institutions": [
+    "Alibaba Group",
+    "Tsinghua University",
+    "First Affiliated Hospital Zhejiang University",
+    "Peking University",
+    "Sir Run Run Shaw Hospital",
+    "Zhejiang University",
+    "Fudan University",
+    "Zhongshan Hospital",
+    "Ningbo University Affiliated Hospital",
+    "Guizhou Provincial People's Hospital"
+   ],
+   "institution_ids": [
+    "0448px924",
+    "03cve4549",
+    "05m1p5x56",
+    "02v51f717",
+    "00ka6rp58",
+    "00a2xv884",
+    "013q1eq08",
+    "032x22645",
+    "045rymn14",
+    "046q1bp69"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06471",
@@ -2272,17 +2634,34 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Analytics on video archives are bottlenecked by decoding. In a dense pipeline that runs a detector on every frame, decoding is a small fraction of the runtime, but once the detector is restricted to selected frames, decoding takes over as the main cost. We introduce CoDecide, a retrospective analytics system that only decodes the frames where new content appears, using signals from the compressed bitstream to find them. Motion tells us something is moving, but not whether it is new to the scene or has been there the whole time. To make that distinction, we supervise a lightweight compressed-domain student on a label-free novelty signal from a frozen DINOv2 teacher, which fires on semantically new regions rather than on any motion. Consequently, the student model generalizes to new camera deployments without requiring per-camera retraining. At inference, it decides which frames to decode and which regions to reconstruct. Detections from the decoded frames are propagated to the skipped frames using motion vectors. We evaluate CoDecide with a leave-one-dataset-out protocol on VIRAT, MEVA, and ShanghaiTech. Against a dense per-frame detector, CoDecide recovers more moving-object detections than prior compressed-domain selectors at an equivalent decoding budget, outperforming even a competitor trained directly on the target camera. CoDecide runs 15 to 24x faster than a pipeline that decodes and detects every frame. Code is available at https://github.com/shristy51/CoDecide.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Aalborg University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Aalborg University"
+   ],
+   "institution_ids": [
+    "04m5j1k67"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06455",
@@ -2307,17 +2686,28 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Background/Objectives: CNNs perform well in retinal disease classification from spectral-domain optical coherence tomography (SD-OCT), but whether EfficientNet's natural-image scaling hierarchy transfers to medical-image transfer learning at fixed resolution remains unclear. This study evaluates EfficientNet-B0-B7 for four-class SD-OCT classification and accuracy-efficiency trade-offs. Methods: Eight ImageNet-pretrained variants (4.05-64.10M instantiated backbone parameters) were evaluated at 224x224 on the Kermany dataset. Grayscale images were replicated to RGB and processed using model-embedded preprocessing and augmentation. Training comprised frozen-backbone head training followed by partial fine-tuning. Metrics covered classification, discrimination, efficiency, and visual analyses. Results: Test accuracy varied non-monotonically from 95.93% (B0) to 96.95% (B1); B7 achieved 96.73%. B1 had the highest accuracy and Drusen F1 (0.8780), while B7 had Drusen F1 of 0.8720 and the highest Drusen recall (0.9177). Drusen had the lowest F1 across all variants and contributed 82.2% of the summed squared deviation in class-specific F1; class ranking remained Normal > CNV > DME > Drusen. The OCT accuracy ranking differed from the reported ImageNet hierarchy, where B7 ranked first. The accuracy-to-parameter ratio fell from 19.82 to 1.48 percentage points per million total parameters. The final train-test gap had a weak, non-significant association with test accuracy (r = 0.26, p = 0.53). Conclusions: Larger EfficientNet variants did not consistently improve SD-OCT classification. B1 achieved the highest accuracy and Drusen F1, whereas B7 showed a secondary accuracy recovery at greater model size and CPU latency, indicating task and protocol dependent scaling effects. As cross-partition duplicates have not been independently audited, results are conditional on the supplied split.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "State University of Tetova"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "State University of Tetova"
+   ],
+   "institution_ids": [
+    "01e4kx996"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06452",
@@ -2903,14 +3293,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06302v1",
    "abstract": "Fine-grained action understanding requires vision-language models to ground what an agent does, how it acts, and why it acts in spatio-temporal evidence. However, richer supervision can backfire: fine-tuned models may generate detailed action descriptions grounded in static scenes and salient objects rather than motion, a failure we call Environment-Grounded Action Hallucination (EGAH). To mitigate EGAH, we propose Staged Attention Rectification and Reinforcement (STARR), an action-centric video-text alignment framework that breaks scene-action shortcuts through Action-Environment Dissociation and reinforces action-focused grounding with an Attention Consistency Reward within Group Relative Policy Optimization. We further construct FineActionR&R, combining temporally localized captions with hierarchical and temporal-causal reasoning data. Built on Qwen2.5-VL-7B, FineActionVLM-R1 improves average MotionBench accuracy by 3.01 percentage points over its base model and achieves 91.50% on HAU-MCQ-Bench. Qualitative comparisons further indicate more faithful fine-grained action descriptions with fewer environment-induced hallucinations.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Engineering University",
+    "South China Normal University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Engineering University",
+    "South China Normal University"
+   ],
+   "institution_ids": [
+    "03x80pn82",
+    "01kq0pv72"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06302",
@@ -3266,17 +3679,35 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Characterizing Multi-Energy X-ray Transmission (XRT) hyperspectral images presents significant challenges for traditional classification frameworks due to high-dimensional redundancy and non-linear spectral overlaps. Although manifold learning techniques such as UMAP enhance spectral representation by preserving non-linear correlations, they do not explicitly utilize the geometric structure of the embedded manifold for segmentation. This study introduces a hybrid architecture that integrates topological features derived from persistent homology with convolutional and graph neural networks. The approach computes Vietoris-Rips persistent homology on UMAP-projected superpixel point clouds to capture H 1 cyclic structures that encode spectral heterogeneity. These topological descriptors are combined with pixel-level CNN features through a broadcasting mechanism that propagates superpixel-level graph representations to full spatial resolution. Experimental results on XRT multi-energy imagery demonstrate that the proposed hybrid model significantly outperforms both CNN-only and superpixel-pooling fusion baselines, suggesting that topological features provide complementary discriminative information to local spectralspatial descriptors.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Laboratoire Jean Kuntzmann"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Laboratoire Jean Kuntzmann"
+   ],
+   "institution_ids": [
+    "04ett5b41"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06230",
@@ -3300,17 +3731,31 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Deep learning can classify crop diseases accurately from benchmark leaf images, but centralized training requires farms to share raw data, and predictions without explanations offer limited support for treatment decisions. We present FedXCrop, a federated crop disease classification pipeline that quantitatively evaluates explanations of the aggregated global model. A MobileNetV2 model trained centrally on PlantVillage achieved 99.38% test accuracy (standard deviation 0.05 over three seeds) on a fixed test set of 5,428 images across 38 classes. Federated models initialized with ImageNet weights were trained for 30 rounds across five clients. FedAvg achieved 98.81% accuracy with identically distributed clients and 98.81%, 98.59%, and 97.78% under Dirichlet label skew (alpha = 1, 0.5, and 0.1, respectively). FedProx was not significantly different from FedAvg at any heterogeneity level (McNemar p > 0.3). Grad-CAM and SmoothGrad explanations were evaluated on 380 test images. Both attributed more energy to the leaf than chance (0.70-0.78 versus 0.60), while Grad-CAM maps from federated and centralized models showed Spearman correlations of 0.74-0.76. Agreement decreased as heterogeneity increased, lesion localization was only modestly above chance, and a model-randomization test indicated that SmoothGrad maps depended substantially on image structure rather than learned parameters. In this setting, label skew reduced federated accuracy by 0.6-1.6 percentage points relative to centralized training. FedAvg largely preserved Grad-CAM behavior, while FedProx provided no measurable benefit.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Vellore Institute of Technology University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Vellore Institute of Technology University"
+   ],
+   "institution_ids": [
+    "00qzypv28"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06221",
@@ -3997,14 +4442,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06113v1",
    "abstract": "Cross-modal retrieval (CMR) aims to bridge the semantic gaps between modalities by learning shared representations. Unfortunately, due to the dynamism and inconsistencies in real-world data acquisition, multimodal datasets frequently encounter severe modality incompleteness. Existing incomplete CMR methods adhere to a label-driven paradigm, relying heavily on categorical annotations as the semantic benchmark. However, label noise is difficult to avoid and often coexists with modality incompleteness. To address this challenge, we propose a novel semantic prior-guided framework for incomplete cross-modal retrieval with noisy labels, termed SPIRN. Specifically, SPIRN uses fixed semantic priors as a consistent reference for robust representation learning, noisy-label handling, and missing-modality completion. Based on this reference, Semantic Priors Guidance (SPG) establishes a stable category-level semantic space, Quality-aware Robust Learning (QRL) dynamically evaluates sample quality to distinguish clean samples from noisy ones and handles noise via reverse learning, Prior-guided Global Label Calibration (PGLC) rectifies corrupted annotations for refined supervision, and Confidence-driven Selective Imputation (CSI) recovers missing modalities from a cross-modal memory bank while filtering unreliable imputations with an increasing threshold. To the best of our knowledge, this is the first framework to jointly tackle the dual challenges of modality incompleteness and label noise in the CMR community. Extensive experiments on four widely used benchmark datasets demonstrate that SPIRN outperforms 11 state-of-the-art methods in various scenarios involving both missing modalities and noisy labels.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sichuan University",
+    "Northumbria University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Sichuan University",
+    "Northumbria University"
+   ],
+   "institution_ids": [
+    "011ashp19",
+    "049e6bc10"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06113",
@@ -4044,7 +4515,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
@@ -4324,14 +4795,60 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06083v1",
    "abstract": "Omni models answer questions about videos by jointly processing sampled frames and audio in one turn, with progress driven largely by scaling model size and omni training data. We ask whether a model needs to hear the audio directly at all, and present SleuthVLM, an agent harness built on a VLM that never hears the audio directly: speech will be transcribed into text, and the VLM will sleuth the video on its own without any predefined workflow. On four omni benchmarks with videos up to 90 minutes, SleuthVLM achieves the best average accuracy: 75.0%, 2.6 points above Gemini 3.8 Flash, and it also tops the Video-MME-v2 leaderboard with 77.8%; with an open-source 27B VLM, it beats all open-source omni models. We draw three findings: SleuthVLM beats a model that glances; hearing is not the bottleneck, agentic ability is; omni understanding needs better agentic ability, not just more omni data for modality alignment. So we provide a simple but effective starting point for doing omni video understanding. Omni understanding needs better agents, not just bigger models that hear.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Bristol",
+    "Ant Group",
+    "Tsinghua University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Bristol",
+    "Ant Group",
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "0524sp257",
+    "00g5w7n47",
+    "03cve4549"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06083",
@@ -4425,14 +4942,69 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06061v1",
    "abstract": "Recent video world models allow users to explore generated environments through camera navigation. Continuous hand motion provides a fine-grained action channel for interacting with the people and objects encountered during exploration. We present TouchéWorld, a framework that integrates gesture-driven interaction into a camera-controlled video world model. Given an initial image and a scene-description prompt, the model generates video conditioned on temporally aligned camera and hand controls. We construct joint camera--hand training data from heterogeneous egocentric videos through annotation completion, consistency-based filtering, and temporal alignment. Building on a pretrained camera-controlled world model, we combine spatial hand-skeleton conditioning with numerical hand-motion features through parameter-efficient adaptation. Causal adaptation and few-step distillation support chunk-level online generation, allowing users to update their controls based on generated visual feedback. We further introduce TouchéBench to evaluate hand-motion following, camera--hand coordination, online interaction, and object response. Together, these components establish a framework for studying continuous exploration and hand-driven interaction within generative worlds.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "East China Normal University",
+    "Centre National de la Recherche Scientifique",
+    "Université Paris Cité",
+    "Université Sorbonne Paris Nord",
+    "Laboratoire de Linguistique Formelle",
+    "Laboratoire d'Informatique de Paris-Nord",
+    "Dalian Jiaotong University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     6
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "institutions": [
+    "East China Normal University",
+    "Centre National de la Recherche Scientifique",
+    "Université Paris Cité",
+    "Université Sorbonne Paris Nord",
+    "Laboratoire de Linguistique Formelle",
+    "Laboratoire d'Informatique de Paris-Nord",
+    "Dalian Jiaotong University"
+   ],
+   "institution_ids": [
+    "02n96ep67",
+    "02feahw73",
+    "05f82e368",
+    "0199hds37",
+    "0223bz716",
+    "05g1zjw44",
+    "05gp45n31"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06061",
@@ -4681,7 +5253,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06042",
@@ -4709,14 +5281,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.06040v1",
    "abstract": "Underwater spatial reasoning depends on object boundaries and geometric cues that are obscured by scattering, color distortion, and low visibility. Existing underwater resources capture these cues through images, annotations, and depth maps, but provide fragmented supervision for vision-language models. We present a spatial data engine that connects visual appearance with object-level geometry through enhancement, 2D and geometry-assisted question generation, and expert filtering. It produces 4.27M QA pairs across five capability groups. We use this corpus to train USI-Brain and introduce an Underwater Prior-guided Rectifier (UPR) that applies gated corrections to visual features. USI-Bench evaluates the resulting capabilities with 6,525 held-out QA pairs. On its 15 task metrics, USI-Brain and USI-Brain + UPR improve over Qwen3-VL-8B-Instruct by 5.76 and 7.63 points on average, respectively, using signed differences on 100-point scales. Ablations show that geometry-assisted supervision improves depth and ordering by 4.8 and 6.1 points with UPR disabled, while UPR adds 18.0 points in scene description under matched training data. Both variants use raw images at evaluation. Across NautData, UWBench, and MarineEval, USI-Brain achieves the best or joint-best score on 28 of 32 metrics. Model weights and USI-Bench will be released at https://github.com/SKY-Zhu-91/USI-Brain.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Engineering University",
+    "Xiamen University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Engineering University",
+    "Xiamen University"
+   ],
+   "institution_ids": [
+    "03x80pn82",
+    "00mcjh785"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06040",
@@ -4854,17 +5458,34 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Motorized Two-Wheelers (MTWs) dominate personal transport across much of the Global South, yet remain largely overlooked in predictive perception research for autonomous driving and ADAS. We introduce MotoVerse, a benchmark for predictive perception from an MTW's ego-centric perspective. MotoVerse comprises 949 maneuver clips collected in dense, unstructured traffic and trajectory annotations for over 31,000 surrounding road agents, including over 16,000 MTWs, enabling two complementary tasks: Ego-Rider Maneuver Anticipation (ERMA) and Traffic Agent Trajectory Prediction (TATP). Each clip is further annotated with an MTW-specific challenge taxonomy comprising dynamic ego-motion, weak traffic structure and contextual occlusion, enabling challenge-aware evaluation. We benchmark established conventional prediction models, general-purpose Vision-Language Models (VLMs), driving-specific VLMs and vision-language-action models. Our experiments reveal three key insights: (i) video backbones reach most of their full-observation accuracy from the first fifth of a maneuver, whereas zero-shot VLMs need most of the maneuver to be observed; (ii) zero-shot VLMs, whether general-purpose or driving-specific, largely remain close to simple baselines on both tasks; a preliminary LoRA study shows that adaptation lifts anticipation sharply but leaves trajectory prediction behind conventional models; and (iii) the rider's own motion drives forecasting difficulty: for every model, including a static baseline, errors are highest during left turns and rise under dynamic ego-motion. We believe MotoVerse will serve as a challenging benchmark for safer and more robust predictive AI for intelligent two-wheelers. The dataset and evaluation code are publicly available at https://github.com/VarunIIITH/MotoVerse.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "International Institute of Information Technology, Hyderabad"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "International Institute of Information Technology, Hyderabad"
+   ],
+   "institution_ids": [
+    "05f11g639"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06007",
@@ -5305,14 +5926,82 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.05925v1",
    "abstract": "Quantifying glomerular inflammation in kidney-transplant biopsies is traditionally performed on single whole-slide sections using the Banff \"most-severe section\" rule, despite the inherently three-dimensional nature of lesion distribution. This 2D based assessment might lead to instability when inflammation varies across slices. This paper reports a feasibility study examining the technical feasibility and clinical relevance of extending Banff scoring into three dimensions. To this end, we propose a 3D Banff lesion-scoring framework that aligns serial sections, reconstructs glomerular identities across depth, and integrates inflammatory-cell counts in 3D under three scoring strategies: Compatible, Volumetric, and Deduplicated Volumetric. In the experiments, glomerulitis (g-scores) was used as an example Banff metric and applied to multi-section renal allograft biopsies. Our findings indicate that 3D Banff g-scores are more consistent across sections and, under the semi-automatic setting, the Volumetric strategy correlates more strongly with clinical biomarkers than traditional 2D scores. These results show that 3D volumetric quantification offers promising added value, underscoring the potential benefit of 3D-aware Banff scoring for kidney transplant pathology.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Vanderbilt University",
+    "Weill Cornell Medicine",
+    "Vanderbilt University Medical Center",
+    "University of Texas MD Anderson Cancer Center"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Vanderbilt University",
+    "Weill Cornell Medicine",
+    "Vanderbilt University Medical Center",
+    "University of Texas MD Anderson Cancer Center"
+   ],
+   "institution_ids": [
+    "02vm5rt34",
+    "02r109517",
+    "05dq2gs74",
+    "04twxam07"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.05925",
@@ -5342,17 +6031,60 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Sparse attention accelerates few-step video diffusion transformers by computing a few key blocks exactly and compensating for the rest. However, existing sparse attention still faces key challenges, including identification overhead from finding critical blocks at every denoising step, suboptimal budget allocation that sets sparsity budgets uniformly or by local metrics, and cross-step error accumulation as reused masks or clusters go stale. Observing that the errors left on skipped blocks cancel each other once every key is compensated, we propose DecoupAttn, a new paradigm of decoupled sparse attention: semantic clusters compensate every key, and exact attention corrects their error on a few blocks fixed once offline by position. To support this paradigm, we introduce Distortion Budget, a rate-distortion objective for budget allocation that places exact computation across timesteps, layers, and heads where it removes the most distortion that compensation leaves in the final latent. Built on this budget, we further propose Reassign Cache, in which each step reassigns the drifting keys to cached centroids and refreshes compensation while the budgeted blocks stay fixed. Moreover, DecoupAttn is training-free: a few calibration clips compile one plan offline, and inference runs standard block-sparse kernels with one fused compensation kernel. Our code will be released after submission.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Illinois Urbana-Champaign",
+    "Macao Polytechnic University",
+    "Fudan University",
+    "Chinese University of Hong Kong, Shenzhen"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "institutions": [
+    "University of Illinois Urbana-Champaign",
+    "Macao Polytechnic University",
+    "Fudan University",
+    "Chinese University of Hong Kong, Shenzhen"
+   ],
+   "institution_ids": [
+    "047426m28",
+    "02sf5td35",
+    "013q1eq08",
+    "02d5ks197"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.05917",
@@ -5590,14 +6322,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.05859v1",
    "abstract": "Various land-use models characterize land-use patterns and facilitate scenario planning. However, existing models are largely predictive, forecasting transitions based on numeric data without synthesizing new land-use maps from simple text prompts. Meanwhile, generative AI in urban systems remains unimodal, weakly controllable, and evaluated mostly by generic image quality rather than domain-specific metrics. To address these gaps, we introduce DualControlNet, a generative land-use model that jointly synthesizes high-resolution land-use maps and satellite imagery, addressing multimodality, controllability, and verification challenges. Trained on over 40,000 paired tiles from Orlando and Chicago, DualControlNet is evaluated using land-use, spatial consistency, and image quality metrics. Relative to unimodal baselines, DualControlNet improves land-use diversity consistency by 62.8% and building coverage ratio consistency by 16.3%, more than doubles cross-modal spatial consistency, and triples visual quality. Scenario-based experiments demonstrate that DualControlNet supports sustainable development through multidimensional controls, increasing density and diversity, and responding to text prompts like \"high-density development.\" Overall, this work advances land-use modeling via a multimodal, controllable, and verifiable generative framework, lowering technical barriers and enabling intuitive exploration of urban futures.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Florida",
+    "Texas A&M University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Florida",
+    "Texas A&M University"
+   ],
+   "institution_ids": [
+    "02y3ad647",
+    "01f5ytq51"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.05859",
@@ -5628,14 +6386,58 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.05825v1",
    "abstract": "Digital human e-commerce video generation requires preserving product appearance, human identity, and overall video style during dynamic demonstrations. Although recent models support multiple reference images, their general conditioning schemes do not explicitly distinguish the asymmetric roles of \"what is presented\" and \"who presents it.\" Consequently, generated videos may favor a single reference, resulting in product distortion, identity drift, or single-reference collapse. To address this issue, we propose DualCast, a role-addressed dual-image conditioning framework for video generation. By explicitly modeling the distinct roles of product and human conditions, DualCast reduces role ambiguity and feature competition between references. First, a dual-spatiotemporal slot injection mechanism VAE-encodes the product and human images separately and places their latent features at the front and rear boundaries of the DiT sequence, enabling sequence-level condition separation and directed injection. Second, a mask-guided region-weighted loss strengthens supervision over product, face, and product-face overlap regions, improving generation fidelity in critical areas. Third, image condition dropout enables a single model to support dual-image, product-only, and human-only generation. In addition, we construct a curated dataset of 10K e-commerce videos for model training. Experimental results demonstrate the strong performance of DualCast.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Ant Group",
+    "Zhejiang University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Ant Group",
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "00g5w7n47",
+    "00a2xv884"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.05825",
@@ -5873,17 +6675,70 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Holistic perception for autonomous agents requires reliably segmenting and associating scene elements across time and camera views, including objects outside a fixed semantic taxonomy. Existing open-set panoptic benchmarks focus on individual images or views, while panoramic tracking benchmarks assume closed-set taxonomies. Consequently, these benchmarks do not evaluate whether unknown objects can be consistently segmented and tracked across synchronized multi-camera sequences. We introduce WayPOP, a panoramic open-set panoptic tracking benchmark built on real Waymo PVPS sequences augmented with diverse out-of-taxonomy 3D assets from Objaverse. Inserted objects are placed at fixed locations in the 3D scene and rendered using calibrated vehicle-mounted cameras as the ego vehicle and surrounding traffic move, providing temporally and cross-view consistent panoptic annotations and auxiliary LiDAR range observations. WayPOP contains approximately 670 curated assets instantiated as 980 unique unknown-object tracks, yielding 53,452 unknown-object mask annotations across 21,300 camera images. Our evaluation protocol defines a hierarchy of tasks from view-independent open-set panoptic segmentation to full panoramic open-set panoptic tracking, using known/unknown PQ and (w)STQ metrics. We benchmark representative open-set and open-vocabulary segmentation methods with temporal and cross-camera association. Our results reveal substantial limitations of current methods in truly open-set scenarios, highlighting robust unknown-object localization and identity association across time and views as major open challenges.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Freiburg",
+    "Robert Bosch",
+    "University of Haifa",
+    "Munich Center for Machine Learning",
+    "Technical University of Munich"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Freiburg",
+    "Robert Bosch",
+    "University of Haifa",
+    "Munich Center for Machine Learning",
+    "Technical University of Munich"
+   ],
+   "institution_ids": [
+    "0245cg223",
+    "02venad53",
+    "02f009v59",
+    "02nfy3535",
+    "02kkvpp62"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.05801",
@@ -6802,14 +7657,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.05570v1",
    "abstract": "Remote sensing change detection is typically formulated as Siamese feature comparison, where two images are encoded independently and a decoder determines which discrepancies correspond to meaningful change. This is challenging because the encoders preserve both true scene changes and nuisance variations such as illumination, seasonal, radiometric, and geometric differences. We introduce ChangeJEPA, a bitemporal joint-embedding predictive architecture that reformulates change detection as latent post-state prediction. Given a pre-change image and partial post-change evidence, ChangeJEPA predicts the full post-change representation under two complementary conditions: a prior hypothesis derived from the pre-change scene and an updated hypothesis conditioned on observed post-change context. A joint-embedding predictive loss aligns both hypotheses with the target latent representation, encouraging semantic consistency while suppressing transient appearance variations. Change is then inferred from the disagreement among the pre-change representation, the observed post-change target, and the predicted latent states, capturing complementary evidence of change, prior surprise, contextual update, and prediction reliability. Across SYSU-CD, LEVIR-CD+, and CDD, ChangeJEPA consistently outperforms its decoder matched Siamese baseline by up to 1.51 IoU points and achieves the best IoU and F1-score on all three benchmarks, demonstrating the advantage of latent post-state prediction over direct feature comparison. Page: https://buddhi19.github.io/ChangeJEPA",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Johns Hopkins University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Johns Hopkins University"
+   ],
+   "institution_ids": [
+    "00za53h95"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.05570",
@@ -7491,14 +8366,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.05406v1",
    "abstract": "Contrastive pretraining has advanced image-text understanding, yet image, video, and audio encoders are still trained independently, with cross-modal alignment realized mainly through post-hoc binding to a frozen anchor space. We present Omni-Encoder, a general multimodal encoder that processes image, video, audio, and audio-visual inputs within a single SigLIP-2 Vision Transformer with fully shared parameters. Unlike anchor-centric binding or per-modality adapters, all modalities are optimized jointly end-to-end, and the framework is organized from input to training. A modality-native input stage first maps each signal into the shared embedding space, including a 1D-convolutional audio tokenizer that converts mel-spectrograms into tokens aligned with visual patches. A multimodal rotary position embedding parameterized by absolute timestamps then places visual frames and audio segments in a unified spatiotemporal coordinate system. Finally, alternating-modality training interleaves image, video, audio, and temporally aligned audio-visual batches and accumulates their gradients into one update, which we find central to stable joint optimization. Omni-Encoder achieves competitive results on 16 benchmarks across all four modalities with one shared parameter set, and joint training improves each modality over its separately trained counterpart. Code and models will be publicly released.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Alibaba Group"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Alibaba Group"
+   ],
+   "institution_ids": [
+    "00k642b80"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-05"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.05406",
@@ -7972,7 +8879,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
@@ -8309,7 +9216,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
@@ -8460,7 +9367,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-05"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",

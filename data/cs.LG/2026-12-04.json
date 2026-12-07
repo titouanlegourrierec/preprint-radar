@@ -281,7 +281,7 @@
    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
    "authors": [
     "Andy Zeyi Liu",
-    "Hoaran Sun",
+    "Haoran Sun",
     "Yagiz Devre",
     "Lukas Kuhn",
     "Michael Li",
@@ -297,18 +297,18 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (stat.ML)"
    ],
-   "comments": null,
+   "comments": "50 pages, 16 figures. Updated an author affiliation. No changes to the technical content",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.06223v1",
+   "html_url": "https://arxiv.org/html/2612.06223v2",
    "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
    "affiliations": [
     "Yale University",
     "German Cancer Research Center & German Cancer Consortium",
     "Mila & Université de Montréal",
     "Jump Trading",
-    "Brown University & Advanced Machine Intelligence (AMI Labs)"
+    "Brown University"
    ],
    "author_affiliations": null,
    "institutions": [
@@ -329,11 +329,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.06223",
@@ -1413,7 +1413,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05764v1",
+   "html_url": "https://arxiv.org/html/2612.05764v2",
    "abstract": "Multichannel detectors can reconstruct pulses by projecting noise-whitened records onto a learned subspace. Restricting that subspace to a channel-by-time product, so that channels share temporal shapes, cuts parameters (191 versus 2268 in our pulse-template example) but can exclude channel-dependent shapes. When does the restriction pay at training size N? In coordinates whitened by the true noise covariance, the restricted-minus-unrestricted risk splits exactly into an approximation cost and two estimation terms. The cost has a lower bound, computable before any fit from the clean-signal second moment, that is zero exactly when the optimum is separable. For a positive cost, a first-order expansion predicts a crossing size $N^\\star$ below which the product subspace should win. On a simulated pulse-template generator, $N^\\star$ was computed from the best-found product optimum and fixed before the confirmation fits; in two geometries restriction won at $N^\\star/4$ and $N^\\star/2$ and lost at $2N^\\star$ and $4N^\\star$, as prespecified. On a fixed-spectrum generator, Kronecker shrinkage beat both classes at strongly nonseparable optima and lost at separable ones. On measured MEG noise with injected signals, restriction won for separable signals as preregistered, but the crossing test was inconclusive and two predictions carried over from simulation failed. Amplitude and energy resolution were not measured. $N^\\star$ is thus a design-stage forecast, computable from a simulator and a noise model; empirical selection is still needed once data exist.",
    "affiliations": [
     "Institute of Experimental Particle Physics (ETP), Karlsruhe Institute of Technology, Germany"
@@ -2397,9 +2397,9 @@
    "announced": "2026-12-04",
    "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting",
    "authors": [
-    "Sayan Dhana",
-    "Aryan Bhambub",
-    "Selvaraju Natarajana"
+    "Sayan Dhan",
+    "Aryan Bhambu",
+    "Selvaraju Natarajan"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -2430,11 +2430,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.05357",
@@ -3042,11 +3042,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Robotics (cs.RO)"
    ],
-   "comments": "12 pages, 5 figures, 5 tables. Preprint",
+   "comments": "13 pages, 5 figures, 5 tables. Preprint (v2: strengthened theoretical proofs, fair 5-seed 3,000-episode benchmark with paired Wilcoxon tests)",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05187v1",
+   "html_url": "https://arxiv.org/html/2612.05187v2",
    "abstract": "World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe objective mismatch in complex urban scenes. We propose MinSu-WAM, a decoder-free Minimal Sufficient World-Action Model replacing generative observation reconstruction with Action-Sensitive Bisimulation Metric (ASBM) contraction, deterministic information bottleneck regularization, decoupled residual rectified-flow latent dynamics, and zero-initialized residual world guidance. Modeling driving as an Exogenous-Endogenous Block MDP, we prove that observation reconstruction induces exogenous mutual information that strictly inflates Conditional Flow Matching (CFM) action velocity variance (Theorem 1), whereas an ASBM-contracted latent flow WAM admits a closed-loop suboptimality bound independent of exogenous dimension and entropy (Theorem 2). Auditing 850 real-world Occ3D-nuScenes scenes shows that 73.8% of temporal 3D dynamics stem from exogenous background; across real-world probing and 1,800 closed-loop MetaDrive evaluations, MinSu-WAM cuts CFM velocity variance by 2.82x and achieves the highest route completion (61.0%) and success rate (29.0%) at 248 Hz. By substituting generative observation fidelity with provably exogenous-invariant, control-sufficient latent geometry, this work establishes a principled foundation for safe, lightweight, and shift-resilient driving world models.",
    "affiliations": [
     "School of Transportation Science and Engineering, Harbin Institute of Technology, Harbin, China",
@@ -4760,7 +4760,7 @@
    "journal_ref": null,
    "venue": "AAAI",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.04849v1",
+   "html_url": "https://arxiv.org/html/2612.04849v2",
    "abstract": "Continual PEFT methods often treat forgetting as a standalone problem, adding mechanisms to isolate task updates while largely overlooking adapter parameterization. We find that pretrained models naturally exhibit a diagonal-dominant activation-space Fisher, which should reduce cross-task interference. Unfortunately, we show that LoRA induces interference through the cross-factor coupling of its parameterization. Instead, the diagonal-dominant Fisher structure of the pretrained model is preserved by IA$^3$, maintaining the favorable geometry of pretrained features. When IA$^3$ is trained sequentially, it does not introduce additional cross-task interference, even without an explicit interference-control mechanism. On the 100-task ImageNet-R stream, IA$^3$ adapted sequentially (Seq-IA$^3$) reaches 65.21% accuracy, close to the strongest continual learning baseline at 66.62%. Furthermore, the diagonal-dominant Fisher structure of IA$^3$ aligns naturally with EWC's diagonal approximation; incorporating EWC enables IA$^3$ to further improve accuracy to 72.02% on the same benchmark stream. In vision-language experiments, it achieves the strongest continual learning performance while retaining zero-shot transfer capabilities. Overall, this paper shows that parameterization matters in continual learning, and suboptimal PEFT adapters can increase forgetting by adding parameter coupling. Code is available at https://github.com/atlas-luiss/EWC-IA3.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7145,7 +7145,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.06114v1",
+   "html_url": "https://arxiv.org/html/2612.06114v2",
    "abstract": "Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task. A model continues \"cat dog cat sun moon\" with \"sun\" and \"cat dog dog sun moon\" with \"moon\". Internally, a variable recording whether each token is A or B in an ABA or ABB pattern is considered an emergent symbol. It is unclear whether the network reads the role from the pattern or from the token itself, the latter being a known reasoning shortcut in neuro-symbolic learning. We prove when the training data cannot distinguish between these two approaches, for example, when \"cat\" and \"sun\" always appear as A, and \"dog\" and \"moon\" always appear as B. Even the common test of swapping all token roles can be fooled by a false solution. Semantic loss, fixed symbolic programs, and training with swapped internal states cannot completely eliminate these solutions, but adding training prompts with various role swaps or using an architecture that only considers which tokens are equal can eliminate them. In experiments with fixed roles and a large vocabulary, a 6-layer transformer trained from scratch initially reads the pattern, then, while maintaining training accuracy, switches to remembering the role of each token. This demonstrates the known transience of in-context learning, while standard interventions on this variable remain successful. With the same training amount, 12-layer transformers mostly keep reading the pattern. Pre-trained Gemma 2 and Llama 3.1 still read the pattern after fine-tuning with fixed roles.",
    "affiliations": [
     "Department of Computer Science, Texas Tech University, Lubbock, Texas, USA"

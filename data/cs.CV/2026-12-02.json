@@ -3719,7 +3719,7 @@
     "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "Project page: render-attribution.github.io",
+   "comments": "Project page: http://render-attribution.github.io",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -6966,7 +6966,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02370v1",
+   "html_url": "https://arxiv.org/html/2612.02370v2",
    "abstract": "Multimodal large language models typically apply one visual processing path to questions with sharply different evidence requirements. A localized second view can reveal small objects or text, but it can also add cost, remove global context, or induce a generic second-pass effect. Accuracy gains alone therefore leave the source of improvement ambiguous. We present a controlled study of selective visual reinspection for frozen multimodal models. Active utility records repairs of incorrect direct answers and harms to correct ones, while matched controls replace the question-conditioned crop with a repeated original image, center crop, or random crop. On the pooled detail-centric family, localized reinspection outperforms all three controls under cluster-aware tests, while confidence routing concentrates positive utility on selected examples. A fixed-answerer intervention raises InternVL3 accuracy when its self-predicted crop is replaced by a Qwen-predicted crop, indicating that localization quality is a major bottleneck on V*. MMVP and Diagram+Table reveal generic reconsideration and lost-context failure modes. Reinspection helps when the acquired view supplies relevant evidence without removing necessary context. The code is publicly available at https://github.com/detimage123/SVR.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9259,11 +9259,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Project Website: https://previsworld.github.io/, HF Daily Paper: https://huggingface.co/papers/2612.02018, GitHub: https://github.com/PrevisWorld/PrevisWorld, HuggingFace: https://huggingface.co/datasets/PrevisWorld/PrevisWorld, ModelScope: https://modelscope.cn/datasets/PrevisWorld/PrevisWorld",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02018v1",
+   "html_url": "https://arxiv.org/html/2612.02018v2",
    "abstract": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, execution harness, proxy granularity, prompt engineering, and generative backend. Evaluating only the final videos makes it difficult to assess the contribution of each component or identify key bottlenecks. To disentangle this pipeline, we introduce PrevisWorld, a benchmark organized around three carefully designed proxy levels: spatial blockouts (L1), articulated actions (L2), and detailed part geometry (L3). The benchmark covers 205 tasks across text, image, and video inputs, varying proxy detail while keeping each task's creative goal fixed. This design supports a systematic evaluation of component capabilities and failure modes across proxy levels. We use an evidence-grounded evaluation protocol to track task requirements from upstream proxy correctness to downstream conditioning fidelity, perceptual realism, and end-to-end task fulfillment. Experiments with eight frontier code agents and six state-of-the-art omni-reference video models reveals how upstream 3D construction, cross-modal prompting, and downstream reference conditioning interact across proxy levels, providing clear design principles for controllable agentic video generation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -13050,11 +13050,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "44 pages, including supplementary material",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01469v1",
+   "html_url": "https://arxiv.org/html/2612.01469v2",
    "abstract": "In-context segmentation uses annotated reference examples to specify target concepts in new images. Existing approaches either support flexible visual prompts through segmentation-trained models but rely on learned segmentation priors, or use frozen visual representations for training-free inference but often handle only specific prompts or require auxiliary segmentation models. We introduce FlexICS, a training-free method that supports diverse prompts with a single frozen DINOv3 backbone. FlexICS converts reference annotations into foreground-background evidence and transfers target concepts through direct discriminative inference, without segmentation-specific training or auxiliary models. One-shot experiments across semantic, part, and personalized segmentation establish new state-of-the-art results on diverse datasets and prompts, while achieving approximately 9-22× faster inference than INSID3 and FoRIS in the DINOv3-B.",
    "affiliations": [
     "VinUniversity, Vietnam"
@@ -13316,7 +13316,7 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "25 pages including the appendix; six videos in the ancillary files. Project page: [xr-lee.github.io/redraft-demo](https://xr-lee.github.io/redraft-demo/)",
+   "comments": "25 pages including the appendix; six videos in the ancillary files. Project page: [http://xr-lee.github.io/redraft-demo](https://xr-lee.github.io/redraft-demo/)",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -16458,7 +16458,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01144v1",
+   "html_url": "https://arxiv.org/html/2612.01144v2",
    "abstract": "Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering. Consequently, mid-stream user edits take minutes and force full prefix recomputation, while open-loop execution prevents the code policy from learning from rendered frames. We introduce FastCWM, a chunk-synchronized code world model that allows users to steer a simulation in seconds without re-rendering prefix history and learns from its own rendered feedback. At each 17-frame causal chunk, a code agent emits compact state-transition patches $Δc_t$ over explicit 3D proxies, while a 4-step streaming renderer synthesizes matching video frames over a sliding key-value cache so edits branch immediately from cached memory. One-to-one chunk alignment further enables render-in-the-loop learning during offline training, where physical and visual verifiers localize errors to individual patches and resample suffixes from cached states before distilling repairs into single-pass inference. Evaluated on our FastCWM-Bench suite across five rigid-body and articulated domains plus a held-out split, FastCWM runs at 0.38× real-time playback pacing (1.85 s per 0.71 s chunk on five H100 GPUs) while keeping interactive edit latency to 3.73 s (4.3 s warm start) and reaching 83.1% task success. We plan to release the model weights and source code.",
    "affiliations": [
     "Squirrel AI"
@@ -18938,11 +18938,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Medical Physics (physics.med-ph)"
    ],
-   "comments": "21 pages, 1 figure, 10 tables. Submitted to the Journal of the Royal Society Interface. Code and data: https://doi.org/10.5281/zenodo.23978515",
+   "comments": "v2: matched classical surrogate evaluated in its published form (Table 8, Section 3.8, Figure 1c); text revised; other results unchanged. 21 pages, 1 figure, 10 tables. Submitted to the Journal of the Royal Society Interface. Code and data: https://doi.org/10.5281/zenodo.24798913",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "eess.IV",
-   "html_url": "https://arxiv.org/html/2612.01857v1",
+   "html_url": "https://arxiv.org/html/2612.01857v2",
    "abstract": "Mammography artificial intelligence is almost always trained on FOR PRESENTATION images, because FOR PROCESSING images are rarely retained, and the resulting loss is commonly attributed to reduced dynamic range. We tested that attribution on a 1,200-case simulated for-processing cohort (M-SYNTH) with a frozen 352-case test split, presenting identical exposures to a fixed feature bank with a gradient-boosted classifier as 16-bit detector-linear counts and as a presentation chain (logarithmic attenuation, percentile windowing, 8-bit requantisation). The area under the curve (AUC) was 0.7551 raw against 0.5476 processed, a paired difference of +0.2075 (95% CI +0.1334 to +0.2815; DeLong p = 4.0e-08), about twice the minimum detectable effect at the realised split. In an exploratory decomposition, bit depth had no detectable cost (8-bit linear 0.7739), while the logarithmic transfer alone cost 0.1777; inverting it restored 0.7551 exactly, and inverting from an 8-bit logarithm returned 0.7573. The logarithmic transfer removes no information this reader uses, only its readability, and recovery requires knowledge of the transfer function; the windowing step was not inverted. Simulated quantum-kernel arms showed no advantage. The penalty is measured for a fixed feature-bank reader; a learned-reader comparison was not interpretable. The cohort is simulated; clinical replication is the next step.",
    "affiliations": [],
    "author_affiliations": null,

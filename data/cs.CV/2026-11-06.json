@@ -276,7 +276,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08436",
@@ -621,14 +621,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.08294v1",
    "abstract": "Manim supports precise, programmatic video generation, but a successfully rendered educational animation can still have visual defects, missing explanations, or incorrect content. Rendering does not directly identify the code changes needed to correct these visual failures, so feedback-driven revision is needed. Existing agentic frameworks use iterative rendering and revision but typically rely on large models, often proprietary. Existing Manim datasets primarily contain final programs and often lack quality verification and the trajectories of feedback and revisions needed to learn this refinement process. We introduce ManimData and ManimCode, a data and training framework for feedback-driven educational animation generation. We construct ManimData through a render-guided pipeline that iteratively generates, executes, reviews, and revises Manim programs with retrieved API documentation. Its 24,034 render-verified, quality-filtered records preserve intermediate programs, execution errors, visual critiques, and corrective revisions. We use role-conditioned supervised fine-tuning on these trajectories to train ManimCode, a single 4B model, to write, review, and revise animation programs. To improve correction of errors that differ from those in the collected trajectories, we then train the Reviser with reinforcement learning on self-generated states, using rendering outcomes and reference-free quality feedback. ManimCode achieves 96.6% and 97.0% render success on ManimData-test and ManimBench, compared with 52.6% and 82.0% for the untrained 4B model under the same inference setup, while also improving video quality scores from 2.48 to 2.94 and from 3.00 to 3.44. Integrating ManimCode into two long-form educational video generation systems increases completed videos from 19/117 to 107/117 and from 53/239 to 239/239, alongside improvements in educational effectiveness and visual quality.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Singapore Management University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Singapore Management University"
+   ],
+   "institution_ids": [
+    "050qmg959"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08294",
@@ -710,14 +727,70 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.08286v2",
    "abstract": "Visual interaction models that support users during ongoing physical tasks require evaluation in closed loop, where assistant responses can change subsequent user behavior and task outcomes. Existing benchmarks largely rely on offline replay and therefore cannot capture these effects. We introduce Interactive Visual Gym, a framework for closed-loop evaluation and training of visual interaction models through joint simulation of executable task environments and human users. We contribute three simulators that recreate everyday tasks and human-aligned action spaces across cooking, household manipulation, and mobile-interface domains, together with a persona-conditioned user simulation harness that collaborates with the assistant while incorporating controlled execution errors and other out-of-plan behaviors. We instantiate the framework as IVG-Bench, a benchmark with 315 interaction scenarios. Evaluating state-of-the-art VLMs as visual interaction models reveals substantial limitations: the best-performing model, Gemini 4 Argon, completes only 53.4% of tasks within the time limit, exhibits significant weaknesses in factual grounding and actionable guidance, and is often too slow to prevent errors when response latency is considered. We verify our evaluation protocol with a human study which finds 78.5% agreement between our interaction-quality metric and participant preferences. We further show that the environments provide useful learning signals: in a proof-of-concept GRPO experiment, closed-loop training improves both task success and interaction quality for Qwen3.5-4B model in our cooking environment.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Washington",
+    "Salesforce"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Washington",
+    "Salesforce"
+   ],
+   "institution_ids": [
+    "00cvxb145",
+    "057315g56"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08286",
@@ -1140,7 +1213,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08140",
@@ -1272,14 +1345,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.08125v1",
    "abstract": "Rare genetic disorders are difficult to diagnose due to their diversity and overlapping clinical features. Facial morphology can provide diagnostic clues, yet most diagnostic models offer limited interpretability and are not designed to support broad screening for undiagnosed disease. We present ProtoGestalt, an interpretable prototype-based framework for facial phenotyping, rare-disease screening, and syndrome identification. The method extends prototype learning by constraining learned visual features to select facial regions, allowing predictions to be explained through localized and additive evidence. We assess ProtoGestalt's ability to distinguish syndromic from unaffected faces on multiple control datasets and class prevalence values. We further evaluate it's diagnostic performance on syndromes observed during training. The learned prototype-based representations provide significant separation between syndromic and case-matched control images and retain useful performance as the proportion of controls increases. The framework also demonstrates the ability to differentiate among syndromes. Although reasonably accurate specialized models for facial classification of rare disorders already exist, ProtoGestalt offers an interpretable alternative that links predictions to anatomically meaningful facial regions, potentially supporting clinical decision-making and the discovery of phenotype-gene associations.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Clemson University",
+    "University of Bonn",
+    "University of Augsburg"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Clemson University",
+    "University of Bonn",
+    "University of Augsburg"
+   ],
+   "institution_ids": [
+    "037s24f05",
+    "041nas322",
+    "03p14d497"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08125",
@@ -1313,7 +1415,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08099",
@@ -1675,7 +1777,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08005",
@@ -1709,7 +1811,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08003",
@@ -1804,14 +1906,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07961v1",
    "abstract": "Generating compositional 3D scenes from a single image requires recovering detailed object geometry and coherent spatial arrangements. Existing object-to-scene methods, including SAM3D and MIDI, extend object generation through image-context reasoning or inter-instance modeling. Coordinating objects remains challenging with limited scene-level supervision. Directly extending object-centric generators to entire scenes can degrade geometry and fail to preserve instance scale, orientation, and pose. We propose Bri3D, a framework bridging scene-level structural reasoning and object-level generative priors through instance-aware voxel scene anchors. Bri3D predicts a color-coded scene scaffold encoding coarse object geometry and spatial arrangements. Each instance is extracted as a scene anchor and refined into a pose-preserving, prior-compatible voxel support, enabling a frozen object generator to synthesize detailed textured geometry in the anchor-defined spatial reference. This coarse-to-fine design separates scene organization from object-scale detail synthesis, focusing scene-level training on spatial organization and anchor refinement while reusing pretrained object priors. Experiments demonstrate improvements in scene layout, object geometry, visual quality, and generalization. Bri3D predicts scene layouts efficiently; full scene generation is faster than SceneGen and SAM3D.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Alibaba Group",
+    "Hong Kong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Alibaba Group",
+    "Hong Kong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "050h0vm43",
+    "00k642b80",
+    "00q4vv597"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07961",
@@ -2110,14 +2250,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07902v1",
    "abstract": "Accurate 4D reconstruction remains challenging: jointly estimating camera motion, scene geometry, and non-rigid deformation entails highly nonconvex optimization, making global optimality difficult to guarantee. We present XM4D, a framework for accurate and efficient 4D reconstruction built upon certifiably globally optimal geometric optimization. By separating the estimation of camera motion from non-rigid deformation, we formulate both stages as structured quadratically constrained quadratic programs (QCQP) that admit semidefinite programming (SDP) relaxations and verifiable global optimality certificates. For camera motion estimation, we lift static point tracks into 3D using foundational depth prediction models and formulate a scaled bundle adjustment problem that jointly estimates camera poses, depth scales, and static landmarks. By analytically eliminating translations and landmarks, we reduce the problem to a QCQP over scaled rotations. For non-rigid reconstruction, we represent dynamic motion using an embedded deformation graph (EDG) and show that its tracking, rigidity, and temporal regularization objectives similarly reduce to a rotation-only QCQP. Both problems admit SDP relaxations that we solve efficiently with a GPU-accelerated Burer-Monteiro solver based on Riemannian optimization. The recovered geometry further initializes dynamic Gaussian splatting for photometric refinement. Extensive experiments across seven benchmarks demonstrate accurate camera motion estimation on both static and dynamic scenes, efficient optimization that scales to thousands of frames, and state-of-the-art novel-view rendering quality.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harvard University",
+    "University of California, Berkeley"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harvard University",
+    "University of California, Berkeley"
+   ],
+   "institution_ids": [
+    "03vek6s52",
+    "01an7q238"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07902",
@@ -2264,14 +2430,36 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07873v1",
    "abstract": "Panoramic video depth estimation is pivotal for applications such as Virtual Reality and World Models. However, advancements in this field are impeded by two primary obstacles: the scarcity of large-scale training data and the unique spatiotemporal challenges of Equirectangular Projection (ERP), which hinder the direct transfer of perspective models. In this paper, we first present PanoCARLA, a large-scale synthetic RGB-D panoramic video dataset, featuring natural motion trajectories and drone-like roaming perspectives. Building on this foundation, we propose PVDepth, an end-to-end framework adapted from perspective video depth models. To tackle ERP-specific geometric distortions and consequent non-linear temporal dynamics, we introduce two core mechanisms: (1) A Progressive Sphere-aware Noise Initialization strategy that anneals the noise distribution from planar to spherical, guiding the model to adapt to non-uniform information density; and (2) A Cube-rectified Temporal Modeling module that incorporates an auxiliary cubemap temporal branch to rectify non-linear temporal dynamics in the ERP domain. Extensive experiments demonstrate that PVDepth achieves superior performance, generating geometrically accurate and temporally consistent depth sequences. Code and data will be released at https:// github.com/ChuanxinSong/PVDepth.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Peng Cheng Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Peng Cheng Laboratory"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "03qdqbt06"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07873",
@@ -2450,7 +2638,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
@@ -2570,14 +2758,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07828v1",
    "abstract": "Head pose estimation is important for human computer interaction and driver monitoring, but many image based methods remain too costly for resource constrained deployment. We propose STAG-Net, a structure-aware attention over landmark groups for lightweight head Pose estimation that estimates head pose from facial landmarks using movement aware selection, spatial clustering, compact DeepSet encoders, self attention, and a global geometry descriptor. We develop variants using FaceMesh and Face Alignment Network landmarks and evaluate them under cross dataset and subject independent protocols on 300W-LP, AFLW2000, and BIWI. STAG-Net achieves the lowest mean absolute error among all compared landmark based methods in every evaluated setting. On BIWI frames with valid detections, the FAN variant also records the lowest overall error among all compared methods, reaching 3.51° under cross dataset evaluation and 2.39° under subject independent evaluation. The regressors use only 0.012 to 0.043 million parameters and 24.1 to 83.6 thousand FLOPs, about three orders of magnitude fewer FLOPs than FSA-Net. Despite including landmark extraction and regression, the FaceMesh pipeline reaches 322.9 frames per second on a Tesla T4 GPU, nearly twice the 164.5 frames per second of the fastest measured image based baseline, and 111.0 frames per second on CPU. After normalization by dataset size, STAG-Net processes training samples seven to eight times faster than FSA-Net and more than one hundred times faster than HopeNet and TokenHPE, while complete training finishes within 28 minutes. These results show that STAG-Net combines leading landmark based accuracy with substantially lower training and inference cost.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sri Lanka Institute of Information Technology",
+    "University of Sri Jayewardenepura",
+    "University of Colombo"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Sri Lanka Institute of Information Technology",
+    "University of Sri Jayewardenepura",
+    "University of Colombo"
+   ],
+   "institution_ids": [
+    "00fhk4582",
+    "02rm76t37",
+    "02phn5242"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07828",
@@ -2714,14 +2931,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07810v1",
    "abstract": "Handwritten signature verification (HSV) is a critical biometric technique in legal and forensic authentication, whose efficacy hinges on the discriminability of signature representations. Current HSV methods predominantly adopt supervised learning to enhance representation quality, leaving self-supervised learning largely unexplored. We propose SigDiffuser, a diffusion-based self-supervised framework for signature representation and verification. At its core, SigDiffuser introduces a novel pretext task termed Reconstruction from Ruins (RFR), which deliberately ``ruins'' signatures through severe crumpling, obliterating their structural integrity and writing styles. A visual encoder is employed to capture crucial handwriting patterns from intact signature regions, guiding the denoiser to reconstruct the ``ruined'' portions and learning meaningful representations. Additionally, we introduce a pyramidal feature aggregation module (PFAM) to bridge the visual encoder and denoiser, enhancing representation quality via hierarchical aggregation and modulation. Extensive experiments on multilingual signature datasets demonstrate that SigDiffuser significantly outperforms both state-of-the-art SSL methods and HSV models. We further show that increasing the crumpling severity on signatures effectively improves representation quality. Notably, our work demonstrates that extreme destruction, coupled with self-supervised diffusion models, can yield superior signature representation compared to traditional mild deformations, paving new avenues for HSV and other biometric domains. Code will be publicly available.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "South China University of Technology",
+    "Indian Statistical Institute",
+    "Cardiff University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "South China University of Technology",
+    "Indian Statistical Institute",
+    "Cardiff University"
+   ],
+   "institution_ids": [
+    "0530pts50",
+    "00q2w1j53",
+    "03kk7td41"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07810",
@@ -2828,14 +3086,64 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07765v1",
    "abstract": "Graphical User Interface (GUI) grounding aims to map natural language instructions to precise operational coordinates, serving as a critical task for autonomous agent interaction. Current approaches formalize GUI grounding as predicting action-coordinate pairs from instructions, with end-to-end training supervised solely by final coordinates. Training datasets typically provide only a small number of descriptions per target coordinate, whereas real-world scenarios involve a much larger set of varied descriptions for the same target, which limits robustness to linguistic variation. While recent GUI grounding paradigms have begun employing reinforcement learning to enhance localization accuracy, models with limited exploratory capability before reinforcement yield constrained improvements even with identical training data during the reinforcement phase. To overcome these limitations, we propose a bidirectional reward paradigm that enables model self-reinforcement. During SFT, bidirectional training equips the model to generate action descriptions from target coordinates. During RL, the model samples semantically consistent instruction variations on-policy and grounds each variation back to its target. A cycle-consistency gate couples semantic quality to grounding success, turning the model's own instruction policy into a source of continually refreshed reinforcement trajectories. Our 4B-parameter model achieves competitive accuracy across five grounding benchmarks in our evaluation, indicating the effectiveness of the proposed training paradigm. https://github.com/Spell-shi/BiGrounder",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "University of Chinese Academy of Sciences",
+    "Mininglamp"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "University of Chinese Academy of Sciences",
+    "Mininglamp"
+   ],
+   "institution_ids": [
+    "034t30j35",
+    "022c3hy66",
+    "05qbk4x57",
+    "04tb90x61"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07765",
@@ -2982,14 +3290,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07713v1",
    "abstract": "Event cameras enable tracking under fast motion and challenging illumination. However, stable long-term point tracking remains challenging: event activity is sparse and varies with scene content and motion, complicating correspondence, while trajectory estimates can drift over long sequences. Together, these challenges motivate a tracker that selectively uses informative event evidence and retains trajectory constraints across temporal windows. We propose Selective Event Evidence and Persistent Temporal Priors (SEPT), an event-only framework for tracking any point (TAP) over long sequences. SEPT introduces two complementary modules: Task-Adaptive Event Evidence Modulation (TEEM) and Persistent Trajectory Prior (PTP). Using only tracking supervision, TEEM learns a bounded reliability field that weights the event tensor across space, time, and channels before feature extraction. PTP carries geometric information across overlapping windows by marginalizing a fixed local quadratic trajectory model with a Schur complement. Its visibility-aware correction refines overlap coordinates, while a clipped terminal velocity initializes coordinates at newly exposed timestamps. SEPT builds on the ETAP architecture. SEPT is trained exclusively on synthetic EventKubric data and evaluated on five datasets across TAP and feature tracking. Results show that SEPT outperforms the retrained ETAP baseline in average Jaccard for TAP and in feature age and expected feature age for feature tracking; it also surpasses several methods combining event and frame inputs on EC and EDS. The source code is publicly available at https://github.com/sssxxxkkkk/SEPT.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "National University of Defense Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "National University of Defense Technology"
+   ],
+   "institution_ids": [
+    "05d2yfz11"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07713",
@@ -3020,7 +3357,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07711",
@@ -3895,14 +4232,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07632v1",
    "abstract": "An image editing service records which user requests each edit, but the edited image itself does not contain this account information. Once the image is downloaded and shared, the service cannot identify the requesting user from the image alone. Embedding a user-specific watermark could enable such attribution, but semantic editing may erase the signal. We propose Tracemark, an editor-aware watermarking framework for identifying users from edited images. A shared encoder embeds a user-specific signal before editing, and a shared detector recovers the user by comparing features of the edited image with learned reference vectors. Both components are trained jointly through an editor with fixed parameters. User identification errors encourage the encoder to produce watermarks that survive editing, while fidelity losses limit changes to the input image and intended edit. Each image domain and editing instruction uses a separately trained model shared across registered users. Experiments on three image domains show that editor-aware training improves user recovery with both reference-vector matching and binary watermark decoding. Separately trained models reach 87.5% mean identification accuracy among 500 users. When tested with a different editor without retraining, the watermark modules still recover user information. These results demonstrate that learning watermarks through the editing process enables user attribution without modifying the editor.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Queen's University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Queen's University"
+   ],
+   "institution_ids": [
+    "02y72wh86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07632",
@@ -4593,17 +4953,40 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Few-step autoregressive (AR) video diffusion models generate videos chunk by chunk and have made efficient video generation practical. However, further accelerating these models toward real-time generation remains challenging, as few-step distillation leaves little cross-step redundancy for existing training-free caching methods to exploit. We revisit this regime and identify two token-level redundancy patterns: cross-frame redundancy from static content shared across adjacent frames, and cross-step redundancy from tokens that converge early during denoising. Crucially, we find that early clean estimates along the model's own denoising trajectory provide an effective online signal for locating both patterns, requiring no retraining, auxiliary predictor, or reference video. Based on these findings, we propose PreSTP (Predictive Spatio-Temporal Token Pruning), a training-free framework that constructs a unified token-wise redundancy mask from cross-frame similarity and cross-step convergence. Tokens marked as redundant skip subsequent computation under a consistent last-computed-value restoration rule, and a content-adaptive mask reuse strategy further reduces dense probing cost. On 5-second generation, PreSTP achieves 1.52x-3.20x speedups and a better efficiency-fidelity trade-off than coarse-grained caching baselines such as TeaCache and FlowCache. On 30-second generation, it reaches up to 1.96x speedup while improving VBench-Long and suppressing long-horizon drift. Notably, it continues to reduce inference cost even in the extreme one-step regime, where cross-step redundancy vanishes entirely and coarse step-wise caching is no longer applicable.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Hong Kong",
+    "ByteDance"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Hong Kong",
+    "ByteDance"
+   ],
+   "institution_ids": [
+    "02zhqgq86",
+    "04m8av638"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07551",
@@ -4698,7 +5081,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07540",
@@ -4896,14 +5279,47 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07481v1",
    "abstract": "Animating a reference image with a driver's motion requires a motion representation that captures face, hand, and body articulation but excludes the driver's appearance. Most body animation methods take motion from external pose estimators and render it with many denoising steps; compact learned motion representations mostly cover the face. We present FUHA, a real-time-capable feed-forward transformer that learns a compact motion embedding of the whole human and uses it for face, upper-body, and full-body animation. A Q-Former compresses the driver's features from a frozen visual encoder into this embedding. To disentangle motion from appearance, a novel contrastive loss pulls it toward the motion embedding of the driver's rendered keypoint image and away from that of the same person in another pose. At inference time, FUHA needs no external pose estimators, keypoints, or parametric body models. As a retrieval key, the motion embedding matches body pose better than the learned global embeddings of ten vision encoders. Its same-person retrieval rate is 0.1%, against 9.5% for its own DINOv3 backbone. On our upper-body benchmark, FUHA outperforms all baselines on every self-reenactment metric and on cross-reenactment identity similarity. It is competitive on face and full-body and runs at up to 38.9 FPS at 512x512 on a single RTX 4090.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Seoul National University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Seoul National University"
+   ],
+   "institution_ids": [
+    "04h9pn542"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07481",
@@ -4935,7 +5351,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07443",
@@ -5243,7 +5659,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07392",
@@ -5755,7 +6171,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07132",
@@ -6090,17 +6506,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.07009v2",
    "abstract": "Video understanding models often rely on motion, yet their explanations can obscure which motion sources support a prediction. We identify motion-source under-specification as a limitation of existing video XAI: region-centric explanations can be source-ambiguous, while motion vocabularies restricted to single-person pose sequences are source-incomplete. We propose TraCE (Trajectory-Aware Concepts for Explainable Video Understanding), a concept-based framework that discovers source-flexible motion concepts by clustering optical-flow trajectories from training videos. These concepts represent dynamic evidence from people, objects, and interactions, while object and scene concepts account for static context. The resulting typed trajectory/object/scene interface supports class prediction for action recognition and question-conditioned concept matching for video question answering (VQA). We evaluate TraCE across five random seeds on six benchmarks: NTU RGB+D Mutual, Chiral SSv2, UCF-101, KTH, TOMATO, and STAR. Relative to non-interpretable baselines, TraCE maintains competitive task performance, with an average accuracy drop of 1.0 points for action recognition and a nominal gain of 0.4 points for VQA. Motion perturbation and concept-removal tests provide complementary evidence of directional semantic alignment and decision faithfulness, while sample-level interventions illustrate targeted model debugging. Our project page is available at https://leewooil.github.io/TraCE_project_page/.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of California San Diego"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of California San Diego"
+   ],
+   "institution_ids": [
+    "0168r3w48"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07009",
@@ -6265,14 +6707,67 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.08449v1",
    "abstract": "Models for physical AI tasks, such as robotics and autonomous driving, need not reason solely in language. They can use visual plans--points, bounding boxes, and trajectories--to represent spatial goals and anticipate motion. However, autoregressive vision-language models generate these plans one coordinate token at a time, making richer predictions increasingly costly. We introduce VFlash, a method for fast, accurate visual planning through Flash Primitive Decoding. VFlash exploits the known structure of visual primitives to predict their coordinates jointly, using a lightweight drafter that generates an entire primitive in one forward pass. The layout adapts to the primitive's type, dimensionality, and length, supporting compact boxes and long, variable-length trajectories. Crucially, spatial accuracy need not require reproducing an autoregressive model's exact token sequence. VFlash therefore trains on annotated primitives and directly accepts structurally valid predictions without target-token agreement. Across the evaluated 2D and 3D robot trajectory tasks, VFlash consistently reduces prediction errors relative to autoregressive decoding. Preliminary single-rollout measurements indicate approximately 25x faster generation for 3D point motion forecasting. A world action model conditioned on VFlash plans achieves 70.2% average success across four MolmoSpaces task suites, compared with 62.6% for the baseline.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Johns Hopkins University",
+    "Hong Kong Polytechnic University",
+    "Purdue University West Lafayette",
+    "University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    null,
+    [
+     2
+    ],
+    [
+     3
+    ],
+    null,
+    null,
+    [
+     1
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "Johns Hopkins University",
+    "Hong Kong Polytechnic University",
+    "Purdue University West Lafayette",
+    "University of Hong Kong"
+   ],
+   "institution_ids": [
+    "00za53h95",
+    "0030zas98",
+    "02dqehb95",
+    "02zhqgq86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08449",
@@ -6814,14 +7309,53 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2611.08240v1",
    "abstract": "Reinforcement learning (RL) has become a standard post-training method for diffusion models, but most RL objectives roll out the current policy at every iteration, and with a many-step sampler these rollouts typically dominate the cost of training. Few-step models cut this cost, yet they model an average velocity over an interval, whereas existing RL objectives are built for an instantaneous velocity with a many-step sampler. We adapt RL objectives to few-step models systematically in three phases, namely a transformation, a decomposition and an adaptation. The transformation to x-space expresses each objective we consider through a common policy prediction, at the clean end by default and at an explicitly marked level for transition or flow-map objectives, so that objectives stated over densities, velocities or rewards become comparable. The decomposition writes the gradient of each of these objectives as the sum of a self-regression toward a reference and a reward augmentation, so that a method reduces, at the gradient level, to a choice of anchors and weights. The adaptation computes each anchor from a few-step model at the end of its transport or along its tangent, with the instantaneous velocity recovered from the network itself or from an auxiliary network. This yields few-step versions of FlowGRPO, AWM, DiffusionNFT, DiffusionOPSD and ReFL in one modular codebase. In our experiments, reward-gradient-based methods are the most effective when the reward is differentiable and its gradient is affordable; otherwise DiffusionNFT-style methods generally reach high rewards in relatively few iterations despite a sometimes higher per-iteration cost. Extra inference steps show no systematic aggregate benefit in our experiments, although selected outputs visibly improve with two to four times as many sampling steps as in training.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tencent",
+    "Westlake University",
+    "University of Chinese Academy of Sciences"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Tencent",
+    "Westlake University",
+    "University of Chinese Academy of Sciences"
+   ],
+   "institution_ids": [
+    "00hhjss72",
+    "05hfa4n20",
+    "05qbk4x57"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.08240",
@@ -7550,14 +8084,43 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2611.07775v1",
    "abstract": "LoRA adapters are usually treated as finished artifacts rather than as a data modality. Prior work has shown that LoRA adapters populate a low-dimensional manifold that a linear PCA basis already organizes well enough to support different operations such as sampling, editing, and inversion. We ask what a learned, nonlinear latent adds beyond this. We train a transformer autoencoder on the same population of LoRA identity adapters, mapping each into a latent space and compare every operation against the identical operation applied directly to the raw adapter weights. The latent preserves the capabilities already available in weight space, sampling diverse identities and editing individual attributes. Beyond preservation, we show that the latent is far more robust to displacement than weight space, degrading into distorted but still valid faces rather than texture. Fixed-dimensional weight-space representations cannot natively host adapters of more than one rank, so we extend our sequential autoencoder to hold mixed-rank adapters within one shared latent. This gives a path toward treating adapter weights of varying architecture as a single, general modality rather than one tied to a fixed rank, and points to a learned, nonlinear latent as the mechanism that could carry this generalization further, toward heterogeneous populations of adapters.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of St.Gallen",
+    "Université de Montréal"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of St.Gallen",
+    "Université de Montréal"
+   ],
+   "institution_ids": [
+    "0561a3s31",
+    "0161xgx34"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07775",
@@ -7885,14 +8448,61 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2611.07437v1",
    "abstract": "We present IMUDINO, the first foundation model (FM) for inertial sensing to achieve competitive performance across diverse sensing tasks including human activity recognition (HAR), health, motion capture, and odometry. Prior inertial FMs often focus on one subfield of inertial sensing and sometimes underperform state-of-the-art supervised methods (e.g., in HAR), making their scope considerably narrower than FMs for vision and natural language. Moreover, they often require fixed input length and sampling rate, and generalize poorly to unseen sensor locations. To build a general-purpose foundation model for inertial sensing, we adapt the DINO self-supervised learning (SSL) paradigm to inertial data through a set of semantics-preserving motion transformations that simulate variations in motion pattern and sensor setup. For model architecture, we use a plain transformer encoder with frequency-aware positional encoding that natively supports varying input length and sampling rate. This simple setup proved remarkably effective for learning global and dense features generalizable across users, sensor setups, tasks, and, in the case of robot odometry, embodiments. We hope IMUDINO can serve as a backbone for inertial sensing and kickstart the development of general-purpose inertial FMs.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tsinghua University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "03cve4549"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-06"
+     "source": "openalex",
+     "at": "2026-12-07"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.07437",
@@ -8093,17 +8703,34 @@
    "cross_list_from": "q-bio.NC",
    "html_url": null,
    "abstract": "White's illusion is a striking demonstration of context-dependent brightness and lightness perception. In earlier work, we developed a forward translucency-based formula capable of producing approximately constant perceived appearance across varying backgrounds. While validating that formulation, we observed a notable population-level pattern: individuals selected slightly different correction percentages for \"constant perception,\" while the population average remained remarkably stable across experiments. In this paper, we propose an evolutionary hypothesis for this phenomenon. We suggest that a simple constant-percentage correction function could have emerged as an adaptive mechanism for maintaining useful material and reflectance judgments under variable illumination. Under this interpretation, the stability of the population mean may reflect a conserved perceptual mechanism, whereas individual differences may reflect learning, adaptation, or variation around a shared computational response. Using a modification of our previously published forward model, we show that White's illusion can be reproduced by applying a constant-percentage correction to background luminance. The model therefore provides a compact computational account of the observed population-level regularity and motivates a testable evolutionary interpretation of individual variation in contextual lightness judgments.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Yeditepe University",
+    "Texas A&M University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Yeditepe University",
+    "Texas A&M University"
+   ],
+   "institution_ids": [
+    "025mx2575",
+    "01f5ytq51"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-06"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.06935",

@@ -796,7 +796,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.06280v1",
+   "html_url": "https://arxiv.org/html/2612.06280v2",
    "abstract": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-cell product of an appearance prior and a kinematic likelihood to yield a dense posterior. To ensure the kinematic likelihood extracts physical properties exclusively from motion, we introduce counterfactual mid-training, which adapts a pretrained video generator on counterfactual groups of simulated clips sharing an identical initial frame while varying a single attribute. Because both the appearance prior and the kinematic likelihood predict their own variance, the resulting posterior naturally weights each cue by its precision and handles scenes both with and without physical interaction. IPE outperforms the strongest closed-source baseline GPT-6 Astra across most real-world video benchmarks.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2230,6 +2230,7 @@
     "Yunpeng Zhang",
     "Xue Zheng",
     "Wenlin Liu",
+    "Yuhong Zhang",
     "Yun Wang",
     "Junfeng Ni",
     "Mingju Gao",
@@ -2237,13 +2238,10 @@
     "Yilun Chen",
     "Zhongxu Sun",
     "Yandan Yang",
-    "Fei Yu",
-    "Zengye Ge",
     "Mingchao Sun",
     "Yu Liu",
     "Yongchang Zhang",
     "Zhicheng Liu",
-    "Zhe Gao",
     "Tingbing Xu",
     "Jiacheng Sui",
     "Junnan Lai",
@@ -2263,7 +2261,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05986v1",
+   "html_url": "https://arxiv.org/html/2612.05986v2",
    "abstract": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravity into consistent behavior. At 1.2M, data alone brings both models together on local contact, whereas multi-agent reactions and long-term memory plateau at 5B and are unlocked by Halo-30B, which also surpasses Iris-5B's 1.2M score with 37.5% less data. Sustaining this scaling requires a closed-loop stack across data, training, and live interaction: PhysTracer curates temporally annotated causal events, EventAlign binds local prompts to audiovisual latents across shared context, and physics-guided recursive self-improvement turns rollout failures into targeted training data. At inference, few-step causal distillation and FantasyDecoder stream Halo at 720p and 24 FPS with synchronized audio, while FantasyEvo refines offline prompt harnesses for single-pass live steering. Together, these advances chart a full-stack path toward Reliable Physical Intelligence in worlds where users can anticipate the effects of every action.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2272,7 +2270,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.05986",
@@ -3258,11 +3256,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "17 pages, 10 figures, 13 tables, including supplementary material. The code and data are publicly available at https://shangwei5.github.io/VTC-project-page/",
+   "comments": "18 pages, 11 figures, 13 tables, including supplementary material. The code and data are publicly available at https://shangwei5.github.io/VTC-project-page/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05826v1",
+   "html_url": "https://arxiv.org/html/2612.05826v2",
    "abstract": "As video generation models produce increasingly realistic frames, temporal relationships provide important forensic evidence beyond individual-frame appearance. Existing temporal detectors primarily characterize feature variations and similarities across frames, overlooking an important distinction: a strong visual match does not necessarily establish distinctive or self-consistent correspondence. We reveal a counterintuitive phenomenon: generated videos often exhibit higher local matching similarities than real videos, yet their matching probabilities are more diffuse and their bidirectional correspondence is less consistent. These differences persist even at comparable matching similarities, suggesting that the structure of visual correspondence provides forensic evidence beyond matching strength alone. Motivated by this insight, we propose Visual Token Cycle (VTC), a lightweight framework that models bidirectional probabilistic correspondence between learnable visual tokens. Rather than reducing correspondence to matching similarity, VTC jointly characterizes four complementary aspects: bidirectional consistency through round-trip return, matching ambiguity through transport entropy, matching strength through match similarity, and relative spatial displacement through motion residual. These properties are aggregated across multiple temporal strides to capture correspondence dynamics at different temporal scales. We further introduce GenVideo-SN, a shot-consistent, native-frame-rate evaluation protocol that mitigates sampling-related shortcuts. Extensive experiments demonstrate that VTC achieves mean AUROCs of 94.46%, 94.37%, and 95.27% on GenVideo-SN, AI-Artist, and degraded videos, respectively, outperforming the strongest competing methods by 4.93, 1.84, and 6.48 percentage points with only 1.007M parameters and 0.487 GFLOPs per video.",
    "affiliations": [
     "School of Computing and Information Systems, Singapore Management University, Singapore"
@@ -3764,7 +3762,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05766v1",
+   "html_url": "https://arxiv.org/html/2612.05766v2",
    "abstract": "Multi-illuminant white balance from a single image remains challenging because recovering per-pixel illumination is highly ill-posed. The rear cameras on most smartphones offer an opportunity to address the problem with multiple images of the same scene. The extra views provide two complementary cues: wider fields of view that reveal light sources outside the primary view, and different spectral sensitivities that yield distinct responses to the same surface under the same light. We introduce a multi-view transformer that fuses all views with one joint attention block and performs per-pixel white balance of a designated primary view. The model needs no registration and handles any number of views at a fixed parameter count of just 164K, independent of the number of input views. Lacking multi-camera data with per-pixel ground truth, we simulate such data from an existing mixed-illuminant dataset. On simulated and real multi-illuminant camera pairs, our method reduces mean angular error by 25–35% over the best multi-camera baseline. Code and data will be released upon acceptance.",
    "affiliations": [
     "Universitat Autònoma de Barcelona",
@@ -4105,7 +4103,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05684v1",
+   "html_url": "https://arxiv.org/html/2612.05684v2",
    "abstract": "AI generated video detection aims to distinguish synthetic content from real videos. Dense readout aggregates features from pretrained visual encoders into video level representations. However, processing the full token grid mixes subtle temporal cues with redundant scene content, increasing downstream costs and diluting discriminative evidence. To address these challenges, we introduce Punctum, a framework that integrates with a range of pretrained image and video backbones to select the most informative subset of tokens and adapt contextual features for video detection. To identify these tokens while accounting for spatial displacement, we design a spatiotemporal token selection module that prioritizes locations with large residuals after local feature matching across adjacent time slices. To strengthen the temporal cues at these locations, we develop a context-guided evidence adaptation module that refines selected features and uses global video context to guide their fusion across encoder layers. From these fused features, we learn a video representation using labeled source videos and apply real reference scoring in the resulting feature space, treating local deviations from real training representations as evidence of generation. Experiments show that Punctum requires only 1.4% of tokens for downstream readout to outperform readout using all tokens and uniform sampling with the same token budget, while consistently improving detection across multiple pretrained visual encoders.",
    "affiliations": [
     "School of Artificial Intelligence, University of Chinese Academy of Sciences, Beijing 100049, China",
@@ -4660,7 +4658,7 @@
     "Machine Learning (cs.LG)",
     "Robotics (cs.RO)"
    ],
-   "comments": "22 pages, 5 figures. Haoxuan Jia and Yang Liu contributed equally to this work. Corresponding author: Bin Chong (chongbin@pku.edu.cn)",
+   "comments": "22 pages, 5 figures. Haoxuan Jia and Yang Liu contributed equally to this work. Corresponding author: Bin Chong (chongbin@pku.http://edu.cn)",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -6845,7 +6843,7 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "25 pages, 12 figures.Project Page: https://metarobo.github.io/UniCORN/",
+   "comments": "25 pages, 12 http://figures.Project Page: https://metarobo.github.io/UniCORN/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -8182,7 +8180,7 @@
   {
    "arxiv_id": "2612.05262",
    "announced": "2026-12-04",
-   "title": "HieraJEPA: Hierarchical Joint-Embedding Predictive Architecture for Domain-Adaptive Object Detection",
+   "title": "HieraJEPA: Hierarchical Masked Latent Prediction for Domain-Adaptive Object Detection",
    "authors": [
     "Shuchen Du",
     "Vlad Hosu",
@@ -8199,7 +8197,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05262v1",
+   "html_url": "https://arxiv.org/html/2612.05262v2",
    "abstract": "Domain-adaptive object detection (DAOD) transfers knowledge from labeled source images to an unlabeled target domain. Pseudo-labels and masked task consistency constrain a detector's outputs without explicitly requiring it to predict latent features throughout its feature hierarchy. To complement these constraints, we introduce HieraJEPA, a hierarchical masked latent prediction approach for DAOD. Separate predictors estimate unmasked exponential moving average (EMA) teacher representations from masked target views at four backbone stages with different spatial resolutions. We then complement fixed-labeler supervision with a teacher-guided sparse detection consistency term, jointly supervising context representations at object and feature levels. Across three benchmarks covering six adaptation settings, HieraJEPA achieves a mean average precision (mAP) of 59.8% on Cityscapes to Foggy Cityscapes and 52.4% on BDD100K Day to Night, and matches or exceeds the strongest compared result in five settings, including three of the four ACDC conditions. Ablations with and without sparse consistency show gains from JEPA. Under matched detection supervision, hierarchical prediction achieves 0.5 to 1.2 points higher mAP than final-stage prediction across all settings.",
    "affiliations": [
     "Sony Group Corporation",
@@ -9839,7 +9837,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05094v1",
+   "html_url": "https://arxiv.org/html/2612.05094v2",
    "abstract": "GUI grounding translates natural-language instructions into precise screen coordinates for visual GUI agents. On high-resolution professional interfaces, however, single-pass predictions suffer from region-level ambiguity and fine-grained click imprecision, whereas naive local crop-and-zoom often cuts off distant labels or headers needed to disambiguate candidates. We propose FoveaFocus, a training-free visual test-time scaling framework that unifies parallel width exploration and adaptive depth refinement via coordinate-driven foveated resampling. Using only predicted coordinates from a frozen model, FoveaFocus explores search width by clustering sampled full-screen clicks into candidate regions, bridges global and local views via a per-cluster density warp that magnifies nearby rows and columns while preserving full-screen context, and regulates refinement depth via local verification and a consistency gate. Across four frozen open-weight (7B-32B) and proprietary API backbones, FoveaFocus consistently improves grounding without fine-tuning, boosting accuracy by up to 18.47 points on ScreenSpot-Pro (reaching 76.79% on Qwen3-VL-32B-Instruct and 72.55% on non-reasoning GPT-6 Luna) and up to 7.06 points on OSWorld-G (reaching 84.51% and 87.65%). Code is available at https://github.com/idd-d/FoveaFocus",
    "affiliations": [
     "Peking University"
@@ -10497,6 +10495,7 @@
     "Hanyang Cao",
     "Yangchen Zhou",
     "Fanghai Zhang",
+    "Ruoli Dai",
     "Renjing Xu",
     "Lei Han"
    ],
@@ -10508,7 +10507,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05040v1",
+   "html_url": "https://arxiv.org/html/2612.05040v2",
    "abstract": "Generating human-object-scene interactions (HOSI) requires coordinating scene-scale navigation and object transport with fine-grained hand-object contact. Existing human-object interaction (HOI) datasets capture detailed human-object motions without scene geometry, whereas human-scene interaction (HSI) datasets lack articulated object manipulation, leaving paired supervision for both capabilities scarce. We present InterWeave, a data and generation framework for full-body HOSI synthesis with articulated hands in indoor scenes. InterWeave voxelizes HOI swept volumes on a metric grid shared with indoor scenes to enable geometry-aware scene grounding and continuous collision verification, yielding 24 hours of motion (13,910 sequences) across 54 scenes. Building on this data, InterWeave decomposes generation across scene and contact scales. A global-to-local diffusion model first generates scene-compatible human and object trajectories together with body articulation from dynamic voxel observations. Given this coarse rollout, an object-centric refiner preserves the established scene-level motion and jointly denoises only contact-related articulation and a dense hand--surface relation field, using persistent surface anchors to suppress contact drift over time. Experiments show that InterWeave consistently outperforms prior methods on HOSI generation and transfers well to unseen scenes.",
    "affiliations": [
     "HKUST(GZ)",
@@ -10536,6 +10535,9 @@
      0
     ],
     [
+     1
+    ],
+    [
      0
     ],
     [
@@ -10554,11 +10556,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.05040",
@@ -12874,7 +12876,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.04816v1",
+   "html_url": "https://arxiv.org/html/2612.04816v2",
    "abstract": "Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions may differ from what actually happens in the video, leading models to make claims that are not supported by visual evidence. Moreover, a correct final answer does not necessarily mean that the model has correctly understood the underlying actions. In this paper, we introduce EgoProof, a benchmark designed to investigate these failures in procedural video understanding. EgoProof contains 5,010 multiple-choice and 242 temporal-localization questions from three existing datasets: IMPACT, EgoOops, and HoloAssist. We evaluate models under four textual instruction conditions to measure how their predictions change when the accompanying instructions are neutral, helpful, or misleading. We further introduce Dependency-Complete Accuracy (DCA), which evaluates whether a model correctly answers not only a procedural question but also the underlying visual questions needed to support its answer. Our evaluation of 17 MLLMs reveals substantial weaknesses. Misleading instructions increase the selection of a designated incorrect answer by 42.9-81.3 percentage points (pp) compared to neutral instructions on questions initially answered correctly without instructions. Furthermore, seven hallucination mitigation configurations achieve at most 7.8% DCA under misleading instructions, showing that reducing susceptibility to misleading text does not necessarily improve the understanding of visual evidence. EgoProof provides a benchmark for evaluating both the reliability of procedural judgments and their consistency with the observed video evidence. Data, code, and evaluation tools are available at https://github.com/chen-psi/EgoProof.",
    "affiliations": [
     "Karlsruhe Institute of Technology, Germany",
@@ -15168,7 +15170,7 @@
    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
    "authors": [
     "Andy Zeyi Liu",
-    "Hoaran Sun",
+    "Haoran Sun",
     "Yagiz Devre",
     "Lukas Kuhn",
     "Michael Li",
@@ -15184,18 +15186,18 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (stat.ML)"
    ],
-   "comments": null,
+   "comments": "50 pages, 16 figures. Updated an author affiliation. No changes to the technical content",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.06223v1",
+   "html_url": "https://arxiv.org/html/2612.06223v2",
    "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
    "affiliations": [
     "Yale University",
     "German Cancer Research Center & German Cancer Consortium",
     "Mila & Université de Montréal",
     "Jump Trading",
-    "Brown University & Advanced Machine Intelligence (AMI Labs)"
+    "Brown University"
    ],
    "author_affiliations": null,
    "institutions": [
@@ -15216,11 +15218,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-04"
+     "at": "2026-12-07"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.06223",
@@ -16269,7 +16271,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "eess.IV",
-   "html_url": "https://arxiv.org/html/2612.05248v1",
+   "html_url": "https://arxiv.org/html/2612.05248v2",
    "abstract": "Multimodal large language models (MLLMs) have made substantial progress in video understanding. However, continuously accumulated visual tokens in streaming inputs create growing computation and memory costs. Most existing streaming methods typically select or compress tokens only after visual encoding or prefill, leaving substantial frontend overhead during online inference. Recent studies have explored codec priors, which naturally encode the spatiotemporal redundancy of videos, but these methods often require costly training and are rarely designed for causal streaming scenarios. To address these limitations, we propose CoTAC (Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding), a strictly causal, training-free, and plug-and-play framework that uses codec priors to guide sampling, token triage, and KV cache compression. Specifically, CoTAC adaptively samples frames according to their coding costs: all I-frames are retained as scene anchors, whereas P-frames are sampled densely in rapidly changing segments and sparsely in static segments. It then uses macroblock-level motion vectors to classify visual tokens into dynamic, static details, and background. Finally, CoTAC applies type-aware KV cache compression to remove spatiotemporal redundancy from both static and dynamic memories. This design maintains bounded memory usage for video streams of arbitrary length. Under the same 6K KV cache budget, CoTAC reduces peak GPU memory by up to 8.3% and time to first token (TTFT) by up to 26.4% compared with the most efficient competing method in our evaluation. It further achieves a steady-state real-time factor of 0.429 and strong accuracy among training-free methods, reaching 81.96% on StreamingBench and 62.32% on OVO-Bench.",
    "affiliations": [],
    "author_affiliations": null,
@@ -16607,11 +16609,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Robotics (cs.RO)"
    ],
-   "comments": "12 pages, 5 figures, 5 tables. Preprint",
+   "comments": "13 pages, 5 figures, 5 tables. Preprint (v2: strengthened theoretical proofs, fair 5-seed 3,000-episode benchmark with paired Wilcoxon tests)",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.05187v1",
+   "html_url": "https://arxiv.org/html/2612.05187v2",
    "abstract": "World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe objective mismatch in complex urban scenes. We propose MinSu-WAM, a decoder-free Minimal Sufficient World-Action Model replacing generative observation reconstruction with Action-Sensitive Bisimulation Metric (ASBM) contraction, deterministic information bottleneck regularization, decoupled residual rectified-flow latent dynamics, and zero-initialized residual world guidance. Modeling driving as an Exogenous-Endogenous Block MDP, we prove that observation reconstruction induces exogenous mutual information that strictly inflates Conditional Flow Matching (CFM) action velocity variance (Theorem 1), whereas an ASBM-contracted latent flow WAM admits a closed-loop suboptimality bound independent of exogenous dimension and entropy (Theorem 2). Auditing 850 real-world Occ3D-nuScenes scenes shows that 73.8% of temporal 3D dynamics stem from exogenous background; across real-world probing and 1,800 closed-loop MetaDrive evaluations, MinSu-WAM cuts CFM velocity variance by 2.82x and achieves the highest route completion (61.0%) and success rate (29.0%) at 248 Hz. By substituting generative observation fidelity with provably exogenous-invariant, control-sufficient latent geometry, this work establishes a principled foundation for safe, lightweight, and shift-resilient driving world models.",
    "affiliations": [
     "School of Transportation Science and Engineering, Harbin Institute of Technology, Harbin, China",
@@ -17264,7 +17266,7 @@
    "journal_ref": null,
    "venue": "AAAI",
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.04849v1",
+   "html_url": "https://arxiv.org/html/2612.04849v2",
    "abstract": "Continual PEFT methods often treat forgetting as a standalone problem, adding mechanisms to isolate task updates while largely overlooking adapter parameterization. We find that pretrained models naturally exhibit a diagonal-dominant activation-space Fisher, which should reduce cross-task interference. Unfortunately, we show that LoRA induces interference through the cross-factor coupling of its parameterization. Instead, the diagonal-dominant Fisher structure of the pretrained model is preserved by IA$^3$, maintaining the favorable geometry of pretrained features. When IA$^3$ is trained sequentially, it does not introduce additional cross-task interference, even without an explicit interference-control mechanism. On the 100-task ImageNet-R stream, IA$^3$ adapted sequentially (Seq-IA$^3$) reaches 65.21% accuracy, close to the strongest continual learning baseline at 66.62%. Furthermore, the diagonal-dominant Fisher structure of IA$^3$ aligns naturally with EWC's diagonal approximation; incorporating EWC enables IA$^3$ to further improve accuracy to 72.02% on the same benchmark stream. In vision-language experiments, it achieves the strongest continual learning performance while retaining zero-shot transfer capabilities. Overall, this paper shows that parameterization matters in continual learning, and suboptimal PEFT adapters can increase forgetting by adding parameter coupling. Code is available at https://github.com/atlas-luiss/EWC-IA3.",
    "affiliations": [],
    "author_affiliations": null,
