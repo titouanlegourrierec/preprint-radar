@@ -9093,11 +9093,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "27 pages including supplementary material. Code available at https://gitlab.com/nnadisic/cbir-art",
+   "comments": "21 pages including supplementary material. Code available at https://gitlab.com/nnadisic/cbir-art",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.03723v1",
+   "html_url": "https://arxiv.org/html/2612.03723v2",
    "abstract": "Content-based image retrieval (CBIR) offers a promising way to navigate the growing digital collections of art images, where textual metadata is often sparse and rarely describes visual content. Existing art-focused CBIR systems rely on convolutional networks fine-tuned for style classification: their embeddings become specialized to artistic style and transfer poorly to other criteria, and they return results without letting the user refine the search. We introduce a human-centric CBIR framework that addresses both limitations by keeping the user in control of what counts as similar. First, it uses a self-supervised vision transformer as a general-purpose feature extractor, without any task-specific fine-tuning. Second, it makes retrieval interactive: over successive rounds, the user marks results as relevant or irrelevant, and the system re-ranks the collection using a Rocchio-style score that combines positive and negative feedback. We evaluate the framework on the WikiArt dataset (81,444 paintings) under three retrieval criteria of different nature, namely artistic style, artist, and Christian iconography, and compare it against the state-of-the-art baseline. The fine-tuned baseline performs well only on style, its training task, whereas the self-supervised encoder transfers evenly across all three criteria. Relevance feedback improves retrieval further but its effect is bounded by the encoder. After a few rounds of simulated feedback, the general-purpose encoder reaches the precision of the specialized state-of-the-art baseline on that baseline's own task, and clearly surpasses it on the others.",
    "affiliations": [
     "GAIM, Department of Telecommunications and Information Processing, Ghent University, 9000, Ghent, Belgium",
@@ -11138,7 +11138,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.03173v1",
+   "html_url": "https://arxiv.org/html/2612.03173v2",
    "abstract": "Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace laminates, where each candidate cycle otherwise needs a finite element method (FEM) solve to check temperature and degree-of-cure limits. They are cited as up to 500 times faster than FEM, with training cost amortized over many runs at fixed physics. In autoclave cure the inputs to a cure model change with prepreg out-time, tooling and the part's position in the autoclave, and each such revision requires the surrogate to be retrained. This paper measures how that retraining cost behaves under physics revision and how the resulting break-even reuse count scales with the cost of one FEM solve. A PINO trained on twenty FEM solves of a one-dimensional model of the autoclave cure of a 38 mm AS4/8552 laminate is subjected to five parameter revisions and one boundary-operator revision, each repaired with ten FEM solves of the revised problem. In FEM-equivalent solves (FES), wall-clock time divided by the time of one FEM solve on the same machine, one full FEM optimization costs 31 to 34 FES and one repair 117 to more than 1,533 FES. In 22 of 24 revision-strategy pairs the repair succeeds in every seed or in none, and neither the magnitude of a revision nor how far it moves the solution orders its cost. On the 0.8 s solve used here the surrogate becomes the cheaper route after 3.6 to more than 45 re-optimizations per revision; with the cheapest strategy that count falls to one once a solve costs 7 to 28 times more, and approaches a floor of 0.59 set by the twenty FEM solves of training and validation data.",
    "affiliations": [
     "Georgia Institute of Technology, Atlanta, GA 30332, USA",

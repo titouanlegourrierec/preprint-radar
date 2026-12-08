@@ -214,7 +214,7 @@
     "Haoran Jiang",
     "Enquan Yang",
     "Wubang Yuan",
-    "DengPing Fan",
+    "Deng-Ping Fan",
     "Dan Zeng"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -226,11 +226,11 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.00919v1",
+   "html_url": "https://arxiv.org/html/2612.00919v2",
    "abstract": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning. Existing action tokenizers typically require generating the full sequence before decoding, sacrificing decoding flexibility. Ordered approaches such as Ordered Action Tokenization (OAT) address this by enabling progressive decoding and anytime inference. However, OAT relies on a single stage of finite scalar quantization, which inevitably loses fine action details. Simply expanding the vocabulary to compensate increases prediction difficulty and degrades policy performance. To overcome this limitation, we propose Residual Ordered Action Tokenization (ROAT), which enhances ordered action representations through residual refinement without enlarging the vocabulary. It combines Affine Residual Quantization to recover lost action details with Interleaved Pair Modeling to preserve anytime prefix decoding. Together, these designs substantially improve action reconstruction fidelity while retaining flexible autoregressive generation. Extensive experiments across four simulation benchmarks and two physical manipulation tasks show that ROAT achieves lower reconstruction error and outperforms existing baselines in task success rates, improving average simulation success by 9.5 percentage points over OAT. Moreover, these gains come with negligible parameter and computational overhead. Code and models are available at https://github.com/intcomp/roat.",
    "affiliations": [
-    "School of Communication and Information Engineering, Shanghai University, Shanghai 200444, China",
-    "College of Computer Science, Nankai University, Tianjin, China"
+    "Shanghai University, Shanghai, China",
+    "Nankai University, Tianjin, China"
    ],
    "author_affiliations": [
     [
@@ -276,11 +276,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2026-12-08"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-02"
+     "at": "2026-12-08"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.00919",
@@ -8287,11 +8287,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Updated the SciForma reference to the SIGGRAPH Asia 2026 proceedings version",
    "journal_ref": null,
-   "venue": null,
+   "venue": "SIGGRAPH Asia 2026",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02117v1",
+   "html_url": "https://arxiv.org/html/2612.02117v2",
    "abstract": "Generating Chinese calligraphy with harmonious passage-level layouts and natural stroke connections across characters remains challenging. Existing glyph-level methods sever these connections, while layout-conditioned page methods require externally specified spatial guidance. We present CalliCanvas, a Planner-Writer framework for high-fidelity passage-level calligraphy generation from reference columns. The Planner predicts geometrically valid layouts from reference columns and target text, ensuring non-overlapping columns and monotonic reading order. Conditioned on the reference and a visual guide compiled from this layout, the Writer jointly synthesizes the full page via conditional flow matching to preserve glyph fidelity while producing natural inter-character connections. Furthermore, the predicted layout guides spatio-temporal token caching, combining periodic token refreshes with condition-background KV/hidden-state reuse to achieve a 6.90x speedup over dense 28-step inference. To address data scarcity, we train CalliCanvas with SFT on authentic reassembled columns followed by preference alignment, and release the training dataset alongside the 347-case CalliCanvasBench. Evaluations confirm superior layout and style fidelity over GPT-Image-2.6 and Seedream-5.",
    "affiliations": [
     "College of Computer Science and Technology, Zhejiang University",
@@ -8446,7 +8446,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02105v1",
+   "html_url": "https://arxiv.org/html/2612.02105v2",
    "abstract": "Feed-forward 3D reconstruction models have made rapid progress in camera pose estimation, depth prediction, and scene reconstruction, yet their robustness to degradations encountered during real-world capture remains unclear. A key obstacle is that paired clean and degraded views with reliable 3D ground truth are difficult to collect, making the effects of such degradations on models hard to quantify. To this end, we introduce Degrade3D, a degradation-robustness benchmark for feed-forward 3D reconstruction models. Built on standard 3D evaluation datasets (ScanNet++, Replica, and HM3D), Degrade3D leverages their ground-truth meshes to render paired clean and degraded views through a physically based ray-tracing pipeline. We evaluate feed-forward models on pose, depth, and reconstruction and uncover substantial performance drops for all tested models, with the magnitude of these drops varying by task and degradation type. Controlled mixed-view experiments further reveal that, unlike distractor views from other scenes, degraded views can still provide useful geometric evidence. We also find that confidence scores become increasingly unreliable indicators of prediction error as degradation severity increases. Finally, we explore ways to enhance corruption robustness and find that using image restoration as preprocessing often worsens downstream 3D performance despite improving image quality. We hope that Degrade3D and its findings will stimulate future research toward developing more robust feed-forward 3D reconstruction models.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8670,11 +8670,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "11 pages, 6 figures, 9 tables (8 pages main text, references and appendix). v2: corrected author affiliations in the HTML version and fixed minor layout issues; results unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02063v1",
+   "html_url": null,
    "abstract": "Translucent structures such as veils, glassware, and thin fabrics cannot be uniquely separated from a single uniform screen because three RGB channels must specify both foreground color and alpha. Classical triangulation resolves this ambiguity by photographing the subject against two known backgrounds, yet pre-generated illustration assets exist on one screen and cannot be reshot. We propose Synthetic Triangulation Matting (STM), a multi-observation method that prompts an instruction-guided image editing model for two recolored-screen views rather than an alpha channel. STM measures the realized screen colors, filters geometric drift via similarity registration, gates local edits by orthogonal residuals, and solves a weighted joint objective anchored on the original screen image. On four synthetic scenes with ground-truth alpha, joint STM lowers alpha MAE from 0.2023 to 0.0022 relative to a single-key baseline and achieves 25 times lower alpha MAE than trimap-assisted closed-form matting. Under identical gates, the weighted three-view joint objective suppresses opaque ghosts by more than an order of magnitude relative to pairwise consensus estimation, and doubling the weight on the original image reduces alpha MAE by a further 9-18% under perturbed edits. On a real veil and umbrella, joint STM keeps the layer translucent (0.258-0.298 transmission), whereas single-image baselines solve it as a nearly opaque green sheet (0.015-0.084 transmission and at least 2.7 times higher green excess per asset). An audit of real edits shows that the editor preserves opaque edges (F1 0.939-0.981) yet can repaint up to 36.5% of opaque pixels, so structure checks and ghost-sensitive gating are both required.",
    "affiliations": [
     "Miyang Technology (Shanghai) Co., Ltd., Shanghai, China",
@@ -9475,11 +9475,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "14 pages, 6 figures, 6 tables. Hao Zhang and Jiaxin Qi contributed equally. Jianqiang Huang is the corresponding author",
+   "comments": "9 pages, 5 figures, 4 tables. This version omits the appendix. Hao Zhang and Jiaxin Qi contributed equally. Jianqiang Huang is the corresponding author",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01985v1",
+   "html_url": "https://arxiv.org/html/2612.01985v2",
    "abstract": "Long prompts enable user control over content-rich image generation, but modern generators often fail to satisfy all requested constraints as prompt complexity increases. A common remedy is to decompose a complex prompt into simpler conditions, reducing the visual constraints to be realized in a single generation pass. However, by decomposing prompts without considering the generator's capacity, these methods cannot determine whether the resulting conditions are simple enough for reliable generation. The core challenge is that this capacity is difficult to quantify both theoretically, due to the lack of a clear mathematical definition, and practically, because its estimation requires repeated full-image generation followed by post-hoc evaluation. In this paper, based on extensive empirical and statistical analyses, we uncover two key properties: confidence in visual tokens indicates generation quality, and a short visual-token prefix largely constrains subsequent generation in Unified Multimodal Models (UMMs). Building on these findings, we propose Capacity-Aware Prompt Decomposition (CAPD), a training-free framework that uses early-token confidence to identify a capacity-compatible condition for decomposing long prompts, then combines this condition with the complete prompt through capacity-referenced residual guidance. Experiments across multiple long-prompt generation benchmarks show that CAPD consistently improves generation quality and prompt adherence, with comprehensive ablations validating the contribution of each component. These results establish capacity awareness as an effective principle for improving the reliability of long-prompt image generation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -10769,7 +10769,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01780v1",
+   "html_url": "https://arxiv.org/html/2612.01780v2",
    "abstract": "Visual autoregressive (VAR) models have recently emerged as a competitive alternative to diffusion models for text-to-image generation, yet their security properties remain largely unexplored. In this work, we systematically investigate backdoor vulnerability in VAR-based text-to-image generation. We first develop ScaleTrojan, a backdoor attack framework that combines multi-scale target learning with clean prediction regularization against the frozen pretrained model. Our ablations reveal two key findings: full-scale supervision provides substantially stronger target control than partial-scale supervision, while removing clean prediction regularization retains high attack success but severely degrades clean generation. We then examine backdoor injection subspaces and find that broader parameter adaptation does not consistently improve the attack-utility trade-off, with cross-attention providing an effective injection interface. As an initial exploration of backdoor detection, we propose a method based on the consistency of predictions across visual scales under textual perturbations. Experiments on different VAR backbones demonstrate that ScaleTrojan achieves nearly 100% attack success rate (ASR) while largely preserving clean generation quality, and that it extends beyond fixed-image targets to other backdoor objectives such as style and patch backdoors.",
    "affiliations": [
     "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, 100093, China",
@@ -11138,7 +11138,7 @@
   {
    "arxiv_id": "2612.01708",
    "announced": "2026-12-02",
-   "title": "Noise Stability Predicts Which Face Images Are Easy to Attack: A Benchmark of Fragility Estimators Across Face Recognizers",
+   "title": "Per-Image Adversarial Fragility Is Shared Across Face Recognizers and Measurable Without Gradients",
    "authors": [
     "Alexander Apartsin",
     "Yehudit Aperstein"
@@ -11152,7 +11152,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01708v1",
+   "html_url": "https://arxiv.org/html/2612.01708v2",
    "abstract": "Which face images are easy to attack can be read from a forward-only test: add random noise to the image and measure how much its embedding changes. This score, noise stability, needs nine forward passes per recognizer and forecasts how far an attack moves the image on a recognizer other than the one that computed it (median partial Spearman -0.68 over thirty recognizer pairs on LFW and VGGFace2, against -0.39 and -0.44 for the best quality method; more negative is stronger). Among clean-accepted images, dodging success falls from 27% in the least stable fifth to 4% in the most stable on LFW (18% to 3% on VGGFace2). The evidence is a benchmark of thirteen fragility estimators: five perturbation probes, seven face image quality assessment (FIQA) methods including OFIQ (ISO/IEC 29794-5), and sharpness, on six recognizers and three datasets under white-box and transfer attacks, with every outcome controlled for where the image starts. Perturbation probes keep 77% to 87% of their same-recognizer correlation on other recognizers, and noise stability is the strongest cross-recognizer estimator, or within 0.02 of it, across noise levels, optimizers, random targets and budgets up to 2 pixel units. With image statistics, detector confidence and the MagFace norm controlled, the strongest FIQA methods keep 30% to 50% of their correlation on LFW and VGGFace2 and the leading perturbation probes over 80%. At 20% recapture MagFace and FaceQAN remove 62% to 78% of non-adaptive white-box dodging; an attacker who targets the gate evades it. Code and data are released.",
    "affiliations": [
     "Holon Institute of Technology, Holon, Israel",
@@ -11544,7 +11544,7 @@
   {
    "arxiv_id": "2612.01644",
    "announced": "2026-12-02",
-   "title": "Manufactured Matches: Generative Face Restoration Inflates False Alarms in Open-Set Low-Resolution Recognition",
+   "title": "Manufactured Matches: Reference-Guided Face Restoration Inflates False Alarms in Open-Set Low-Resolution Face Recognition",
    "authors": [
     "Alexander Apartsin",
     "Yehudit Aperstein"
@@ -11558,7 +11558,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01644v1",
+   "html_url": "https://arxiv.org/html/2612.01644v2",
    "abstract": "Faces captured by surveillance cameras are small and blurry, and a common remedy before matching them against a watchlist is to sharpen them with a generative restoration model. We measure what this does in the open-set setting, where the system must also reject everyone not on the list, using frozen public face recognizers. First, sharpening does not restore identity that low resolution has erased: averaging many video frames plateaus below a single frame one resolution step higher, and single-image restoration never closes the gap. Second, blind restoration, which sharpens a face with no outside reference, lowers the true-match rate at every face size from 8 to 48 pixels and on native surveillance crops. Third, restoration steered by a gallery photo transfers that person's identity onto the restored face. A stranger on no watchlist is accepted as the steering candidate 6 to 14 times more often than the system's 1% false-alarm rate allows, with no additional real targets caught. The effect replicates across two restorers, three matchers and a realistic degradation. It needs a gallery photo sharper than the probe: it weakens as the reference loses resolution and is absent when the gallery is itself low-resolution footage. It needs no attacker, because the obvious photo to steer with is the system's own top guess, and it resists simple safeguards, because a blurry face resembles many people. In a best-case control, multi-frame super-resolution is the one enhancement that helps. Practitioners should not restore a single low-resolution face before an open-set search.",
    "affiliations": [
     "Holon Institute of Technology, Holon, Israel",
@@ -15555,11 +15555,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "26 pages, including supplementary material",
+   "comments": "26 pages (11 pages for the main paper and references, 15 for supplementary material), 14 figures, 12 tables. v2 adds author contact emails and fixes the HTML title display. Project page: https://vibe-hust.github.io/arlift_page/ | Code: https://github.com/vibe-hust/arlift_code",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.01190v1",
+   "html_url": "https://arxiv.org/html/2612.01190v2",
    "abstract": "Extending few-step autoregressive video models beyond their native resolution is challenging: denoising offers few opportunities to correct structural errors before they propagate through the generation history. We present ARLIFT, a training-free framework that couples low- and high-resolution generation using the same frozen backbone. The low-resolution branch first completes the video; its final block latents are spatially upsampled into fixed references for corresponding high-resolution blocks. Gaussian-filtered reference residuals guide coarse structure while preserving the high-resolution prediction's contribution to fine detail. Guidance decays across prediction stages and is disabled in the final stages. We adopt compact MemRoPE histories independently in both branches to support temporal continuity. On Krea Realtime 14B and LongLive 2.0 5B, ARLIFT doubles the native width and height and improves VBench imaging quality over interpolation and the compared resolution-extrapolation baselines. Temporal results vary by backbone; LongLive ablations show improved subject consistency, background consistency, and motion smoothness with compact history.",
    "affiliations": [
     "School of Software Engineering, Huazhong University of Science and Technology",
@@ -15922,11 +15922,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "10 pages, 2 figures, 6 tables",
+   "comments": "10 pages, 2 figures, 6 tables. Project page: https://sam-0505.github.io/MMC-Dance-Code/project-page/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.01167v2",
    "abstract": "Music-driven 3D dance generation produces increasingly realistic motion, yet music--motion alignment is judged largely by the Beat Alignment Score (BAS), which rewards motion-speed minima near discrete beats and leaves continuous correspondence unmeasured. On FineDance, real dancers even score lower on BAS than the existing models. We present MMC-Dance (Music-Motion Coupled Dance), which builds on MACE-Dance and combines attention masking with guidance learned from real SMPL dance through beat-phase-organized, part-level motion speeds. Together, these tie the dance's motion to the music's beat grid and intensity over time. We introduce two interpretable measurements: Beat-Phase Locking (BPL), which measures sustained, offset-invariant phase consistency between whole-body quantity of motion and the musical beat reference, and Intensity--Motion Coupling (IMC), which measures zero-lag correspondence between smoothed movement speed and the audio root-mean-square envelope. We validate both by showing that real dancers score significantly higher with their own music than with a tempo-matched mismatched song, whereas MACE-Dance shows no detectable original-music advantage. On FineDance, MMC-Dance improves BPL from 0.304 to 0.392 and IMC from 0.055 to 0.223 over MACE-Dance, outperforming the compared models on both metrics.",
    "affiliations": [],
    "author_affiliations": null,
@@ -18225,11 +18225,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (stat.ML)"
    ],
-   "comments": "42 pages (12 main text), 12 figures, 19 tables. Code: https://github.com/arnabsanyal/stork",
+   "comments": "51 pages (12 main text), 14 figures, 30 tables. Code: https://github.com/arnabsanyal/stork; data: https://huggingface.co/collections/arnabsanyal/stork-6b0fd56d95ecbe42e6438307; project page: https://arnabsanyal.com/preprint/stork.html",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.02199v1",
+   "html_url": "https://arxiv.org/html/2612.02199v2",
    "abstract": "A deployed diffusion model is rarely the model that was trained: quantization, pruning or distillation make it an approximate denoiser, yet it still samples on the schedule tuned for the full-precision (FP) model. We ask whether such a denoiser needs its own schedule, and whether a fixed compute budget is better spent on more reduced-precision steps or on fewer FP steps. We show that the exact strided evidence lower bound (ELBO) of a diffusion sampler is separable across steps, derive the exact change a perturbation of the denoiser causes, and prove that, to leading order in the number of steps, reusing the FP schedule multiplies the schedule-dependent part of the bound by $1+CV^2(√(\\tilde r))$, where CV is the coefficient of variation and $\\tilde r$ is the slope-corrected ratio of the perturbed to the FP error along the noise axis. The same law holds for masked diffusion language models. The effect on the bound is second order, and in pre-registered experiments on LLaDA-8B, PixArt-α and SDXL, own schedules, ELBO-optimal schedules, a trajectory-matching dynamic program and a joint step-and-precision program give no gain over a fixed hand-designed schedule. At an equal modelled B200 cost on six text-to-image backbones, more steps with 8-bit activations beat fewer FP16 steps in all 12 backbone-weight-width cases, decisively on both KID and PickScore, whereas 4-bit MXFP4 activations lose on PixArt-α and SDXL. The 8-bit advantage holds for three 8-bit quantizers, a smaller budget, a second solver and FID at 5,000 prompts, and narrows as the budget grows, so we state it for the few-step regime. Sampling-free predictors built from forward-error tables do not anticipate these outcomes, and stock PyTorch kernels do not yet realize the modelled cost advantage in wall-clock time.",
    "affiliations": [
     "Cockrell School of Engineering",

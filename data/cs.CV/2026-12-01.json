@@ -1600,7 +1600,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.38041v1",
+   "html_url": "https://arxiv.org/html/2611.38041v2",
    "abstract": "Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reasoning across extended temporal sequences. However, existing approaches face two fundamental challenges: attention dispersion, where sparse but decisive change evidence is diluted by redundant or seasonal observations, and attention drift, where repeated inspections can shift the search away from the target region or the original task. To address these challenges, we propose LongEarth-Seek, a vision-language agent for process-guided active evidence seeking. Specifically, Dual-Path Temporal Selection identifies critical change observations through relation-guided temporal comparisons, distinguishing meaningful transitions from seasonal variations. Same-region Tracking anchors observations across dates to a consistent geographic target, preventing spatial drift during long-horizon evidence seeking. These components are integrated through Process-guided Memory, which maintains verified and unresolved change relations to guide subsequent observations and progressively refine the evolving interpretation. We further introduce LES-Bench, a benchmark covering diverse land-cover types and long-term change dynamics across four progressive reasoning levels. Extensive experiments demonstrate that LongEarth-Seek effectively identifies critical change stages and actively seeks missing observations to refine its interpretation.",
    "affiliations": [
     "School of Artificial Intelligence, Wuhan University, Wuhan 430072, China",
@@ -9002,7 +9002,7 @@
    "announced": "2026-12-01",
    "title": "EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation",
    "authors": [
-    "Diaa Addeen abuhani",
+    "Diaa Addeen Abuhani",
     "Mohamed Atef Abouelhadid",
     "Muhammad Akhtar Munir",
     "Hiyam Debary",
@@ -9017,7 +9017,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.41220v1",
+   "html_url": "https://arxiv.org/html/2611.41220v2",
    "abstract": "Forecasting land-surface responses to weather over months to years remains challenging, particularly during droughts and heat extremes. Pixel-space models devote capacity to unpredictable visual variations, such as clouds and atmospheric noise, and often drift towards seasonal patterns during long autoregressive rollouts. We introduce EO-JEPA, which formulates earth observation forecasting as action-conditioned latent world modeling, representing the land surface as a latent state and meteorology as an exogenous conditioning signal. Predictions evolve entirely in latent space, with pixels decoded only at the output. EO-JEPA achieves the highest ENS among learned models on Extreme Summer and the 200- and 700-day EarthNet2021 tracks, improving by 1.7, 0.8, and 4.4 points, respectively. It also doubles the correlation between predicted and observed inter-annual vegetation changes under contrasting weather. Our work establishes latent-state rollout as a practical alternative to pixel-space autoregression for forecasting weather-dependent land-surface dynamics over extended horizons.",
    "affiliations": [
     "Mohamed bin Zayed University of Artificial Intelligence",
@@ -28390,7 +28390,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.38675v1",
+   "html_url": "https://arxiv.org/html/2611.38675v2",
    "abstract": "The ability to realistically simulate pedestrians in diverse driving scenarios is key to evaluating the reliability of autonomous driving systems at scale. While recent advances in 3D Gaussian Splatting (3DGS) have enabled high-fidelity reconstruction of driving scenes, accurately representing pedestrians remains challenging. Existing annotation-free reconstruction methods lack explicit, posable pedestrian representations, and methods that do model pedestrians using parametric bodies rely on precise annotated 3D trajectories. Building on IDSplat, we present IDSplat2, a zero-shot 3DGS framework for reconstructing instance-decomposed dynamic driving scenes with temporally consistent, posable pedestrian representations. For each detected pedestrian, we leverage SAM 3D Body to extract per-frame initial body poses and initialize its Gaussians in the body model frame, ensuring they move naturally with body articulation. Through scene optimization, our framework jointly refines pedestrian body shapes, dynamic poses, and overall scene appearance. With this representation, we can repose pedestrians independently of their global trajectories and generate realistic counterfactual scenarios. In addition, we propose a lightweight, learnable pose interpolant to recover smooth and natural pedestrian poses at unobserved timestamps. Experiments on several automotive datasets show better reconstruction and novel view synthesis, particularly for pedestrians, than annotation-free baselines and even some methods using ground-truth 3D boxes. Code will be released.",
    "affiliations": [
     "Zenseact"
@@ -28843,7 +28843,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2611.38609v1",
+   "html_url": "https://arxiv.org/html/2611.38609v2",
    "abstract": "Creating usable 3D and 4D content requires more than generating geometry: assets must be edited without damaging existing content, articulated motion must respect a rig, and objects must retain their identities when assembled into scenes. These operations are typically addressed by separate models and workflows. We present a unified agentic framework that organizes them around executable Blender programs and visual feedback. A vision-language agent authors code, invokes specialist tools, inspects rendered outcomes, and revises explicit assets within a shared execution environment, without task-specific agent training. Task-specific execution harnesses make this loop concrete: asset editing couples local operations on the original mesh with an issue ledger, candidate-bound evidence, and source-preservation checks; animation operates on native rigs; and scene creation separates layout reasoning from detailed asset generation. The same architecture supports five tasks spanning 3D asset editing, surface emission, rig-based animation, and 3D/4D scene generation. Across five tasks, our framework achieves the best reported results on key metrics for editing, emission generation, animation, and scene reconstruction.",
    "affiliations": [
     "National University of Defense Technology",
@@ -31413,7 +31413,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2611.41048v1",
+   "html_url": "https://arxiv.org/html/2611.41048v2",
    "abstract": "In this work, we investigate whether multimodal alignment can emerge from predictive learning without explicit contrastive optimization. We introduce U-JEPA, a joint-embedding predictive architecture for end-to-end multimodal pretraining that learns aligned representations without contrastive objectives or negative samples. U-JEPA employs an exponential-moving-average (EMA) teacher–student framework with pair-specific prediction targets, encouraging alignment to emerge directly within modality-specific encoders. Crucially, the learned representations remain aligned and directly comparable after the training-specific components are discarded. We evaluate U-JEPA on image–text pretraining using CC3M and CC12M datasets. Compared with CLIP baselines, U-JEPA improves zero-shot image–text retrieval by up to 16% relative, substantially reduces the modality gap, and achieves strong performance across zero-shot classification, vision benchmarks, and compositional understanding, while also supporting token-level late interaction for additional gains. These findings demonstrate that strong cross-modal alignment can emerge from predictive learning without explicit contrastive optimization, suggesting JEPA as a strong alternative to contrastive objectives for multimodal alignment and transferable representations.",
    "affiliations": [
     "Hitachi India Research and Development Center, Bangalore, Karnataka, India"

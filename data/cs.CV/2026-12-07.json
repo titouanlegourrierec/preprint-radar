@@ -201,7 +201,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.07976v1",
+   "html_url": "https://arxiv.org/html/2612.07976v2",
    "abstract": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from generated frames and re-aims subsequent commands towards the planned trajectory. An online motion-response gain further compensates for generators that move farther than commanded. Evaluated with an independent pose estimator and recorded reference views, Re-Aim reduces position error across all eight tested models, by factors of 3 to 18 on five of them, while generally improving viewpoint agreement. These results establish closed-loop camera feedback as an effective and broadly applicable approach to improving controllability in video world models.",
    "affiliations": [
     "Technical University of Munich, Germany",
@@ -2605,8 +2605,10 @@
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)",
+    "Information Theory (cs.IT)",
     "Machine Learning (cs.LG)",
-    "Networking and Internet Architecture (cs.NI)"
+    "Networking and Internet Architecture (cs.NI)",
+    "Signal Processing (eess.SP)"
    ],
    "comments": null,
    "journal_ref": null,
@@ -5186,7 +5188,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.07132v1",
+   "html_url": "https://arxiv.org/html/2612.07132v2",
    "abstract": "RGB videos provide useful auxiliary semantics for point-cloud action recognition, yet most cross-modal transfer methods require synchronized RGB-point-cloud pairs. We formulate unpaired video-point-cloud action recognition, where RGB videos are available only as label-shared auxiliary data during training and inference remains point-cloud-only. Shared labels identify corresponding action classes, but do not specify the relations among them across the video and point-cloud feature spaces. We propose Topo-RA, a topology-guided relational alignment framework that transfers video semantics by aligning action-class relations instead of individual samples. Topo-RA constructs a stable video class topology from shared video prototypes and matches it with a differentiable batch-induced point-cloud topology using Pearson correlation between their vectors of pairwise class similarities. To make this topology action-discriminative, an asymmetric shared-private video decomposition separates the projected representation into a discriminative shared component and a classifier-uninformative complementary residual. Experiments on three multimodal action datasets show consistent improvements over point-cloud-only and unpaired-transfer methods, while approaching representative paired-transfer methods.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11520,11 +11522,11 @@
     "Computational Physics (physics.comp-ph)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Submitted to Computer Methods in Applied Mechanics and Engineering",
+   "comments": "Submitted to IEEE Transactions on Neural Networks and Learning Systems",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "physics.comp-ph",
-   "html_url": "https://arxiv.org/html/2612.07394v1",
+   "html_url": "https://arxiv.org/html/2612.07394v2",
    "abstract": "Geometry-aware transformer neural operators such as GeoTransolver, increasingly used as fast flow surrogates on complex geometries, encode local geometry at fixed radii, identically at every point, and so overlook where the prediction actually fails. We show that the error concentrates where the wall bends: on DrivAerNet++ cars, the 44% of surface points marked by a bending indicator carry 84-87% of the validation squared error, against 42% for point density. We therefore introduce the curvature switch, a new method for pointwise scale selection in multi-scale encoding. The switch uses local geometry alone to determine where a finer encoding scale is needed. A normal-based bending indicator on the full-resolution mesh, thresholded by Otsu's method, selects the bent points; there, small full-mesh neighbourhoods replace the redundant coarse scales of GeoTransolver or are added to the tokens of Transolver, while all other points keep their inputs. On four datasets of external and internal flows, cars (CarBench), aircraft (SHIFT-Wing, BlendedNet++) and an axial fan (faNN), against Transolver and AB-UPT trained identically, a switched model is the most accurate in 14 of 15 dataset-channel pairs. In GeoTransolver the switch lowers the relative L2 error by 7.8-31.4% for all six fields on faNN, by 1.4-11.7% for aircraft skin friction and by 3.4% on CarBench, the best result under the benchmark protocol for a full-geometry variant; in Transolver it lowers every error on BlendedNet++ by 20-25%. The switch thus offers a simple, transferable route to more efficient flow prediction for complex engineering design.",
    "affiliations": [
     "Department of Mechanical and Aerospace Engineering, School of Engineering, University of Liverpool, Liverpool, United Kingdom"
