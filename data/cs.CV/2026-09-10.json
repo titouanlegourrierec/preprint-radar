@@ -2125,17 +2125,33 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Choosing a deep learning architecture for label-free single-cell classification remains an open question, with microscopy benchmarks reporting conflicting conclusions about CNNs versus transformers. We present a controlled benchmark on LIVECell phase-contrast microscopy data using source-image-disjoint train/validation/test splits to prevent parent-image leakage and matched optimisation, augmentation, and evaluation protocols across EfficientNet, Vision Transformer (ViT), and EVA-02 models. This allows the effects of architecture, pretraining, fine-tuning, tokenisation, and distillation to be disentangled. We find that the previously reported CNN advantage is largely explained by pretraining rather than architecture: the smallest pretrained model outperforms the strongest model trained from scratch despite far fewer parameters. Pretraining improves macro-F1 by 3-4 points, while the gap between the best pretrained CNN and transformer is below 0.5 points. Architectural choices nevertheless matter: ViT-S/8 outperforms ViT-S/16 and matches the four-times-larger ViT-B/16 at a quarter of the parameters, showing that finer tokenisation benefits small cell crops. Conversely, layer-wise learning-rate decay, central to the EVA-02 fine-tuning recipe, degrades performance, highlighting that transfer heuristics from natural-image recognition may not generalise to microscopy. Finally, knowledge distillation substantially improves the deployment frontier: compact EfficientNet-B0 students distilled from teacher councils outperform every individually trained backbone, including the EfficientNet-B5 and EVA-02 teachers. Overall, our results show that rigorous control of pretraining and evaluation is essential for interpreting biomedical architecture benchmarks, while distillation may be a more effective route to practical single-cell classification than architecture choice alone.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Strathclyde",
+    "University of Glasgow"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    null
+   ],
+   "institutions": [
+    "University of Strathclyde",
+    "University of Glasgow"
+   ],
+   "institution_ids": [
+    "00n3w3b69",
+    "00vtgdb53"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-10-08"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.09863",
@@ -4577,7 +4593,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",
@@ -4787,7 +4803,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",

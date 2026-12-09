@@ -291,7 +291,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",
@@ -327,14 +327,61 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.01740v1",
    "abstract": "Compact token sequences are essential for efficient 3D generation. However, existing 3D tokenizers typically organize latent representations either over spatial regions or as fixed-size sets of global tokens, both suffering sharp reconstruction degradation when compressed to extremely low token budgets. In this paper, we present ZipTok3D, a 3D tokenizer designed for high-fidelity reconstruction from extremely short token sequences. Its key idea is to organize object geometry into progressively informative global-token prefixes and unfold these compact representations through iterative decoding. Specifically, nested dropout randomly truncates the latent sequence after encoding during training and requires each retained prefix to reconstruct the complete object, thereby prioritizing essential geometric information in the leading tokens. The decoder then repeatedly applies a parameter-shared Transformer block to recover fine-grained geometry from each prefix without a separate generative sampling stage. With the same token dimension, ZipTok3D achieves reconstruction quality comparable to the 32-token COD-VAE baseline using only one token on ShapeNet and four on TRELLIS, yielding 32× and 8× shorter token sequences, respectively.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University",
+    "Monash University",
+    "University of Adelaide"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University",
+    "Monash University",
+    "University of Adelaide"
+   ],
+   "institution_ids": [
+    "00a2xv884",
+    "02bfwt286",
+    "00892tw58"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01740",
@@ -770,14 +817,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.01795v1",
    "abstract": "Vision-language object detectors (VLODs) achieve strong zero-shot performance but remain vulnerable to distribution shifts during deployment. Mean-teacher methods for test-time adaptation (TTA) can improve robustness by updating a student model using teacher-generated pseudo-labels. However, mean-teacher TTA is highly sensitive to the choice of a fixed exponential moving average (EMA) coefficient for teacher updates, and repeated optimization with noisy pseudo-labels can cause cumulative student drift. We propose Dynamic EMA and Source Anchoring for TTA (DESA-TTA), a low-overhead method that jointly regulates teacher updates and student drift through dynamic temporal averaging and source anchoring. Dynamic temporal averaging estimates teacher uncertainty from pseudo-label confidence and box density and uses it to select a sample-wise EMA coefficient within bounds determined by teacher parameter drift. Source anchoring partially restores the updated student parameters toward their pretrained values, with the anchoring strength increasing according to student drift. Experiments across diverse distribution shifts and two VLOD architectures show consistent improvements over existing TTA methods. On VOC-C, DESA-TTA improves AP$_{50}$ by 14.5 points over zero-shot inference while achieving 55% higher inference throughput than the previous state-of-the-art TTA method for YOLO-World. Our code: https://github.com/imatif17/DESA-TTA",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "École de Technologie Supérieure"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "École de Technologie Supérieure"
+   ],
+   "institution_ids": [
+    "0020snb74"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01795",
@@ -808,7 +878,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",
@@ -1161,14 +1231,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.01840v1",
    "abstract": "Spontaneous movement is one of the earliest windows onto an infant's neuromotor health, and structured clinical instruments that score it are validated early predictors of cerebral-palsy risk. However, they require specially trained raters, are time-consuming, and carry inter-rater variability. This motivates automated, video-based markerless assessment, especially as marker-based motion capture is impractical in infants. Yet the foundation models that make markerless capture possible are trained almost entirely on adults: our recent multi-view infant study found that no single model is jointly best, with strong 2D keypoint accuracy and direct 3D body recovery split across different models. While that study identifies this trade-off, it does not resolve it. Here, we perform cross-model distillation from the Sapiens 2 pose model into the SAM 3D Body model, using unannotated infant video alone. A frozen teacher supplies dense pseudo-labels, and a differentiable renderer aligns the predicted mesh to them in the training loop. On eleven held-out infants (18 sessions, 173 recordings) under our prior study's multi-view protocol, fine-tuning improves same-view 2D keypoint agreement with the Sapiens reference (median body percentage of correct keypoints @ 10px 0.22 -> 0.42, face 0.22 -> 0.42) and Procrustes-aligned mean per joint 3D position error (25.5 -> 22.2 mm). This demonstrates how cross-model distillation improves SAM 3D Body model performance on infants.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Northwestern University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Northwestern University"
+   ],
+   "institution_ids": [
+    "000e0be47"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01840",
@@ -1543,14 +1633,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.01928v1",
    "abstract": "Higher-order interaction components are important for signal, image, and video modeling, but explicit high-order operators often suffer from rapidly increasing parameter and computational costs. This paper presents kVNN, a learnable kernelized Volterra Neural operator for compact higher-order filtering. The motivation is to use kernelization to improve the efficiency of Volterra-type neural operators while providing a structured interpretation of their higher-order components. The proposed formulation combines the order-wise structure of Volterra filtering with learnable polynomial-kernel atoms, allowing different interaction orders to be represented by separate learnable centers and coefficients. This order-decoupled representation avoids explicit high-order tensor parameterization and can be implemented as a CNN-compatible layer. Experiments on representative vision tasks show that kVNN achieves a favorable accuracy--efficiency trade-off.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "North Carolina State University",
+    "Fayetteville State University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "North Carolina State University",
+    "Fayetteville State University"
+   ],
+   "institution_ids": [
+    "04tj63d06",
+    "03rj92e31"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01928",
@@ -1583,7 +1696,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01963",
@@ -1840,14 +1953,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02002v1",
    "abstract": "Guideline-consistent semantic segmentation requires more than category recognition, as real-world labeling policies demand fine-grained, task-specific decisions. Recent multi-agent refinement systems improve compliance with such textual guidelines by detecting and correcting errors. However, they are stateless: feedback from the critiquing agent is discarded, causing the same guideline-specific mistakes to be repeatedly rediscovered and corrected across the dataset at the cost of additional refinement. We introduce InsightSeg, an episodic memory mechanism that converts successful correction episodes into reusable, visually grounded insights. A meta-analyzer distills each qualifying episode into directive natural-language insights and anchors them to the local image regions that caused the error using patch-level visual concept vectors. On subsequent images, these concepts are matched against dense patch embeddings to retrieve relevant insights, which condition the segmenting agent before making its first prediction. This shifts the system from correcting recurring errors to preventing them, improving segmentation quality before any refinement occurs. Across Waymo and Cityscapes, InsightSeg improves both first-pass and final guideline-consistent segmentation performance while requiring fewer refinement steps, demonstrating that multi-agent refinement can become more accurate and efficient by drawing on past correction experience.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of California, Santa Cruz"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of California, Santa Cruz"
+   ],
+   "institution_ids": [
+    "03s65by71"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02002",
@@ -1994,14 +2127,44 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02028v1",
    "abstract": "Despite recent advances in large vision-language models (LVLMs), object hallucination remains a major barrier to their reliable deployment. Existing detection methods often characterize visual grounding using attention from individual layers, leaving its evolution across layers underexplored. We propose CADMP, a lightweight object hallucination detection framework that combines adjacent-layer cross-modal attention drift with prediction sensitivity to targeted visual masking. During decoding, CADMP quantifies distributional changes between consecutive cross-modal attention maps to capture abrupt transitions in visual grounding. It then selects the transition with the largest drift, locates the corresponding visually relevant regions, and measures the change in prediction probability after masking these regions. These two signals provide complementary evidence: attention drift characterizes the stability of internal visual grounding, while probability variation verifies whether a prediction truly depends on the identified visual evidence. A lightweight detector integrates both signals to identify hallucinated predictions. Experiments on multiple benchmarks and representative open-source LVLMs demonstrate that CADMP achieves consistently competitive detection performance. Ablation studies further confirm the complementary contributions of adjacent-layer drift modeling and mask-based grounding verification.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Xi'an Jiaotong University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Xi'an Jiaotong University"
+   ],
+   "institution_ids": [
+    "017zhmm22"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02028",
@@ -2103,14 +2266,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02039v1",
    "abstract": "Vision-language models (VLMs) have achieved remarkable performance by leveraging complementary information from large-scale image-text pairs. However, missing-modality inputs are commonly encountered during real-world deployment, often leading to significant performance degradation. Existing methods primarily enhance model robustness by learning modality compensation strategies from source training data. However, their reliance on source training data makes them difficult to apply when original data are unavailable due to privacy, storage, or accessibility constraints, such as clinical applications and personalized AI services. This raises an important yet underexplored question: can VLMs be efficiently adapted at test time for visual recognition with missing modalities without accessing source training data? To this end, we propose Test-Time Logit Prompting (TLP), a lightweight source-free test-time adaptation framework for visual recognition with missing modalities. To address missing-induced prediction shifts, TLP optimizes logit prompts with uncertainty-aware adjustment and modality-complete consistency regularization, adaptively adjusting prediction confidence while preserving semantic consistency. Extensive experiments across diverse vision-language benchmarks demonstrate that TLP consistently enhances recognition performance under missing-modality scenarios, achieving up to 8% improvements while requiring only hundreds of tunable parameters and a few test-time optimization steps.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Binghamton University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Binghamton University"
+   ],
+   "institution_ids": [
+    "008rmbt77"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02039",
@@ -2339,14 +2519,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02088v1",
    "abstract": "Multimodal large language models have achieved remarkable progress in front-end web development, generating interactive webpages from multimodal references such as screenshots and interaction videos. However, existing work largely emphasizes visual metrics such as aesthetics and layout similarity, while overlooking the more critical validation of interactive functionality. We present RILA, an execution-driven agent that puts browser rendering in the loop, iteratively editing generated code from runtime interaction feedback. RILA introduces an Action Interaction Verification (AIV) module that replays the reference interaction trajectory on the generated webpage to collect grounded execution-aware observations, and an Execution-aware Rendering Score (ERS) that jointly measures interaction correctness and visual fidelity to guide iterative optimization. We further build an execution-verified data synthesis pipeline that produces diverse, high-quality training data, offering gains complementary to inference-time optimization. On IWR-Bench, RILA consistently improves both interaction and visual fidelity across foundation models. Notably, with our training pipeline, RILA lifts the compact Qwen3.5-9B backbone from 40.40% to 57.52%, surpassing far larger one-shot generators, including the 1T-parameter Kimi-K2.6 (55.61%) and the proprietary GPT-5.5 (55.74%).",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Baidu",
+    "Huazhong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Baidu",
+    "Huazhong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "03vs3wt56",
+    "00p991c53"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02088",
@@ -2507,7 +2719,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",
@@ -2609,14 +2821,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02171v1",
    "abstract": "Point-supervised change detection (PS-CD) aims to identify pixel-level changes between bi-temporal images using only sparsely annotated points. Although point annotations substantially reduce labeling costs, their limited spatial coverage often results in incomplete and noisy pseudo-labels. To address this issue, we propose a two-stage framework that introduces SAM2 priors into PS-CD and progressively adapts them to the target task. In Stage I, SAM2 generates object-aware candidate masks from point annotations on the bi-temporal images, and a bi-temporal mask selection strategy is designed to convert generic segmentation responses into more reliable change pseudo-labels. Subsequently, a lightweight CNN refinement module with an uncertainty-aware loss is employed to improve boundary quality and local structural consistency. In Stage II, we construct a teacher-student self-training framework in which the teacher is updated by exponential moving average and periodically refreshes the pseudo-labels. This design establishes a closed-loop optimization process that alternates between pseudo-label refinement and model re-optimization. Experiments on three benchmark datasets, including WHU-CD, LEVIR-CD, and SYSU-CD, demonstrate that the proposed method outperforms previous weakly supervised approaches on most benchmarks and remains competitive with several fully supervised methods.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Xi’an University of Posts and Telecommunications",
+    "Dalian Maritime University",
+    "Shaanxi University of Science and Technology",
+    "Hunan University",
+    "Brunel University of London"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "institutions": [
+    "Xi’an University of Posts and Telecommunications",
+    "Dalian Maritime University",
+    "Shaanxi University of Science and Technology",
+    "Hunan University",
+    "Brunel University of London"
+   ],
+   "institution_ids": [
+    "04jn0td46",
+    "002b7nr53",
+    "034t3zs45",
+    "05htk5m33",
+    "00dn4t376"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02171",
@@ -2695,14 +2948,27 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02187v1",
    "abstract": "General-purpose vision-language models (VLMs) now support strong visual recognition, instruction following, and generation. However, most pretrained visual encoders are built around three-channel natural images and do not directly accommodate observations such as native multispectral measurements or synthetic aperture radar (SAR). Adapting VLMs to these sensors typically requires dedicated encoders and domain pretraining, slowing the reuse of stronger general-purpose checkpoints. We show that the multi-image interface of general-purpose VLMs offers a lightweight alternative. Our protocol renders each observation as five optical views and one SAR view, names them in the prompt, and adapts the language network and selected visual transformer blocks with LoRA. This exposes band composites, spectral indices, and radar backscatter through an existing visual interface. For land-cover recognition, structured supervision couples predicted classes with sensor evidence. We further construct preference pairs in which a true label is omitted while its supporting evidence is retained, encouraging complete predictions that remain consistent with the observations. On a balanced six-class land-cover benchmark derived from BigEarthNet-v2, the adapted Qwen3-VL reaches 0.8275 micro F1. The same input and adaptation protocol improves all four tested VLM architectures and transfers to Sen1Floods11 flood verification and http://BigEarthNet.txt captioning. Image removal and mismatch controls show that the adapted models use the supplied sensor observations. Together, these results demonstrate that VLMs can be repurposed for multispectral and SAR tasks through rendered inputs and compact LoRA adaptation, without training a new foundation model.",
-   "affiliations": [],
+   "affiliations": [
+    "Zhejiang Lab",
+    "Zhejiang University"
+   ],
    "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "institutions": [
+    "Zhejiang Lab",
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "02m2h7991",
+    "00a2xv884"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02187",
@@ -3048,7 +3314,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02233",
@@ -4836,7 +5102,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",

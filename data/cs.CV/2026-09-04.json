@@ -419,14 +419,67 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03153v1",
    "abstract": "Visual fluency in generated video does not imply physical reliability, and a scalar quality score alone is incapable of indicating the obligation a clip violates or the moment it fails. We present VeriPhy, an auditable physical-verification system in which a text-only planner compiles the prompt into typed physical obligations and a statically validated execution plan before any frame is observed. During execution, observations gate and scope only declared calls to frozen low-level experts (e.g., segmentation and tracking, counting, eleven typed physical measurements over the resulting tracks, depth, OCR, and audio-event detection). Each action returns a provenance-carrying evidence record whose payload, when usable, is either a typed measurement or an explicitly tagged learned state. Typed resolvers and fixed composition map usable records to a three-valued state (supported, contradicted, or unknown, surfaced as plausible, implausible, or abstain) with full provenance, so that every verdict is traceable to the evidence that produced it. We anchor evaluation in a 1,500-clip corpus of human-annotated flaw records that localize real generation failures in prompt reference, space, and time. On a 149-clip core carrying 304 such records, VeriPhy accounts for 228, against 164 for a published question-decomposition evaluator given the same clips and the same claims. Recall alone does not separate it from prompting the same backbone monolithically, which reaches 222; what separates them is that each decision retains its evidence record and provenance, making the traces auditable one verdict at a time and usable as the interface through which a critic verdict could be written back into generation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Carnegie Mellon University",
+    "Georgia Institute of Technology",
+    "Adobe Systems",
+    "Northeastern University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Carnegie Mellon University",
+    "Georgia Institute of Technology",
+    "Adobe",
+    "Northeastern University"
+   ],
+   "institution_ids": [
+    "05x2bcf33",
+    "01zkghx44",
+    "059tvcg64",
+    "04t5xt781"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03153",
@@ -652,14 +705,47 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03216v1",
    "abstract": "Vision Transformers (ViTs) typically process every image using a fixed input resolution and model width, even though many images can be classified with substantially less computation. We introduce ProgResViT, an input-adaptive ViT that performs inference progressively across multiple rounds. The first round processes a low-resolution image with a narrow subnetwork. Inference terminates when the prediction is sufficiently confident; otherwise, the model reuses the representations produced in the current round and proceeds with a higher-resolution input and a wider subnetwork to refine its prediction. As all rounds share a single backbone, we propose Progress-Conditioned Soft Gating (PSG), which conditions token fusion and layer outputs on the current round, block, and input resolution. On image classification, applying ProgResViT to DeiT yields better accuracy-compute trade-offs than adaptive-width, adaptive-depth, and dynamic-token baselines. With knowledge distillation, a DeiT-based ProgResViT achieves 84.9% top-1 accuracy, slightly exceeding the reported DeiT-III-S accuracy under a comparable evaluation setting. We show that the same design also provides favorable accuracy-compute trade-offs for self-supervised DINO representations and downstream semantic segmentation. Code is available at https://github.com/ds-kiel/ProgResViT.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Christian-Albrechts-Universität zu Kiel",
+    "Hamburg University of Technology",
+    "United Nations University Institute for Water, Environment, and Health",
+    "United Nations University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2,
+     3,
+     1
+    ]
+   ],
+   "institutions": [
+    "Christian-Albrechts-Universität zu Kiel",
+    "Hamburg University of Technology",
+    "United Nations University Institute for Water, Environment, and Health",
+    "United Nations University"
+   ],
+   "institution_ids": [
+    "04v76ef78",
+    "04bs1pb34",
+    "03d8jqg89",
+    "040aqvh16"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03216",
@@ -969,14 +1055,38 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03334v1",
    "abstract": "A key bottleneck in 3D Gaussian Splatting training is the continual growth of Gaussian primitives, which increases optimization cost and slows convergence, especially at high resolutions. We propose Laplacian Frequency Hierarchies, a simple yet efficient 3DGS scheme that combines Laplacian image decomposition with coarse-to-fine, frequency-staged training. After fitting lower-frequency structure, we archive the corresponding Gaussian field so that subsequent fields can optimize higher-frequency residuals without carrying the full primitive burden, and we compose the rendered components in the image domain via a Laplacian-style reconstruction at inference time. This design reduces the number of active Gaussians during training, thereby lowering optimization overhead and accelerating training. The proposed scheme is plug-and-play and orthogonal to prior 3DGS accelerations: it can be directly combined with strong backbones such as Taming-3DGS and FastGS to improve training speed with competitive reconstruction quality. It achieves average speedups of 1.73x and 1.21x at 1K setting, and 1.74x and 1.33x at 4K setting on Taming-3DGS and FastGS, with larger gains on more challenging scenes and increasingly pronounced benefits at higher resolutions.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology"
+   ],
+   "institution_ids": [
+    "01yqg2h08"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03334",
@@ -1138,14 +1248,60 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03378v1",
    "abstract": "Depth can resolve appearance ambiguity in RGB-D salient object detection (SOD), yet sensor depth is not uniformly reliable. Missing regions, blurred boundaries, and structural artifacts can propagate through multimodal fusion and make an RGB-D detector less accurate than its RGB-only counterpart. Existing quality-aware approaches regulate observed depth but remain dependent on the same potentially defective modality. We propose \\method, a reliability-aware geometry distillation framework developed for RGB-D SOD benchmarks without using dataset-provided depth during training or inference. A frozen Depth Anything V2 model serves only as a training-time teacher, transferring dense relative geometry, hierarchical spatial attention, and boundary structure to a compact edge-aware geometry branch. Pooled bidirectional interaction aligns geometry with appearance, and a pixel-wise reliability estimator selectively injects geometry that is compatible with the current RGB representation. The teacher is removed after training, leaving an RGB-only inference network. Trained on 2,985 RGB-mask pairs, \\method{} achieves the best or tied-best result in 26 of 36 metric-dataset comparisons against ten recent RGB-D SOD methods, including a 13.4% relative MAE reduction on ReDWeb-S. When retrained on DUTS-TR, it also improves the strongest prior F-measure by 4.2% on PASCAL-S, showing that the distilled geometry transfers beyond a particular sensor or dataset domain. Code will be released upon publication.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of International Business and Economics",
+    "State Key Laboratory of Virtual Reality Technology and Systems",
+    "Southwest Jiaotong University",
+    "China University of Petroleum, Beijing",
+    "Beijing University of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of International Business and Economics",
+    "State Key Laboratory of Virtual Reality Technology and Systems",
+    "Southwest Jiaotong University",
+    "China University of Petroleum, Beijing",
+    "Beijing University of Technology"
+   ],
+   "institution_ids": [
+    "05khqpb71",
+    "0009eea46",
+    "00hn7w693",
+    "041qf4r12",
+    "037b1pp87"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03378",
@@ -1261,14 +1417,58 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03391v2",
    "abstract": "Contrastive language-image learning (CLIP) has become a key paradigm for remote sensing vision-language understanding. However, existing remote sensing contrastive learning methods are mostly built on RGB-oriented CLIP architectures, making it difficult to exploit heterogeneous sensors such as SAR, multi-spectral imaging (MSI), and hyperspectral imaging (HSI). To address this limitation, we propose OmniRSCLIP, an end-to-end contrastive learning framework that supports multi-source sensor inputs for remote sensing vision-language modeling. The key idea is to extend CLIP beyond its fixed RGB input interface without breaking the pretrained visual knowledge. To this end, OmniRSCLIP introduces Spectral-Spatial Basis Decomposition (SSBD), which formulates arbitrary-channel adaptation as a basis recomposition problem: pretrained CLIP patch embeddings provide transferable spatial bases, while wavelength-conditioned coefficients span sensor-specific embedding kernels within a constrained visual prior space. This design avoids forcing heterogeneous sensors into a fixed-channel input space, while aligning them in a unified image-text semantic space. We further introduce a spectral-context-aware mask-based contrastive learning scheme to suppress modality-specific redundant features and enhance fine-grained image-text alignment. Finally, to support multi-modal training, we construct OmniRS5M, the first large-scale remote sensing image-text corpus covering RGB, SAR, MSI, and HSI. Experiments on retrieval, zero-shot classification, and semantic localization show that OmniRSCLIP preserves strong RGB-domain performance while effectively extending CLIP to heterogeneous remote sensing modalities.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University",
+    "Zhejiang Lab"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University",
+    "Zhejiang Lab"
+   ],
+   "institution_ids": [
+    "00a2xv884",
+    "02m2h7991"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03391",
@@ -1479,7 +1679,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03445",
@@ -1991,7 +2191,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",
@@ -2093,14 +2293,93 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03544v1",
    "abstract": "Existing safety alignment methods for vision-language models usually modify the model behavior globally: once the safety parameters are trained or loaded, they participate in both unsafe and already-safe generations. This always-on intervention can unnecessarily perturb the model's original reasoning path and degrade general multimodal capabilities. We argue that safety alignment should be an on-demand intervention rather than a permanent modification to every decoding trajectory. To this end, we propose a streaming recognition and gated LoRA framework for intrinsic VLM safety. During autoregressive generation, a lightweight recognizer estimates whether the current pre-token generation state is safe or unsafe. Its output updates the LoRA gate for the following decoding step; otherwise, generation follows the frozen-backbone policy. The LoRA module is trained from unsafe prefixes, transition statements, and safe continuations, so that it learns to redirect unsafe generations back to safe responses after activation. Experiments across multiple safety and general-purpose benchmarks demonstrate the effectiveness of our method in post-alignment settings.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Jingdong",
+    "University of Tokyo",
+    "Wuhan University",
+    "Shanghai Artificial Intelligence Laboratory",
+    "Peking University",
+    "Shanghai Innovation Institute",
+    "Shanghai Jiao Tong University",
+    "University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Jingdong",
+    "University of Tokyo",
+    "Wuhan University",
+    "Shanghai Artificial Intelligence Laboratory",
+    "Peking University",
+    "Shanghai Innovation Institute",
+    "Shanghai Jiao Tong University",
+    "University of Hong Kong"
+   ],
+   "institution_ids": [
+    "01dkjkq64",
+    "057zh3y96",
+    "033vjfk17",
+    "03wkvpx79",
+    "02v51f717",
+    "01fatbw66",
+    "0220qvk04",
+    "02zhqgq86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03544",
@@ -2487,14 +2766,67 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03602v1",
    "abstract": "World models (WMs) have demonstrated strong potential for end-to-end autonomous driving by learning predictive representations of future scene dynamics. However, generating future videos during inference introduces substantial computational overhead, leading many recent driving WMs to adopt a single front camera as input for efficient deployment. This design restricts spatial coverage in safety-critical maneuvers such as lane changes, merges, and turns. To address this limitation, we propose SV-WAM, a surround-view world-action model (WAM) that preserves full six-camera observations while maintaining efficient inference. SV-WAM leverages future-video prediction as dense training supervision for action learning within a shared generative model, rather than as an inference-time output. At the core of this design is an action-centered causal mask that prevents action tokens from attending to future-video tokens during joint action-video denoising. Consequently, the video branch can be discarded at deployment, enabling efficient action-only planning. Furthermore, we introduce a differentiable drivable-area compliance regularizer that penalizes vehicle-footprint corners approaching or crossing drivable boundaries, improving planning safety and boundary awareness. Extensive experiments on the closed-loop NAVSIMv2 benchmark and the open-loop nuScenes benchmark demonstrate that SV-WAM achieves state-of-the-art planning performance with low inference latency and competitive zero-shot transfer capability.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Institute of Automation",
+    "Civil Aviation University of China",
+    "Beihang University",
+    "Guilin University of Electronic Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    null,
+    [
+     0,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Institute of Automation",
+    "Civil Aviation University of China",
+    "Beihang University",
+    "Guilin University of Electronic Technology"
+   ],
+   "institution_ids": [
+    "022c3hy66",
+    "03je71k37",
+    "00wk2mp56",
+    "05arjae42"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03602",
@@ -2646,14 +2978,36 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03639v1",
    "abstract": "Training-free, camera-controlled novel view synthesis from a single image using pre-trained video diffusion models often becomes unstable under large camera motion and long generation horizons. Existing approaches commonly combine several inference-time components, making it unclear which design choices are most important for stability. We show that the main source of stability is simple. Decomposing camera motion into small autoregressive steps limits per-step geometric distortion and reduces error accumulation. A controlled camera-step study shows that performance remains stable for small motions and degrades more strongly as the per-step motion approaches 18-20°. We further evaluate geometry-constrained spatial attention and low-frequency appearance anchoring as supporting refinements, together with an efficient registration-free warping pipeline. Across RealEstate10K and MegaScene, CamTrol++ improves temporal and geometric consistency, downstream 3D reconstruction quality, and generation efficiency over training-free baselines. The method remains effective for 56-frame generation and under substantial controlled depth corruption. These results show that careful control of camera motion at inference time can substantially improve the stability of camera-controlled novel view synthesis without retraining or modifying the diffusion backbone.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Indian Institute of Technology Gandhinagar",
+    "University of Osaka"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    null,
+    [
+     0,
+     1
+    ],
+    null
+   ],
+   "institutions": [
+    "Indian Institute of Technology Gandhinagar",
+    "University of Osaka"
+   ],
+   "institution_ids": [
+    "0036p5w23",
+    "035t8zc32"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03639",
@@ -2748,14 +3102,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03655v1",
    "abstract": "Vision Foundation Models (VFMs) provide transferable patch representations for few-shot industrial anomaly detection, but their attention computation is typically inherited from pretraining objectives centered on semantic aggregation. This creates a potential mismatch: token relations that support semantic recognition may not adequately expose the localized texture and structural deviations required for anomaly localization. We therefore investigate the hypothesis that the attention computation of a frozen VFM can be reconfigured as a task-relevant component of anomaly detection. We instantiate this idea with Power-Law Self-Correlation Enhanced Attention (PL-SCEA), which retains the semantic context of pretrained query-key attention while constructing token-adaptive self-correlations over contextualized value features. Positive-correlation filtering and power-law reweighting then emphasize relations that are salient relative to each token's relational background, without introducing additional trainable attention projections. The resulting features are modeled by a lightweight variational autoencoder that provides a fixed-size reconstruction-based representation of category-specific normality. The two stages serve complementary roles: attention reconfiguration shapes how local relational deviations are represented, while reconstruction-based modeling converts deviations from learned normality into anomaly scores. Across MVTec AD and VisA, the complete framework achieves competitive image-level detection and consistently strong pixel-level localization across the evaluated few-shot settings. Ablations further show that PL-SCEA improves localization with either the VAE or a memory bank under the tested setting. These results support the view that task-aligned attention reconfiguration can improve the anomaly-localization capability of frozen pretrained representations.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shandong University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shandong University"
+   ],
+   "institution_ids": [
+    "0207yh398"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03655",
@@ -2846,14 +3223,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03663v1",
    "abstract": "Background. Remote photoplethysmography estimates the cardiovascular pulse from facial video, and its explanations have rested on inspecting heatmaps rather than on quantitative evidence about where a model reads it. We quantified the explanations and asked whether such explanations transfer between datasets and track model performance. Method. We trained eight condition-specific RhythmFormer models on NCKU-rPPG, recorded under three illumination levels, speaking, rotation, and cycling, estimated one heart rate per 5.12-second clip, and set them beside a UBFC-rPPG reproduction. Raw attention, rollout, attention flow, and Beyond Intuition were assessed by skin coverage and the Salience-guided Faithfulness Coefficient (SaCo). Results. Beyond Intuition ranked highest on both datasets, at median coverage 0.789 and SaCo 0.837 on Static level 3 against 0.826 and 0.917 on UBFC-rPPG; lower ranks differed. Within one participant of one condition, neither measure was related to a clip's heart-rate error, waveform correlation, or signal-to-noise ratio on either dataset: 186 of the 252 coefficients fell below |ρ|=0.10 and 28 reached p<0.05 against the 13 expected by chance. Across the eight scenarios only Beyond Intuition's coverage followed the three performance measures, at ρ=-0.43, +0.57, and +0.43, while the attention-only methods' SaCo ran opposite to each. It failed at 40 lux alone, its median coverage falling to 0.180 and its median SaCo to -0.178, whereas motion degraded the estimates far more without such a drop. Conclusions. Skin coverage and SaCo carry information complementary to the performance measures rather than a proxy for them: attributing to the skin does not guarantee an accurate estimate. What an attribution reveals about a condition is where the model looks rather than how faithfully its map is ordered.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "National Cheng Kung University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "National Cheng Kung University"
+   ],
+   "institution_ids": [
+    "01b8kcc49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03663",
@@ -2952,14 +3346,57 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03673v1",
    "abstract": "Video generators build long videos by composing shorter parts, either by generating segments one after another or by autoregressively extending chunks. Each new part usually depends on memories of historical observations, such as recent frames, selected key frames, memory banks, or cached features. These memories preserve visible evidence from the past, but current generators do not reliably turn such evidence into a world-state interface: what holds in the video world after previous actions and how it should change under the next prompt. A past frame remains valid history, but it may not describe the state needed by the next segment; some states must instead be inferred from occluded or implicit changes rather than copied from a directly observed frame. This creates a simple but overlooked question for video continuation: given a previous video, its prompt, and a new prompt, can a model generate a continuation that reflects the state determined by both the historical video and the new prompt? To answer this question, we introduce Statebench, a benchmark that targets this gap by testing continuations over three state categories: past-visible states, occluded-process states, and complex-transition states. We further propose Stateagent, which explicitly maintains an entity-state representation, updates it under the new prompt, grounds the predicted post-action state as a future end frame, and renders the next video. Experiments show that our method improves controlled video continuation by raising the all-case state score (SCS-All) from 45.2 to 69.3, and also benefits story generation at the one-minute scale. Code is avaliable at https://github.com/AMAP-ML/StateAgent.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Alibaba Group",
+    "Xi'an Jiaotong University",
+    "Shanghai Jiao Tong University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Alibaba Group",
+    "Xi'an Jiaotong University",
+    "Shanghai Jiao Tong University"
+   ],
+   "institution_ids": [
+    "00k642b80",
+    "017zhmm22",
+    "0220qvk04"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03673",
@@ -3710,7 +4147,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03756",
@@ -3751,7 +4188,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03773",
@@ -4088,7 +4525,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03811",
@@ -4270,7 +4707,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03829",
@@ -4299,14 +4736,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03892v1",
    "abstract": "3D spatial reasoning underpins understanding and acting in the physical world, yet it remains unreliable in current multimodal large language models (MLLMs). These models falter at precise geometric measurement, at transforming between egocentric and allocentric viewpoints, and at grounding fine-grained appearance. The most common remedies fine-tune the model on large-scale curated spatial-reasoning datasets or attach dedicated encoders for 3D geometry, which typically couples the solution to costly supervision and a specific backbone. We instead introduce GraFT, a training-free framework that supplies the missing 3D structure through a compact, easily maintained 3D scene graph (3DSG). From this 3DSG, GraFT provides three spatial reasoning capabilities: (1) deterministic geometry through symbolic tools, (2) allocentric layout through a bird's-eye-view (BEV) rendering, and (3) visual-attribute grounding through task-relevant egocentric frames. On ScanQA, GraFT improves every metric over the same-backbone baseline, raising CIDEr by 27%. On VSI-Bench, GraFT improves frozen MLLMs by up to 65%, surpassing every proprietary and general-purpose open-source baseline, and several prominent fine-tuned spatial models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Huawei Technologies"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Huawei"
+   ],
+   "institution_ids": [
+    "00cmhce21"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03892",
@@ -4493,7 +4956,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     },
     "institutions": {
      "source": "openalex",
@@ -4535,14 +4998,91 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.03952v1",
    "abstract": "Camera-conditioned world models generate interactive videos in which commanded actions should induce the expected scene changes while appearance, geometry, and temporal dynamics remain coherent. Existing rewards assess these requirements separately: geometry-based rewards estimate trajectory execution but cannot judge the visual quality of the executed motion, whereas image-based rewards measure frame quality without capturing action execution or temporal dynamics. We posit that a vision-language model (VLM) offers a shared reasoning space for relating actions to their visual outcomes. However, judging a complete long video against its full action sequence creates a lengthy, noisy context in which short-lived local action evidence can be missed or diluted. We present WorldReward, a VLM-based pairwise preference reward model that unifies action-consistency and visual-quality evaluation for camera-conditioned world models. WorldReward decomposes paired videos into action-aligned chunks, organizes each chunk into structured visual evidence, and aggregates chunk-level decisions by voting into separate video-level action and visual-quality preferences. To train it, we construct a large-scale reasoning-augmented preference dataset using structured judgments generated by a frontier VLM and refined through tool-based agent auditing and targeted human review. We further introduce WorldReward-Bench, a human-annotated benchmark measuring reward-model agreement with human preferences across action consistency, appearance quality, and motion quality. WorldReward achieves the highest agreement on all three dimensions, exceeding GPT-5.5 by 3.42, 1.45, and 3.56 percentage points, respectively. When used for RL post-training of HY-WorldPlay 1.5, it consistently improves both action execution and visual quality across short- to long-term horizons.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tencent",
+    "Fudan University",
+    "Shanghai Innovation Institute",
+    "Shanghai Jiao Tong University",
+    "Shanghai Artificial Intelligence Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    null,
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Tencent",
+    "Fudan University",
+    "Shanghai Innovation Institute",
+    "Shanghai Jiao Tong University",
+    "Shanghai Artificial Intelligence Laboratory"
+   ],
+   "institution_ids": [
+    "00hhjss72",
+    "013q1eq08",
+    "01fatbw66",
+    "0220qvk04",
+    "03wkvpx79"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.03952",
@@ -5003,14 +5543,73 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.04034v2",
    "abstract": "While diffusion base models such as GPT-Image-2 and Nano-Banana exhibit remarkable visual expressiveness, their end-to-end generation inherently yields flattened bitmaps with error-prone text, precluding layer-wise post-editing. Conversely, code-based visual generation via Coding Agents provides precise layout control and decoupled layers, yet remains constrained by a lack of global aesthetic intuition and the difficulty of coding complex visual assets. To address this, we propose Editable Visual Design, a new paradigm driven by a Coding Agent. We designate the VLM as the ``creative brain'' for requirement comprehension, task planning, and aesthetic judgment, while utilizing the image generation model as an on-demand ``visual world simulator'' to synthesize standalone visual assets. Operating under an ``imagine first, then act'' closed-loop workflow, the agent generates isolated assets, writes native HTML/CSS, and iteratively refines the design against visual rendering feedback. Furthermore, Agent Design Replay faithfully reproduces the creative and reasoning trajectory akin to that of professional human designers. Ultimately, the system delivers editable artifacts with decoupled layers and real text, enabling users to perform intuitive mouse dragging and layout adjustments on a graphical user interface. Validations on posters, infographics, and other scenarios show that this paradigm successfully achieves both refined aesthetics and production-grade editability.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sun Yat-sen University",
+    "Tencent",
+    "Chinese University of Hong Kong",
+    "Shanghai Jiao Tong University",
+    "Tsinghua University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     4
+    ]
+   ],
+   "institutions": [
+    "Sun Yat-sen University",
+    "Tencent",
+    "Chinese University of Hong Kong",
+    "Shanghai Jiao Tong University",
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "0064kty71",
+    "00hhjss72",
+    "00t33hh48",
+    "0220qvk04",
+    "03cve4549"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-09"
+     "source": "openalex",
+     "at": "2026-12-09"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.04034",
@@ -5048,7 +5647,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.04070",
@@ -6039,7 +6638,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-09"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02969",
