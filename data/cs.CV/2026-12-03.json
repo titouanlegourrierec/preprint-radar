@@ -5669,7 +5669,7 @@
   {
    "arxiv_id": "2612.03702",
    "announced": "2026-12-03",
-   "title": "KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration",
+   "title": "Scorpis: Building an Embodied Vision-Language Model through Supervision and Capability Integration",
    "authors": [
     "Tan Su",
     "HaoXiang Yang",
@@ -5698,11 +5698,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "The authors are withdrawing this preprint because the manuscript needs further revision to its formatting, organization, and technical exposition",
+   "comments": "27 pages, 9 figures, 19 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.03702v3",
    "abstract": "Embodied vision-language tasks require scene question answering, visual reasoning, and spatial grounding. We present KnowinBrain-1.5, built on Qwen3-VL-8B-Instruct, along with its training and evaluation recipe. We first train a shared foundation on approximately 1.05 million examples of multisource embodied supervision and then train a reasoning expert on 10,000 multiple-choice examples spanning eight capability groups. We initialize the student from this expert and use the original backbone and a scene question-answering expert to supervise mixed embodied prompts and scene prompts, respectively. Distillation matches hidden representations on student-generated responses, with equal base weights for the two domains. KnowinBrain-1.5 ranks first by average score in both views of the official Embodied-Arena Question Answering leaderboard, with 60.89 in the capability view and 66.42 in the benchmark view. Our studies of data composition, parameter merging, and teacher distillation show that increasing replay does not always improve scores, merging methods change performance across tasks, and continued distillation can improve individual tasks while lowering the overall average. These results reveal trade-offs between specialization and capability retention across tasks. We provide the training recipe and task-level evaluations and plan to release the model weights.",
    "affiliations": [
     "Shenzhen Knowin Intelligence Co., Ltd",
@@ -5733,7 +5733,6 @@
     "02zhqgq86"
    ],
    "extractor": 24,
-   "withdrawn": true,
    "provenance": {
     "affiliations": {
      "source": "html",
@@ -13884,7 +13883,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02737v1",
+   "html_url": "https://arxiv.org/html/2612.02737v2",
    "abstract": "Can vision-language models (VLMs) reason about 3D motion trajectories across viewpoints, or do they mainly rely on 2D image-plane cues and appearance shortcuts? To investigate this motion-geometry gap, we introduce MEANDER (Motion Equivalence under Appearance, Novel-view, Domain, Ego/exo, and Rendering shifts), a scalable pipeline rendering human trajectories from synchronized third-person, egocentric, and moving cameras across distinct environments. We construct MEANDER-bench (12K QA pairs across synthetic videos and real Ego-Exo4D videos) and MEANDER-data (120K labeled videos). Evaluating 19 open-source and proprietary VLMs reveals a stark divide: frontier models handle appearance shifts (>97% accuracy) yet drop sharply under camera and ego-exo viewpoint changes, while open models (4B-30B) fall to or below chance, and all models favor screen-space over egocentric descriptions. To bridge this motion-geometry understanding gap, we propose MapMaker, a modular front-end combining geometric vision tools and two lightweight probes to reconstruct ground-plane, image-plane, or camera ego-motion as structured text maps. Plugged zero-shot into nine frozen VLMs, MapMaker significantly improves average accuracy by 6.8p on MEANDER and 5.8p across six external motion, navigation, and driving benchmarks. LoRA finetuning further raises MEANDER accuracy by 6.8-12.7 points over zero-shot maps. Code and data will be shared upon release.",
    "affiliations": [
     "Google DeepMind",
@@ -14608,7 +14607,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.02624v2",
+   "html_url": "https://arxiv.org/html/2612.02624v3",
    "abstract": "Diffusion models underpin state-of-the-art image and video generation, but their iterative sampling remains expensive. Many caching methods offset the cost of repeated network evaluations by reusing or skipping network outputs, at the price of error that accumulates and samples that drift from their uncached counterparts. We show that the network outputs already computed during sampling can also correct much of this drift, by re-integrating the skipped steps once the next output arrives. We call this hindsight integration (HINT), a training-free correction that plugs into any step-skipping caching method and adds at most 1.4% to generation time. Building on HINT, we introduce HintCache, a caching method that uses the correction to skip more network evaluations, with one tunable hyperparameter and no per-model calibration. On eight image and video models under Euler and multistep solvers, HINT improves each of seven existing caching methods on LPIPS, PSNR and SSIM, reducing LPIPS distance to uncached outputs by up to 77%. HintCache outperforms all seven, with a median 1.5 to 7.2x lower LPIPS at the same speed-up, and runs up to 7x faster than uncached sampling.",
    "affiliations": [
     "NVIDIA"
@@ -17541,7 +17540,7 @@
     "Haoxiang Ma",
     "Junhao Cai",
     "Dong Wei",
-    "Jianwei Niu",
+    "Guixing Chen",
     "Xiaoxu Xu",
     "Yuan Xie",
     "Fengming Shi",
@@ -17564,7 +17563,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.02556v1",
+   "html_url": "https://arxiv.org/html/2612.02556v2",
    "abstract": "Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first VLA framework to couple a generalist task-level planner with a dedicated high-frequency interaction expert pretrained on paired end-effector pose-wrench data. We adopt a two-stage pretraining paradigm: System 1 learns coordinated arm-hand planning from human and robot trajectories with vision-language data, followed by pose-wrench pretraining of System 0 with System 1 frozen. System 0 learns to predict future end-effector poses from pose-wrench histories, with future wrench prediction as auxiliary supervision. Hybrid guidance, combining cached vision-language context and System 1's predicted arm trajectory, is shared across pretraining and deployment. At deployment, System 1 plans at 10Hz, while System 0 refines arm motion at 40Hz using fresh physical feedback without repeated VLM inference. We further develop a reusable agentic skill that enables GPT to profile VLA inference, optimize code, and validate numerical equivalence and GPU latency. On an NVIDIA RTX 5090, it achieves 4.29x and 5.6x single-module inference speedups for System 1 and System 0. In simulation, standalone System 1 achieves 66.18% on DexJoCo, leading evaluated policies without tactile input, 53.79% on the 19-task DexVerse benchmark, leading compared methods, and 33.6% stable success on Bench2Dex. Across 6 real-world contact-rich dexterous manipulation tasks, the complete SageVLA-D0 system achieves 85.7% mean success, exceeding System 1 alone by 40.0%, $π_{0.5}$ by 32.38%, and ForceVLA by 52.38%.",
    "affiliations": [],
    "author_affiliations": null,
@@ -17573,7 +17572,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-03"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.02556",

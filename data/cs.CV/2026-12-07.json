@@ -1241,11 +1241,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted to AAAI 2027. 16 pages, 5 figures. Includes supplementary material in the appendix",
+   "comments": "AAAI 2027",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.07823v1",
+   "html_url": "https://arxiv.org/html/2612.07823v2",
    "abstract": "Embodied agents need to locate the fine-grained functional elements that an interaction actually acts on. Given a 3D scene and a natural-language instruction, the model must predict the target affordance region together with its manipulation motion. Existing methods formulate this task as a single-pass (perception-reasoning-answer) problem, where all predictions are made from a fixed global observation. When critical fine-grained evidence is distant or visually ambiguous, no amount of additional reasoning can recover information that was never perceived, leading to incorrect affordance localization and manipulation prediction. However, current 3D fine-grained affordance reasoners are stateless, and they cannot actively decide when and where to acquire the informative visual evidence required for fine-grained embodied reasoning. We propose AffordHarness, a training-free harness that equips a frozen MLLM with the infrastructure for iterative active perception. AffordHarness identifies ambiguous affordance regions, actively acquires informative fine-grained observations, maintains the accumulated observations in working memory, and iteratively updates the belief distribution over affordance regions to determine what to observe next until a reliable prediction is reached. On SceneFun3D, AffordHarness reaches 29.33 mAP and 23.72 mIoU, outperforming the previous best published results by 6.13 and 4.02 points. Code will be released soon.",
    "affiliations": [],
    "author_affiliations": null,
@@ -1843,7 +1843,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.07664v1",
+   "html_url": "https://arxiv.org/html/2612.07664v2",
    "abstract": "Text-driven streaming motion synthesis aims to generate motion sequentially in response to text prompts that arrive over time. Recent autoregressive diffusion models have shown their impressive capability of producing high-quality motion sequences; however, the iterative denoising process incurs substantial latency, limiting their use in real-time applications. In this paper, we propose MotionEVA, a streaming-native text-to-motion synthesis approach. We introduce a specialized architecture for interactive streaming generation, built on the Empirical Variational Autoencoder. Moreover, to enable the model to effectively follow sequential text prompts while preserving natural transitions, we introduce a switch token that informs our model of prompt switching and prompt-wise linear guidance that adjusts the effect of classifier-free guidance in the streaming scenario. Extensive experiments on BABEL and SnapMoGen demonstrate that MotionEVA achieves the lowest first-frame latency among the evaluated methods while maintaining high motion fidelity. More importantly, MotionEVA achieves the strongest overall performance among the compared methods, under latency-aware online evaluation, where inference delays directly affect motion quality.",
    "affiliations": [
     "Hosei University",
@@ -6400,11 +6400,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Project page: https://irajisamurai.github.io/vmla/. Code and pretrained models will be made available at https://github.com/irajisamurai/vmla-code",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.06960v1",
+   "html_url": "https://arxiv.org/html/2612.06960v2",
    "abstract": "Learning motion--language embeddings typically requires costly paired annotations that limit scalability and generalization. We propose a method that transfers knowledge from a frozen video--language model through automatically constructed motion--video pairs, without paired motion--text annotations. Our Kinematic-to-Language Grounding (KLG) complements this transfer with supervision derived from skeletal kinematics. KLG aligns fundamental motion components with language-defined semantic axes and improves the grounding of body-related spatial attributes beyond video-mediated transfer alone. A unified skeletal representation enables joint training on heterogeneous 2D and 3D motion datasets. Without motion--text annotations, our method outperforms supervised models across three zero-shot retrieval and emotion classification benchmarks. Our method fine-tuned with only 5% of HumanML3D motion--text pairs further surpasses several fully supervised models on selected in-domain retrieval metrics. Our code and pretrained models will be made publicly available.",
    "affiliations": [
     "Toyota Technological Institute, Nagoya, Japan"
@@ -6905,7 +6905,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.06914v1",
+   "html_url": "https://arxiv.org/html/2612.06914v2",
    "abstract": "Although 3D Gaussian Splatting (3DGS) has achieved remarkable success in novel view synthesis, training on large-scale scenes remains challenging due to high GPU memory demands that often exceed single consumer-grade GPU memory. While CPU offloading mitigates this limit, existing systems suffer from severe training slowdowns driven by CPU-GPU communication and CPU optimizer updates. To eliminate these bottlenecks, we present Frugal-GS, a framework built on a frugal design principle: directly reducing redundant CPU-GPU communication and unnecessary CPU optimizer work rather than merely hiding overheads via execution overlap. This makes Frugal-GS orthogonal and complementary to existing overlap-based offloading systems. Specifically, Frugal-GS introduces: (1) Locality-Diversity-Aware Image Reordering, which maximizes Gaussian reuse across views to cut the CPU-GPU communication costs, and (2) Attribute-wise Sparse Adam, which selectively applies sparse updates for opacity and spherical harmonics coefficients to reduce the CPU optimizer computations. Across six large-scale scenes, Frugal-GS achieves geometric mean speedups of 1.57× over CLM and 1.26× over GS-Scale while preserving rendering quality.",
    "affiliations": [],
    "author_affiliations": null,

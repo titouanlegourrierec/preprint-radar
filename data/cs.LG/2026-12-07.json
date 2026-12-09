@@ -575,6 +575,8 @@
     "Felix Schwarzfischer",
     "Ria Rosenauer",
     "Min Chen",
+    "Xu Huang",
+    "Ben Burtenshaw",
     "Carrie Chen",
     "Patrick Butler",
     "Binxu Li",
@@ -586,11 +588,11 @@
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "22 pages, 11 figures, 9 tables. Model and blog post: https://www.benchflow.ai/feynman. v2: FrontierPhysics reported as first-trial pass@1 over all 56 tasks, still 7.1%; reference and link fixes",
+   "comments": "22 pages, 11 figures, 9 tables. Model and blog post: https://www.benchflow.ai/feynman. v3: author list and acknowledgements updated",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.07814v2",
+   "html_url": "https://arxiv.org/html/2612.07814v3",
    "abstract": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science transfer to other sciences and beyond remains unknown. We introduce Feynman-0 Flash, an agentic model for science trained with RL from GLM-5.3-Flash on physicist-written physics research tasks, rewarded only by programmatic tests. Trained on physics alone, it scores above GLM-5.3-Flash on all five benchmarks we ran, including coding on Terminal-Bench 4.0. On Terminal-Bench-Science, it scores 10.0% pass@1 against 4.8%, Artificial Analysis's published score for GLM-5.3-Flash, and over all its trials, five of the six tasks it solves that our run of GLM-5.3-Flash did not lie outside physics. A case analysis of these tasks points to general research behaviors, such as checking outputs against the task's criteria and sustained long-horizon effort. Agentic RL on a single, well-specified science is a practical path to improving models across domains. The blog post and model are at https://benchflow.ai/feynman-0.",
    "affiliations": [],
    "author_affiliations": null,
@@ -599,7 +601,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-07"
+     "at": "2026-12-09"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.07814",
@@ -1694,7 +1696,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.07577v1",
+   "html_url": "https://arxiv.org/html/2612.07577v2",
    "abstract": "Irregular multivariate time series are characterized by observations at non-uniform intervals and pervasive variable-wise missingness, limiting the direct application of standard models that assume regularly sampled and fully observed inputs. Many imputation models are trained with heuristic masking strategies, often adopting random masks consistent with Missing Completely At Random (MCAR), which may inadequately capture structured real-world missingness. Moreover, they operate in value space, imposing a decode-then-re-encode pipeline on downstream models, which introduces a potential information bottleneck. To address these issues, we propose PRISM, a two-stage framework that combines learned observation-process modeling with direct latent state inference. First, a Temporal Point Process (TPP)-based Missingness Sampler treats each irregular observation as an event governed by learnable conditional intensity functions with cross-variable interactions, thereby generating structured training views that better match real-world observation patterns. Second, a Multi-Scale Latent-State Imputer aggregates irregular evidence at multiple temporal scales through locality-aware cross-attention with adaptive gating. Crucially, rather than decoding imputed values that downstream models must re-encode, PRISM directly outputs regular-grid latent states, bypassing the potential $d{→}V{→}d$ information bottleneck. Dual-view consistency and temporal coherence constraints further regularize these latent representations to enhance robustness. Extensive experiments on four real-world datasets demonstrate that PRISM consistently improves downstream forecasting performance over the evaluated imputation methods.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4995,7 +4997,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.06701v1",
+   "html_url": "https://arxiv.org/html/2612.06701v2",
    "abstract": "The parameters of a dynamical model fitted to each segment of a machine's vibration signal form a representation of that segment, but one that encodes the operating condition and the individual unit far more than an incipient fault. When can this model space strip the nuisance without task labels? We answer with a feasibility theory whose two quantities need only healthy data and candidate fault displacements: the component transverse to the orbit that healthy data traces across operating conditions, setting the detection law, and the angular separation between fault classes, diagnosing directional typing. A fault landing on the orbit, the theory shows, is indistinguishable from an unseen operating condition unless that condition is measured. It also proves a floor: no procedure calibrates a new unit's expected false-alarm rate more tightly than the units seen allow, no matter the window count. Each feasible regime gets a closed-form mechanism, no fault labels required. Across four bearing and motor benchmarks under leakage-free protocols, the model-space representation improves on the same geometry applied to signal features, ties the strongest classical and learned baselines in our comparison at a fraction of the learned methods' cost, and warns early where naive thresholds break down. Where the theory marks a regime infeasible, the method fails as predicted.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7444,7 +7446,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CR",
-   "html_url": "https://arxiv.org/html/2612.07857v1",
+   "html_url": "https://arxiv.org/html/2612.07857v2",
    "abstract": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization context they had never learned from. On six open models from 7B to 32B parameters, six generations of learning multiplied these releases by 1.7 to 3.2, and 59% to 79% of the final increase was already there after the first consolidation into memory notes. We trace the increase to the missing scope. Each learned artifact can be bound to the policy key of the episode it came from (authenticated role, declared purpose, consent state); a derived artifact inherits the intersection of its parents' labels, and the selector filters by label before it ranks. At any key the agent never learned at, its prompt is then the pre-learning prompt by construction: confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys. Switching the filter off with the learned libraries unchanged brought the increase back, and writing each artifact's scope into the prompt without enforcing it removed only 30% and 64% of it. Two preregistered studies (1,280 learning lineages) establish these results on two primary models; follow-up runs extend them to larger models and to real records from MIMIC-IV and the PKDD'99 bank data. Confinement gives up transfer of lessons across contexts: raw task completion was two to eight points lower than with unconfined learning. Counting only tasks completed without a denied release, confined learning did as well or better on both primary models.",
    "affiliations": [
     "Department of Computer and Software Engineering, Polytechnique Montréal, Montréal, Québec, Canada"
@@ -12885,7 +12887,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.06379v1",
+   "html_url": "https://arxiv.org/html/2612.06379v2",
    "abstract": "We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different decision, and why? Each level supplies the explanatory vocabulary for the next, even when a running model loops across all four in parallel. Current interpretability tools focus on Recognition and shallow factual recall. At Decision and Prediction, it is harder to fully specify what counts as a good choice or forecast. We advance this relational framework, answer the objection that prediction comes first, and predict graded cross-system convergence across levels. Four controlled studies cover four open-weight frontier architectures: a sparse mixture of experts (MoE), hybrid linear attention, a looped MoE, and block discrete diffusion. First, functional transfer is stronger for physical than for social forecasts and stronger for Behavior than for value dilemmas. Second, erasing rank-4 affordance subspaces impairs target decisions more than object recognition or control plans in all three decoders. Third, explicit decisions mediate 73.5-95.0% of the total forecast shift. Patching locates a sharp mid-layer transition in causal control. Cross-domain steering shifts forecasts in opposite directions under opposite rules. Holding the decision fixed nearly eliminates that shift. Fourth, on tasks matched for difficulty before scrambling, all four architectures retain progressively less accuracy from Recognition to Prediction when text order is disrupted.",
    "affiliations": [
     "University of California, Los Angeles",
@@ -13104,7 +13106,7 @@
     "Machine Learning (cs.LG)"
    ],
    "comments": null,
-   "journal_ref": null,
+   "journal_ref": "In 8th International Conference on Process Mining (ICPM 2027), February 08/12, 2027, Rende, Italy. ACM, New York, NY, USA",
    "venue": null,
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2612.06345v1",
