@@ -3087,11 +3087,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Graphics (cs.GR)"
    ],
-   "comments": "Code: https://github.com/rvp-group/tgam-gs",
+   "comments": "Project page: https://rvp-group.github.io/tgam-gs/ - Code: https://github.com/rvp-group/tgam-gs",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08286v1",
+   "html_url": "https://arxiv.org/html/2612.08286v2",
    "abstract": "The most accurate surface reconstruction methods built on 3D Gaussian Splatting use the multi-view loss of Multi-View Stereo (MVS). However, they select neighbor views by camera pose alone and compare small, unweighted patches. The depth is thus poorly constrained along camera paths, where adjacent views have a short baseline, and on textureless surfaces. Classical MVS addresses these problems with view selection and weighted windows, but not for a geometry that evolves during training. We propose to adapt both to the evolving Gaussian geometry. First, once the geometry has formed, we select the neighbor views that together triangulate most of the rendered depth at a wide angle. Second, we compare patches with a wide bilateral window, which gathers faint texture without crossing intensity edges while the geometry forms, and then narrows to recover curved detail. With one set of parameters for every dataset, we reconstruct the most accurate surfaces among the compared methods without monocular priors on object, outdoor, and indoor scenes. On textureless rooms, a method with a monocular prior leads, and our loss improves it.",
    "affiliations": [
     "Sapienza University of Rome, Italy",
@@ -6409,17 +6409,44 @@
     "Jiankang Chen",
     "Bin Wen",
     "Jiapeng Chen",
+    "Xiaohui Chen",
     "Yulong Chen",
+    "Yuzhe Chen",
+    "Anran Ding",
     "Haonan Fan",
+    "Yiyang Fan",
+    "Hongyi Fu",
+    "Xujie Han",
+    "Yufei Han",
+    "Wentao Hong",
     "Kaiyu Jiang",
+    "Shixin Jiang",
+    "Bingyi Li",
+    "Chunyang Li",
+    "Xiaowei Li",
     "Yingxin Li",
+    "Zihan Lin",
     "Changyi Liu",
+    "Mingqiao Liu",
+    "Xikai Liu",
     "Xinwei Long",
+    "Yancheng Long",
+    "Zeyi Lu",
     "Na Nie",
     "Yijie Nie",
+    "Qile Su",
     "Jianxiong Wang",
+    "Xu Wang",
+    "Yunkun Wang",
+    "Zeyu Wang",
     "Qingliu Wu",
     "Yu Xia",
+    "Hanwei Xiao",
+    "Haoyang Xu",
+    "Wenbin Xu",
+    "Zhonghao Yan",
+    "Haoyu Zhang",
+    "Luoyuan Zhang",
     "Qi Zhang",
     "Tianke Zhang",
     "Xuanyu Zheng",
@@ -6435,12 +6462,93 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11463v1",
+   "html_url": "https://arxiv.org/html/2612.11463v2",
    "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages—first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)—CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
    "affiliations": [
     "KlingAI Research"
    ],
    "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
     [
      0
     ],
@@ -6518,11 +6626,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-08"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-08"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.11463",
@@ -7059,7 +7167,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11333v1",
+   "html_url": "https://arxiv.org/html/2612.11333v2",
    "abstract": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. First, the temporal scope required by a streaming query frequently misaligns with the global context assumed in offline settings; we define this as Intent Mismatch. Second, offline-trained models inherently lack the ability to remain silent when appropriate; we define this as Proactive Mismatch. To bridge both gaps, we first introduce StreamAgent, a training-free agentic framework that guides offline MLLMs to focus on current frames before retrieving earlier evidence on demand, and to actively control when to respond. While StreamAgent brings broad gains without training, its multi-step pipeline requires extra computation and remains susceptible to errors in intermediate frame selection and response filtering. To address this, we propose StreamAPD, a single-stage, self-supervised agentic policy distillation paradigm. By using StreamAgent built on the same base model as a teacher, StreamAPD internalizes this multi-step behavior directly into the model weights for end-to-end inference. Experiments across nine streaming benchmarks and three MLLM backbones show that StreamAPD matches or surpasses StreamAgent and existing online MLLMs while preserving the models' offline video understanding capabilities, achieving broad and substantial gains across streaming perception, memory, and proactive interaction (e.g., up to +13.13 points in Overall score and +28.40 points on StreamingBench Proactive).",
    "affiliations": [
     "Tongji University",
@@ -11046,7 +11154,6 @@
     "Aayush Ranjan",
     "Nasrin Imanpour",
     "Jayin Khanna",
-    "Suranjana Trivedy",
     "Amitava Das",
     "Amit Sheth"
    ],
@@ -11060,7 +11167,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10820v1",
+   "html_url": "https://arxiv.org/html/2612.10820v2",
    "abstract": "Open-weight text-to-image models can be prompted to produce harmful images, such as graphic violence or nudity, and making them safer without degrading what they draw remains hard. Existing defenses erase unsafe concepts, steer sampling or fine-tune on safety data, but they often remove only part of the harm or alter the scene well beyond it. Even methods that localize their edits do not say which objects made an image harmful, so their repairs cannot be checked and training cannot focus on the content that caused the harm. We propose SafeSG, a two-part method for next-scale autoregressive models. Both parts use a scene graph read from the model's own intermediate previews, with each object scored for harm. Scene-Rewind repairs a generation while it runs. We find that in these models harm is decided early but revealed late: a vision-language judge detects it reliably only midway through generation, when rewinding a little no longer removes it. Scene-Rewind therefore checks for harm at that midway point, rewrites the scene description from the graph and regenerates from an early scale. Scene-Graph Repair Tuning (SGRT) then fine-tunes the model on these repairs inside the graph-flagged regions, so that it draws less harm and repairs succeed sooner. On held-out violent prompts, SafeSG cuts the harmful outputs of Infinity-8B from 98% to 8-14%, well below the best published methods, without harming benign prompts or image quality; on adult art-study prompts, it reduces detected nudity from 62% to 1%. Scene graphs thus make it possible to detect, repair and train against harm at the level of the objects that cause it, with every change open to inspection. Code and resources: https://samarthraina.github.io/SafeSG/",
    "affiliations": [
     "Indian AI Research Organisation (IAIRO)",
@@ -11087,10 +11194,6 @@
      3,
      4
     ],
-    [
-     3,
-     4
-    ],
     null
    ],
    "institutions": [
@@ -11111,11 +11214,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-08"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-08"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.10820",
@@ -14240,7 +14343,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10402v1",
+   "html_url": "https://arxiv.org/html/2612.10402v2",
    "abstract": "Pretrained vision-language models (VLMs) align images and text within a shared feature space to exploit complementary cues, yet their downstream recognition performance degrades under missing-modality conditions in real-world scenarios. Although existing methods encode cross-modal knowledge into shared reconstruction or adaptation parameters, they rarely retain paired correspondences from complete-modality samples for sample-adaptive recovery. To address this limitation, we propose PaCoLA, a low-rank adaptation framework that leverages paired prototypes for missing-modality recognition. The Complete-to-Missing Prototype Bank (C2MPB) first clusters complete-modality samples into paired visual-textual prototypes to preserve diverse local correspondences. The missing-modality samples then retrieve relevant prototype pairs and aggregate their counterpart prototypes for sample-adaptive modality completion. To preserve recognition consistency after modality completion, Counterfactual Modality Calibration (CMC) constructs artificial missing cases and calibrates their completed predictions through original-prediction consistency and ground-truth supervision. Shared-Specific Branch Decoupling (SSBD) further leverages retrieval similarities to promote semantic compactness in modality-shared responses while decoupling them from modality-specific ones, clarifying branch roles and enabling more effective use of the low-rank adaptation space. Extensive experiments on three representative datasets under diverse missing-modality settings demonstrate the effectiveness of PaCoLA. The code is available at https://github.com/Jandsome/PaCoLA.",
    "affiliations": [],
    "author_affiliations": null,
@@ -15741,7 +15844,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10223v1",
+   "html_url": "https://arxiv.org/html/2612.10223v2",
    "abstract": "Visual agents use tools to inspect images and perform numerical computations, incorporating the resulting evidence into multi-step reasoning. However, incorrect visual premises can still produce precise, internally consistent computational results, allowing perceptual errors to propagate through subsequent reasoning. To address this problem, we propose EvoSight, a self-evolving visual agent equipped with a self-verification harness to detect and correct such errors. The harness coordinates parallel checks by EvoSight to independently verify visual facts and assess whether conclusions are supported by tool outputs, integrating the findings into feedback to guide the model's subsequent reasoning. We further develop an autonomous training framework in which EvoSight analyzes harness feedback from successful corrections to identify its weaknesses and derive learning preferences. It then selects teacher trajectories aligned with these preferences and uses them to update its parameters. By combining self-verification with harness-guided training, EvoSight-35B-A3B improves average accuracy over the SFT baseline by 4.9% across four visual reasoning benchmarks. On the challenging BabyVision benchmark, EvoSight achieves a 5.7% accuracy gain even without test-time self-verification, supporting the effectiveness of training with harness feedback.",
    "affiliations": [
     "Shanghai Jiao Tong University",
@@ -20618,7 +20721,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09386v1",
+   "html_url": "https://arxiv.org/html/2612.09386v2",
    "abstract": "Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye cameras is key to scalable robot learning from human demonstrations, yet remains challenging due to severe self-occlusion, strong foreshortening, and existing datasets dominated by standing and walking, which leave rare postures under-represented. Prior methods either regress the pose and never revisit its errors, or release uncertain joints to a motion prior that makes them plausible but not necessarily correct. We propose EgoMax3D, a coarse-to-fine framework that repairs a regressed pose with independent evidence, concentrating the correction on the joints the regressor is uncertain about. The first stage regresses the full-body pose, a posture class, and per-joint uncertainty from native fisheye images, with posture-aware resampling so that rare postures are learned. The second stage inverts this estimate to a shallow noise level with a flow-matching prior and re-samples it under the guidance of 2D joint detections and a SLAM gravity-aligned floor, while a keep term protects what was already accurate, followed by a short temporal optimization. We also contribute MaxFullBody, a real-world egocentric dataset of 2.89M frames from two types of head-mounted rigs, covering diverse daily postures such as sitting, with ten-class posture labels, motion-capture SMPL-X body ground truth, and zero-floor SLAM. On MaxFullBody, EgoMax3D consistently outperforms existing methods across multiple metrics, and experiments on EMHI further validate the effectiveness of this design.",
    "affiliations": [
     "University at Buffalo, SUNY",
@@ -22214,57 +22317,39 @@
    "title": "Multimodal Deep Feature Generation for the Categorization of Alzheimer's Disease Using MRI and PET Images",
    "authors": [
     "Metin Sagik",
-    "Abdurrahman Gumus",
     "Mehmet Zubeyir Unlu",
-    "Alzheimers Disease Neuroimaging Initiative"
+    "Abdurrahman Gumus",
+    "Alzheimer's Disease Neuroimaging Initiative"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "v2: Added ORCID IDs and fixed corresponding author",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09029v1",
+   "html_url": "https://arxiv.org/html/2612.09029v2",
    "abstract": "Alzheimer's disease (AD) is a degenerative brain disease, the most common cause of dementia worldwide, for which early and accurate diagnosis is critical to slow down the progression and improve the outcomes for patients. Most deep learning methods for AD categorization use a single imaging modality, which limits their diagnostic potential. This study aims to develop a multimodal deep learning framework to integrate structural MRI and PET brain images to improve three-class classification of Alzheimer's disease (AD), mild cognitive impairment (MCI), and cognitively normal (CN) subjects. We propose the multimodal deep feature generation (Multimodal-DFG), where an ensemble of three pretrained vision transformer backbones is used to extract deep feature representations from each modality. The per-modality features are concatenated and fused across modalities, and the most informative features are selected using iterative neighborhood component analysis (INCA). The selected features are classified with a MLP classifier. All experiments use the ADNI dataset and are evaluated with 5-fold cross-validation under patient-level splits. We systematically compare frozen feature extraction (FE) with end-to-end fine-tuning (FT). The proposed multimodal fusion with INCA feature selection obtained the best overall results, with a 5-fold average accuracy of 75.50% (SD 13.03; best of five folds 93.33%) and a 5-fold mean AUC of 0.9265 under fine-tuning. The proposed configuration outperformed the single-modality INCA baselines, which achieved 68.67% (MRI-only) and 60.33% (PET-only). Our results show that multimodal fusion of MRI and PET features, together with INCA-based feature selection, improves the three-class classification of AD compared with using a single modality and is competitive among multimodal feature-fusion methods within a rigorous, leakage-controlled, patient-level 5-fold evaluation.",
    "affiliations": [
-    "Department of Electrical and Electronics Engineering, Izmir Institute of Technology, Izmir, Türkiye",
-    "Department of Computer Engineering, Isparta University of Applied Sciences, Isparta, Türkiye",
-    "for the Alzheimer’s Disease Neuroimaging Initiative"
+    "Department of Electrical and Electronics Engineering, Izmir Institute of Technology, Izmir, Türkiye"
    ],
-   "author_affiliations": [
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     0,
-     2
-    ],
-    null
-   ],
+   "author_affiliations": null,
    "institutions": [
-    "Izmir Institute of Technology",
-    "Isparta University of Applied Sciences",
-    "Alzheimer’s Disease Neuroimaging Initiative"
+    "Izmir Institute of Technology"
    ],
    "institution_ids": [
-    "03stptj97",
-    "02hmy9x20",
-    "01j20wc74"
+    "03stptj97"
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-08"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-08"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.09029",
@@ -23323,7 +23408,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08889v2",
+   "html_url": "https://arxiv.org/html/2612.08889v3",
    "abstract": "Multimodal large language models encode images into hundreds to thousands of visual tokens, and inference cost forces aggressive compression. Importance scorers, heuristic or learnable, rely on statistics among the visual tokens themselves, so a token is kept when it resembles the majority. We term this limitation scoring-stage context blindness and propose Register-Guided Context Scoring, which evaluates every token against an external reference frame. A small set of content-independent register tokens joins the scorer's attention, and each token reads its relevance against every register. Per-token adaptive gating turns the signals into a bounded multiplicative modulation that refines the base ranking. In a controlled anchor study, content-derived summaries such as average or attention pooling duplicate what the scorer already aggregates and, at tight budgets, do not exceed a control that keeps the gating but receives no anchor signal. Over three training seeds, the gating carries the tight-budget gain; what the registers contribute is independence from image content rather than learned content, and their embeddings remain at random initialization throughout training. On Qwen2.5-VL-7B our scorer reaches 81.4% average retention at a 5% budget and 90.6% at 10% with up to 2.23 times prefill speedup, surpassing all compared training-free and learnable methods. The gains concentrate under such aggressive compression; at a 20% budget our scorer is on par with the strongest alternative. Score concentration yields a zero-cost adaptive budget, and the gains transfer across architectures to LLaVA-OneVision-1.5-8B, with an extension to video understanding on MVBench.",
    "affiliations": [],
    "author_affiliations": null,
@@ -24147,7 +24232,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08790v2",
+   "html_url": "https://arxiv.org/html/2612.08790v3",
    "abstract": "To plan safely or manipulate moving objects, robots and embodied agents must anticipate how a 3D scene will evolve over the next few moments—predicting both where objects move and how they look from new viewpoints before those moments occur. Yet most dynamic 3D Gaussian Splatting (3DGS) models only interpolate between known frames; once forced to forecast unseen future motion without future images, existing predictors fail in opposite ways. Local neural ODEs amplify handheld camera jitter until objects tear apart, while linear extrapolators smooth away sharp limb turns or blow up under shiny reflections. We propose PhotoKoopman-ODE, which pairs a rendering-calibrated, eigenvalue-capped global Koopman branch (ModalPhotoCalib, with blur rollback and $|λ| ≤ρ_{\\max} < 1$) with a stabilized local neural ODE and a past-only adaptive gate (CausalPhotoGate). Across 22 scenes from four causal forecasting benchmarks (t < 0.8 →t ≥0.8), analytical 3D ground truth, and causal pose audits, PhotoKoopman-ODE leads D-NeRF (28.13 dB / 0.0322 LPIPS, +1.06 dB over ODE-GS, 22.3% lower Oracle-ref. 3D error) and HyperNeRF-VRIG (18.38 dB), prevents ODE-GS collapse on NeRF-DS (+2.20 dB) and HyperNeRF-Interp (+2.28 dB, best 0.296 LPIPS), and accelerates online inference by 4.12x (6.10x on broom2) by running the local ODE on only the top 10% active Gaussians.",
    "affiliations": [],
    "author_affiliations": null,
@@ -25208,7 +25293,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08574v1",
+   "html_url": "https://arxiv.org/html/2612.08574v2",
    "abstract": "World models are becoming important for UAV embodied intelligence, as they enable agents to anticipate future environmental states before taking actions. However, many existing UAV world models still formulate world prediction primarily as 2D video generation, which overlooks the inherently 3D nature of UAV motion. Unlike ground agents, UAVs move freely in 3D space, and their future prediction should therefore capture 3D dynamic airspace, particularly changes in altitude along the vertical axis. Thus, in this paper, we present UAVX, a platform collecting large-scale data of dynamic 3D airspace for UAV world modeling. Specifically, we formulate future airspace prediction as 4D semantic occupancy generation, where the 3D occupancy and semantic state of the environment are predicted over time. We simulate UAV motion with 6-DoF control in large-scale 3D environments. As UAVX moves along 6-DoF trajectories, our system continuously records UAV observations together with the corresponding 4D semantic occupancy evolution, forming a large-scale benchmark for learning and evaluating future airspace prediction. Experimentally, we benchmark six representative methods on UAVX. The results show that existing methods generally struggle with 4D semantic occupancy generation under complex 6-DoF UAV motion, with temporal consistency remaining a major challenge. Even the best-performing method, GenieDrive, achieves only 65.31% on the temporal consistency metric. Meanwhile, our benchmark shows that methods that explicitly model the temporal evolution of UAV motion tend to achieve better performance, suggesting that motion-aware temporal modeling is a promising direction for future UAV world models. The project page is available at https://zlsbksdxl.github.io/UAVX-page/.",
    "affiliations": [
     "Xi’an Jiaotong University",
@@ -26705,7 +26790,7 @@
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
    "comments": "8 pages, 6 figures, 1 table. Published in the proceedings of the Southern Africa Telecommunication Networks and Applications Conference (SATNAC 2026), 11-15 October 2026. Project page: https://travimadox.github.io/sana-map-page/ Code: https://github.com/Travimadox/SANA-map",
-   "journal_ref": "Proceedings of SATNAC 2026, Central Drakensberg, South Africa, October 2026",
+   "journal_ref": "Proceedings of the 2026 Southern Africa Telecommunication Networks and Applications Conference (SATNAC 2026), Central Drakensberg, South Africa, October 2026, pp. 97-104",
    "venue": "SATNAC 2026",
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2612.11650v1",
@@ -26829,7 +26914,7 @@
    "journal_ref": null,
    "venue": "NeurIPS 2026",
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.11580v1",
+   "html_url": "https://arxiv.org/html/2612.11580v2",
    "abstract": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift from the difference between the current velocity and a moving average of past predictions, and integrates it with Gaussian fluctuations through an exact local Ornstein--Uhlenbeck transition whose noise scale is calibrated from the model's response to previous sampling perturbations. For linear FM, we quantify the covariance omitted by a population Euler step and relate it to velocity changes along the flow. By accounting for stochastic history and calibration bias, we derive conditions for reducing the leading local covariance error. The refinement requires no retraining, external guidance models, or additional neural function evaluations (NFE). On ImageNet-256 with pretrained SiT-XL/2, SADrift reduces Euler FID from 8.35 to 3.82 at 10 NFE and achieves FID 2.00 with Heun2 at 20 steps. It also improves VBench temporal consistency scores on few-step video generation with a distilled Wan2.1 pipeline.",
    "affiliations": [
     "South China University of Technology",
@@ -26960,7 +27045,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.11416v1",
+   "html_url": "https://arxiv.org/html/2612.11416v2",
    "abstract": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate's representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates. Over successive RSI rounds, the 2B model improves from 35.3 to 64.5 on the public Decision Index text track. We also introduce the Multimodal Agent Decision Index (MADI), a held-out benchmark of 4,400 image and video decisions spanning six grounded capabilities. VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9. VLX-Decide-2B scores 80.4, exceeding the strongest baseline, a 27B model, by 9.2 points.",
    "affiliations": [
     "Om AI Research"
@@ -27278,11 +27363,11 @@
     "Machine Learning (cs.LG)",
     "Sound (cs.SD)"
    ],
-   "comments": "Technical report. 39 pages, 10 figures, 31 tables. Models: https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb",
+   "comments": "Technical report. 42 pages, 11 figures, 33 tables. Models: https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.11176v1",
+   "html_url": "https://arxiv.org/html/2612.11176v2",
    "abstract": "Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images and speech pass through one DeBERTa trunk with a feed-forward expert per modality. The encoder is trained from scratch, and the only pre-trained network used in training is a multi-tower teacher, EmbeddingGemma-2, which supervises two depths of the student. A middle layer predicts discrete codes of the teacher's patch and frame features, and the top layer matches the teacher's embeddings and their neighbourhoods. Masked language modelling and cross-modal reconstruction in the same trunk let the encoder also make token-level decisions and write captions and transcripts without a decoder. With 115M active parameters, OmniDeBERTa-300M-A115M-Embedder scores 66.3 on MTEB(eng, v2), 1.2 points below the teacher's public results, reaches 91.5% of the teacher on the English non-OCR tasks of MIEB with 2.7x fewer active parameters per image, and comes within 1.2 points of it on the English speech tasks of MAEB. The 4-layer OmniDeBERTa-100M-A30M-Embedder, with 30M active parameters, keeps 96.7% of the teacher's MTEB score. OmniDeBERTa-300M-A115M-Base transcribes LibriSpeech with 3.6% and 7.3% WER on test-clean and test-other, close to Whisper small.en, and reaches 79.0 CIDEr zero-shot on NoCaps with selection among six candidates. All Embedders share the teacher's vector space and, on GPU with our fused kernels, encode images and speech 4-18x faster than the teacher.",
    "affiliations": [],
    "author_affiliations": null,
@@ -28245,11 +28330,11 @@
     "Robotics (cs.RO)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "28 pages, 14 figures, 18 tables",
+   "comments": "28 pages, 14 figures, 18 tables. Project page: https://jaewony-agilab.github.io/ToaSt/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.10533v1",
+   "html_url": "https://arxiv.org/html/2612.10533v2",
    "abstract": "Frontier vision-language models (VLMs) such as GPT-6 Astra have recently emerged as capable robotic agents, but it remains unclear how best to provide them with tactile sensing, which is essential for contact-rich manipulation. While recent work shows that providing raw tactile images directly to the VLM improves performance, doing so increases the cost of every decision. More fundamentally, raw tactile images are poorly suited for code-generating robotic agents as programs cannot directly evaluate or branch on raw images. To address these limitations, we introduce ToaSt (Touch as a State), where a trained tactile interpreter maps each tactile image into a compact physical state that the VLM can read as text and that its code can use directly. We integrate ToaSt into a direct-action agent, in which the VLM outputs robot actions itself, and a Code-as-Policies (CaP) agent, in which the VLM writes code that composes robot primitives. Across 16 simulated tasks on the UniVTAC and OpenViTac benchmarks, ToaSt improves the success rate of CaP agents over raw tactile images from 73.6% to 85.3% with GPT-6 Astra and from 78.9% to 96.7% with Claude Fable 5.2, while reducing the cost per episode by 15% and 31%, respectively. Beyond these benchmarks, we introduce two reactive tasks in which the simulation continues running while the VLM is queried. The CaP agent with ToaSt reacts to tactile feedback in closed loop during execution, raising the success rate over raw tactile images from 60% to 95% and from 0% to 85%, with 3.0x and 2.4x fewer VLM calls, respectively.",
    "affiliations": [
     "KAIST",
@@ -28506,11 +28591,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Image and Video Processing (eess.IV)"
    ],
-   "comments": "11 pages, 5 figures Our code is available at https://github.com/KerekesDavid/embed2scale-solution",
+   "comments": "11 pages, 5 figures. Our code is available at https://github.com/KerekesDavid/embed2scale-solution",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.10495v1",
+   "html_url": "https://arxiv.org/html/2612.10495v2",
    "abstract": "We present the neural compression approach to fusing foundation model (FM) embeddings that won the Embed2Scale challenge. Our method compresses multiseasonal, multimodal Sentinel-1 (radar) and Sentinel-2 (optical) data cubes into a 1024-dimensional vector, a compression ratio of 7351:1, using a simple autoencoder with a two-layer encoder over the concatenated embeddings of five pretrained geospatial FMs: CROMA, DOFA, Scale-MAE, Copernicus-FM, and Prithvi-EO-2.0. On NeuCo-Bench, fusing five FM embeddings outperforms each individual FM, and fusing all embeddings performs at least as well as other combinations. Fusion is therefore a robust strategy when neither the downstream tasks nor the relative performance of the FMs is known a priori. Our attribution analysis shows that the benchmark's linear probes rely on different FMs for different tasks. We also uncover a disconnect between reconstruction error and performance on the NeuCo-Bench benchmark caused by a combination of low sample sizes and using weakly regularized linear probes for prediction.",
    "affiliations": [],
    "author_affiliations": null,
@@ -28608,7 +28693,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.10470v1",
+   "html_url": "https://arxiv.org/html/2612.10470v2",
    "abstract": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $π_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
    "affiliations": [
     "Yale University",
@@ -29872,8 +29957,8 @@
    "authors": [
     "Vasil Vasilev",
     "Nikhil Dash",
-    "Sruthi Susan Kuriakose",
-    "Adolfas Ludwig Baranskis"
+    "Adolfas Ludwig Baranskis",
+    "Sruthi Susan Kuriakose"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -29884,7 +29969,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027 Workshop",
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.09363v1",
+   "html_url": "https://arxiv.org/html/2612.09363v2",
    "abstract": "Medical vision-language models answer sequences of questions about chest X-rays. We study whether correcting one wrong answer helps them answer the remaining questions correctly. Using MedGemma-4B and Qwen2.5-VL-7B on CXReasonBench, we separate target repair, subsequent-answer correctness, and whole-chain completion. On 90 matched cases, tools repair 61/85 initially wrong first-anatomy answers for MedGemma and 59/78 for Qwen. MedGemma gains four correct continuations and loses one; Qwen gains none and loses two. All seven newly completed Qwen chains already had correct continuations. Individual later answers can nevertheless improve inside continuations that remain incorrect. A post-review whole-anatomy oracle supplies every preceding benchmark anatomy answer while retaining other model-generated history. Against canonical-native replay, measurement correctness changes from 21 to 21/90 for MedGemma and 23 to 28/90 for Qwen; both primary patient-cluster intervals include zero. These results establish neither no effect nor a model difference. On 236 supported cases, direct answer selection completes more chains than native generation or the tested evidence prompts, but querying before selection costs more without an established full-cohort completion advantage. Completion gains must therefore be distinguished from downstream gains and consistency from independent verification. Low completion, benchmark design exposure, post-results analyses, parser limitations, and unfinished anatomical and semantic validation preclude deployment claims.",
    "affiliations": [],
    "author_affiliations": null,
@@ -29893,7 +29978,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.09363",
@@ -31378,15 +31463,15 @@
     "Dake Zhong",
     "Choo Sin Wai",
     "Jingye Zhang",
-    "Zhifang Liu",
-    "Siyao Xiao",
     "Zirong Ding",
-    "Yuhong Zhang",
-    "Kangjie Chen",
-    "Dongbin Zhang",
     "Guorui Song",
     "Guocun Wang",
-    "Peng Jiao",
+    "Luyuan Zhang",
+    "Kangjie Chen",
+    "Minghao Yang",
+    "Siyao Xiao",
+    "Yuhong Zhang",
+    "Zhifang Liu",
     "Haoqian Wang"
    ],
    "primary_subject": "Robotics (cs.RO)",
@@ -31398,7 +31483,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.08581v1",
+   "html_url": "https://arxiv.org/html/2612.08581v2",
    "abstract": "World Action Models (WAMs) built on pretrained video generation models inherit strong physical priors, and usually outperform Vision-Language-Action (VLA) models on hard bimanual manipulation tasks. However, the full-depth video backbone occupies a large amount of memory, and even after a single forward, most of the remaining latency comes from the iterative denoising of the action decoder, which makes deployment on low-cost edge devices almost impossible. To address these problems, EdgeWAM revisits the necessary video backbone depth for action generation tasks and keeps only the shallow backbone blocks. Then EdgeWAM reads every retained block with grouped dynamic layer mixing, which shares the projection, attention and normalization of adjacent blocks, so that the action-relevant representations of all remaining layers are effec?tively extracted for action decoding. Spatial perception is strengthened by a training-only supervision on a pseudoRGB pointmap of the current frame, adding neither parameters nor inference cost. A kinematics-aware one-step decoder then replaces the ActionDiT and generates the whole action chunk in a single forward pass, with a forward kinematics pose loss that alleviates the isotropy of the joint-space supervision. EdgeWAM reaches 80.4% average success on RoboTwin 2.0 C2C, 98.9% on LIBERO and 73.6% on LIBERO-Plus. Notably, EdgeWAM performs real-world bimanual manipulation on a Jetson Orin NX at 122.0 ms per chunk with 6.0 GB of memory, 8.6x faster than π0.5.",
    "affiliations": [
     "Tsinghua University"
@@ -31414,11 +31499,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.08581",

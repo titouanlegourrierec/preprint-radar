@@ -260,7 +260,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11664v1",
+   "html_url": "https://arxiv.org/html/2612.11664v2",
    "abstract": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. \\model also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain \\model to detect annotated real-world actuator faults. These results demonstrate that the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems.",
    "affiliations": [],
    "author_affiliations": null,
@@ -612,7 +612,7 @@
    "journal_ref": null,
    "venue": "NeurIPS 2026",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11580v1",
+   "html_url": "https://arxiv.org/html/2612.11580v2",
    "abstract": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift from the difference between the current velocity and a moving average of past predictions, and integrates it with Gaussian fluctuations through an exact local Ornstein--Uhlenbeck transition whose noise scale is calibrated from the model's response to previous sampling perturbations. For linear FM, we quantify the covariance omitted by a population Euler step and relate it to velocity changes along the flow. By accounting for stochastic history and calibration bias, we derive conditions for reducing the leading local covariance error. The refinement requires no retraining, external guidance models, or additional neural function evaluations (NFE). On ImageNet-256 with pretrained SiT-XL/2, SADrift reduces Euler FID from 8.35 to 3.82 at 10 NFE and achieves FID 2.00 with Heun2 at 20 steps. It also improves VBench temporal consistency scores on few-step video generation with a distilled Wan2.1 pipeline.",
    "affiliations": [
     "South China University of Technology",
@@ -4479,7 +4479,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10715v1",
+   "html_url": "https://arxiv.org/html/2612.10715v2",
    "abstract": "Random-walk learning offers a communication-efficient approach to decentralized training, but it is vulnerable to the Pac-Man attack, in which a malicious node silently terminates visiting walks and can eventually halt learning. The challenge is to replenish lost walks using only local information while controlling communication overhead. Recently, two algorithms were proposed to address this challenge through local visit timing. Duplicate-if-Late (DIL) allows a node to duplicate an arriving walk when the time since its previous visit exceeds a threshold. By duplicating live walks, DIL preserves their accumulated learning progress, but it cannot recover once all walks disappear. Create-if-Late (CIL) addresses this limitation by allowing a node to launch a new walk from a locally saved model after prolonged inactivity. However, waiting for creation and restarting from a stale model can slow learning. These complementary strengths motivate Duplication and Creation (DuC), a decentralized hybrid that uses DIL to sustain learning from active models and CIL to enable recovery after extinction. We study how the two thresholds trade off model staleness and communication overhead. Our numerical experiments show that DuC achieves comparable learning performance to small-threshold DIL and CIL in similar time, with less cumulative communication.",
    "affiliations": [
     "Xingran Chen, Engineering Systems and Design Pillar, Singapore University of Technology and Design, Singapore"
@@ -5438,11 +5438,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Image and Video Processing (eess.IV)"
    ],
-   "comments": "11 pages, 5 figures Our code is available at https://github.com/KerekesDavid/embed2scale-solution",
+   "comments": "11 pages, 5 figures. Our code is available at https://github.com/KerekesDavid/embed2scale-solution",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10495v1",
+   "html_url": "https://arxiv.org/html/2612.10495v2",
    "abstract": "We present the neural compression approach to fusing foundation model (FM) embeddings that won the Embed2Scale challenge. Our method compresses multiseasonal, multimodal Sentinel-1 (radar) and Sentinel-2 (optical) data cubes into a 1024-dimensional vector, a compression ratio of 7351:1, using a simple autoencoder with a two-layer encoder over the concatenated embeddings of five pretrained geospatial FMs: CROMA, DOFA, Scale-MAE, Copernicus-FM, and Prithvi-EO-2.0. On NeuCo-Bench, fusing five FM embeddings outperforms each individual FM, and fusing all embeddings performs at least as well as other combinations. Fusion is therefore a robust strategy when neither the downstream tasks nor the relative performance of the FMs is known a priori. Our attribution analysis shows that the benchmark's linear probes rely on different FMs for different tasks. We also uncover a disconnect between reconstruction error and performance on the NeuCo-Bench benchmark caused by a combination of low sample sizes and using weakly regularized linear probes for prediction.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5928,11 +5928,11 @@
     "Machine Learning (cs.LG)",
     "Computation (stat.CO)"
    ],
-   "comments": "10 pages, 3 figures, 2 tables. Accepted in AAAI-27th conference",
+   "comments": "19 pages, 8 figures, 4 tables. Accepted in AAAI-27th conference",
    "journal_ref": null,
    "venue": "AAAI",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10410v1",
+   "html_url": "https://arxiv.org/html/2612.10410v2",
    "abstract": "Semi-relaxed optimal transport (SROT) enforces one marginal exactly while relaxing the other, making it suitable for comparing measures with unequal reliability. Although Sinkhorn iterations efficiently solve entropic SROT, each iteration requires dense Gibbs kernel actions with quadratic time complexity. Existing importance sparsification rules for OT do not directly extend to SROT: at the one-hard-marginal boundary, their sampling certificates degenerate to a trivial hard-marginal bound and lose the entrywise information required for effective kernel sampling. We introduce SparSROT, an importance-sparsified Sinkhorn method based on a new computable upper bound for the unknown optimal SROT plan. The resulting SROT-specific certificate combines both the distribution prior with local Gibbs geometry. By constructing a sparse kernel with $s=\\widetilde O(N)$ entries, SparSROT reduces the per-iteration cost from $O(N^2)$ to the near-linear complexity $\\widetilde O(N)$ with sample size N. Theoretically, we establish a high-probability guarantee showing that the sparse SROT value consistently approximates its dense counterpart. Experiments on synthetic benchmarks, generative modeling, and computer vision applications show that SparSROT achieves accurate approximation and favorable runtime scaling while preserving the task-level gains of dense SROT.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9942,8 +9942,8 @@
    "authors": [
     "Vasil Vasilev",
     "Nikhil Dash",
-    "Sruthi Susan Kuriakose",
-    "Adolfas Ludwig Baranskis"
+    "Adolfas Ludwig Baranskis",
+    "Sruthi Susan Kuriakose"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -9954,7 +9954,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027 Workshop",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09363v1",
+   "html_url": "https://arxiv.org/html/2612.09363v2",
    "abstract": "Medical vision-language models answer sequences of questions about chest X-rays. We study whether correcting one wrong answer helps them answer the remaining questions correctly. Using MedGemma-4B and Qwen2.5-VL-7B on CXReasonBench, we separate target repair, subsequent-answer correctness, and whole-chain completion. On 90 matched cases, tools repair 61/85 initially wrong first-anatomy answers for MedGemma and 59/78 for Qwen. MedGemma gains four correct continuations and loses one; Qwen gains none and loses two. All seven newly completed Qwen chains already had correct continuations. Individual later answers can nevertheless improve inside continuations that remain incorrect. A post-review whole-anatomy oracle supplies every preceding benchmark anatomy answer while retaining other model-generated history. Against canonical-native replay, measurement correctness changes from 21 to 21/90 for MedGemma and 23 to 28/90 for Qwen; both primary patient-cluster intervals include zero. These results establish neither no effect nor a model difference. On 236 supported cases, direct answer selection completes more chains than native generation or the tested evidence prompts, but querying before selection costs more without an established full-cohort completion advantage. Completion gains must therefore be distinguished from downstream gains and consistency from independent verification. Low completion, benchmark design exposure, post-results analyses, parser limitations, and unfinished anatomical and semantic validation preclude deployment claims.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9963,7 +9963,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.09363",
@@ -11208,8 +11208,8 @@
     "Aeree Cho",
     "Matthew Hull",
     "Alec Helbling",
-    "Duen Horng",
-    "Chau"
+    "ShengYun Peng",
+    "Duen Horng Chau"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -11220,7 +11220,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09098v1",
+   "html_url": "https://arxiv.org/html/2612.09098v2",
    "abstract": "Do independently trained language models learn a common internal representation of language? Large language models are widely hypothesized to learn a shared geometry of text, and we discover that this property holds for their residual streams. We introduce TransLatent: the first unified coordinate frame for the residual streams of independently trained language models that supports next-token prediction, generalizing across 20 models from 10 families (135M-72B parameters and stream widths of 576-8,192). TransLatent builds a shared coordinate system by fitting M orthogonal maps from normalized token and passage states, compared with M(M-1) maps when each directed pair is fitted independently. We fit the frame on six core models and attach 14 held-out models with one map each. The frame supports next-token prediction from a single model's translated states or the pooled states of multiple models. On held-out documents, pooling five source models into the mid-depth residual state of another model recovers 93.5% of the next-token loss gap to the mean-state baseline against 92.4% for a linear model stitch optimized directly on the loss. Single-source recovery averages 89.9% across 30 core pairs and 89.7% for held-out models. In a 512-feature sparse autoencoder (SAE) trained on passage states, 478 of 507 active features are shared across all 15 core pairs (r ≥0.7), with 84.9% mean feature agreement across the 14 held-out models. The TransLatent frame enables cross-model steering at 97% of the within-model score for supervised vectors and 120% for unsupervised vectors learned from pooled passage states. We open-source our code at https://github.com/poloclub/TransLatent and release the TransLatent Python package at https://pypi.org/project/translatent/0.1.0/ for residual stream translation.",
    "affiliations": [
     "Georgia Institute of Technology, Atlanta, GA, USA",
@@ -11243,8 +11243,12 @@
      0,
      1
     ],
-    null,
-    null
+    [
+     0
+    ],
+    [
+     0
+    ]
    ],
    "institutions": [
     "Georgia Institute of Technology",
@@ -11258,11 +11262,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.09098",
@@ -11691,7 +11695,7 @@
   {
    "arxiv_id": "2612.08988",
    "announced": "2026-12-08",
-   "title": "Learning from Team Preferences without Seeing Teammates: Marginal DPOforLLMTeams",
+   "title": "Learning from Team Preferences without Seeing Teammates: Marginal DPO for LLM Teams",
    "authors": [
     "Zeyu Liang",
     "Hongliang Liang"
@@ -11704,7 +11708,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08988v1",
+   "html_url": "https://arxiv.org/html/2612.08988v2",
    "abstract": "Offline preference tuning for teams of LLM agents often ranks complete team outputs by a joint reward and applies DPO to the factorized joint likelihood. We study how this construction matches the information available to teammate-blind agents, which condition on the shared prompt but not on teammates' concurrent outputs. Observed tuple comparisons constrain sums of per-agent scores and, under the sparse finite designs used in practice, can leave within-agent rankings underdetermined. This motivates a reference-distribution marginal advantage: the expected team reward of one candidate with teammates averaged out. We treat joint, counterfactual, and marginal pair constructions as estimators of this target. In an estimator analysis, teammate-averaged labels rank candidates more accurately than joint-tuple labels (0.920 vs. 0.722), consistent with reduced teammate-sampling variance. On two-agent collaborative summarization, marginal per-agent DPO beats joint DPO on the original two splits; a reconstructed half-size pool yields a null. A counterfactual anchor-swap construction sign-flips despite more accurate labels. Cross-task results bound rather than universalize this finding: the observed marginal gain is absent in the compatibility-driven code cell, and it emerges at larger team size for competent judges under an additive reward. The evidence supports a practical hypothesis—marginalization is most useful when teammate variation is nuisance noise—while leaving a predictive coupling criterion to future work.",
    "affiliations": [],
    "author_affiliations": null,
@@ -13430,7 +13434,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08478v1",
+   "html_url": "https://arxiv.org/html/2612.08478v2",
    "abstract": "Biomolecular co-folding models jointly predict the 3D atomic structure of systems where a protein interacts with other proteins, ligands, and nucleic acids. Most modern co-folding models build on the AlphaFold architecture, which designed bespoke components like pair representations, triangle updates, and deep MSA encodings. In this work, we ask if co-folding models require these domain specific components or can instead be designed as general purpose generative models. We introduce SimpleFold2, a flow matching model for co-folding built exclusively using general purpose transformer blocks. Similar to text-to-image generation, we use pre-trained protein language models (pLMs) to embed sequence information, and its structure generator does not incorporate triangle updates, template stacks, recycling, or equivariant modules. Because every layer in its generator is ordinary attention or an MLP, it inherits the compute efficiency of modern transformer architectures. We scale SimpleFold2 to 3B parameters and demonstrate strong performance on protein-ligand co-folding and competitive performance on monomers. We then show how the efficiency of SimpleFold2 leads to strong test-time scaling behavior. Overall, SimpleFold2's architecture is highly efficient on modern hardware: SimpleFold2 requires 0.3x the memory of AlphaFold-style models, runs 10x faster for 1700-residue complexes, and can predict the structure of a 4960-token complex on a single NVIDIA H100 GPU in 42s per sample using 46GB of memory including its pLMs, a task well beyond most comparable methods.",
    "affiliations": [
     "Apple"
@@ -16962,7 +16966,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.11280v1",
+   "html_url": "https://arxiv.org/html/2612.11280v2",
    "abstract": "Science often advances when theory and measurement disagree. That theory, as a mathematical model or a computer simulation, has historically been written by hand. Machine learning can now fit data automatically, but the result is often a black box that predicts without providing a clear, physical explanation. Here we show that simulation programs can instead be learned from data. We introduce programmatic regression, the search for complete programs that reproduce data, and AutoSim, a system in which coding agents write, execute, and iteratively revise such programs against measurements. Among the compared learned methods, AutoSim achieves the lowest median terminal prediction error on 9 of 20 physical datasets. A manual audit of three generated solvers identified the physical terms and numerical schemes they implement, showing that programs produced by AutoSim can be executed, read, and edited like hand-written simulation software. In formative interviews, 13 scientists emphasized that trusting such models requires checking physical plausibility alongside accuracy, tracking changes across versions, and testing on independent data. Together, these results show that programmatic regression opens a direct path from scientific data to automated, testable physical understanding.",
    "affiliations": [
     "Sakana AI",
@@ -17284,11 +17288,11 @@
     "Machine Learning (cs.LG)",
     "Sound (cs.SD)"
    ],
-   "comments": "Technical report. 39 pages, 10 figures, 31 tables. Models: https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb",
+   "comments": "Technical report. 42 pages, 11 figures, 33 tables. Models: https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.11176v1",
+   "html_url": "https://arxiv.org/html/2612.11176v2",
    "abstract": "Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images and speech pass through one DeBERTa trunk with a feed-forward expert per modality. The encoder is trained from scratch, and the only pre-trained network used in training is a multi-tower teacher, EmbeddingGemma-2, which supervises two depths of the student. A middle layer predicts discrete codes of the teacher's patch and frame features, and the top layer matches the teacher's embeddings and their neighbourhoods. Masked language modelling and cross-modal reconstruction in the same trunk let the encoder also make token-level decisions and write captions and transcripts without a decoder. With 115M active parameters, OmniDeBERTa-300M-A115M-Embedder scores 66.3 on MTEB(eng, v2), 1.2 points below the teacher's public results, reaches 91.5% of the teacher on the English non-OCR tasks of MIEB with 2.7x fewer active parameters per image, and comes within 1.2 points of it on the English speech tasks of MAEB. The 4-layer OmniDeBERTa-100M-A30M-Embedder, with 30M active parameters, keeps 96.7% of the teacher's MTEB score. OmniDeBERTa-300M-A115M-Base transcribes LibriSpeech with 3.6% and 7.3% WER on test-clean and test-other, close to Whisper small.en, and reaches 79.0 CIDEr zero-shot on NoCaps with selection among six candidates. All Embedders share the teacher's vector space and, on GPU with our fused kernels, encode images and speech 4-18x faster than the teacher.",
    "affiliations": [],
    "author_affiliations": null,
@@ -17325,7 +17329,7 @@
    "journal_ref": null,
    "venue": "WSDM 2027",
    "cross_list_from": "cs.IR",
-   "html_url": "https://arxiv.org/html/2612.11153v1",
+   "html_url": "https://arxiv.org/html/2612.11153v2",
    "abstract": "Customer lifetime value (LTV) is the total value a user generates throughout their relationship with a business. Most existing LTV methods directly regress cumulative value at predefined horizons, compressing the underlying daily value trajectory into endpoint targets. In contrast, the generative paradigm explicitly models the future value trajectory, enabling a single model to derive cumulative LTV at any horizon within the prediction window. However, this formulation introduces three challenges. First, token-based autoregressive generation requires discretizing continuous daily value, but the standard categorical loss ignores numerical distances between value bins. Second, teacher forcing creates exposure bias through a train-inference mismatch, while the zero-inflated and long-tailed value distribution amplifies the resulting error propagation. Third, pointwise daily objectives penalize small shifts in purchase timing even when the predicted and ground-truth trajectories have the same cumulative value. To address these challenges, we propose LTV-GPT. Order-preserving tokenization replaces categorical loss with ordinal boundary losses, so errors spanning more bins are penalized across more thresholds, while an in-bin offset recovers continuous-value precision. Distribution-aware reinforcement learning reduces exposure bias by optimizing model-generated trajectories with a reward that decouples zero occurrence from positive amount. Aggregated value generation supervises consecutive-day block totals, making the generator's supervised target invariant to purchase-timing shifts within each block. Experiments on a public benchmark and two industrial datasets show that LTV-GPT accurately matches aggregate LTV while achieving the best overall balance of user-level prediction accuracy and ranking performance among the evaluated methods.",
    "affiliations": [
     "MBZUAI, Abu Dhabi, United Arab Emirates",
@@ -18907,7 +18911,6 @@
     "Aayush Ranjan",
     "Nasrin Imanpour",
     "Jayin Khanna",
-    "Suranjana Trivedy",
     "Amitava Das",
     "Amit Sheth"
    ],
@@ -18921,7 +18924,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.10820v1",
+   "html_url": "https://arxiv.org/html/2612.10820v2",
    "abstract": "Open-weight text-to-image models can be prompted to produce harmful images, such as graphic violence or nudity, and making them safer without degrading what they draw remains hard. Existing defenses erase unsafe concepts, steer sampling or fine-tune on safety data, but they often remove only part of the harm or alter the scene well beyond it. Even methods that localize their edits do not say which objects made an image harmful, so their repairs cannot be checked and training cannot focus on the content that caused the harm. We propose SafeSG, a two-part method for next-scale autoregressive models. Both parts use a scene graph read from the model's own intermediate previews, with each object scored for harm. Scene-Rewind repairs a generation while it runs. We find that in these models harm is decided early but revealed late: a vision-language judge detects it reliably only midway through generation, when rewinding a little no longer removes it. Scene-Rewind therefore checks for harm at that midway point, rewrites the scene description from the graph and regenerates from an early scale. Scene-Graph Repair Tuning (SGRT) then fine-tunes the model on these repairs inside the graph-flagged regions, so that it draws less harm and repairs succeed sooner. On held-out violent prompts, SafeSG cuts the harmful outputs of Infinity-8B from 98% to 8-14%, well below the best published methods, without harming benign prompts or image quality; on adult art-study prompts, it reduces detected nudity from 62% to 1%. Scene graphs thus make it possible to detect, repair and train against harm at the level of the objects that cause it, with every change open to inspection. Code and resources: https://samarthraina.github.io/SafeSG/",
    "affiliations": [
     "Indian AI Research Organisation (IAIRO)",
@@ -18948,10 +18951,6 @@
      3,
      4
     ],
-    [
-     3,
-     4
-    ],
     null
    ],
    "institutions": [
@@ -18972,11 +18971,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-08"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-08"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.10820",
@@ -19900,11 +19899,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "16 pages, 4 figures, 12 tables. Code, LoRA adapters and judge records will be released on Zenodo (DOI forthcoming)",
+   "comments": "16 pages, 4 figures, 12 tables. Code and data: https://github.com/SanQing-justsoso/style-not-capability",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.10488v1",
+   "html_url": "https://arxiv.org/html/2612.10488v2",
    "abstract": "Domain-specific distillation often regenerates a teacher's answers with a stronger model, reporting the resulting score gains as capability gains. We show that this interpretation can be misleading. Using a full-data 2x2x2 provenance ablation (SFT background x chain-of-thought source x final-answer source; 8 cells, 7,999 training rows each) on Qwen3.5-9B, with 64,000 generations scored by four LLM judges, two of which produced the training corpora (249,200 valid judgments), we find that the gain is driven primarily by output format rather than reasoning capability. Regenerated answers contain markdown in 97.0% of training rows versus 0.0% for original answers; students inherit this deterministically (95.9-98.1% vs. 0.0% in thinking mode). A classifier recovers the answer source with AUC 1.000 after removing length and 0.999 on a length-matched subsample, so the fingerprint is format, not verbosity. Crucially, the effect is invariant to question type: it is as large on factoid questions requiring no reasoning as on reasoning questions, and it vanishes entirely without thinking. A direct intervention confirms the mechanism: stripping markdown markers while preserving every character of prose collapses one judge's measured effect from +0.192 to +0.005, while two other judges are essentially unaffected. By scoring dimension, the gain is largest on completeness and professionalism and smallest on faithfulness, where the corpus producer reports five times the others' effect; claim-level verification confirms a modest factual-grounding gain independent of formatting. We conclude with a reporting protocol: stratify by question type and decoding mode, report answer length and formatting, and avoid relying on a single judge from the model family that produced the distillation data.",
    "affiliations": [
     "Independent Researcher",
@@ -20023,7 +20022,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.10470v1",
+   "html_url": "https://arxiv.org/html/2612.10470v2",
    "abstract": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $π_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
    "affiliations": [
     "Yale University",
@@ -20103,7 +20102,7 @@
     "Quantum Physics (quant-ph)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "11 pages, 3 figures. New version fixes reference order",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "quant-ph",
@@ -25475,7 +25474,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.08889v2",
+   "html_url": "https://arxiv.org/html/2612.08889v3",
    "abstract": "Multimodal large language models encode images into hundreds to thousands of visual tokens, and inference cost forces aggressive compression. Importance scorers, heuristic or learnable, rely on statistics among the visual tokens themselves, so a token is kept when it resembles the majority. We term this limitation scoring-stage context blindness and propose Register-Guided Context Scoring, which evaluates every token against an external reference frame. A small set of content-independent register tokens joins the scorer's attention, and each token reads its relevance against every register. Per-token adaptive gating turns the signals into a bounded multiplicative modulation that refines the base ranking. In a controlled anchor study, content-derived summaries such as average or attention pooling duplicate what the scorer already aggregates and, at tight budgets, do not exceed a control that keeps the gating but receives no anchor signal. Over three training seeds, the gating carries the tight-budget gain; what the registers contribute is independence from image content rather than learned content, and their embeddings remain at random initialization throughout training. On Qwen2.5-VL-7B our scorer reaches 81.4% average retention at a 5% budget and 90.6% at 10% with up to 2.23 times prefill speedup, surpassing all compared training-free and learnable methods. The gains concentrate under such aggressive compression; at a 20% budget our scorer is on par with the strongest alternative. Score concentration yields a zero-cost adaptive budget, and the gains transfer across architectures to LLaVA-OneVision-1.5-8B, with an extension to video understanding on MVBench.",
    "affiliations": [],
    "author_affiliations": null,
@@ -25579,7 +25578,9 @@
    "primary_subject": "Artificial Intelligence (cs.AI)",
    "subjects": [
     "Artificial Intelligence (cs.AI)",
-    "Machine Learning (cs.LG)"
+    "Machine Learning (cs.LG)",
+    "Neural and Evolutionary Computing (cs.NE)",
+    "Networking and Internet Architecture (cs.NI)"
    ],
    "comments": "11 pages, 6 figures, 11 tables",
    "journal_ref": null,
@@ -26576,11 +26577,11 @@
     "Machine Learning (cs.LG)",
     "Neural and Evolutionary Computing (cs.NE)"
    ],
-   "comments": "20 pages, 6 figures, 6 supplementary figures. Version 3.1 also deposited at Zenodo, doi:https://doi.org/10.5281/zenodo.24852384",
+   "comments": "21 pages, 6 figures, 6 supplementary figures. Version 3.2 also deposited at Zenodo, doi:https://doi.org/10.5281/zenodo.24861707",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "q-bio.NC",
-   "html_url": "https://arxiv.org/html/2612.08577v1",
+   "html_url": "https://arxiv.org/html/2612.08577v2",
    "abstract": "When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not be used there. We studied where a context-dependent rule is carried in recurrent networks built from two modules: an item module (I) that receives the items and a task module (T) that receives the context and the cue. Vanilla RNNs, GRUs and LSTMs were trained to apply one of three operations to a stored permutation, with the operation set jointly by context and cue in a Latin square. State swaps between trials that differ only in context located the rule. The context was decodable from I in vanilla RNNs whose answers did not depend on I. Which module carried the rule depended on how width was divided between the modules, and differed between the moment before the cue and the moment before the answer. The size of the context x cue interaction in the signal sent from T to I recovered the swap result without a swap in all 68 LSTMs that the swaps had typed. Networks of this kind were consistent with the direction of errors made by two macaques.",
    "affiliations": [],
    "author_affiliations": null,

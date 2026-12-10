@@ -836,7 +836,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.13504v1",
+   "html_url": "https://arxiv.org/html/2612.13504v2",
    "abstract": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
    "affiliations": [
     "National University of Singapore"
@@ -895,7 +895,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.13496v1",
+   "html_url": "https://arxiv.org/html/2612.13496v2",
    "abstract": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are prone to hallucinations, and those that use the input views locate details by image matching or near a single depth per pixel, which can be unreliable where the reconstruction is inaccurate. Our key insight is that even there, the Gaussians tell us where to look in the input views: along each target ray, their compositing weights define a distribution over candidate depths that carries more information than any single depth. Building on this, we introduce Sample&Fuse, a single-pass, feed-forward enhancer that (1) samples the input views at several depths drawn from this distribution and (2) learns, for each target pixel, how to fuse the sampled colors with the render. Sample&Fuse achieves the highest PSNR among evaluated enhancers on the same renders. A single network trained on renders from one feed-forward model improves unseen backbones without retraining, reducing LPIPS by 38% on average at six input views. It transfers zero-shot to new datasets and 4K renders.",
    "affiliations": [
     "Amazon",
@@ -1319,7 +1319,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.13372v1",
+   "html_url": "https://arxiv.org/html/2612.13372v2",
    "abstract": "Cinematic 3D performances require tightly coupling human motion with camera movement, part-level close-ups, and mid-action shot cuts. However, existing text-driven methods mostly generate human motion or camera trajectories separately and are restricted to single-shot, full-body framing. To bridge this gap, we construct MotionMontage, a large-scale dataset of 269K human-camera sequences spanning 540 hours, featuring continuous camera movements, part-level close-ups, and multi-shot transitions. Combining procedural synthesis with 3D movie reconstructions, it pairs each sequence with geometry-grounded descriptions of both the action and cinematographic intent. Building on this dataset, we propose MontageDiT, a flow-matching diffusion transformer that jointly denoises 3D human motion and multi-shot camera trajectories on a shared time grid. By combining subject-centric coordinates, shot-masked attention, and image-space framing supervision, MontageDiT handles within-shot dynamics, part-level close-ups, and hard cuts in a single generation process. Experiments on joint and motion-conditioned generation show marked gains in trajectory realism, framing accuracy, and temporal smoothness.",
    "affiliations": [
     "Tsinghua University",
@@ -2468,7 +2468,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.13165v1",
+   "html_url": "https://arxiv.org/html/2612.13165v2",
    "abstract": "In-Context Learning (ICL) enables foundation models to adapt to new tasks without parameter updates, yet their capability for medical image segmentation remains underexplored. This work presents MICS-Bench, a comprehensive benchmark and systematic analysis of foundation models for training-free medical in-context segmentation. Using a unified prototype-based support-query framework with frozen visual encoders, we evaluate 19 general-domain, medical-specific, and multimodal models across nine imaging modalities with 38 targets. Experimental results show that ICL ability varies substantially across target structures and model families, with SAM3 achieving the overall best performance, and its in-context segmentation outperforms text-prompted segmentation models in dealing with unseen classes. In addition, medical-specific foundation models had an advantage on some radiological modalities, but did not provide universal advantages over general-domain models. We also found that support-side perturbations could induce large performance changes, indicating that the robustness of foundation models in medical ICL should be improved.The promising results and performance variance in our benchmark helps a better understanding of current capabilities, limitations, and potential future directions in developing and leveraging foundation models for training-free medical in-context segmentation. Source code will be released at https://github.com/hilab-git/MICS-Bench",
    "affiliations": [
     "School of Mechanical and Electrical Engineering, University of Electronic Science and Technology of China, Chengdu, China",
@@ -5774,7 +5774,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12697v1",
+   "html_url": "https://arxiv.org/html/2612.12697v2",
    "abstract": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while maintaining consistent character appearance across time, achieving real-time throughput under strict latency constraints. With Dual-Stream Asymmetric Attention, each frame query reads only the time-aligned latent from the driving stream. It also attends to the reference image, the first target frame as an attention sink, and a short window of target frames. The four denoising steps run in two pipeline stages on separate GPUs. With Stage-Local Forcing, both steps of each stage reuse the cleanest target history already in its local cache. The first step thus reads history one denoising step cleaner than its query without an extra forward pass or a cross-GPU cache transfer. Within Stage-Local Forcing, we introduce Cross-Timestep Fine-Tuning to learn this cross-timestep dependency before distillation, by jointly training on two copies of the same target sequence noised at the two timesteps of each stage. We synthesize paired training videos by animating two characters in the same scene using a shared source performance. On four RTX PRO 6000 GPUs, Loxi-Edit sustains 41 FPS at 480 x 832, with a mean steady-state latency of 397 ms per frame on a 24 fps input stream. It achieves the highest MLLM-Scores on the short- and long-video benchmarks: 4.397 and 4.372, respectively. In a blind study on 30 selected clips, its first-choice share among the three streaming methods is 64.4%",
    "affiliations": [],
    "author_affiliations": null,
@@ -5858,7 +5858,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12683v1",
+   "html_url": "https://arxiv.org/html/2612.12683v2",
    "abstract": "Infrared and visible image fusion aims to integrate complementary thermal saliency and visible details into a single informative image. Existing methods, however, often infer complementarity from source similarity or feature responses, repeatedly reinforcing shared structures while attenuating weak modality-specific cues. Even when shared and modality-specific representations are separated, their contributions to the fused output remain uncontrolled. To address this gap, we propose CoGate, a Counterfactual Complementarity Gating framework that reformulates fusion as explicit control of modality-specific contributions. CoGate estimates candidate support for modality-specific contributions through cross-modal conditional unpredictability and learns one shared and two modality-specific pathway representations. The estimated support imposes an evidence-dependent upper envelope on each learned gate, while shared content is integrated once through a common pathway. During training, global and regional pathway suppressions keep the factual gates fixed and require the resulting fused-image changes to be localized and consistent with the removed source cue. Extensive experiments demonstrate that CoGate improves fusion quality and better preserves weak thermal and visible cues.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7061,11 +7061,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Accepted to AAAI 2027. Includes supplementary material",
    "journal_ref": null,
-   "venue": null,
+   "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12513v1",
+   "html_url": "https://arxiv.org/html/2612.12513v2",
    "abstract": "Zero-shot anomaly detection (ZSAD) offers a promising path towards detecting anomalies without target-domain training data. Existing approaches rely heavily on pretrained vision-language models with rich text-aligned priors and necessitate a text encoder for semantic-level normal-abnormal discrimination, incurring heavy computational overhead and fragile cross-modal transfer in the target domain. In this paper, we introduce GLP-AD, a novel framework that operates purely in visual feature space to achieve efficient and robust zero-shot anomaly discrimination without text priors. Built solely on a frozen pretrained visual encoder, GLP-AD fully leverages native patch and [CLS] tokens within the vision blocks to supply both local and global evidence. To this end, we propose a simple but effective module named Glocal Refiner, which learns to update a local prototype from patch residuals and a global prototype from global context, and thus comprehensively captures normal patterns in both local and global manners. Additionally, we design a Global Voter that effectively aggregates multi-layer [CLS] tokens as evidence for the image-level anomaly score. Extensive experiments across six industrial and four medical benchmarks show that GLP-AD achieves superior ZSAD performance against state-of-the-art methods while offering considerably better efficiency. Code: https://github.com/G0ngYi/GLP-AD",
    "affiliations": [],
    "author_affiliations": null,
@@ -7253,7 +7253,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12501v1",
+   "html_url": "https://arxiv.org/html/2612.12501v2",
    "abstract": "Clinical assessment of Parkinson's Disease (PD), the fastest-growing neurological disorder worldwide, relies on visual evaluation of patients performing standardized MDS-UPDRS-III motor tasks. However, a key challenge of vision-based in-clinic PD assessments is that they typically require clinicians to combine multiple complex visual cues into a single ordinal score from 0 (Normal) to 4 (Severe). Despite standardized guidelines, experts may interpret and weigh these characteristics differently, resulting in inter-rater variability even when evaluating the same recording. Recording the MDS-UPDRS-III assessments has motivated automated video-based severity estimation, yet existing methods typically learn from aggregated severity scores, overlooking expert disagreement. In this study, PARQ, we provide the first systematic evaluation of expert rater variability in MDS-UPDRS-III visual assessments and uncover a consensus-complexity trade-off, in which expert agreement decreases with increasing visual rating complexity of a task. Second, we develop a novel multi-rater, distribution-aware loss that captures nuanced disagreements among expert ratings while preserving expected severity. Finally, we also learn a clinically informed neural network that leverages key movement characteristics from the MDS-UPDRS-III guidelines. We find that PARQ captures expert disagreement beyond mean severity and learns task-dependent relationships between movement characteristics and predicted severity that align with MDS-UPDRS-III rating criteria. Overall, we demonstrate that PARQ effectively captures the expert rating distribution while being the first framework to do so across 13 MDS-UPDRS-III tasks, outperforms popular PD baselines, and provides highly accurate PD severity estimates, even when there is high expert disagreement.",
    "affiliations": [
     "Rice University",
@@ -9180,11 +9180,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Project page: https://echrao.github.io/DreamLite2/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12225v1",
+   "html_url": null,
    "abstract": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Diffusion Transformer (DiT) that unifies text-to-image generation with instruction-guided single- and multi-image editing on mobile devices. DreamLite2 features a 0.39B-parameter hybrid DiT backbone that combines linear and full attention to balance computational efficiency and visual modeling capacity. A lightweight module further downsamples VAE latents to reduce per-step computation, yielding an overall spatial downsampling factor of 32× relative to the input image. For training, we first adopt progressive omni pretraining followed by supervised fine-tuning to establish complementary generation and editing capabilities. Task-specific post-training then refines a generation expert through on-policy distillation (OPD) from a strong server-side teacher and an editing expert through reinforcement learning. Their complementary capabilities are consolidated into a unified compact model through task-routed multi-teacher OPD. Finally, a two-stage step-distillation pipeline enables four-step, 1024 ×1024 image generation and editing in under 3 seconds on an iPhone 17 Pro. Experiments show that DreamLite2 outperforms existing on-device models, delivering high-quality, versatile image generation and editing under mobile resource constraints.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11370,6 +11370,7 @@
     "Lin-Zhuo Chen",
     "Fangyi Xu",
     "Jiayi Zhang",
+    "Yongkun Wen",
     "Kecheng Zheng",
     "Yinghao Xu"
    ],
@@ -11382,7 +11383,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.12528v1",
+   "html_url": "https://arxiv.org/html/2612.12528v2",
    "abstract": "In this paper, we study which visual representation a world-action model should use as its state, the space in which it predicts how a scene evolves and which actions to take. Specifically, we conduct a controlled study (VR4WAM) that varies only this space and trains more than 100 world-action models of the same architecture from scratch. We first compare single spaces, two reconstruction latents from video and image generators and four representation latents from pretrained encoders, and evaluate each in and out of domain: representation latents provide a better state, predominantly out of domain. We then study how to couple a representation latent with a second space, through aligning or input couplings: the second space helps when it serves as a training target rather than as an input, and as a target it lets the model attain the strengths of both spaces. These findings yield a simple yet effective recipe, a representation latent aligned to a second space by Feature Forcing. Pretrained on about 24,000 hours of robot data, the recipe outperforms models pretrained on either space alone and achieves state-of-the-art results on RoboTwin, RoboCasa, and, among memory-free policies, RoboDojo.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11391,7 +11392,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.12528",

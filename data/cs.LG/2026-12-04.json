@@ -2574,11 +2574,11 @@
     "Computational Physics (physics.comp-ph)",
     "Quantum Physics (quant-ph)"
    ],
-   "comments": "53 pages, 3 figures",
+   "comments": "52 pages, 3 figures",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05267v1",
+   "html_url": "https://arxiv.org/html/2612.05267v2",
    "abstract": "Restricted Boltzmann Machines (RBMs) are among the most celebrated neural-network probabilistic models for inference, yet their training dynamics are still not as well understood as those of standard feedforward networks. We analyze gradient-type dynamics of RBMs in variational inference tasks for spin distributions. Our first result shows that for a natural class of spin models that includes the Ising model with homogeneous all-to-all interactions (i.e. the Curie-Weiss model), one step of gradient descent on the RBM learns the distribution. To go beyond these models, we further analyze the dynamics of natural gradient descent and show that it can fit more general high-temperature distributions. Numerical experiments are conducted to validate our theory.",
    "affiliations": [
     "Committee on Computational and Applied Mathematics, University of Chicago, 5747 S. Ellis Avenue, Chicago, IL 60637, USA"
@@ -3873,11 +3873,11 @@
     "Machine Learning (cs.LG)",
     "Risk Management (q-fin.RM)"
    ],
-   "comments": "Accepted at IAAI-27 (Emerging Applications of AI), oral presentation. 9 pages",
+   "comments": "Accepted at IAAI-27 (Emerging Applications of AI), oral presentation. Extended version with appendices. 10 pages",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05081v1",
+   "html_url": "https://arxiv.org/html/2612.05081v2",
    "abstract": "Financial institutions face a trade-off between predictive performance and transparency in credit scoring. Black-box models can learn complex patterns from diverse underwriting data, but banks also need scoring logic that can be inspected, reproduced, and integrated into existing decision systems. Working with GXS Bank, a Singapore digital bank, we developed TRACE-SR (TRansparent, Auditable Credit Equations via Symbolic Regression) for thin-file, self-employed applicants. The pipeline trains a high-capacity teacher and distills its predictions into compact equations through symbolic regression. Domain experts guide feature selection and review candidates under constraints on complexity, temporal stability, and the direction of selected feature effects. Governed selection produced a compact 14-term equation with an out-of-time AUC of 0.769, compared with 0.801 for the teacher. During a four-month pilot in the bank's production environment, the selected model scored incoming applications without affecting credit decisions. It met all reported prespecified checks for coverage, latency, score reproducibility, and score stability, and produced term-contribution records for the bank's reason-code mapping. These results establish the pipeline's operational feasibility within the bank's constraints; mature-outcome validation and approval gates now define the path to decision use.",
    "affiliations": [],
    "author_affiliations": null,
@@ -6630,11 +6630,11 @@
     "Machine Learning (cs.LG)",
     "Dynamical Systems (math.DS)"
    ],
-   "comments": "10 + 57 pages; 5 + 19 figures; Accepted at NeurIPS 2026 (main conference). Project page: https://dimitra-maoutsa.github.io/RL-lRNN-learning-dynamics/ . Contains edits to the camera-ready version. Comments are welcome",
+   "comments": "10 + 57 pages; 5 + 19 figures; Accepted at NeurIPS 2026 (main conference). Contains edits to the camera-ready version. Comments are welcome. v2:correction of typos. Project page: https://dimitra-maoutsa.github.io/RL-lRNN-learning-dynamics/",
    "journal_ref": null,
    "venue": "NeurIPS 2026",
    "cross_list_from": "q-bio.NC",
-   "html_url": "https://arxiv.org/html/2612.06281v1",
+   "html_url": "https://arxiv.org/html/2612.06281v2",
    "abstract": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7147,7 +7147,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.06114v2",
+   "html_url": "https://arxiv.org/html/2612.06114v3",
    "abstract": "Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task. A model continues \"cat dog cat sun moon\" with \"sun\" and \"cat dog dog sun moon\" with \"moon\". Internally, a variable recording whether each token is A or B in an ABA or ABB pattern is considered an emergent symbol. It is unclear whether the network reads the role from the pattern or from the token itself, the latter being a known reasoning shortcut in neuro-symbolic learning. We prove when the training data cannot distinguish between these two approaches, for example, when \"cat\" and \"sun\" always appear as A, and \"dog\" and \"moon\" always appear as B. Even the common test of swapping all token roles can be fooled by a false solution. Semantic loss, fixed symbolic programs, and training with swapped internal states cannot completely eliminate these solutions, but adding training prompts with various role swaps or using an architecture that only considers which tokens are equal can eliminate them. In experiments with fixed roles and a large vocabulary, a 6-layer transformer trained from scratch initially reads the pattern, then, while maintaining training accuracy, switches to remembering the role of each token. This demonstrates the known transience of in-context learning, while standard interventions on this variable remain successful. With the same training amount, 12-layer transformers mostly keep reading the pattern. Pre-trained Gemma 2 and Llama 3.1 still read the pattern after fine-tuning with fixed roles.",
    "affiliations": [
     "Department of Computer Science, Texas Tech University, Lubbock, Texas, USA"

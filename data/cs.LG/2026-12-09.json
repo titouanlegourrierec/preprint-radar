@@ -124,7 +124,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.13660v1",
+   "html_url": "https://arxiv.org/html/2612.13660v2",
    "abstract": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Together, they show how SGD pinches Cancellation Tension early in training and cross-entropy loss releases it stage by stage. Remarkably, this resolves the rethinking-generalization puzzle directly in the actual and practical setting of deep learning--without infinite-width limits, continuous-time or SDE approximations, full-batch assumptions, linear or squared-loss surrogates, or synthetic data generators--and the algebraic, variational, and discrete-dynamical core of all main theorems is machine-checked in Lean 4.",
    "affiliations": [
     "Independent Researcher"
@@ -1464,7 +1464,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.13178v1",
+   "html_url": "https://arxiv.org/html/2612.13178v2",
    "abstract": "Urban graph learning often spans agencies holding complementary attributes for the same locations (e.g., environmental indicators versus census records in London, inducing vertical federation) and jurisdictions controlling disjoint spatial units and their local topology (e.g., 33 boroughs, inducing horizontal federation); real urban systems combine both. Existing federated graph learning (FGL) methods typically assume a single regime, overlooking how joint institutional ownership determines data visibility and transferable model components. We introduce GeoFedGNN, a unified framework for vertical (V), horizontal (H), and hybrid (HV) federated spatial graph learning built on the principle that ownership determines the transfer unit. V-GeoFedGNN fuses aligned agency embeddings; H-GeoFedGNN partitions jurisdictions before training via exact-balanced Ownership-Clustered Aggregation II (OCA-II); and HV-GeoFedGNN introduces Component-wise Ownership-Conditioned Aggregation (COCA) to transfer corresponding agency encoders while retaining jurisdiction-specific fusion heads. On London neighbourhood anxiety-prescription prediction, V, H, and HV configurations reach test $R^2$ of 0.818, 0.816, and 0.835 (centralized references 0.884, 0.875, and 0.878). V-GeoFedGNN matches or exceeds cut-gradient VFL (0.814) and scales from two to twenty feature owners; OCA-II improves over global FedAvg (0.609), IFCA (0.738), local GNNs (0.773), and borough random forests (0.766); and COCA improves component FedAvg (0.617) by +0.218 across full and incomplete agency ownership. Results on Shenzhen heat and India poverty confirm applicability across spatial scales and ownership constructions. We release our benchmark and package.",
    "affiliations": [],
    "author_affiliations": null,
@@ -3943,7 +3943,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12496v1",
+   "html_url": "https://arxiv.org/html/2612.12496v2",
    "abstract": "In spatially-explicit machine learning, spatial GNNs are commonly evaluated using random-node or spatial cross-validation. Yet choosing a spatial validation design does not uniquely determine the folds: different assignments can satisfy the same spatial constraints, a variation that existing research does not systematically profile. On a fixed known graph, fold assignments determine not only where labels are withheld but also which topology-aligned neighborhood covariates are exposed to held-out nodes through message passing. Within a controlled distributed multi-block setting where each fold withholds several spatially separated, locally compact patches, train-test graph-context discrepancy can differ substantially even among assignments matched on fold size, spatial geometry, graph contact, and raw-covariate shift. We introduce GCP-CV, a label-free validation design that profiles this residual variation to test whether model comparisons hold across admissible splits. From a pool of geometry-feasible candidate assignments, GCP-CV freezes a strictly nuisance-matched pair (low versus high graph-context discrepancy) before predictive evaluation. Across four spatial graphs and five bank seeds per graph, all 20 experiments yield strict matches with a median context ratio of 4.189×. Permuting node positions on the fixed graph within fold-contact strata while preserving each node's features, target, and fold removes a median 69.3% of unit-wise log separation, tying the contrast to observed covariate-graph alignment. Predictive consequences are conditional: comparing low- and high-context splits produces margin-aware model-ranking changes in Boston and India, but not in London or NatRegimes. Evaluation on fixed spatial graphs should therefore profile graph context alongside geometry, graph contact, and raw-covariate shift.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4796,7 +4796,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12284v1",
+   "html_url": "https://arxiv.org/html/2612.12284v2",
    "abstract": "Late in training, gradients can remain large while the loss barely falls. Has the optimizer exhausted the available descent and settled into an oscillation around a local minimum? To answer this, we ask what motion remains after several updates. Movement can cancel in one direction and accumulate in another. A steep valley makes this concrete. Large steps across its walls can undo one another while small steps down its sloping floor keep adding up. When the walls limit step length, further progress depends on how that step is allocated. Gradient alignment maximizes immediate descent. Effective exploration protects descent across feature directions before the optimizer knows which will persist. We measure this protection against one shared reference. Maximizing the signed floor $(Z_{YH})$ gives YHO and recovers exact Muon for isotropic inputs at zero signal scale. This allocation predicts an early cost and a later gain when dominant motion cancels and weak descent accumulates. On a nonconvex 64-layer chain plateau, a frozen direction lowers the actual loss at the original step size in each of 500 subsequent probes. Stronger exploration takes a net displacement lead before a loss lead in long continuations. Fast YHO lowers tail training loss at seven matched checkpoints of a 1.34B model. In 4B training from initialization, it starts behind Muon and leads in every trailing 500-update window from step 2,216 onward.",
    "affiliations": [],
    "author_affiliations": null,
@@ -6368,7 +6368,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11873v1",
+   "html_url": "https://arxiv.org/html/2612.11873v2",
    "abstract": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preference-based alignment of large language models, self-training with verifiable rewards, learning in world models, diffusion and flow-matching models. In this view, optimality is introduced as observed evidence, and policy optimization is accomplished by inferring which actions are most likely conditioned on achieving future returns. We survey and unify EM-based methods for policy optimization in deep RL through a framework that we term materialize-then-project. In the canonical E-step, a non-parametric target policy is materialized by reweighting an anchor policy by exponentiated advantages, and in the M-step, a parametric policy is projected onto that target through weighted maximum-likelihood estimation. We organize the surveyed literature according to modifications that methods make to the canonical EM loop's E-step or M-step. In addition, we consolidate the practical implementation techniques, including temperature adaptation, advantage estimation and filtering, and trust-region constraints. Finally, we empirically examine a subset of these techniques and provide diagnostics, code-level optimizations, and reproducible implementations.",
    "affiliations": [
     "The University of Manchester",
@@ -7459,7 +7459,7 @@
    "authors": [
     "Kazuo Ishii",
     "Bishnu Prasad Gautam",
-    "Javaid Saher"
+    "Saher Javaid"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -7469,7 +7469,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11737v1",
+   "html_url": "https://arxiv.org/html/2612.11737v2",
    "abstract": "Geometric change in a neural representation is often treated as evidence that information has been altered or lost, although these are distinct properties of representation dynamics. We formalize this distinction by separating geometric deformation, $Δ_t$, from task-relevant information degradation, $δ_t$, along a recursive trajectory of observable representations. We operationalize geometric deformation using adjacent-layer centered kernel alignment (CKA), task-relevant accessibility using layer-wise linear probes, and representational dimensionality using entropy-based effective rank. In a proof-of-concept study of BERT-base on SST-2 over five random training subsamples, mean linear-probe accuracy rises from 0.733±0.004 at layer 1 to 0.831±0.016 at layer 11 before decreasing to 0.816±0.006 at layer 12, while effective rank continues to increase from 235.0 to 437.8. Adjacent-layer geometric deformation follows a different trajectory and does not systematically coincide with probe degradation. These results provide empirical evidence that geometric reorganization, effective dimensionality, and task-relevant linear accessibility can follow distinct trajectories. Representation change should therefore not be interpreted as information degradation without an explicit task-relevant preservation measure.",
    "affiliations": [
     "Department of Applied Information Engineering, Faculty of Engineering, Suwa University of Science,Chino 391-0292, Nagano, Japan",
@@ -7556,11 +7556,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "36 pages, 18 figures, 25 tables",
+   "comments": "62 pages, 31 figures, 36 tables. Major update adding native OLMo-2 1B/7B single and repeated disk-recovery experiments, 10,000-step Pythia-1B long-horizon validation, blockwise 8-bit moment composition, oracle recovery minimax analysis, and closed-loop reset loss-response theory",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11735v1",
+   "html_url": "https://arxiv.org/html/2612.11735v2",
    "abstract": "Controlled AdamW moment transplants reveal a recurring asymmetry across model families and scales from 34M to 7B parameters: pairing a newer first moment with an older second moment can be far more disruptive than restoring an older, coherently paired state. We explain this pattern through history coverage: when the second moment covers the gradients represented in the first, a weighted Cauchy-Schwarz bound controls their ratio. The bound predicts how $q=β_1^2/β_2$ changes sensitivity within the covered region, supported by two controlled parameter paths and an external-model test. Equal-radius interventions in a 70M output head show that mismatch-induced directions produce much larger validation-loss responses than covered and random directions, revealing an effect that update magnitude alone cannot explain. Extended continuations reveal trajectory displacement that outlasts inherited moment differences. This leads to a coherent-moment envelope and a practical recovery policy: retain the second moment and reconstruct the first. At four native OLMo recovery states, this policy reduces checkpoint payload by one third while maintaining near-FULL late validation quality. An envelope-based reconstruction from the first moment greatly improves on zeroing the second, yet retaining its actual history gives better recovery at the same payload. The one-third saving also composes with BF16 checkpoint storage while preserving near-FULL late quality.",
    "affiliations": [
     "Harbin Institute of Technology",
@@ -10838,6 +10838,7 @@
     "Runmin Gan",
     "Shanghong Xie",
     "Zhiyuan Ma",
+    "Tianlin Huo",
     "Sen Song"
    ],
    "primary_subject": "Computation and Language (cs.CL)",
@@ -10845,15 +10846,16 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "26 pages, 4 figures, 16 tables",
+   "comments": "26 pages, 4 figures, 16 tables. v2: added concept Figure 1, restyled Figures 2-4, updated author list",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.12758v1",
+   "html_url": "https://arxiv.org/html/2612.12758v2",
    "abstract": "Emotional-support language models are post-trained against counseling reward models, rubric judges, simulated users, and user-feedback rewards. Checks against user logs mostly credit telling situations apart, but group-relative training uses only how a reward ranks replies to the same situation. We ask two questions of 3,946 conversations where users describe their distress to deployed assistants (the user's next message is the reaction) and of 29 GRPO runs of one model on ten rewards and three controls. First, do rewards order replies the way users react? Within strata of similar situations, a counseling reward model is at chance; a reward learned from user feedback does better, partly through training-data overlap. Second, what does training make of a reward's ordering? Under the counseling reward, a policy asks questions in 42-93% of replies to English contexts (base model 9.3%), whereas WildReward-4B, a random reward, and even a choice model fitted to PRISM and Arena choices stay within 5-12%. Replies to non-English users switch to English under the counseling reward and leave the user's script in some seeds of two judges. A selection differential on base-model samples recovers most directions retrospectively but does no better prospectively than a random-reward guess, and misses effect sizes.",
    "affiliations": [
     "School of Biomedical Engineering, Tsinghua University",
-    "Tsinghua Laboratory of Brain and Intelligence, Tsinghua University"
+    "Tsinghua Laboratory of Brain and Intelligence, Tsinghua University",
+    "Beijing Academy of Artificial Intelligence (BAAI)"
    ],
    "author_affiliations": [
     [
@@ -10871,27 +10873,32 @@
      1
     ],
     [
+     2
+    ],
+    [
      0,
      1
     ]
    ],
    "institutions": [
     "Tsinghua University",
-    "Tsinghua University"
+    "Tsinghua University",
+    "Beijing Academy of Artificial Intelligence"
    ],
    "institution_ids": [
     "03cve4549",
-    "03cve4549"
+    "03cve4549",
+    "016a74861"
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.12758",
@@ -11189,7 +11196,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.12700v1",
+   "html_url": "https://arxiv.org/html/2612.12700v2",
    "abstract": "Existing model merging studies have focused primarily on image and text tasks, while their applicability to time series forecasting remains underexplored. We show that, unlike image or text samples that are typically treated as discrete instances, time series are locally continuous windows whose temporal patterns vary substantially within the same dataset and overlap across datasets, causing existing model merging methods to struggle with window-level adaptation and cross-expert knowledge integration.Motivated by this observation, we propose TS-Merging, a temporal feature-aware dynamic model merging method. TS-Merging employs a lightweight router to infer how different experts would contribute to each input window based on its local temporal features and dynamically integrates their complementary knowledge. To improve efficiency, it further exploits the continuity of adjacent windows through batch-level routing and combines conflict-aware balanced sparsification with incremental updates to reduce parameter conflicts, memory usage, and model reconstruction overhead. Extensive experiments across diverse settings show that TS-Merging consistently outperforms recent state-of-the-art model merging methods and even surpasses independently finetuned experts in several settings.For example, on Moirai with prediction length 96, it outperforms the finetuned experts, reducing normalized MASE, MAE, and WQL by 7.8%, 6.9%, and 10.7%, respectively. These results demonstrate that TS-Merging provides an effective solution to model merging in time series forecasting.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11843,7 +11850,7 @@
     "Machine Learning (cs.LG)",
     "Software Engineering (cs.SE)"
    ],
-   "comments": "17 pages, 12 figures, 7 tables. Project page: https://rosetta.rcx86.me/ ; Code: https://github.com/HACKE-RC/rosetta ; Weights & Datasets: https://huggingface.co/rexion-ai/rosetta",
+   "comments": "17 pages, 12 figures, 8 tables. v2: added uncapped open-weight thinking baselines on OOD-454 (DeepSeek-V4.1-Flash, DeepSeek-V4-Pro, GLM-5.4) and zero-shot raw assembly (asm -> C) transfer probe. Project page and code: https://rosetta.rcx86.me/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
@@ -13139,7 +13146,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.12148v1",
+   "html_url": "https://arxiv.org/html/2612.12148v2",
    "abstract": "The D-optimality criterion, i.e., maximizing the log-determinant of Fisher information, is a common objective in experimental design. Because the objective function is monotone and submodular, the greedy heuristic usually performs well under a cardinality constraint. However, acquisition problems in practice often involve generalizations (e.g., heterogeneous costs, per-stratum quotas, fixed acquisition costs, and worst-group objectives) that weaken the greedy heuristic's guarantees, which motivates us to quantify its optimality gap. We propose an exact branch-and-bound framework that tackles these general variants. At each branch-and-bound node, submodularity upper-bounds every completion by an additive surrogate of marginal gains. Maximizing this surrogate then gives closed-form bounds for cardinality, knapsack, and partition-matroid constraints and extends to non-monotone cost and maximin objectives. Computing the additive bound is accelerated through a threaded implementation that exploits the efficient rank-one updates of matrix inverses via Sherman--Morrison updates. From our computational experiments, greedy performs close to optimal under cardinality constraints, but can be outperformed by our exact solution by up to 51% under other problem variants. Our method certifies these optimality gaps and runs $10^2$--$10^6×$ faster than a general purpose mixed-integer semidefinite solver under cardinality and knapsack variants. Case studies on Intel Berkeley and California Housing show measurable downstream benefits, including 15.5% lower RMSE than greedy (California Housing ridge regression) under maximin knapsack.",
    "affiliations": [],
    "author_affiliations": null,
@@ -14510,7 +14517,8 @@
     "Natali Becerra",
     "Rainne Eliot Busque",
     "Mikhail Delos Trinos",
-    "Sebastian Alexander Prestia"
+    "Sebastian Alexander Prestia",
+    "Jimmie Adriazola"
    ],
    "primary_subject": "Machine Learning (stat.ML)",
    "subjects": [
@@ -14522,7 +14530,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.11976v1",
+   "html_url": "https://arxiv.org/html/2612.11976v2",
    "abstract": "Symbolic regression is a well-developed type of machine learning that enables us to discover interpretable mathematical expressions from data. Typically, but not always, one performs this learning within a fixed function library. Thus, the library determines which formulas can be represented and how difficult their coefficients are to identify. We examine this dependence through synthetic experiments that range from polynomial and exponential functions to trigonometric compositions and template-guided recovery of the distance, quadratic, and Cardano formulas. These experiments involve comparisons of standard numerical optimization techniques and also help to elucidate prediction error and support recovery. We find that small prediction residuals can coexist with incorrect coefficients when the design matrix is underdetermined or its columns are nearly dependent. We also detail how sampling intervals and polynomial degrees impact approximation errors. Meanwhile, compositional libraries produce a rapid increase in candidate terms and require enough samples to constrain the resulting regression problem. For distance, quadratic, and cubic formulas, we prescribe the outer template and recover the active terms and coefficients within it. In total, our experiments provide a computational account of the roles of library design, numerical conditioning, sparsification, and prior structural information in sparse symbolic regression.",
    "affiliations": [],
    "author_affiliations": null,
@@ -14531,7 +14539,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.11976",
@@ -15078,8 +15086,8 @@
     "Hieu Tran",
     "Long-Hung Pham",
     "Sang T. Truong",
-    "Edward A Pham",
     "Jeffrey S. Glenn",
+    "Edward A Pham",
     "Thang Luong"
    ],
    "primary_subject": "Biomolecules (q-bio.BM)",
@@ -15088,10 +15096,10 @@
     "Machine Learning (cs.LG)"
    ],
    "comments": null,
-   "journal_ref": null,
-   "venue": null,
+   "journal_ref": "NeurIPS 2026",
+   "venue": "NeurIPS 2026",
    "cross_list_from": "q-bio.BM",
-   "html_url": "https://arxiv.org/html/2612.11813v1",
+   "html_url": "https://arxiv.org/html/2612.11813v2",
    "abstract": "The latest advances of diffusion models in biomolecular structure prediction are still based on distance-based supervised training without adequately accounting for physically plausible interactions needed for real-world drug discovery. We introduce π-Fold, a novel physics-informed policy-based folding approach that augments reinforcement learning with physics-aware scoring functions for training biomolecular diffusion models. Specifically, we fine-tune co-folding models using Group Relative Policy Optimization and explicit physics-based rewards such as Rosetta all-atom energy, AutoDock Vina binding affinity, and ligand strain energy. Crucially, we demonstrate that these physics-based priors translate to enhanced performance on critical downstream prediction tasks. π-Fold achieves state-of-the-art results on SKEMPI for protein--protein mutation effects, CASP16 and OpenFE for protein--ligand binding affinities, Run-N-Poses for ligand geometric validity and interface quality across diverse structural fidelity metrics. On FoldBench, π-Fold achieves the best overall MolProbity score of 1.34, halving steric clashes and nearly eliminating rotamer outliers. Human evaluation further confirms that π-Fold generates structures that are meaningful for downstream drug discovery applications.",
    "affiliations": [
     "New Turing Institute",
@@ -15129,11 +15137,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-09"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.11813",

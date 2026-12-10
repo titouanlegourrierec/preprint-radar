@@ -1050,10 +1050,7 @@
    "authors": [
     "Yuxiang Lu",
     "Dongjie Wang",
-    "Yanjie Fu",
-    "Yanyong Huang",
-    "Dong Han",
-    "Wei Fan"
+    "Dong Han"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -1061,11 +1058,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "37 pages, 8 figures, 16 tables. Code: https://github.com/TheKingOfFPS/MinRSI ; Models (97 checkpoints): https://huggingface.co/YuxiangLu/MinRSI-1.5B",
+   "comments": "38 pages, 8 figures, 16 tables. Code: https://github.com/TheKingOfFPS/MinRSI ; Models (97 checkpoints): https://huggingface.co/YuxiangLu/MinRSI-1.5B . v2: Updated author list, refined figure and table captions, and added an appendix table of contents. Scientific content unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.07676v1",
+   "html_url": "https://arxiv.org/html/2612.07676v2",
    "abstract": "Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations but slows as entropy contracts sharply. Removing external scaffolds yields MinRSI, which learns directly from the base model via binary answer verification, rank-32 LoRA, and Dr. GRPO, without supervised warm-up, distillation, or learned reward models. Across three seeds, MinRSI matches ScafRSI's mean terminal accuracy in roughly one-tenth of its reported native accelerator-hours and surpasses it after 15 generations in under 30 A100-hours per text-only lineage. Uniform sampling sustains learning. Without length rewards, MinRSI more than doubles internal token efficiency. Under a shared 3,000-token inference budget, it outperforms long-reasoning baselines and rivals official Instruct performance, surpassing it on several benchmarks. Gains across 24 external mathematical views accompany generally modest non-mathematical degradation, with domain-specific losses. Programmatic reasoning emerges as a transient behavioral scaffold: Python code generation and simulated execution follow inverted-U trajectories across three dynamic Text seeds and Uniform, as do global and conditional execution benefits across three dynamic seeds, while accuracy rises. Forking matched R5 checkpoints into live Python training sustains tool invocation and improves tool-enabled accuracy at a cost to tool-free performance. Extending one online lineage to R17 reveals a mirrored failure mode: tool invocation rises while accuracy falls in both inference modes. These findings show that sustained self-improvement can accompany reductions in complexity and that strategy utilization is not a monotonic proxy for reasoning capability.",
    "affiliations": [],
    "author_affiliations": null,
@@ -1074,7 +1071,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-07"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.07676",
@@ -10841,7 +10838,6 @@
    "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
    "authors": [
     "Zhuolun Zhong",
-    "Yaolin Wang",
     "Fengyuan Zuo",
     "Minquan Zhang",
     "Runchen Lin",
@@ -10854,11 +10850,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "17 pages, 7 figures, 12 tables",
+   "comments": "17 pages, 7 figures, 12 tables. v2: updated author list, unified per-backbone RTX 4090 latency profiling tables, corrected a multi-seed Table 4(c) entry, and refined text and layout",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.06802v1",
+   "html_url": "https://arxiv.org/html/2612.06802v2",
    "abstract": "Flow-matching Vision-Language-Action (VLA) models largely address 3D grounding, fast denoising, and execution cadence in isolation: external 3D modules add latency and complicate short post-training, while few-step denoising hits a Vision-Language Model (VLM) prefill bottleneck under fixed horizons. We propose GRACE-VLA, a unified geometric guidance framework in which a single observation-only 20-step forward-kinematics anchor--learned in 3,000 frozen-VLM steps without depth encoders or flow distillation--jointly guides high-precision contact manipulation, few-step flow generation, and adaptive execution. Injected via a zero-initialized additive residual, this 3D anchor sharpens contact precision and guides few-step denoising from the first Euler step; at inference, a lightweight CPU HorizonRouterMLP reuses the same anchor with the step-1 Euler draft to shorten horizons near contact and lengthen them in free space. Across SmolVLA and $π_{0.5}$, GRACE-VLA ranks first in overall success among five baselines on $π_{0.5}$ RoboMimic with negligible head overhead and improves four-seed Square success by +5.25 pp. On ToolHang's 1.25 mm per-side clearance, zero-shot LIBERO-calibrated HorizonRouterMLP sustains +13.50 pp over fixed h=10 across four SmolVLA seeds while cutting VLM calls by over a third, and on default-seed Clean LIBERO $π_{0.5}$ reaches 5.52x speedup and 211.1 Hz amortized throughput at 98.25% success rate (100% on LIBERO-Long) on a single RTX 4090.",
    "affiliations": [
     "Xiamen University"
@@ -10874,11 +10870,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-07"
+     "at": "2026-12-10"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-07"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.06802",
