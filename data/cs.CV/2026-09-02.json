@@ -956,14 +956,45 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.00396v1",
    "abstract": "Histopathological whole slide images (WSIs) are central to cancer diagnosis, but their gigapixel scale, tissue heterogeneity, weak slide-level supervision, sparse diagnostic regions, and multi-scale evidence make robust automated analysis challenging. Multiple instance learning (MIL) is widely used to aggregate tile-level features into slide-level predictions, yet existing augmentation strategies often perturb tissue regions without preserving diagnostic relevance, slide context, or cross-scale structure. We propose SlideMix, a model-agnostic multimodal augmentation framework for MIL-based WSI analysis. SlideMix uses a retrieval-augmented vision-language model (VLM)-based Visual-Language Adaptive Region selector to identify diagnostically relevant regions and reduce weak-label noise. It then performs In-place Tile Shuffling within meaningful tissue regions to mix feature embeddings while preserving slide-level context. A VLM-based soft-labeling module supervises mixed samples, while a multi-factor, loss-driven online Curriculum-Learning Feedback scheme adaptively controls shuffle granularity, feature similarity, and shuffle ratio to promote cross-scale representation learning. Across 11 WSI datasets comprising 20,523 slides, 8 diagnostic tasks, and 10 WSI backbones, SlideMix improves accuracy and generalization in most settings and compares favorably with established augmentation baselines, providing a simple plug-and-play approach for more robust and scalable digital pathology models. Source code: https://github.com/Xia-Research-Lab/SlideMix",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of California, Irvine",
+    "National University of Singapore"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     1
+    ],
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of California, Irvine",
+    "National University of Singapore"
+   ],
+   "institution_ids": [
+    "04gyf1771",
+    "01tgyzw49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00396",
@@ -1445,14 +1476,65 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.00591v1",
    "abstract": "An image may be worth a thousand words, but most captioning models describe it in only a few. Modern vision-language models produce fluent high-level captions, yet routinely miss the attributes, counts, textures, materials, and spatial relations that make an image visually specific. Recent multi-stage systems recover some of these details through generation, decomposition, verification, and rewriting, but they do so at the expense of substantially higher inference latency. We propose SimLoss, a reference-free embedding-space objective for single-pass fine-grained image captioning. SimLoss trains a vision-language model to align its projected hidden-state representation with a frozen image embedding through an InfoNCE contrastive loss, supplying a dense visual supervision signal before any text is decoded, and requiring neither human-written fine-grained captions nor pseudo-captions from a multi-stage pipeline. We instantiate it as SimLoss FFT, which backpropagates through a locally available embedding model, and SimLoss GRPO, which treats that model as a black-box reward. Compared with single-pass, multi-stage verification, reward-optimized, and perception-aware baselines, the fully differentiable fine-tuning variant, SimLoss FFT, achieves the highest precision while nearly matching the F1 score of the multi-stage method, all while retaining single-pass inference and running roughly 20 times faster than the multi-stage pipeline. The reward-based variant SimLoss GRPO attains the strongest recall. Together, these results show that embedding-space supervision can recover the quality of multi-stage verification at the latency of a single-pass captioner.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Applied Materials",
+    "University of Massachusetts Amherst",
+    "Adobe Systems"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Applied Materials",
+    "University of Massachusetts Amherst",
+    "Adobe"
+   ],
+   "institution_ids": [
+    "04h1q4c89",
+    "0072zz521",
+    "059tvcg64"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00591",
@@ -1918,14 +2000,47 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.00663v1",
    "abstract": "Multimodal evaluations cannot say whether a vision-language model misread an image or misreasoned about it, because every existing method for separating the two places a second model in the loop. We introduce the render ceiling, a model-free reference for benchmarks built by rendering known objects: inverting the frozen cameras and re-solving cross-view correspondence recovers exactly the answer the images support. We prove the ceiling fails only through an enumerable set of projection coincidences and certify that set empty on 2,160 rendered crystal structures, so every point of a model's deficit belongs to the model. Across fourteen vision-language models, supplying exact geometry as text lifts every model yet closes under half the gap for thirteen, while a supervised vision model with no language component reads the same images at 0.8952, above every vision-language model. The instrument exposes extraction-stage fabrication that downstream accuracy would misattribute to reasoning, yields camera-placement rules for benchmark builders, and transfers to any benchmark with an invertible forward rendering.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Texas A&M University",
+    "Ankara University",
+    "Texas A&M University at Qatar",
+    "Hamad bin Khalifa University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ]
+   ],
+   "institutions": [
+    "Texas A&M University",
+    "Ankara University",
+    "Texas A&M University at Qatar",
+    "Hamad bin Khalifa University"
+   ],
+   "institution_ids": [
+    "01f5ytq51",
+    "01wntqw50",
+    "03vb4dm14",
+    "03eyq4y97"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00663",
@@ -2164,14 +2279,53 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.00712v1",
    "abstract": "Landslides are widespread geological hazards, yet their automated detection and mapping in remote sensing imagery remain challenging because of their irregular morphology, ambiguous spectral signatures, and substantial domain shifts across imaging platforms. To overcome these challenges, we propose EarthLD, a vision-language-guided diffusion framework for open-world landslide understanding, enabling unified landslide recognition, mapping, and trigger interpretation. At its core, EarthLD formulates landslide understanding as a diffusion process that progressively infers the presence, spatial extent, and pixel-level boundaries of landslides from noisy latent representations. This probabilistic formulation enables the model to jointly perform image-level landslide recognition and mapping while characterizing predictive uncertainty. By integrating visual observations with contextual knowledge in the denoising process, EarthLD distinguishes diverse landslides from backgrounds, produces confidence-aware predictions for suspected regions, and maps landslide ranges. We additionally construct a global-scale open-world landslide benchmark by systematically harmonizing multiple publicly available remote sensing data collected by diverse institutions. Extensive experiments across regions, sensors, and triggering events demonstrate that EarthLD consistently outperforms existing landslide detection methods, highlighting its potential as a unified and robust solution for global geological-hazard monitoring and emergency response.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Macau",
+    "Chinese Academy of Sciences",
+    "Aerospace Information Research Institute",
+    "Xi'an University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Macau",
+    "Chinese Academy of Sciences",
+    "Aerospace Information Research Institute",
+    "Xi'an University of Science and Technology"
+   ],
+   "institution_ids": [
+    "01r4q9n85",
+    "034t30j35",
+    "0419fj215",
+    "046fkpt18"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00712",
@@ -2593,7 +2747,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00788",
@@ -2621,14 +2775,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.00798v1",
    "abstract": "Pixel-space diffusion has recently emerged as a promising direction for high-fidelity image generation by modeling images directly in the original pixel domain. However, pixel-space diffusion is computationally demanding due to the extremely high dimensionality of natural images. For efficiency, existing pixel diffusion models either compromise fine details with large-patch tokenization or confine subsequent refinement within individual patches. Such intra-patch refinement inevitably restricts structural continuity across patch boundaries and long-range token interactions, limiting refinement quality. To address these issues, we propose PixSGR, a novel Pixel diffusion framework with Sparse Global Refinement tailored for modeling the distribution of natural images directly in pixel space. PixSGR starts from a supervised low-channel bottleneck to efficiently capture the low-dimensional manifold of natural images. It then progressively expands the channel dimensionality and spatial resolution to recover increasingly fine-grained structures. At the spatial refinement stage, coarse-scale attention maps preselect globally relevant interactions to pre-sparsify fine-scale attention, enabling non-local refinement beyond isolated patches without the quadratic cost of dense attention. Extensive experiments on ImageNet validate the effectiveness of PixSGR. It achieves an FID of 1.51 at 256×256 and maintains performance when scaled to 512×512, attaining an FID of 1.60.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Electronic Science and Technology of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Electronic Science and Technology of China"
+   ],
+   "institution_ids": [
+    "04qr3zq92"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00798",
@@ -2659,14 +2842,73 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.00811v1",
    "abstract": "Flow Matching provides an efficient generative prior for image restoration by learning continuous transport between source and data distributions. However, existing methods typically incorporate measurement constraints through local corrections. Such corrections may disrupt the source-clean endpoint coupling implicitly encoded by the pretrained flow, making the corrected endpoint pair incompatible with the current state. To address this issue, we propose ReBridge-Flow, a posterior bridge re-coupling method. Specifically, given the current state, ReBridge-Flow first decodes the corresponding local source and clean endpoints. It then incorporates measurement information through clean-side anchoring and synchronously re-couples the source endpoint, yielding a measurement-aware endpoint pair with improved local bridge compatibility. The re-coupled endpoints further define a posterior-informed transport direction for advancing the sampling process. We also introduce the Posterior Bridge Defect, which jointly characterizes measurement error, deviation from the flow prior, and bridge mismatch, and leads to explicit updates for clean-side anchoring and source-side re-coupling. Extensive experiments on multiple natural and medical image restoration tasks demonstrate that ReBridge-Flow effectively alleviates bridge mismatch and improves the structural consistency of restored images.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Jiangsu University",
+    "Griffith University",
+    "Sichuan University",
+    "University of Malaya",
+    "University of Science and Technology of China",
+    "Tianjin University",
+    "University of Southern Queensland",
+    "Southern University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ]
+   ],
+   "institutions": [
+    "Jiangsu University",
+    "Griffith University",
+    "Sichuan University",
+    "University of Malaya",
+    "University of Science and Technology of China",
+    "Tianjin University",
+    "University of Southern Queensland",
+    "Southern University of Science and Technology"
+   ],
+   "institution_ids": [
+    "03jc41j30",
+    "02sc3r913",
+    "011ashp19",
+    "00rzspn62",
+    "04c4dkn09",
+    "012tb2g32",
+    "04sjbnx57",
+    "049tv2d57"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00811",
@@ -2808,14 +3050,28 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.00816v1",
    "abstract": "Scene text recognition is reported as 89–97% accurate on the six standard benchmarks, and the problem is widely treated as saturated. We present an alternative reading. When the same test images are stratified jointly by ground-truth word rarity and character n-gram novelty against a reference corpus, accuracy at the rare-word x rare-trigram corner of the resulting 5x5 grid drops 10–18 pt below the q3/q3 centre across nine English specialised recognisers, and the same direction (corner below centre) holds on all 13 of 13 (language, model) pairs we test across four writing systems (Latin, Han, Han+kana, Arabic). The drop is not a capacity bottleneck. A 6x vision-backbone scale-up (CLIP4STR-Base 158M -> CLIP4STR-Huge 1.0B, OpenCLIP ViT-H/14 LAION-2B) leads every benchmark in aggregate accuracy yet leaves the stress corner unchanged (86.9 -> 86.5, within paired-bootstrap noise). Four converging probes--layer-wise probing, confidence-when-wrong, attention re-balancing, and a cross-script commit-vs-abstain error split--localise the failure to the autoregressive decoder's lexical prior. We then ask how much of the gap existing techniques recover. Of 16 non-architectural mitigations, the largest mean q5/q5 gain is +1.3 pt and none clears the paired-bootstrap noise floor; the only intervention that does is the architectural shift from autoregressive to CTC decoding (SVTRv2, +2.5 pt, p=0.02, n=474). A confidence-routed AR-CTC ensemble adds a directionally consistent +0.6 pt that stays within noise, and its dominant learned coefficient is each model's own minimum-softmax confidence--independently echoing the mechanism above. No configuration we test improves both the compositional corner and aggregate accuracy. The rare-input long tail thus points to architectural change rather than added capacity.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Wisconsin–Madison"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Wisconsin–Madison"
+   ],
+   "institution_ids": [
+    "01y2jtd41"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00816",
@@ -3293,14 +3549,28 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.00868v1",
    "abstract": "Vision-language models are evaluated by aggregate accuracy on multimodal benchmarks, a practice that implicitly assumes the model uses its visual input. We show this assumption fails on 40%--97% of samples across six VLMs and three perceptual benchmarks: blurring the question-relevant visual region leaves the next-token distribution nearly unchanged. We name this phenomenon the Visual Insensitivity Gap and quantify it with a per-sample Visual Sensitivity Index (VSI). The gap is a property of samples, not of models: VSI ranks correlate across models (grand-mean Spearman rho=+0.40, permutation p<10^-3), so the same samples are flagged insensitive by VLMs sharing no architectural detail beyond a contrastively pretrained vision tower. The mechanism is concrete: on the insensitive samples, a linear probe on each model's own vision tower distinguishes perturbed from clean images at 0.72–0.79 accuracy, yet the model's argmax token changes on only 2%--11% of the same samples, an encoder--LLM gap above 0.65 on every model. Mapping VSI's diagnostic utility cell by cell surfaces a strong regime (multi-choice reasoning on capable VLMs: AUROC=0.85–0.87) and a weak regime (well-calibrated factuality, where softmax confidence already leads). VSI is not a universal best abstention signal; it is a sample-intrinsic indicator of vision-ignoring failure, best used as a conditional ensemble component.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Wisconsin–Madison"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Wisconsin–Madison"
+   ],
+   "institution_ids": [
+    "01y2jtd41"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00868",
@@ -4270,7 +4540,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00996",
@@ -4572,7 +4842,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01092",
@@ -4995,14 +5265,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.01172v1",
    "abstract": "Monocular depth estimation has long stood as a fundamental challenge in computer vision, enabling a wide range of applications including 3D reconstruction, robotics, autonomous driving, and augmented reality. This survey traces the field's evolution from early learning-based methods to the emergence of transformative foundation models. We begin by framing the problem, distinguishing between relative and metric depth estimation, and highlighting the key challenges that have shaped a decade of research. We then present common problem formulations and introduce the most widely used datasets, covering indoor, outdoor, and synthetic data. Following this, we review major advances prior to the foundation model era, distilling core insights from influential methods that contributed to improvements in accuracy, efficiency, and robustness. The survey then turns to the recent surge of foundation-model-based approaches, categorizing them into discriminative and generative paradigms and emphasizing the critical roles of large-scale pretraining (e.g., DINOv3) and synthetic data. We compare representative models using both quantitative benchmarks and qualitative examples, and discuss natural extensions to video-based depth estimation. Further, to illustrate real-world impact, we highlight the integration of depth estimation into applications such as visual SLAM, content generation, and robot perception. Finally, we outline open challenges and promising research directions as the field advances further into the era of foundation models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Hong Kong"
+   ],
+   "institution_ids": [
+    "02zhqgq86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01172",
@@ -5259,14 +5561,44 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.01276v1",
    "abstract": "Complete 3D perception from egocentric video requires recovering the surrounding scene and the wearer's full-body motion in a shared metric frame. Existing methods typically address scene reconstruction and motion estimation separately: scene reconstruction methods ignore the wearer, whereas motion estimation methods lack explicit scene geometry and often depend on external trajectories. Joint recovery is challenging because the two tasks exhibit asymmetric visibility and require different prediction paradigms. The largely visible scene supports deterministic geometric regression, whereas the severely occluded body requires generative motion inference. We therefore propose RESELF (REconstructing the Scene and the sELF), a unified framework that couples deterministic metric geometry reconstruction with geometry-conditioned motion generation. RESELF adapts a geometry foundation model pre-trained on large-scale exocentric data to egocentric video using frame-wise scale and relative-pose consistency objectives. The resulting camera trajectory and latent geometric features condition a diffusion model that recovers the wearer's motion. A subsequent closed-loop kinematic feedback stage further refines the camera head while preserving the reconstructed scene geometry. To support training and evaluation, we curate EE4D-JSM from EgoExo4D by aligning egocentric video, sparse metric scene geometry, camera trajectories, and full-body motion annotations. Experiments show that RESELF outperforms state-of-the-art methods designed for the individual tasks across depth estimation, camera tracking, and full-body motion estimation. Code, models, and datasets will be available at https://ka1guan.github.io/RESELF/.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong Polytechnic University",
+    "Eastern Institute of Technology, Ningbo"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong Polytechnic University",
+    "Eastern Institute of Technology, Ningbo"
+   ],
+   "institution_ids": [
+    "0030zas98",
+    "036mbz113"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01276",
@@ -5303,7 +5635,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01277",
@@ -6058,14 +6390,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.01433v1",
    "abstract": "Concept erasure aims to suppress unsafe, privacy-sensitive, or undesirable generations in text-to-image diffusion models while preserving benign semantics, visual quality, and deployment efficiency. Existing adapter-based methods, such as Low-Rank Adaptation (LoRA), typically freeze the diffusion backbone and learn lightweight parameter updates to steer generation away from target semantics. However, these methods usually assign a static semantic erasure direction to each target concept. This assumption is overly coarse for broad and complex target concepts, since a concept often contains multiple latent semantic prototypes involving different objects, scenes, or relations, and requires different local erasure directions. A single LoRA update averages these heterogeneous erasure demands, leading to under-erasure on difficult prototypes and over-editing of nearby benign semantics. To address this limitation, we propose Gaussian Core LoRA, a distribution-aware low-rank adaptation framework. It fits a Gaussian mixture model in the prompt feature space to estimate latent semantic prototypes within the target concept. During inference, each input prompt is projected into this feature space to compute its Gaussian posterior responsibilities, which condition the core generator to produce a prompt-specific, norm-bounded residual reconfiguration of the shared LoRA rank space. This enables prototype-adaptive erasure with a single lightweight adapter. Compared with the strongest baseline on each metric, Gaussian Core LoRA reduces average Attack Success Rate (ASR) by 7.95%, lowers COCO Fr'echet Inception Distance (FID) by 14.72%, and improves CLIP Score by 4.98%. Further experiments show robustness to adversarial prompts, scalability to multi-identity and multi-style erasure, and compatibility with SDXL and FLUX.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Southwest Jiaotong University",
+    "University of Electronic Science and Technology of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Southwest Jiaotong University",
+    "University of Electronic Science and Technology of China"
+   ],
+   "institution_ids": [
+    "00hn7w693",
+    "04qr3zq92"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01433",
@@ -7041,7 +7402,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00028",
@@ -7078,14 +7439,68 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2609.00061v2",
    "abstract": "Reward post-training of diffusion generators inevitably concentrates probability mass on a few reward-favored modes, a mode collapse that erases within-prompt diversity. Existing methods for mitigating collapse rely on external signals or interfaces, augmenting the reward with perceptual objectives, adjusting reference regularization, or modifying the text encoder, but none repairs an adapter that has already collapsed while preserving the acquired reward. We observe that online post-training primarily reallocates probability mass over capabilities inherited from pretraining rather than learning new visual content. Collapse is therefore suppression, not deletion, and can be reversed from within the generator. We propose ReNFT, which repairs a high-reward, low-diversity adapter through internal probability-mass recalibration. Unconditional probes first prioritize \"anti-hub\" prompts where the prompt-independent bias is easiest to expose. Two policy-dominated mixed routes then generate matched counterfactual proposals from the same prompt and initial noise, one probing the frozen base direction for suppressed alternatives and the other exposing the post-trained unconditional tendency. Reward ranking with an adaptive flipping guard assigns pull and push roles, and a joint-and-paired NFT update realizes the repair. On PickScore and GenEval, ReNFT retains 98.9% and 99.0% of NFT's reward while improving DreamSim-Div by 58.8% and 55.0%, respectively, offering a complementary alternative to external interventions.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tencent",
+    "Southern University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Tencent",
+    "Southern University of Science and Technology"
+   ],
+   "institution_ids": [
+    "00hhjss72",
+    "049tv2d57"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00061",
@@ -7173,14 +7588,53 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2609.00355v1",
    "abstract": "Speculative decoding accelerates generation without changing its output, yet on vision-language models (VLMs) it has been caught in a self-defeating cycle. The drafter stays autoregressive, so it must stay small. A small drafter cannot afford the image at every step, so vision is compressed, pruned, or hidden. A drafter cut off from the image is then least reliable exactly where the image makes text predictable. We present GLANCE, the first one-pass block drafter that is lossless on an unmodified VLM target, and it breaks the cycle at both ends. A block-diffusion head reads the target's already-fused vision-language state, so vision costs the drafter nothing, and fills a whole block in one forward pass, so depth costs no sequential steps. A wide candidate tree is verified in one target pass, and every audited prompt reproduces greedy decoding exactly. Grounded workloads reward this most, entering a verbatim-copy regime whose long runs cost an autoregressive drafter a pass for every token and a block drafter one in total. Under one engine and one round budget, GLANCE decodes up to 2.93x faster than autoregression, from one draft pass a round where the production EAGLE3-VL head takes eight, and accepts 2.7x longer blocks than an EAGLE-3 head trained on the same corpus. One law organizes these results. Accepted length is set by the target's next-token entropy, with a fitted slope that steepens with grounding across all five tasks. The law transfers across targets and modalities and names its own boundary, since free-running text still favors a chain. Our code is available at https://github.com/js-lee-AI/GLANCE.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Korea University",
+    "Soongsil University",
+    "Konkuk University",
+    "Yonsei University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Korea University",
+    "Soongsil University",
+    "Konkuk University",
+    "Yonsei University"
+   ],
+   "institution_ids": [
+    "047dqcg40",
+    "017xnm587",
+    "025h1m602",
+    "01wjejq96"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00355",
@@ -7490,14 +7944,34 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2609.00555v1",
    "abstract": "Language-driven dexterous grasp models, such as DextER, perform well when instructions specify where to grasp, but we find they fail systematically when an instruction also specifies where not to grasp (e.g., \"grasp the handle but avoid the body\"). Existing training corpora, DexGYSNet among them, contain virtually no avoidance instructions, and collecting examples for every possible constraint is impractical. Moreover, because every part mentioned during training denotes a contact target, models may interpret a forbidden part as another region to grasp rather than one to avoid. We therefore introduce an inference-time framework for negation-constrained dexterous grasping that requires no negation-specific training examples. Combining Sequential Monte Carlo with classifier-free guidance, our method guides sampling toward the instructed part while pruning candidates headed for the forbidden region, without any negation examples during training. A frozen 3D part-grounding model localizes the forbidden region from the language instruction. To evaluate this setting, we construct NegGrasp, a benchmark of paired positive/negative instructions with constraint-aware metrics that credit a grasp only if it both accomplishes the task and respects the stated constraint. On NegGrasp, our method reduces the violation rate of the strongest baseline from 57.9% to 17.2% while improving both constraint-aware and physical success.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Chung-Ang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Chung-Ang University"
+   ],
+   "institution_ids": [
+    "01r024a98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00555",
@@ -8044,14 +8518,39 @@
    "cross_list_from": "math.OC",
    "html_url": "https://arxiv.org/html/2609.00870v1",
    "abstract": "Tensor networks, originally developed for quantum many-body physics, are promising models for machine learning. We derive stochastic Riemannian optimizers for tree tensor networks (TTNs) on both their parameter and quotient manifolds, including adaptive and learning-rate-free schemes suitable for minibatch training. Using a hybrid CNN-TTN architecture, we evaluate the methods on Fashion-MNIST, CIFAR10, and Imagenette. The proposed optimizers achieve predictive performance comparable to unconstrained optimization while enabling numerically stable downstream compression.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Augsburg",
+    "Universität Ulm"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    null,
+    null
+   ],
+   "institutions": [
+    "University of Augsburg",
+    "Universität Ulm"
+   ],
+   "institution_ids": [
+    "03p14d497",
+    "032000t02"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00870",
@@ -8140,14 +8639,40 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2609.00920v1",
    "abstract": "Vision-and-Language Navigation (VLN) requires an agent to navigate through unseen 3D environments according to natural-language instructions. Explicit reasoning can improve instruction understanding and semantic grounding, but autoregressive generation at every step accumulates large decision-stage latency over multi-step navigation. We propose VerNav, a verifier-first framework for low-latency LLM-based VLN. The verifier reduces decision-stage latency by replacing per-step autoregressive generation with batched action verification, while an entropy-based adaptive generator is invoked only for uncertain decisions to produce compact state evidence. To further improve navigation performance with the verifier, we introduce a two-stage alignment scheme: (i) VPO improves local action-preference alignment in static verifier training, and (ii) step-level reinforcement fine-tuning provides dense progress rewards over multi-step navigation rollouts during dynamic task execution. Experiments on the Room-to-Room (R2R) benchmark show that the verifier-only decision path of VerNav achieves competitive navigation performance among representative LLM-based VLN agents while reducing average decision-stage LLM latency per step by more than 10× compared with autoregressive methods.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Electronic Science and Technology of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Electronic Science and Technology of China"
+   ],
+   "institution_ids": [
+    "04qr3zq92"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.00920",
@@ -8361,14 +8886,34 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2609.01051v1",
    "abstract": "Spurious correlations pose a significant challenge to the robustness of modern machine learning. The inherent imbalance in dataset distributions often leads traditional Empirical Risk Minimization (ERM) models to rely on majority spurious attributes for classification, resulting in poor performance on minority groups. This problem becomes particularly challenging when the spurious attributes are unavailable. Existing group-label-free methods often upsample minority groups or misclassified real training examples; repeating the same instances can reduce effective diversity and encourage overfitting. To mitigate these spurious correlations from a data-centric perspective in the absence of prior knowledge, we introduce Subpopulation-Aware Generative Enhancement (SAGE), a two-stage generative augmentation framework. Using cluster-derived sub-labels and class labels, we fine-tune a conditional generative model and text encoder, generating targeted synthetic data to fill underrepresented regions in the training set and construct a balanced validation set for last-layer reweighting. We experimentally show that SAGE achieves 89.5%, 85.7%, and 79.1% worst-group accuracy on Waterbirds, CelebA, and MetaShift, respectively, outperforming the best group-label-free baselines by up to 7.7 percentage points.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology"
+   ],
+   "institution_ids": [
+    "01yqg2h08"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01051",
@@ -8444,14 +8989,27 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2609.01072v2",
    "abstract": "Post-hoc calibration corrects reported confidence, yet a multiclass calibrator can also change the associated top-1 prediction. Accuracy captures only the net effect of these changes on correctness, not how often predictions change; the Top-1 Prediction Change Rate (TPCR) instead measures this frequency. We propose Calibrator-Output Repair for Top-1 Decision Preservation (CORD), the first post-fit adapter to impose exact prediction preservation by repairing the full calibrated probability vector. From the original and calibrated outputs alone, CORD determines the mass assigned to the original top-1. The calibrated conditional distribution allocates the remaining mass over the other classes, yielding a repaired vector whose own argmax recovers the original prediction. On the calibration split, CORD coordinates the repaired masses to retain the calibrated outputs' mean mass on original predictions whenever attainable. The adapter alters neither the fitted calibrator nor its direct output, fits no additional supervised map, and requires no user- or validation-tuned hyperparameter. Across CIFAR-10/100 and ImageNet-1K, CORD attains zero TPCR by construction and lowers mean ECE, NLL, and Brier relative to the corresponding direct outputs in every dataset; paired gains persist under distribution shift and across calibration-set sizes. CORD thus removes the preservation constraint from calibrator fitting and assigns exact recovery of the original decision to subsequent output repair. Our code is available at https://github.com/labhai/CORD.",
-   "affiliations": [],
+   "affiliations": [
+    "Hanyang University",
+    "Hankuk University of Foreign Studies"
+   ],
    "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "institutions": [
+    "Hanyang University",
+    "Hankuk University of Foreign Studies"
+   ],
+   "institution_ids": [
+    "046865y68",
+    "051q2m369"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01072",

@@ -3682,14 +3682,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02288v1",
    "abstract": "Diffusion MRI requires repeated k-space acquisitions over multiple diffusion-encoding directions, making acquisition time dependent on both spatial and angular sampling. Existing joint k-q methods either associate directional parameters with fixed voxels or separate spatial reconstruction from angular completion. However, diffusion-weighted images acquired under different directions share the same anatomical organization, while their local signal intensities vary with diffusion encoding. Existing formulations do not fully exploit the complementarity between shared anatomy and direction-dependent signal variation. Consequently, residual spatial errors may be misinterpreted as genuine angular variation and propagated to unobserved directions. We propose a subject-specific spatial-angular Gaussian field for self-supervised joint k-q dMRI reconstruction. Shared 3D Gaussian primitives provide local spatial support, with each primitive carrying a continuous q-conditioned tensor-residual response. The signal at each location is synthesized from multiple overlapping primitive responses, coupling neighboring spatial regions and diffusion directions. The field is progressively optimized from undersampled k-space measurements of observed directions, without fully sampled targets or held-out-direction supervision. Experiments on three HCP diffusion shells under multiple acceleration settings demonstrated consistent improvements in missing-direction DWI reconstruction, tensor-derived metrics, and principal diffusion orientation estimation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanchang University",
+    "Tianjin Medical University",
+    "Shenzhen Institutes of Advanced Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nanchang University",
+    "Tianjin Medical University",
+    "Shenzhen Institutes of Advanced Technology"
+   ],
+   "institution_ids": [
+    "042v6xz23",
+    "02mh8wx89",
+    "04gh4er46"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02288",
@@ -3722,7 +3757,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02289",
@@ -3838,7 +3873,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02299",
@@ -4267,14 +4302,38 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02359v1",
    "abstract": "Visual grounding maps language referents to spatial targets and is central to open-vocabulary perception with vision-language models. Existing methods have made substantial progress on single-frame and video-based visual grounding, yet under streaming inputs they still suffer from identity drift, cross-frame inconsistency, and fragile localization under partial occlusion. To address these issues, we present TempoGround, a VLM-native framework that detects cross-frame object correspondence and explicitly models object presence states, thereby enabling accurate and consistent visual grounding under streaming inputs. The key is a curriculum prediction mechanism guided by state-aware cross-frame correspondence: TempoGround resolves 2D instance association, predicts whether each object newly enters, continues in, or leaves the view, decodes the 2D box, and then lifts it to a camera-frame 3D box. As token-level supervision alone cannot capture the geometric objectives of streaming grounding, we further introduce Streaming Grounding Reinforcement (SGR), which optimizes TempoGround with verifiable Grounding, Identity, and Consistency rewards, jointly reinforcing persistent localization and temporally consistent predictions. We carefully design a three-stage training strategy and train TempoGround on large-scale data. We evaluate visual grounding under causally streaming inputs on multiple challenging benchmarks: TempoGround improves F1_2D@0.5 and F1_2D@0.95 by 4.4 and 0.5 on average, and F1_3D@0.25 and AP_3D by 6.2 and 7.5, respectively. These results demonstrate that TempoGround provides a practical foundation for visual grounding under streaming inputs.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Xi'an Jiaotong University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Xi'an Jiaotong University"
+   ],
+   "institution_ids": [
+    "017zhmm22"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02359",
@@ -4827,14 +4886,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02471v2",
    "abstract": "Target templates define what a visual tracker searches for, yet the templates available at inference trade off localization certainty with appearance freshness: the initial ground-truth template is exact but becomes stale, whereas recent templates better reflect the current appearance but are cropped from uncertain predictions. We quantify this bottleneck with a non-deployable oracle that supplies an exact current-frame target crop, improving AUC on LaSOT by 15.2 percentage points. This gap reveals a training-only opportunity: frame-level ground truths provide exact current- and future-frame target crops, although such crops are unavailable at deployment. We introduce Privileged Appearance Transfer for Tracking (PATT), a teacher-student training framework that transfers these privileged appearances to a deployable tracker through multi-level representation prediction. The privileged teacher observes exact target crops from past, current, and future frames, whereas the student receives only past-frame templates and learns to predict the teacher's search representations. To avoid transferring unreliable teacher signals, PATT weights this transfer by the teacher's relative localization advantage over the student and its absolute localization accuracy. After training, the teacher, latent predictor, reliability weights, and privileged crops are removed, leaving standard student-only inference. Across seven benchmarks at two model scales, PATT achieves consistent gains under both long- and short-term tracking protocols.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "City University of Hong Kong",
+    "Dalian University of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "City University of Hong Kong",
+    "Dalian University of Technology"
+   ],
+   "institution_ids": [
+    "03q8dnn23",
+    "023hj5876"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02471",
@@ -5214,14 +5302,54 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02529v1",
    "abstract": "Image enhancement and restoration have become standard back-end operations on short-video and social media platforms to boost UGC visual experience. Yet these processes inevitably introduce visual anomalies--especially in faces, texts, and textures--that directly undermine perceptual fidelity and viewer trust. While existing IQA methods perform well on classic distortions, they target holistic quality assessment and fail to capture the specific, localized anomalies caused by enhancement algorithms in real-world UGC. To bridge this gap, we formally define a new task-quality Anomaly Perception for UGC image Enhancement (UEAP), and contribute the first UEAP benchmark dataset, named UEAP-4k, curated from the real business scenarios. It provides fine-grained annotations for anomaly categories, localization and severity levels. Furthermore, we propose a Difference-Fusion Anomaly Perception Method (DFAP-UGC) for wild UGC-enhanced images, which leverages explicit problem-reference difference fusion with dense spatial querying, regional verification, and quality-aware ranking, enabling robust anomaly identification in challenging scenarios. To handle the inherent coupling of subtasks in this new task, we propose a Locality-Aware Dynamic Task Prioritization (LADTP) training strategy that enables effective end-to-end learning and eliminates multi-stage overhead. Extensive experiments show that our method outperforms baselines adapted from classical approaches for this task, validating the value of this dataset and the superior of DFAP-UGC for robust UGC-enhanced image anomaly perception. Code and data will be public.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "ByteDance",
+    "Communication University of China"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "ByteDance",
+    "Communication University of China"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "04m8av638",
+    "04facbs33"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02529",
@@ -5254,7 +5382,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02531",
@@ -5290,7 +5418,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02556",
@@ -5431,14 +5559,50 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02573v2",
    "abstract": "Current evaluations and training of multimodal models predominantly focus on multi-image tasks, largely overlooking interleaved text-image scenarios. In such multi-image tasks, text typically serves merely as task instructions, lacking deep semantic interaction with the visual content. In contrast, realworld applications like text-image co-creation, character tracking, and spatial reconstruction require constant interaction between text and images. Consequently, models must possess a deep understanding of these interleaved contexts. To bridge this gap, we introduce a novel benchmark, TIC-Bench (deeply interleaved Text-Image Contexts), designed to evaluate the capability of models to integrate text-image clues and recover the ground truth facts within deeply interleaved contexts. This benchmark encompasses three core domains: Logical, Temporal, and Spatial Association, which are further categorized into eight specific types, comprising a total of 2,280 questions. We evaluated 10 state-of-the-art MLLMs and observed a substantial performance gap compared to human experts, together with persistent difficulties in integrating evidence distributed across interleaved visual and textual inputs. Ultimately, this benchmark provides a valuable analytical tool for assessing and advancing the ability of multimodal models to effectively integrate text and image information in deeply interleaved contexts. TIC-Bench is publicly available at https://huggingface.co/datasets/pino10010/TIC-Bench",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Institute of Technology",
+    "Nankai University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology",
+    "Nankai University"
+   ],
+   "institution_ids": [
+    "01yqg2h08",
+    "01y1kjr75"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02573",
@@ -5520,14 +5684,39 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02616v1",
    "abstract": "Emotion-driven image editing aims to evoke a specified target emotion by modifying emotion-relevant visual cues in a source image, while preserving the overall composition and semantic-structural coherence of the original scene. Existing scene-level editors typically specify the target with a single emotion category and often learn visual transformations from operation-level text instructions. A category collapses a mixed affective endpoint into one dominant label, while language cannot precisely quantify how coexisting emotions should increase, decrease, or remain stable. We introduce AffectDelta, a source-aware editor that treats editing as a transition between eight-dimensional emotion distributions. A frozen Emotion Distribution Predictor estimates the source state, and the signed source-to-target difference encodes the direction and magnitude of the requested transition. Within AffectDelta, an internal transition encoder and a source-aware diffusion backbone jointly translate this signal into context-dependent semantic and appearance changes. To train this formulation, we construct AffectPair-249K, comprising 248,841 source-target pairs with predicted eight-dimensional distributions and spanning both cross-category and within-category transitions. Experiments against six baselines, combining quantitative evaluation with qualitative comparisons, demonstrate improved affective alignment and content preservation, while ablations validate our design choices. Code and dataset will be made publicly available upon acceptance.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tohoku University",
+    "Research Institute of Electrical Communication, Tohoku University",
+    "Vanderbilt University"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Tohoku University",
+    "Research Institute of Electrical Communication, Tohoku University",
+    "Vanderbilt University"
+   ],
+   "institution_ids": [
+    "01dq60k83",
+    "00vbrys56",
+    "02vm5rt34"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02616",
@@ -5992,14 +6181,44 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02705v1",
    "abstract": "Accurate world-coordinate localization of athletes from single-frame broadcast footage is inherently challenging due to extreme scale disparities in ultra-high-resolution imagery. In this paper, we propose a top-down framework for metric-scale athlete localization from a single calibrated frame. Our approach centers on three key contributions. First, we propose Boundary-Aware Adaptive Tiling, a semantics-guided extension of standard sliced inference. By iteratively expanding tile boundaries based on coarse bounding-box predictions, it systematically ensures full object containment, effectively mitigating boundary-splitting artifacts through a lightweight pipeline adaptation without architectural modifications. By substantially mitigating recall degradation under extreme scale variance, Boundary-Aware Adaptive Tiling enables us to isolate perspective distortion as the primary source of residual localization error. Second, we adapt the RTMPose-X architecture into a specialized two-keypoint estimator (pelvis and ground projection), employing a reformulated Gated Attention Unit optimized for this geometrically coupled point pair, and then deterministically lift the 2D ground projections into world coordinates via camera-calibrated ray casting. On the public test set, our method achieves a LocSim score of 97.44 and an mAP of 0.9128, outperforming the baseline by over 21 % and establishing a robust solution for high-resolution scale variance.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Vietnam National University Ho Chi Minh City",
+    "Ho Chi Minh City University of Science"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Vietnam National University Ho Chi Minh City",
+    "Ho Chi Minh City University of Science"
+   ],
+   "institution_ids": [
+    "00waaqh38",
+    "05jfbgm49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02705",
@@ -6237,14 +6456,79 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02748v1",
    "abstract": "Natural images follow a $1/f^2$ spectral distribution: most signal energy lies in the low spatial frequencies, while the perceptually important structures such as textures and edges occupy sparse high-frequency bands. Pixel-space reconstruction objectives, however, treat all spatial errors uniformly, causing low frequencies to dominate the optimization signal and delaying the learning of fine-scale details. In this work, we identify this objective-level spectral imbalance as a key inefficiency in training pixel-space flow models. To address it, we propose a Focal Log-Frequency Loss (f-loss), a spectrally balanced objective that equalizes the learning signal across frequencies, emphasizing high-frequency components that are otherwise underrepresented in pixel-space objectives. Building on this, we introduce a simple training strategy that combines frequency and pixel supervision: we first emphasize frequency-domain learning early to capture all frequencies, and then transition to standard pixel-space v-loss for spatial refinement. This balancing mitigates the low-frequency bias of pixel losses and aligns the training signal with the evolving needs of the model. Our approach is conceptually simple, requires no architectural changes, and acts as a drop-in replacement for flow matching losses. Across multiple model scales, it accelerates convergence by up to 40% while consistently improving FID and perceptual fidelity. We will release code and models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Centre National de la Recherche Scientifique",
+    "École Polytechnique",
+    "École nationale des ponts et chaussées",
+    "Laboratoire d'Informatique de l'École Polytechnique",
+    "Institut Polytechnique de Paris",
+    "Laboratoire d'Informatique Gaspard-Monge",
+    "University of California, Berkeley"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     6
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ]
+   ],
+   "institutions": [
+    "Centre National de la Recherche Scientifique",
+    "École Polytechnique",
+    "École nationale des ponts et chaussées",
+    "Laboratoire d'Informatique de l'École Polytechnique",
+    "Institut Polytechnique de Paris",
+    "Laboratoire d'Informatique Gaspard-Monge",
+    "University of California, Berkeley"
+   ],
+   "institution_ids": [
+    "02feahw73",
+    "05hy3tk52",
+    "02nwvxz07",
+    "04afed728",
+    "042tfbd02",
+    "04t50yk91",
+    "01an7q238"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02748",
@@ -6413,14 +6697,24 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02780v1",
    "abstract": "Streaming video understanding is a critical capability for real-world applications, including embodied intelligence, autonomous driving, industrial monitoring, surveillance and early warning, and wearable assistants. However, processing continuous video streams with multimodal large language models (MLLMs) is computationally expensive. Existing efforts have explored reducing streaming overhead through visual token pruning, token merging, quantization, on-demand frame retrieval, and context offloading. However, most existing methods overlook the dimension of model depth. Repeatedly executing full-depth MLLM prefill over incoming frames is prohibitively expensive, incurring substantial computational overhead and causing the KV cache to grow at a rate directly proportional to the prefill depth. To address these challenges, we propose ShallowStream, a novel framework that leverages the shallow layers of an MLLM to simultaneously perform frame encoding and retrieval index building. During stream processing, ShallowStream maintains an always-on lightweight index using the KV cache of shallow layers. During query-time answering, we leverage the attention scores generated by the shallow layers to score context frames and employ a diversity-aware selection strategy to retrieve precise and comprehensive evidence. ShallowStream achieves performance on par with the strongest existing streaming methods, while reducing per-frame prefill latency and 10-second end-to-end latency by up to 52.1x and 11.9x, respectively. Our code is available at https://github.com/CURRENTF/ShallowStream.",
-   "affiliations": [],
+   "affiliations": [
+    "Harbin Institute of Technology"
+   ],
    "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "institutions": [
+    "Harbin Institute of Technology"
+   ],
+   "institution_ids": [
+    "01yqg2h08"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02780",
@@ -6523,14 +6817,35 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02813v1",
    "abstract": "Text-to-image models excel at natural image synthesis but struggle with graphic design, where success depends on satisfying precise constraints on typography, layout, color, and visual communication. While prompt optimization offers an attractive alternative to expensive diffusion model fine-tuning, learning prompts for frozen image generators requires informative reward functions despite the entirely non-differentiable generation process. Reinforcement learning does not require differentiable objectives; it requires only scalar rewards capable of ranking candidate outputs. This raises a simple question: can design evaluation metrics themselves become reinforcement learning rewards? Our central contribution is GDB-Reward, a framework that systematically transforms heterogeneous graphic design evaluation metrics into a unified reinforcement learning reward. Experiments demonstrate that GDB-Reward provides an effective optimization objective, substantially improving adherence to the design specification in perceptual quality, rendering fidelity, and spatial accuracy while keeping the image generator entirely frozen. More broadly, our results demonstrate that heterogeneous, non-differentiable evaluation metrics can move beyond passive benchmarking to become effective optimization objectives for reinforcement learning in domains where differentiable supervision is unavailable.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Surrey"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Surrey"
+   ],
+   "institution_ids": [
+    "00ks66431"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02813",
@@ -6930,14 +7245,88 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.02886v1",
    "abstract": "We introduce SolarWM, a fully open foundation for building interactive video world models from data preparation through long-horizon inference. Training across heterogeneous data sources and video backbones is challenging: datasets differ in temporal scale, camera geometry, visual quality, motion, and captioning styles, while video generators use distinct representations and architectures. Naive data mixing and model-specific implementations therefore produce inconsistent supervision and make results difficult to reproduce and compare. SolarWM addresses this coupling with a reconfigurable multi-source data engine and a backbone-native adaptation framework. The engine converts 1.43 million canonical clips from 10 datasets into a unified, frame-aligned contract covering visual observations, metric camera geometry, captions, quality metadata, selection decisions, and provenance, while decoupling source processing from mixture construction. Under shared camera-conditioning, training, and inference interfaces, we instantiate four 5B--33B models based on Wan2.2, LTX-2.5, and MiniMax-H3 while preserving their native representations and objectives. A unified three-stage recipe combines bidirectional adaptation, teacher-forced autoregressive initialization, and distribution matching distillation. The resulting causal models enable real-time interaction over rollouts ranging from minutes to hours after being trained on only 5s sequences. By releasing the resulting data, pipeline, recipes, weights, and framework, SolarWM provides a reproducible and extensible foundation for interactive world-model research.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Chinese University of Hong Kong, Shenzhen",
+    "National University of Singapore",
+    "Chinese University of Hong Kong",
+    "Hong Kong University of Science and Technology",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Nvidia",
+    "University of California, Los Angeles"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5
+    ],
+    [
+     4
+    ],
+    [
+     4
+    ],
+    [
+     6
+    ],
+    [
+     5
+    ],
+    [
+     5
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Chinese University of Hong Kong, Shenzhen",
+    "National University of Singapore",
+    "Chinese University of Hong Kong",
+    "Hong Kong University of Science and Technology",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "NVIDIA",
+    "University of California, Los Angeles"
+   ],
+   "institution_ids": [
+    "02d5ks197",
+    "01tgyzw49",
+    "00t33hh48",
+    "00q4vv597",
+    "050h0vm43",
+    "03jdj4y14",
+    "046rm7j60"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-10"
+     "source": "openalex",
+     "at": "2026-12-10"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.02886",
@@ -7287,7 +7676,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-10"
+     "at": "2026-12-10"
     }
    },
    "abs_url": "https://arxiv.org/abs/2609.01959",
