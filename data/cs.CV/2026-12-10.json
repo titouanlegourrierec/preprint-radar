@@ -554,7 +554,7 @@
   {
    "arxiv_id": "2612.15460",
    "announced": "2026-12-10",
-   "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+   "title": "Performance Analysis of Deep Transfer Learning Models in Brain Tumor Classification",
    "authors": [
     "Anannya Paul",
     "Hajera Begum",
@@ -568,7 +568,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.15460v1",
+   "html_url": "https://arxiv.org/html/2612.15460v2",
    "abstract": "Brain tumors cause many serious diseases nowadays. While implementation with convolutional neural networks and deep learning frameworks is a feasible approach for accurately managing the classification of brain tumors from magnetic resonance imaging, it requires careful preprocessing steps and specialized architectural designs. The proposed work is based on tumor classification using deep learning algorithms. For deep learning, CNN and transfer learning approaches use most of the algorithms to achieve good classification performance from MRI images. So, we focused on a deep learning approach to create an efficient and effective transfer learning model using GoogLeNet, ResNet50, and EfficientNetB0. The objectives of the research are divided into several parts. We started with data preparation and then used the transfer learning approach model to show good accuracy in prediction. Since Transfer Learning approaches to image classification are commonly utilized, we aim to run experiments on our dataset using three pre-trained models to discover the best-performing model that fits our dataset. We will propose our best-performing model after assessing the experimental results of the Transfer Learning method.",
    "affiliations": [
     "Computer Science and Engineering",
@@ -9946,11 +9946,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Benlu Wang and Zhenyu Zhang are marked as co-first authors. Added author institutions",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14095v1",
+   "html_url": "https://arxiv.org/html/2612.14095v2",
    "abstract": "Medical visual reasoning requires models to interpret relevant image findings in anatomical and multi-view context. On-policy distillation supplies feedback at the student's decisions, but teacher-student differences can mix visual evidence with medical knowledge and answer preferences. We introduce Visual Evidence Direction-driven On-Policy Distillation (VED-OPD), which identifies an evidence direction by comparing a frozen teacher's predictions under matched clear and locally degraded images while preserving surrounding anatomy and companion views. Agreement between this direction and the teacher-student discrepancy determines a correction budget, allocated across signed support and refutation to construct a bounded visual target around the student. We characterize the effective supervision induced by VED-OPD and establish a bound on its displacement from the student. On the training-source benchmark's held-out split, our 4B student achieves 45.56% accuracy, exceeding direct OPD by 5.00 percentage points and the strongest reported directed-distillation baseline by 3.34 points. It also outperforms several larger open-weight and closed-source models. On unseen benchmarks, VED-OPD improves over the base student by 2.64-10.00 points and the closest directed-distillation baseline by 3.08-7.66 points. Additional analyses connect these gains to evidence-directed learning. Alignment enriches clinical content in the corrections, and the budgeted target retains this emphasis. The student answers more questions correctly across option orders and benefits from image input. Its correct-answer rationales combine broad visual-finding coverage with fewer conflicts than the closest baseline. Together, these findings support using visual evidence to select and bound supervision, connecting what the student is taught with the image findings it uses and communicates.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9991,11 +9991,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Added author institutions and restored the original CT panels in Figure 1 with attribution",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14094v1",
+   "html_url": "https://arxiv.org/html/2612.14094v2",
    "abstract": "Humans' trust in radiological AI depends not only on correct diagnoses but also on accurate, consistent interpretation of supporting evidence. A model can diagnose correctly yet contradict itself across answers about the same lesion, a failure hidden by diagnosis accuracy alone. Existing benchmarks assess diagnoses, spatial or temporal observations, and reasoning steps; less explored is whether independently elicited answers jointly provide a complete and consistent interpretation of a longitudinal case. We introduce RadTrace, a benchmark of 1,000 longitudinal cases that independently probes diagnosis and imaging interpretation. Complete-case accuracy (CCA) requires both the diagnosis and all requested details to be correct; a complementary audit checks evidence support and answer consistency. Leading models show substantial diagnosis--CCA gaps: 89.6% vs. 56.4% for GPT-6.1 Sol, 81.0% vs. 25.3% for Gemini 3.8 Flash, and 79.3% vs. 38.1% for Claude Opus 5.5. These gaps extend beyond omitted details: audited failures include incorrect anatomical attribution, reversed temporal changes, and incompatible claims across independently answered questions. Models also differ in how much they benefit from additional images: some improve case completeness, while others show only limited gains, indicating that greater access to evidence does not ensure its effective use. These findings show diagnostic accuracy alone is insufficient to assess the reliability of image interpretation: whether models understand and use case evidence completely and consistently also matters for clinical trust.",
    "affiliations": [],
    "author_affiliations": null,
@@ -10646,11 +10646,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Preprint version. Accepted for publication in Medical Image Analysis. DOI: https://doi.org/10.1016/j.media.2026.104316",
-   "journal_ref": null,
+   "comments": "Accepted for publication in Medical Image Analysis. DOI: https://doi.org/10.1016/j.media.2026.104316",
+   "journal_ref": "Medical Image Analysis 115 (2027) 104316",
    "venue": "MedIA",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14041v1",
+   "html_url": "https://arxiv.org/html/2612.14041v2",
    "abstract": "Image segmentation is a fundamental task in medical imaging, yet state-of-the-art deep learning models such as U-Nets are often heavily parameterized and resource-intensive. Implicit neural representations (INRs) offer a lightweight, continuous alternative, but are traditionally signal-specific and lack the semantic coherence needed for dataset-level predictive tasks. In this study, we introduce FPGL, a framework that adapts INRs for medical segmentation by meta-learning a shared initialization. By jointly fitting scans and segmentation maps across a training dataset, FPGL can segment novel subjects simply by fine-tuning on their raw test-time observations. We expand on our preliminary MICCAI study of this work in two key ways. First, we enable both first-order (Reptile) and second-order (MAML) meta-learning routines. Second, we introduce a generalized formulation that allows for segmentation from indirect measurements of a scan, such as tomographic projections. We evaluate FPGL on a well-aligned brain 2D/3D MRI dataset and a more heterogeneous abdominal 2D CT dataset. On the MRI data, FPGL matches U-Net baseline performance using 90% fewer parameters. However, performance drops significantly on the CT dataset, revealing a sensitivity to spatial misalignments unexplored in our previous MRI-only study. Interestingly, performing CT segmentation directly from the scans and indirectly from sparse synthetic tomographic projections yields remarkably similar performance, suggesting that FPGL's current optimization design is not yet fully exploiting all details in a scan. By outlining both its promise and its current limitations, this study establishes a strong foundation for advancing the exciting new field of INR-based medical image segmentation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11907,11 +11907,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "32 pages. * Equal contribution. † Corresponding author: http://qian.ye@weride.ai",
+   "comments": "32 pages, 12 figures, including the supplementary material",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.15208v1",
+   "html_url": "https://arxiv.org/html/2612.15208v2",
    "abstract": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Second, Genius-Holo encodes all task conditions in a single understanding tower, jointly optimized for vision-language understanding, world prediction, and action generation. This representation integrates task semantics with action-induced state changes and conditions a separately parameterized generation tower. Following joint pretraining on multiple data sources and post-training on target tasks, the model supports independent or joint generation of actions and future videos. Genius-Holo achieves state-of-the-art performance on the LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world robotic manipulation tasks.",
    "affiliations": [],
    "author_affiliations": null,
