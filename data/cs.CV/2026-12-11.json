@@ -1,0 +1,2790 @@
+{
+ "schema_version": 1,
+ "category": "cs.CV",
+ "date": "2026-12-11",
+ "papers": [
+  {
+   "arxiv_id": "2612.15501",
+   "announced": "2026-12-11",
+   "title": "PRISM: Toward Simple, Robust, and Efficient Any-to-Any Multimodal Object Re-Identification",
+   "authors": [
+    "Chengbo Huang",
+    "Jun-Jie Huang",
+    "Tianrui Liu",
+    "Jianxin Si",
+    "Yinuo Liu",
+    "Xingchen Hu",
+    "Yuanxi Peng",
+    "Xinwang Liu"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Image and Video Processing (eess.IV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15501v1",
+   "abstract": "Multimodal object Re-identification (ReID) integrates complementary cues from multiple sensing modalities, whereas objects may have different modality compositions, making arbitrary retrieval challenging. Existing methods primarily optimize matching when query and gallery share the same modality composition, and recent attempts to handle divergent configurations resort to cross-modal alignment undermining the complementary cues essential for discriminative fusion. This reveals an inherent conflict between preserving discriminative modality cues and achieving cross-modal identity consistency. In this work, we propose Partitioned Robust In- and crosS-modal Matching (PRISM), a unified framework for Any-to-Any Multimodal ReID. PRISM resolves this conflict by forming a congruent representation for modality-complementary fusion and an incongruent representation for cross-modal alignment. Moreover, we propose to optimize them at three scales: globally, it enforces cross-modal identity consistency without erasing modality-specific variation; locally, it preserves fine-grained complementary cues; semantically, it uses modality-agnostic text priors to stabilize cross-modal identity representations during training, with no text required at inference. Extensive experiments on four benchmarks demonstrate that PRISM achieves state-of-the-art performance, surpassing the strongest prior results in overall performance by an average of 4.5% mAP and 4.1% in Rank-1, with particularly consistent improvements under modality-incongruent retrieval.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15501",
+   "pdf_url": "https://arxiv.org/pdf/2612.15501"
+  },
+  {
+   "arxiv_id": "2612.15574",
+   "announced": "2026-12-11",
+   "title": "A Reproducible Multi-Camera Framework for Synchronized Video Acquisition, Calibration, 3D Human Pose Reconstruction, and Markerless Gait Analysis",
+   "authors": [
+    "Sergio Mejia-Romero",
+    "Joseph Paul Nemargut"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Image and Video Processing (eess.IV)"
+   ],
+   "comments": "28 pages, 12 figures, 13 tables",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Quantitative gait analysis provides objective measures of human locomotion that are useful in biomechanics, rehabilitation, mobility assessment, and movement research. Conventional three-dimensional motion-capture systems provide accurate measurements but require specialized laboratory infrastructure, calibrated capture volumes, reflective markers, and dedicated hardware. We present a reproducible markerless multi-camera framework that integrates synchronized video acquisition, camera calibration, two-dimensional human pose estimation, confidence-aware multi-view triangulation, three-dimensional reconstruction, temporal quality control, and quantitative gait analysis within a single traceable workflow. The current implementation uses two USB cameras and preserves intermediate calibration, timing, keypoint-confidence, and reprojection information so that errors can be localized across the measurement chain rather than assessed only from the final 3D skeleton. We evaluated the system at the camera-calibration, temporal-synchronization, geometric-reconstruction, human-pose-reconstruction, and gait-analysis levels. Intrinsic calibration produced sub-pixel reprojection errors, software-level temporal correspondence remained within one nominal frame for all analyzed pairs, and level walking produced a continuous metric 3D trajectory from which preliminary spatiotemporal gait variables were extracted. A stair-descent trial provided an additional physical-scale diagnostic. The principal contribution is the reproducible integration and staged validation of the complete acquisition-to-gait-analysis pipeline, providing a practical basis for extensions involving additional cameras, inertial sensors, and more complex locomotor tasks.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15574",
+   "pdf_url": "https://arxiv.org/pdf/2612.15574"
+  },
+  {
+   "arxiv_id": "2612.15683",
+   "announced": "2026-12-11",
+   "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+   "authors": [
+    "Daniel Zou",
+    "Shalin Jain",
+    "Xianghui Xie",
+    "Ziqiang Huang",
+    "Hang Qiu",
+    "Umar Iqbal",
+    "Jiefeng Li",
+    "Jingrui Yu",
+    "Aleksandr Efitorov",
+    "Xinghao Zhu",
+    "Huihua Zhao",
+    "Jan Kautz",
+    "Yan Chang",
+    "Soha Pouya",
+    "Stan Birchfield",
+    "Hesam Rabeti",
+    "Bowen Wen"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)",
+    "Graphics (cs.GR)",
+    "Robotics (cs.RO)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15683v1",
+   "abstract": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15683",
+   "pdf_url": "https://arxiv.org/pdf/2612.15683"
+  },
+  {
+   "arxiv_id": "2612.15686",
+   "announced": "2026-12-11",
+   "title": "Knowledge-Guided Geometric Adaptation of Vision-Language Models",
+   "authors": [
+    "Akash Rao",
+    "Sathyanarayanan N. Aakur"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "19 pages, 7 Tables, 15 Figures",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15686v1",
+   "abstract": "Vision-language models (VLMs) encode rich visual-semantic knowledge, yet their transfer to new tasks and specialized domains is limited by similarity relationships learned during pretraining. We hypothesize that relevant information may already exist within these representations but remain insufficiently emphasized by their native geometry. We introduce KGAlign, a training-free framework that uses structured domain knowledge to identify a shared visual-semantic subspace aligned with downstream requirements. By translating relational knowledge into a target geometry, KGAlign adapts frozen representations without labeled target images or encoder updates. We evaluate two complementary forms of transfer. For functional affordance grounding, which requires action-object reasoning beyond conventional visual recognition, KGAlign improves accuracy by 11.68 percentage points over native CLIP under matched inference. For specialized-domain recognition, KGAlign improves performance across seven biological benchmarks and two remote-sensing datasets, demonstrating its effectiveness across both general-purpose and domain-specialized VLMs. Ablations against conventional projections and randomized knowledge further demonstrate the importance of meaningful relational structure.",
+   "affiliations": [
+    "CSSE Department",
+    "Auburn University, Auburn, AL, 36849"
+   ],
+   "author_affiliations": null,
+   "institutions": [
+    "CSSE Department",
+    "Auburn University"
+   ],
+   "institution_ids": [
+    null,
+    "02v80fc35"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15686",
+   "pdf_url": "https://arxiv.org/pdf/2612.15686"
+  },
+  {
+   "arxiv_id": "2612.15692",
+   "announced": "2026-12-11",
+   "title": "Deciding Sets and Exact Tests for Comparing Long-Video Frame Selectors",
+   "authors": [
+    "Hasan Yazar",
+    "Mehmet Tuncel",
+    "Hasan Kurban"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "10 pages, 4 figures",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15692v1",
+   "abstract": "Long-video QA models see a few dozen frames out of thousands, and new frame selectors often lead by only a few accuracy points. Yet comparisons rarely report how many questions produce these gaps or whether they survive rewording. We trace each gap to its deciding set, the questions one selector answers correctly and the other misses. Within a selector family, we derive bounds on accuracy gaps and their item-sampling standard errors from the share of questions whose model answers vary across that family. Across eight selectors with LLaVA-Video-7B at 64 frames, deciding sets contain only 9-21% of questions on LongVideoBench (LVB) and Video-MME long. After Holm correction, no pair of query-aware selectors differs significantly on either benchmark. The only significant gaps occur in three of 28 pairs on LVB, all favouring FOCUS over query-blind baselines. Rewording changes 9-12% of answers even with fixed frames, but item resampling affects rankings more than rewording. On LVB, gaps exceed combined item-and-wording uncertainty for over half the pairs when answers depend on a single video moment, but for none on general questions. For unresolved comparisons, we assess individual selectors using an exact random-frame test against frames drawn from the same parts of the video. On LVB, only FOCUS narrowly passes this test. We recommend that selector papers report deciding-set sizes, paired uncertainty and wording controls.",
+   "affiliations": [
+    "Istanbul Technical University",
+    "Hamad Bin Khalifa University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Istanbul Technical University",
+    "Hamad bin Khalifa University"
+   ],
+   "institution_ids": [
+    "059636586",
+    "03eyq4y97"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15692",
+   "pdf_url": "https://arxiv.org/pdf/2612.15692"
+  },
+  {
+   "arxiv_id": "2612.15711",
+   "announced": "2026-12-11",
+   "title": "ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition",
+   "authors": [
+    "Armin Danesh Pazho",
+    "Ghazal Alinezhad Noghre",
+    "Shanle Yao",
+    "Babak Rahimi Ardabili",
+    "Dominick Reilly",
+    "Srijan Das",
+    "Hamed Tabkhi"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15711v1",
+   "abstract": "Action recognition research has advanced rapidly, yet widely used benchmarks still underrepresent the conditions encountered in real-world surveillance, where cameras are elevated, viewpoints are oblique, and subjects are frequently distant or seen from the back. We introduce ARAL RGB+D, a large-scale surveillance-oriented dataset comprising 139,171 videos and 35,181,725 frames across 60 actions, captured simultaneously by seven time-synchronized cameras at 1920×1080 resolution and 60 frames per second. The multi-camera rig provides frontal, angled, high-angle, and back-view recordings of every instance. Each sample includes RGB video, monocular depth maps, human bounding boxes with track identities, and two-dimensional pose keypoints. To probe the factors that govern deployment robustness, we define three intra-dataset evaluation protocols that isolate identity (cross-subject), scene background (cross-setup), and camera viewpoint (cross-angle), along with a symmetric cross-dataset transfer protocol that imposes realistic domain shift across fully independent capture environments. Benchmarking state-of-the-art appearance-based and pose-based methods reveals a consistent pattern: models that rely on RGB appearance degrade most under viewpoint and scene change, whereas skeleton-based representations transfer more reliably, with depth augmentation further improving viewpoint robustness. These findings establish a clear link between modality choice and shift type, and demonstrate that high in-distribution accuracy systematically overstates real-world robustness. These also reframe generalization as a property that must be explicitly designed for and measured, and ARAL provides the infrastructure to do so. The dataset will be publicly available to the research community. Dataset details and release information are available at https://github.com/TeCSAR-UNCC/ARAL.",
+   "affiliations": [
+    "Department of Electrical and Computer Engineering, University of North Carolina at Charlotte, Charlotte, 28223, North Carolina, USA",
+    "Public Policy Program, University of North Carolina at Charlotte, Charlotte, 28223, North Carolina, USA",
+    "Department of Computer Science, University of North Carolina at Charlotte, Charlotte, 28223, North Carolina, USA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of North Carolina at Charlotte",
+    "University of North Carolina at Charlotte",
+    "University of North Carolina at Charlotte"
+   ],
+   "institution_ids": [
+    "04dawnj30",
+    "04dawnj30",
+    "04dawnj30"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15711",
+   "pdf_url": "https://arxiv.org/pdf/2612.15711"
+  },
+  {
+   "arxiv_id": "2612.15740",
+   "announced": "2026-12-11",
+   "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
+   "authors": [
+    "Bowen Lin",
+    "Zhenghui Guo",
+    "Fanjiang Ye",
+    "Boyuan Zhang",
+    "Sheng Di",
+    "Chengming Zhang"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "22 pages, including references and appendices. Code available at https://github.com/linbowen0719-beep/SuBitKV",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15740v1",
+   "abstract": "Autoregressive video generation relies on a growing key-value (KV) cache to retain information from previous frames, which raises a memory challenge as video length increases. However, retaining the full KV cache at high precision becomes impractical under limited GPU memory. Discarding past states or reducing their precision saves memory but can compromise consistency in appearance, structure, and motion over time. To address this challenge, we introduce SuBitKV, a training-free KV cache compression framework that supports storage below one bit per original KV element. Its key idea is to preserve a low-memory approximation of the retained KV cache as a persistent base, then allocate additional bits across the KV cache within the memory budget to improve reconstruction fidelity. We construct this persistent base using residual vector quantization, which jointly represents the elements of each key or value vector with a small set of compact indices rather than storing each element separately. As the cache grows, SuBitKV reduces these extra bits to stay within budget while retaining the persistent base. Experiments on three video-generation and world-model backbones show a strong memory-quality trade-off. On WorldPlay AR-distilled Wan2.2-5B, SuBitKV achieves 21.42× compression with near-BF16 VBench scores and reaches 30.09× under tighter memory budgets. Code: https://github.com/linbowen0719-beep/SuBitKV",
+   "affiliations": [
+    "University of Houston",
+    "Rice University",
+    "University of Kentucky",
+    "Argonne National Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Houston",
+    "Rice University",
+    "University of Kentucky",
+    "Argonne National Laboratory"
+   ],
+   "institution_ids": [
+    "048sx0r50",
+    "008zs3103",
+    "02k3smh20",
+    "05gvnxz63"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15740",
+   "pdf_url": "https://arxiv.org/pdf/2612.15740"
+  },
+  {
+   "arxiv_id": "2612.15742",
+   "announced": "2026-12-11",
+   "title": "The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery",
+   "authors": [
+    "Yilun Ai",
+    "Xinxiang Chen",
+    "Chengkang Li",
+    "Tao Zhu",
+    "Haoran Liu",
+    "Ruizhong Liu",
+    "Tingzhang Luo"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "Accepted for publication in the proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27)",
+   "journal_ref": null,
+   "venue": "AAAI",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15742v1",
+   "abstract": "On-the-fly category discovery (OCD) aims to recognize known categories and discover novel ones from an unlabeled data stream, using only labeled known-class data for training. Existing methods typically rely on compact hash codes as online category identities. We systematically diagnose this design through two dedicated measures, intra-class inconsistency and per-dimension discriminative information, revealing that hash codes are unstable within categories and insufficiently discriminative across dimensions. This motivates a shift toward visual concepts with explicit and compositional semantics. To this end, we propose CRAFT (Concept-matRix leArning For on-The-fly category discovery), which establishes a new concept-based paradigm for OCD by replacing conventional hash codes with structured concept activations as category identities. We first extract image-level visual attributes with an LVLM and canonicalize them into a shared binary image-concept matrix. Guided by this matrix, CRAFT learns representations in two stages: It first grounds each bottleneck dimension in an explicit visual concept and then freezes the bottleneck, performing concept-guided contrastive learning with concept-dissimilar same-class samples as hard positives and concept-similar cross-class samples as hard negatives. At inference, class prototypes and adaptive similarity thresholds in the concept-activation space enable immediate category assignment and novel-category creation. Experiments on eight fine-grained OCD benchmarks establish new state-of-the-art performance and validate concept activations as more stable and discriminative category identities than hash codes. Code is available at https://github.com/qiancunayllen/CRAFT.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15742",
+   "pdf_url": "https://arxiv.org/pdf/2612.15742"
+  },
+  {
+   "arxiv_id": "2612.15751",
+   "announced": "2026-12-11",
+   "title": "Multi-Level Drift Consolidation for Prompt-Based Domain-Incremental Recognition",
+   "authors": [
+    "Yu Ji",
+    "Ruihan Liu",
+    "Xueyi Zhang",
+    "Siqi Cai",
+    "Hongli Chang",
+    "Jinlin Guo",
+    "Jinping Sui",
+    "Jincai Huang"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15751v1",
+   "abstract": "Domain-incremental recognition requires a model to adapt to a sequence of visually shifted domains while retaining previously acquired knowledge, without access to domain identities at test time. Although prompt-based learners provide a compact means of storing reusable domain knowledge, errors can propagate throughout the prediction pipeline: prompt retrieval may be visually mismatched to the input, the resulting representation may retain residual domain bias, and the classifier may drift away from previously learned decision geometry. We identify this coupled failure as cascaded drift and propose a multi-level drift consolidation framework with three stage-specific components. First, Feature-Domain-Routed Prompting (FDR-Prompt) combines prompt-key compatibility with frozen feature-domain memory to construct sample-adaptive mixtures of historical prompts. Second, Task-Adaptive Feature Modulation (TAFM) learns a bounded residual correction for each prompt-conditioned feature, reducing remaining domain bias before classification. Third, Dual-Anchor Unified Classifier Tuning (DUCT) aligns classifier directions with both historical classifier anchors and accumulated class prototypes. A stage-wise risk decomposition connects the three components to prompt-routing error, representation mismatch, and classifier drift. On ImageNet-R, the complete framework improves final average accuracy from 70.75 ±0.22 to 75.13 ±0.09 while reducing forgetting; experiments on DomainNet, ImageNet-C, and ImageNet-Mix provide additional cross-dataset evidence for the proposed framework. These results demonstrate that reusable prompt knowledge is most effective when prompt selection, representation formation, and classifier geometry are consolidated jointly.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15751",
+   "pdf_url": "https://arxiv.org/pdf/2612.15751"
+  },
+  {
+   "arxiv_id": "2612.15768",
+   "announced": "2026-12-11",
+   "title": "MatQuant: A Benchmark and Coding Harness for Quantitative Figure Reading in Materials Science",
+   "authors": [
+    "Zhengding Hu",
+    "Chenyi Wang",
+    "Laisi Chen",
+    "Jinyu Liu",
+    "Kuntal Talit",
+    "Samah Mustafa Alawfi",
+    "Haseeb Ahmad",
+    "Tharushi N K E Ekanayake Mudiyanselage",
+    "Zhengyi Bian",
+    "Aaditya Jagtap",
+    "Kian Parikh",
+    "Zhen Wang",
+    "Elizabeth A. Nowadnick",
+    "Luis A Jauregui",
+    "Archana Raja",
+    "Yufei Ding"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15768v1",
+   "abstract": "Vision-language models (VLMs) have demonstrated strong semantic understanding of scientific figures, but still struggle with precise numerical measurements. We present MatQuant, a benchmark and coding harness for quantitative figure reading in materials science. The benchmark contains 800 figure-question pairs from 383 published papers, covering diverse figure structures and measurement tasks. We construct the benchmark by matching scientific figures with author-reported quantitative conclusions, providing source-grounded answers and question-specific precision requirements. To improve measurement reliability, we further introduce a coding harness with Plan-Measure-Verify stages. The harness identifies visual elements, generates Python code for numerical measurements with self-checking, and independently verifies results using diagnostic images. Experiments across multiple models show clear improvements in numerical accuracy.",
+   "affiliations": [
+    "University of California, San Diego",
+    "University of California, Berkeley",
+    "Lawrence Berkeley National Lab",
+    "University of California, Irvine",
+    "University of California, Merced",
+    "University of Texas at Arlington",
+    "Kavli Energy NanoScience Institute, University of California, Berkeley"
+   ],
+   "author_affiliations": null,
+   "institutions": [
+    "University of California San Diego",
+    "University of California, Berkeley",
+    "Lawrence Berkeley National Lab",
+    "University of California, Irvine",
+    "University of California, Merced",
+    "University of Texas at Arlington",
+    "University of California, Berkeley"
+   ],
+   "institution_ids": [
+    "0168r3w48",
+    "01an7q238",
+    null,
+    "04gyf1771",
+    "00d9ah105",
+    null,
+    "01an7q238"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15768",
+   "pdf_url": "https://arxiv.org/pdf/2612.15768"
+  },
+  {
+   "arxiv_id": "2612.15776",
+   "announced": "2026-12-11",
+   "title": "Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering",
+   "authors": [
+    "Abrar Zahin Raihan",
+    "Aurchi Chowdhury",
+    "Nazia Tasnim"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Computation and Language (cs.CL)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15776v1",
+   "abstract": "Multimodal large language models struggle to read fine-grained evidence in charts and tables under constrained visual-token budgets. Training-free cropping can improve evidence access, but a single window must balance coverage of separated evidence against the detail needed to read it. We propose Component-wise Rank-1 Refinement (CR1R), which separates visually supported grounding responses into connected components and selects complementary crops without updating model parameters. CR1R adjusts the importance scores within each region to favor consistent row and column patterns, while leaving locations with zero scores unchanged. Experiments across ten chart and table benchmarks and four frozen backbones show downstream gains, with up to a 4.86-percentage-point improvement in table macro accuracy over the entropy-gradient grounding baseline, alongside better evidence alignment in all ten evaluated backbone-map pairings. Further results show that these views can complement extracted text and higher global resolution, with benefits extending beyond chart and table QA. Together, these findings establish a practical way to improve access to chart and table evidence and highlight evidence organization as a useful direction for training-free multimodal inference.",
+   "affiliations": [
+    "Bangladesh University of Engineering and Technology",
+    "Boston University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Bangladesh University of Engineering and Technology",
+    "Boston University"
+   ],
+   "institution_ids": [
+    "05a1qpv97",
+    "05qwgg493"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15776",
+   "pdf_url": "https://arxiv.org/pdf/2612.15776"
+  },
+  {
+   "arxiv_id": "2612.15779",
+   "announced": "2026-12-11",
+   "title": "DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections",
+   "authors": [
+    "Thomas Walker",
+    "Jõao Paulo Lima",
+    "Diana Aldana",
+    "Oisín Nolan",
+    "Salvatore Esposito",
+    "Tiago Novello"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Graphics (cs.GR)"
+   ],
+   "comments": "Accepted at WACV 2027,",
+   "journal_ref": null,
+   "venue": "WACV 2027",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15779v1",
+   "abstract": "Surface reconstruction from planar cross-sections is a long-standing problem in medical imaging and scientific visualization. Because observations are sparse in both space and time, with no data between slicing planes, 4D reconstruction is underconstrained and susceptible to spurious surfaces, while standard point-cloud and interpolation-based methods often produce laddering artifacts and temporally inconsistent geometry. Recent implicit neural representation (INR) approaches effectively recover static surfaces from sparse slices, but their extension to dynamic, multi-class settings remains unexplored. We propose DynaSlice, an INR framework that reconstructs 4D signed distance fields (SDFs) directly from temporal slices. DynaSlice represents evolving geometry as a single, multichannel 4D neural SDF parameterized by a sinusoidal network (SIREN). Joint optimization across space and time eliminates the need for per-frame fitting and explicit surface correspondences. We show that SIRENs smoothly interpolate across space and time, enabling coherent surface evolution between observations. To stabilize reconstruction in unobserved intervals, we introduce explicit temporal frequency control, which reduces high-frequency temporal oscillations while preserving spatial detail. The multichannel formulation simultaneously reconstructs multiple structures within a unified INR, whose shared parameters capture common spatiotemporal features. Experiments on synthetic and real medical data show that DynaSlice improves geometric accuracy while training orders of magnitude faster than existing approaches.",
+   "affiliations": [
+    "UFRPE",
+    "IMPA",
+    "Eindhoven University of Technology"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    null,
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "UFRPE",
+    "IMPA",
+    "Eindhoven University of Technology"
+   ],
+   "institution_ids": [
+    null,
+    null,
+    "02c2kyt77"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15779",
+   "pdf_url": "https://arxiv.org/pdf/2612.15779"
+  },
+  {
+   "arxiv_id": "2612.15791",
+   "announced": "2026-12-11",
+   "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
+   "authors": [
+    "Bikram Boote",
+    "Ozgur Kara",
+    "Junho Kim",
+    "James M Rehg"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15791v1",
+   "abstract": "Everyday procedural activities require humans to move between multiple fixtures while manipulating objects, posing two challenges for egocentric video generation: maintaining spatial consistency under camera motion and modeling interactions that alter the environment. Existing scene-grounded HOI simulators rely on prescribed hand trajectories and rendered scene observations, while joint hand--video generators lack explicit grounding in the surrounding 3D environment. To bridge this gap, we introduce EgoStage, a unified diffusion framework that jointly generates egocentric video and 3D bimanual hand trajectories within real-world environments. Rather than prescribing future RGB scene appearance, EgoStage leverages view-aligned depth and semantic cues from reconstructed 3D environments to maintain spatial grounding while allowing interaction-induced visual changes. A temporal hand decoder predicts 3D trajectories directly from intermediate video diffusion features, eliminating the need for prescribed future hand motion. To support this formulation, we introduce an automated annotation pipeline that augments HD-EPIC with metric 3D hand trajectories, tracked object masks, and interaction labels, yielding EgoStage-Bench. Experiments on two unseen environments demonstrate strong video generation quality, alongside improved 3D hand trajectory accuracy and generalization to unseen datasets.",
+   "affiliations": [
+    "University of Illinois Urbana-Champaign"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Illinois Urbana-Champaign"
+   ],
+   "institution_ids": [
+    "047426m28"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15791",
+   "pdf_url": "https://arxiv.org/pdf/2612.15791"
+  },
+  {
+   "arxiv_id": "2612.15805",
+   "announced": "2026-12-11",
+   "title": "UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting",
+   "authors": [
+    "Harish N Sathishchandra",
+    "Liyan Chen",
+    "Philippos Mordohai"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15805v1",
+   "abstract": "Reconstructing accurate geometry with Gaussian Splatting from sparse views remains challenging: limited multi-view supervision allows floaters and misplaced Gaussians to explain the training images, trapping photometric loss in local minima. We introduce UDH, Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting, which periodically generates and selects reliable target depths to guide geometric optimization. UDH learns per-Gaussian uncertainty from inconsistencies measured over nearby virtual-camera renderings, aggregating supervision across all training views. Central to escaping local minima are two uncertainty-guided randomized selection processes: sampling target pixels for depth update and selecting reliable splats to propose depth and normal hypotheses along their viewing rays. Experiments on Tanks and Temples and DTU datasets demonstrate improved surface reconstruction.",
+   "affiliations": [
+    "Stevens Institute of Technology, New Jersey, USA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Stevens Institute of Technology"
+   ],
+   "institution_ids": [
+    "02z43xh36"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15805",
+   "pdf_url": "https://arxiv.org/pdf/2612.15805"
+  },
+  {
+   "arxiv_id": "2612.15866",
+   "announced": "2026-12-11",
+   "title": "SPINventory: A Dataset for Subpart Instance Segmentation",
+   "authors": [
+    "Zhuoheng Li",
+    "Danna Gurari"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "43 pages including supplementary material, 27 figures, 43 tables. Project page: https://andy-lzh.github.io/spinventory/",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15866v1",
+   "abstract": "Subpart instance segmentation entails recognizing and segmenting every instance belonging to predefined subpart categories within an object. We introduce SPINventory, the first dataset with exhaustive subpart instance segmentation annotations for natural images. It contains 111,468 instances across 9,170 images and 171 subpart categories. We first characterize SPINventory and then benchmark 26 models representing four model families on it: open-vocabulary instance segmentation, object decomposition, interactive segmentation, and segmentation-free instance recognition models. Our results reveal that existing models struggle to distinguish individual subpart instances, even when provided with ground-truth category labels or spatial cues. SPINventory is available at https://andy-lzh.github.io/spinventory/.",
+   "affiliations": [
+    "University of Colorado Boulder"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Colorado Boulder"
+   ],
+   "institution_ids": [
+    "02ttsq026"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15866",
+   "pdf_url": "https://arxiv.org/pdf/2612.15866"
+  },
+  {
+   "arxiv_id": "2612.15883",
+   "announced": "2026-12-11",
+   "title": "LENS: Too Much of Hidden ''Smoothness\" in AI-Generated Videos",
+   "authors": [
+    "Jianchong Chen",
+    "Debottam Dutta",
+    "Xinzhuo Li",
+    "Yongwei Wang",
+    "Yaqi Xie",
+    "Romit Roy Choudhury"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15883v1",
+   "abstract": "We aim to detect AI-generated videos without assuming knowledge about the generative model that generated the video. Existing approaches typically use global representations for each video-frame and look for patterns in their temporal evolution. Understandably, global representations lose local structural variations, causing detectors to collapse many fine-grained temporal changes into coarse-grained motion. Our idea is to factor out coarse-grained motion and focus on how the relationships between local/neighboring image patches warp between consecutive frames. We call this ''residual'' motion and find that its distribution over the local neighborhoods diverges slowly, smoothly, in AI-generated videos. In comparison, real videos are far less smooth along that same residual divergence metric, offering an imperceptible signature to separate real from fake. Exactly why an AI model learns this smoothness is difficult to tell; we speculate that generative models tend to under-estimate the independence in motion dynamics among real-world objects. We evaluate our proposed detector, Local Evolution of Neighborhood Structures (LENS), across 4 benchmarks covering 37 generator subsets. Extensive evaluation shows that LENS achieves an average AUC of 87.3%, outperforming the strongest SOTA training-free baseline by 12.8%.",
+   "affiliations": [
+    "University of Illinois Urbana-Champaign",
+    "Zhejiang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Illinois Urbana-Champaign",
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "047426m28",
+    "00a2xv884"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15883",
+   "pdf_url": "https://arxiv.org/pdf/2612.15883"
+  },
+  {
+   "arxiv_id": "2612.15909",
+   "announced": "2026-12-11",
+   "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+   "authors": [
+    "Youngjoon Jeong",
+    "Hyunwoo Ryu",
+    "Jinwoo Kim",
+    "Thomas W. Mitchel",
+    "Floor Eijkelboom",
+    "Gihoon Kim",
+    "Takeru Miyato",
+    "Vincent Sitzmann",
+    "Taesup Kim"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "Project page: https://joon-stack.github.io/LTA/",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15909v1",
+   "abstract": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
+   "affiliations": [
+    "Seoul National University",
+    "Massachusetts Institute of Technology",
+    "KAIST",
+    "Reactor",
+    "University of Amsterdam",
+    "Elorian AI"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    [
+     0,
+     1,
+     2
+    ],
+    null,
+    null,
+    null,
+    [
+     3,
+     4,
+     5
+    ],
+    null,
+    null
+   ],
+   "institutions": [
+    "Seoul National University",
+    "Massachusetts Institute of Technology",
+    "Korea Advanced Institute of Science and Technology",
+    "Reactor",
+    "University of Amsterdam",
+    "Elorian AI"
+   ],
+   "institution_ids": [
+    "04h9pn542",
+    "042nb2s44",
+    "05apxxy63",
+    null,
+    "04dkp9463",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15909",
+   "pdf_url": "https://arxiv.org/pdf/2612.15909"
+  },
+  {
+   "arxiv_id": "2612.15910",
+   "announced": "2026-12-11",
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "authors": [
+    "Mingrui Zhao",
+    "Pengkai Zhu",
+    "Sunil Hadap",
+    "Seungbae Bang"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Graphics (cs.GR)"
+   ],
+   "comments": "22 pages, 8 pages main with supplementary",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15910v1",
+   "abstract": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour geometry through spatially sampled on-contour points, decoupling geometric learning from authored curve parameterizations. Structured latent flow models generate contour support and its associated local content, which is decoded and assembled into editable SVGs supporting open strokes, closed shapes, and compound fills. Experiments on the SVG-Stack dataset show that StruC outperforms the evaluated baselines in structural recovery and editability, while maintaining strong raster fidelity and efficient inference. Project Page: https://mingrui-zhao.github.io/StruC/",
+   "affiliations": [
+    "Simon Fraser University",
+    "Amazon"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Simon Fraser University",
+    "Amazon"
+   ],
+   "institution_ids": [
+    "0213rcc28",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15910",
+   "pdf_url": "https://arxiv.org/pdf/2612.15910"
+  },
+  {
+   "arxiv_id": "2612.15938",
+   "announced": "2026-12-11",
+   "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+   "authors": [
+    "Drew Linsley",
+    "Grégoire Dhimoïla",
+    "Alekh Karkada Ashok",
+    "Brian Kim",
+    "Thomas Serre"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)",
+    "Neural and Evolutionary Computing (cs.NE)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15938v1",
+   "abstract": "Brains and deep neural networks share the goal of building rich and robust visual representations but pursue it through different means. Cortical circuits route sensory signals through re-entrant feedback, refining their representations iteratively over time. Deep neural networks (DNNs), by contrast, refine theirs across layers of distinct parameters, in a single feedforward pass. This distinction becomes especially pronounced for high-dimensional signals like video, where capturing rich spatiotemporal structure either demands many sequential refinement steps or a rapid growth in model size to encode it all at once. Brains take the first route via recurrence, but its sequential nature does not translate easily to GPUs. Here, we close this gap with a parallelizable state space model (SSM) formulation that lifts convolutional recurrence into the spectral domain, where composing convolutions reduces to pointwise multiplication and yields linear-time scaling. We instantiate this idea as spectral convolutional state space models (sCSSMs): a drop-in primitive that composes with other SSM circuits including Mamba and Gated Delta Networks. A single sCSSM layer approaches published human accuracy on visual reasoning challenges where transformers fail, and parallels the time-accuracy tradeoff that humans display on these tasks. Replacing self-attention with sCSSMs on ImageNet-1K and as a LoRA adapter on a video generation model beats Standard and Transformer baselines with fewer parameters on VideoPhy-2.",
+   "affiliations": [
+    "Brown University"
+   ],
+   "author_affiliations": null,
+   "institutions": [
+    "Brown University"
+   ],
+   "institution_ids": [
+    "05gq02987"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15938",
+   "pdf_url": "https://arxiv.org/pdf/2612.15938"
+  },
+  {
+   "arxiv_id": "2612.15949",
+   "announced": "2026-12-11",
+   "title": "FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis",
+   "authors": [
+    "Khang Nguyen Quoc",
+    "Trang V. Nguyen",
+    "Luyl-Da Quach",
+    "David Harwath",
+    "Phuong D. Dao"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "30 pages, 6 figures and 10 tables",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15949v1",
+   "abstract": "Plant disease diagnosis from leaf images is limited by visual ambiguity, as distinct pathogens often produce near-identical symptoms that single-task vision models cannot resolve. Multimodal vision-language models offer a path forward, but progress remains constrained by scarce annotated datasets and architectures that treat classification, detection, and reasoning as separate problems. In this study, we developed FOLIA (FOundation model for pLant disease Image Analysis), a vision-language foundation model based on a Multimodal Mixture-of-Experts Transformer with Sigmoid-Based Contrastive Learning, designed to leverage large-scale plant pathological image and text data for plant disease detection and management. FOLIA was pretrained on the LeafMD dataset of 268,759 plant leaf images spanning 39 crops and 195 disease and healthy classes, each paired with a plant-pathology text description, using a soft-target sigmoid loss. With minimal or no further fine-tuning, FOLIA was evaluated in 19 settings across 12 independent benchmark datasets, spanning zero-shot multimodal retrieval, few-shot image classification, visual question answering, and object detection, and achieved the best performance in 16 of them. By effectively combining complementary information from plant leaf images and detailed symptom descriptions, FOLIA offers a promising tool for improving diagnostic accuracy and providing deeper insights into disease pathology to support more effective plant disease management.",
+   "affiliations": [
+    "School of Electrical Engineering, Korea University, Seoul, 02841, South Korea",
+    "Department of Integrative Biology, The University of Texas at Austin, Austin, TX 78712, USA",
+    "Department of Information Technology, FPT University, Cantho city, CT 90000, Vietnam",
+    "Department of Computer Science, The University of Texas at Austin, Austin, TX 78712, USA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Korea University",
+    "University of Texas at Austin",
+    "FPT University",
+    "University of Texas at Austin"
+   ],
+   "institution_ids": [
+    "047dqcg40",
+    "00hj54h04",
+    "03esj4g97",
+    "00hj54h04"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15949",
+   "pdf_url": "https://arxiv.org/pdf/2612.15949"
+  },
+  {
+   "arxiv_id": "2612.15952",
+   "announced": "2026-12-11",
+   "title": "RF-Keypoint: Continuous Density for Efficient Pose Estimation",
+   "authors": [
+    "Isaac Robinson",
+    "Sergii Bondariev",
+    "Jiří Borovec"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "23 pages, 13 figures, 15 tables. Includes supplementary material",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15952v1",
+   "abstract": "The most accurate keypoint estimators lean on choices tied to one domain: pretraining on a corpus curated for humans, extra pose datasets, anatomical priors built into the architecture, or hand-tuned heatmap bandwidths. Each must be redone for a new set of keypoints. We introduce RF-Keypoint, a top-down pose estimator that uses none of them. RF-Keypoint is a pure ViT on a foundation backbone pretrained on general web images. It accepts native-aspect-ratio crops and processes them in a dense batch with no distortion and minimal padding. It predicts a continuous (possibly multimodal) Gaussian-mixture density over each keypoint's location and reads out the pose with an efficient mode-seeking step. With 40x fewer FLOPs, our largest model edges out Sapiens-2B on COCO (82.4 vs. 82.2 AP) and surpasses it on COCO-WholeBody (75.9 vs. 74.5 AP), establishing new state-of-the-art results. Despite our high accuracy, all our models run in real time on a T4 GPU, and our smallest model reaches 61.0 AP on COCO-WholeBody in ~1ms per crop. Beyond humans, RF-Keypoint also sets a new state of the art of 84.1 AP on AP-10K. All results use no pose data beyond each benchmark's own training set, except that our COCO-WholeBody models are initialized from COCO.",
+   "affiliations": [
+    "Roboflow"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Roboflow"
+   ],
+   "institution_ids": [
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15952",
+   "pdf_url": "https://arxiv.org/pdf/2612.15952"
+  },
+  {
+   "arxiv_id": "2612.15958",
+   "announced": "2026-12-11",
+   "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
+   "authors": [
+    "Tarik Reza Toha",
+    "Gengwei Zhang",
+    "Zhenyu Wang",
+    "Tianlong Chen",
+    "Shahriar Nirjon"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Graphics (cs.GR)",
+    "Human-Computer Interaction (cs.HC)"
+   ],
+   "comments": "30 pages, 21 figures, including supplementary material",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15958v1",
+   "abstract": "Video is the most direct record of human activity, but cameras are often unwelcome in private spaces. We ask whether wearable sensors can produce video of a person in their own room with no camera at run time. Existing wearable methods either drift or cannot place the person in the room. We present AnchorPoser, which reads six body-worn tags, each recording inertial (IMU) motion and distances to fixed ultra-wideband (UWB) anchors. A physics-grounded denoiser keeps the sensor physics and corrects each tag's readings with a predicted uncertainty, and a per-tag tracker combines the corrected distances with the IMU's motion. A recurrent network then predicts the full-body pose and places the body around the waist tag's track, and the pose drives a 3D Gaussian avatar in a scan of the room. We collect W2V, a dataset of 264 sessions (1.6 h) from 13 subjects with wearable sensors, RGB-D video and a 3D scan of the room. AnchorPoser places the body 7.6 cm from the reference on W2V, against 11.6 cm for the best baseline, and processes each 30 Hz tick in 27.5 ms. It has the lowest placement and body-floor contact error on W2V and three public datasets with simulated anchors, and the lowest pose error in most cases. Its avatar matches the person in the real camera as closely as a render of the reference does. As the avatar shows none of the wearer's appearance, such video could support home rehabilitation and elder care.",
+   "affiliations": [
+    "University of North Carolina at Chapel Hill"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of North Carolina at Chapel Hill"
+   ],
+   "institution_ids": [
+    "0130frc33"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15958",
+   "pdf_url": "https://arxiv.org/pdf/2612.15958"
+  },
+  {
+   "arxiv_id": "2612.15965",
+   "announced": "2026-12-11",
+   "title": "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models",
+   "authors": [
+    "Zhengqing Wang",
+    "Samuel Li",
+    "Pujith Kachana",
+    "Jiahui Huang",
+    "Fuyang Zhang",
+    "Jiezhi Yang",
+    "Daniel Rebain",
+    "Prajwal Chidananda",
+    "Saurabh Nair",
+    "Matthew Brown",
+    "Yasutaka Furukawa"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "Project page: https://latent-attention.github.io/",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15965v1",
+   "abstract": "We propose Latent Attention Models, a novel self-supervised learning method for geometry- and motion-focused representations disentangled from appearance in videos. Going beyond latent action models (LAMs), we represent dense scene dynamics using a spatiotemporal array of latent tokens that directly encode the cross-frame attention maps computed in standard LAMs, thereby capturing dense correspondences. To prevent appearance leakage, we introduce two key techniques: asymmetric latent spaces between inverse and forward dynamics models, and appearance-free KQ attention for structure-appearance disentanglement. Under controlled evaluation settings, our approach outperforms leading self-supervised methods on nearly all geometry and motion benchmarks. On Sintel Final, we achieve competitive optical flow accuracy against state-of-the-art UFM with 444x fewer labeled training pairs, while reducing error by 29% under matched supervision. For camera pose estimation, our approach outperforms all existing state-of-the-art methods, including VGGT-Omega, on out-of-distribution hand-mounted camera videos. Our results position Latent Attention Models as a potential new paradigm for self-supervised representation learning focused on geometry and motion.",
+   "affiliations": [
+    "Wayve",
+    "Simon Fraser University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Wayve",
+    "Simon Fraser University"
+   ],
+   "institution_ids": [
+    null,
+    "0213rcc28"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15965",
+   "pdf_url": "https://arxiv.org/pdf/2612.15965"
+  },
+  {
+   "arxiv_id": "2612.15988",
+   "announced": "2026-12-11",
+   "title": "STAVL-MR: Statement Verification Pretraining for Brain MRI Vision-Language Models",
+   "authors": [
+    "Hannah Yun",
+    "Hyunwoong Kim",
+    "Taejin Jeong",
+    "Junhyun Park",
+    "Mingyeong Jeon",
+    "Seongeun Lee",
+    "Jonggwon Park"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15988v1",
+   "abstract": "Brain magnetic resonance imaging (MRI) reports describe multiple findings in lengthy narratives, where subtle changes in wording can lead to substantially different clinical interpretations. However, existing image-report models exhibit limited sensitivity to these semantic differences. In this paper, we present STAVL-MR (STAtement Verification Pretraining for Brain MRI Vision-Language Models), a two-stage framework that learns clinically meaningful distinctions through statement verification. The first stage jointly trains a report latent block and statement verifier on text alone to verify report statements, single-attribute counterfactuals, and cross-report statements against a report. The second stage employs a multi-sequence MRI encoder to predict report representations under latent alignment and supervision from the verifier, thereby preserving these clinical distinctions in visual features. We further introduce MR-RATE-cFact, a counterfactual zero-shot benchmark for evaluating sensitivity to changes in five clinical attributes: existence, laterality, location, signal, and size. Across multiple datasets, STAVL-MR outperforms baselines in zero-shot and downstream tasks, while analyses show improved sensitivity to subtle changes in clinical meaning. Code is available at https://github.com/deepnoid-ai/STAVL-MR.",
+   "affiliations": [
+    "DEEPNOID Inc., Seoul, South Korea"
+   ],
+   "author_affiliations": null,
+   "institutions": [
+    "DEEPNOID Inc."
+   ],
+   "institution_ids": [
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15988",
+   "pdf_url": "https://arxiv.org/pdf/2612.15988"
+  },
+  {
+   "arxiv_id": "2612.15991",
+   "announced": "2026-12-11",
+   "title": "Looking Outside the Box: Leveraging Context for Generative Super-Resolution",
+   "authors": [
+    "Asvin Kumar Venkataramanan",
+    "Abhiram Gnanasambandam",
+    "Abhinau K. Venkataramanan",
+    "Seok-Jun Lee",
+    "Hamid Rahim Sheikh"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Image and Video Processing (eess.IV)"
+   ],
+   "comments": "21 pages, 12 figures, 9 tables",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15991v1",
+   "abstract": "Modern smartphone cameras achieve wide zoom ranges by combining optical and digital zoom. In digital zoom, the region of interest (ROI) is cropped from the sensor-captured frame and processed through an image signal processing (ISP) pipeline to upsample it to the desired resolution. State-of-the-art super-resolution (SR) algorithms take the low-quality (LQ) output of this pipeline as input. However, the lack of access to the discarded pixels outside the ROI causes these algorithms to miss rich surrounding context that could guide reconstruction. To address this limitation, we propose a novel image SR pipeline — Looking Outside the Box (LOB-SR) — that co-designs the capture-time ISP and the post-processing algorithm to leverage the surrounding context. At capture time, our system preserves surrounding context. To jointly process the cropped LQ image and its surrounding context, we introduce LOB-Gen, a generative super-resolution method built on a custom multi-stream Diffusion Transformer (DiT) backbone and smart fractional positional IDs (SmartRoPE). LOB-Gen effectively utilizes the surrounding semantic and structural signals from the context. Through extensive synthetic experiments, we demonstrate the effectiveness of LOB-SR, showing marked improvements in no-reference metrics (MUSIQ, MANIQA, and CLIPIQA) alongside significant qualitative enhancements on real smartphone captures.",
+   "affiliations": [
+    "University of Texas at Austin",
+    "Samsung Research America"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    [
+     1
+    ],
+    null,
+    null
+   ],
+   "institutions": [
+    "University of Texas at Austin",
+    "Samsung"
+   ],
+   "institution_ids": [
+    "00hj54h04",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15991",
+   "pdf_url": "https://arxiv.org/pdf/2612.15991"
+  },
+  {
+   "arxiv_id": "2612.15996",
+   "announced": "2026-12-11",
+   "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+   "authors": [
+    "Sohyun An",
+    "Jieyu Lin",
+    "Anxhelo Diko",
+    "Ziyun Li",
+    "Vikas Natesh",
+    "Gianmarco Ottavi",
+    "Ennio Salemi",
+    "Cho-Jui Hsieh",
+    "Yuchen Cui",
+    "Chiao Liu",
+    "Barbara De Salvo",
+    "Stefano Ambrogio"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.15996v1",
+   "abstract": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose Edge-Expert VLA (EE-VLA), an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3% success rate with GR00T N1.7, compared with 66.1% for conventional processing and 51.2% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2% versus 45.2% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0% with EE-VLA, compared with 214.5% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+   "affiliations": [
+    "Meta Reality Labs",
+    "University of California, Los Angeles"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Meta",
+    "University of California, Los Angeles"
+   ],
+   "institution_ids": [
+    null,
+    "046rm7j60"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15996",
+   "pdf_url": "https://arxiv.org/pdf/2612.15996"
+  },
+  {
+   "arxiv_id": "2612.16016",
+   "announced": "2026-12-11",
+   "title": "CMRC: Consistent Multi-level Representation Calibration for Cross-Domain Zero-Shot Anomaly Detection",
+   "authors": [
+    "Hangxu Fang",
+    "Gui Wang",
+    "Jinjian Wu",
+    "Liyan An",
+    "Wanglong Lu",
+    "Hanli Zhao"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "Preprint version; published in Neurocomputing",
+   "journal_ref": "Neurocomputing, 2026, Article 135866",
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16016v1",
+   "abstract": "Zero-shot anomaly detection requires detecting anomalies in unseen target domains using only source-domain training data. While vision-language models provide a strong foundation, existing methods do not sufficiently address the systematic scale drift of decision signals across the pixel, image, and semantic levels under domain shift, which makes source-derived thresholds less reliable even when threshold-free metrics remain strong. To improve the effectiveness of transferring source-domain thresholds to unseen target domains, we propose Consistent Multi-Level Representation Calibration (CMRC) to enhance the cross-domain stability of multi-level representations. At the pixel level, a spectral representation calibrator suppresses frequency noise from domain shift by treating the patch token spectrum as a calibration target rather than a discriminative cue. At the image level, a dual-tier prototype reference memory provides a transferable normal reference using a shared global prototype bank and per-class residual banks. At the semantic level, a semantic retrieval prompt calibrator adapts class-conditioned prompts through learned offsets and retrieval-based interpolation for unseen categories. Experiments on 15 industrial and medical benchmarks demonstrate strong cross-domain detection performance and improved transferability of source-derived decision thresholds without target-domain recalibration.",
+   "affiliations": [
+    "College of Computer Science and Artificial Intelligence, Wenzhou University, Wenzhou, China",
+    "College of Computer Science and Software Engineering, Shenzhen University, Shenzhen, China",
+    "School of Computer Science, University of Nottingham, Nottingham, United Kingdom",
+    "School of Artificial Intelligence, Xidian University, Xi’an, China",
+    "AI/Analytics team at Nasdaq, St. John’s, Canada"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Wenzhou University",
+    "Shenzhen University",
+    "University of Nottingham",
+    "Xidian University",
+    "AI/Analytics team at Nasdaq"
+   ],
+   "institution_ids": [
+    "020hxh324",
+    "01vy4gh70",
+    "01ee9ar58",
+    "05s92vm98",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16016",
+   "pdf_url": "https://arxiv.org/pdf/2612.16016"
+  },
+  {
+   "arxiv_id": "2612.16032",
+   "announced": "2026-12-11",
+   "title": "CultureSim: Diverse Cultural Visual Generation via Perspective Simulation",
+   "authors": [
+    "Tianci Wu",
+    "Xiaolin Chen",
+    "Jinxin Guo",
+    "Han Liu",
+    "Yinwei Wei",
+    "Huaiwen Zhang",
+    "Mong-Li Lee",
+    "Wynne Hsu"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "26 pages, 19 figures, 5 tables, including supplementary material",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16032v1",
+   "abstract": "Cultural visual generation aims to generate images and videos that faithfully depict social activities in a target culture. Existing methods mainly focus on cultural faithfulness and tend to generate only the most typical form of an activity. However, the same activity often takes different forms across regions and social groups. To generate such diverse forms, we propose CultureSim, a multi-agent cultural simulation framework for diverse and faithful cultural visual generation. To support the simulation, we construct the Diverse Cultural Persona Dataset with 1,211 personas from 16 countries, where each persona is tied to a specific region and one category of cultural activities. Agents conditioned on these personas first describe the activity independently and then review the descriptions of one another, which yields a global description pool. CultureSim then identifies distinct scenes representing different forms of the activity and selects scene-specific descriptions through an optimization strategy. Finally, the selected descriptions are organized into scene graphs that capture element relationships and spatial arrangements, which are transformed into prompts for image and video generation. Extensive experiments demonstrate that CultureSim outperforms existing methods in both cultural faithfulness and generation diversity.",
+   "affiliations": [
+    "Inner Mongolia University",
+    "National University of Singapore",
+    "City University of Hong Kong",
+    "Shandong University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Inner Mongolia University",
+    "National University of Singapore",
+    "City University of Hong Kong",
+    "Shandong University"
+   ],
+   "institution_ids": [
+    null,
+    "01tgyzw49",
+    "03q8dnn23",
+    "0207yh398"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16032",
+   "pdf_url": "https://arxiv.org/pdf/2612.16032"
+  },
+  {
+   "arxiv_id": "2612.16033",
+   "announced": "2026-12-11",
+   "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+   "authors": [
+    "Chenxu Zhang",
+    "Yirui Yuan",
+    "Chenyang Zheng",
+    "Wolin Liang",
+    "Chen Li",
+    "Zhanpeng Jin",
+    "Yang Gao"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "34 pages, 14 figures, including Appendices A-C. Chenxu Zhang, Yirui Yuan, and Chenyang Zheng contributed equally and share first authorship",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16033v1",
+   "abstract": "Latent world models plan by predicting action outcomes, but in a new environment, physical properties such as mass and friction cannot be read from images, and predictions degrade. Existing adaptation methods can raise planning success without reliably using evidence from the current environment. We ask what a world model lacks. Analyzing trained models, we find that it lacks conditions, not laws: adjusting only the environment condition of a frozen predictor is comparable to retraining it and recovers the error reduction obtained with the true physical parameters, and the model's own local response to the condition indicates how to correct it. JaCA uses the model's Jacobian with respect to an environment latent to turn each prediction residual into a linear constraint, aggregates the constraints into a closed-form Gaussian estimate, and conditions the full nonlinear predictor on it. Training through this inference shapes the model's sensitivities for identification, without a separate context encoder or physical labels. The resulting adaptation is order-invariant and improves as evidence accumulates. Across Reacher, Two-Puck, PushT, and PointMaze, JaCA reaches mean planning success of 58.2% and 60.5% with two and four interactions, exceeding the strongest baseline by 7.9 and 9.6 points, respectively. With four interactions on Reacher, it recovers 96.6% of the prediction gain available with known physics.",
+   "affiliations": [
+    "South China University of Technology",
+    "Tianjin University of Technology"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    null,
+    null,
+    [
+     0,
+     1
+    ],
+    null,
+    null
+   ],
+   "institutions": [
+    "South China University of Technology",
+    "Tianjin University of Technology"
+   ],
+   "institution_ids": [
+    "0530pts50",
+    "00zbe0w13"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16033",
+   "pdf_url": "https://arxiv.org/pdf/2612.16033"
+  },
+  {
+   "arxiv_id": "2612.16052",
+   "announced": "2026-12-11",
+   "title": "ReSwap: Do Image Editing Judges Match Changes to the Request?",
+   "authors": [
+    "Sihyun Kim",
+    "Sanghyun Jo",
+    "Kyungsu Kim"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "53 pages, 12 figures, 34 tables. Project page: https://wannagetacat.github.io/ReSwap/",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16052v1",
+   "abstract": "Vision-language judges rank and train image editors. Since a good edit makes the requested changes and no others, a judge must match each change in the output to the request. ReSwap tests this by holding the output fixed and swapping the request, which turns the same change from requested to unrequested. Preservation scores built on one open base model meet four to twelve of ReSwap's twelve conditions. The one that meets all twelve agrees with experts less often than a count of changed pixels. The failure lies in the question and the labels, not the model. Asked about one change at a time, six open models pass the tests that their own ratings fail. An 8B judge trained on a larger model's ratings inherits their response to requested changes, whereas the same model trained on labels that count changed pixels outside the located request meets all twelve conditions. So does a judge that adds per-change verdicts to this count. Two public checkpoints trained with a reward that ignores unrequested changes alter nearly twice as much outside the request as before training. A second change inside the requested object remains open. We release the benchmark and all scores.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16052",
+   "pdf_url": "https://arxiv.org/pdf/2612.16052"
+  },
+  {
+   "arxiv_id": "2612.16058",
+   "announced": "2026-12-11",
+   "title": "Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs",
+   "authors": [
+    "Yelin Heo",
+    "Jin Hyun Kim",
+    "Sungeun Hong",
+    "Daekyum Kim"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "Project page available at https://mintlab.korea.ac.kr/point-or-abstain",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16058v1",
+   "abstract": "Part grounding requires locating specific object parts while recognizing when they cannot be visually grounded. Even when an object is visible, its queried part may be absent, occluded, or outside the image. However, existing part-pointing benchmarks primarily evaluate localizable parts, with limited assessment of part-level ungroundability. We introduce Open-Presence Part Grounding, requiring models to localize visually groundable parts and abstain otherwise. To support this task, we construct PartCan from PACO-LVIS, with human-verified part-ungroundability cases and matched test triplets spanning Part Groundability (PG), Object Ungroundability (OU), and Part Ungroundability (PU), sharing a common object-part query and a point-annotated support image. We further propose PAGER, a training-free method that builds on attention-correspondence-based point localization and combines an LVLM's Yes/No logit margin with candidate-level visual evidence for groundability-aware abstention. Evaluation on PartCan-Matched reveals substantial rejection gaps between object-absence and part-ungroundability, reaching 53.25 percentage points for SAMTok. Compared with POP + Margin Gate, PAGER improves positive pointing accuracy by 10.25 percentage points and the combined pointing-and-rejection score by 5.88 percentage points on PartCan-Matched using Qwen2.5-VL-7B.",
+   "affiliations": [
+    "Korea University",
+    "Sungkyunkwan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Korea University",
+    "Sungkyunkwan University"
+   ],
+   "institution_ids": [
+    "047dqcg40",
+    "04q78tk20"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16058",
+   "pdf_url": "https://arxiv.org/pdf/2612.16058"
+  },
+  {
+   "arxiv_id": "2612.16073",
+   "announced": "2026-12-11",
+   "title": "VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising",
+   "authors": [
+    "Mila Xu",
+    "Xiaotong Luo",
+    "Yuan Gao",
+    "Xin Jin",
+    "Wenjun Zeng"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Image and Video Processing (eess.IV)",
+    "Signal Processing (eess.SP)"
+   ],
+   "comments": "Accepted to AAAI 2027",
+   "journal_ref": null,
+   "venue": "AAAI 2027",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16073v1",
+   "abstract": "Real-world raw image denoising is challenging due to camera-dependent and spatially varying sensor noise. Since collecting paired noisy-clean raw images is costly, self-supervised approaches have emerged as promising solutions. Existing self-supervised raw denoising methods rely on fixed noise parameters or offline calibration, limiting their generalization to unseen imaging conditions. We propose a calibration-free test-time adaptation framework named VISTA for raw denoising, which adapts noise distributions during denoising without updating the denoiser. VISTA integrates a Dual-Green PG Estimation strategy for noise parameter estimation, a VST-based Test-Time Adaptation module for image-specific noise refinement, and an Adaptive Global-Local Parameter Fusion mechanism for spatially varying noise. Experiments on the real-world raw benchmarks SIDD and DND demonstrate that VISTA achieves higher average PSNR than existing methods without additional training data. Moreover, compared with existing TTA approaches, VISTA enables more efficient adaptation by optimizing only noise parameters during inference. The source code and pre-trained models are available at https://github.com/Shunhhhh/VISTA",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16073",
+   "pdf_url": "https://arxiv.org/pdf/2612.16073"
+  },
+  {
+   "arxiv_id": "2612.16076",
+   "announced": "2026-12-11",
+   "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+   "authors": [
+    "Yeyao Tao",
+    "Liaoyaqi Wang",
+    "Elias Stengel-Eskin",
+    "Hong Xu"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)",
+    "Computation and Language (cs.CL)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16076v1",
+   "abstract": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy Optimization (GRPO) training, the policy cites temporal segments alongside its answer, and a frozen evidence scorer evaluates them with two counterfactual rewards. The sufficiency reward favors segments that alone support the answer, and the necessity reward favors segments whose removal weakens support for the answer. Across grounded VideoQA, temporal grounding, and general VideoQA benchmarks, Video-CER improves localization without any temporal supervision: over the base model, grounded answer accuracy improves by 7.6 points on NExT-GQA and 7.2 points on ReXTime.",
+   "affiliations": [
+    "The Chinese University of Hong Kong",
+    "The University of Texas at Austin"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Chinese University of Hong Kong",
+    "University of Texas at Austin"
+   ],
+   "institution_ids": [
+    "00t33hh48",
+    "00hj54h04"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16076",
+   "pdf_url": "https://arxiv.org/pdf/2612.16076"
+  },
+  {
+   "arxiv_id": "2612.16083",
+   "announced": "2026-12-11",
+   "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+   "authors": [
+    "Hyomin Kim",
+    "Seohwan Yun",
+    "Ye Rin Kim",
+    "Donghwan Chi",
+    "Yongjin Kim",
+    "Doyup Lee",
+    "Sungwoong Kim"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16083v1",
+   "abstract": "Video generation agents decompose a script into shots and generate each shot with off-the-shelf image and video models, yet a single pass often fails to follow the script: requested objects are omitted, actions are left incomplete, and characters drift from their reference images. The same failure in the clip generated for a shot may stem from different inputs, such as the prompt, the reference images, or the keyframe, and the clip alone does not reveal which input is responsible. Existing approaches to correcting these failures either resample without revising the inputs, or revise the inputs but carry a single candidate from one round to the next. Since it is unknown in advance which correction will resolve a failure, several corrections have to be tried and their results kept. We present ShotFix, a training-free multi-agent framework that corrects each shot by a tree search over corrections. The search is carried out by four VLM-based agents, which evaluate clips, propose corrections, select which corrections to run, and connect the finalized shots. In specific, an Evaluator reports the failures of each clip. A Proposer expands a failed clip into several corrections, each revising a different input that may be at fault. Instead of running every correction, a Selector reasons over the global record of the tree to decide which ones to run. Finally, a Connector carries newly introduced objects, places, and lasting state changes to the following shots. Experiments on 30 multi-shot scripts show that ShotFix outperforms existing video generation agents in script following, cross-shot consistency, and motion quality.",
+   "affiliations": [
+    "Department of Artificial Intelligence, Korea University",
+    "Runway"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null
+   ],
+   "institutions": [
+    "Korea University",
+    "Runway"
+   ],
+   "institution_ids": [
+    "047dqcg40",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16083",
+   "pdf_url": "https://arxiv.org/pdf/2612.16083"
+  },
+  {
+   "arxiv_id": "2612.16092",
+   "announced": "2026-12-11",
+   "title": "MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment",
+   "authors": [
+    "Songxiao Yang",
+    "Pengyu Dai",
+    "Haolin Wang",
+    "Junmu Peng",
+    "Jian Song",
+    "Hongruixuan Chen",
+    "Shinya Takamaeda-Yamazaki",
+    "Yafei Ou"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "Accepted by AAAI 2027",
+   "journal_ref": null,
+   "venue": "AAAI 2027",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16092v1",
+   "abstract": "Plain radiography is widely used for musculoskeletal (MSK) assessment, including inflammatory joint-damage scoring, skeletal-maturity estimation, fracture characterization, and bone tumor evaluation. Unlike coarse abnormality recognition, these tasks require structured assessments that may combine localized findings, quantitative or ordinal estimates, multi-image comparison, and uncertainty-aware refusal. However, existing MSK imaging benchmarks mainly evaluate isolated prediction tasks, while current medical-agent benchmarks do not directly test whether agents can orchestrate imperfect image-analysis tools to produce standardized and auditable radiographic assessments. We introduce MSK-CRAFT, to our knowledge the first agent benchmark for structured MSK radiograph assessment using upper-extremity radiographs as a controlled MSK setting. MSK-CRAFT contains 18,351 question-answer pairs spanning five top-level tasks, 23 subtasks, and 27 raw question types, across five granularity levels (G0-G4), covering rheumatoid arthritis assessment using Sharp/van der Heijde (SvdH) scoring, bone-age assessment, fracture and bone tumor evaluation, and out-of-scope handling, with support for longitudinal and bilateral comparison. It provides 48 typed MCP-compatible tools with reliability information and a trace-grounded protocol for evaluating final accuracy, routing, tool use, calibration, refusal, and efficiency. Experiments on 574 expert-selected questions demonstrate the benefits of combining specialist perception with agent-mediated tool use, improving answer accuracy from 0.36 to 0.54 with the same Qwen3-VL backbone. Across ten tool-using agents, accuracy ranges from 0.47 to 0.58, with expected calibration error (ECE) values between 0.20 and 0.38. Further analysis identifies persistent limitations in evidence integration and case-level synthesis, even when agents have access to specialist tools.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16092",
+   "pdf_url": "https://arxiv.org/pdf/2612.16092"
+  },
+  {
+   "arxiv_id": "2612.16102",
+   "announced": "2026-12-11",
+   "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+   "authors": [
+    "Juhyung Ha",
+    "Yu Wang",
+    "Frangil M Ramirez",
+    "David J Crandall"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16102v1",
+   "abstract": "Speculative decoding accelerates autoregressive image generation by verifying several proposed tokens in a single forward pass. At the first rejection, standard speculative decoding commits a replacement and ends the pass because predictions for later positions were computed using the rejected token. We introduce Relaxed Resampling Speculative Decoding (RRSD), which uses visual token similarity to decide when verification can continue. RRSD draws replacement candidates from the target distribution and commits the first one sufficiently similar to the rejected token in the visual codebook. It then verifies later proposals using the predictions from the same pass, relaxing exact sampling from the target distribution. We evaluate RRSD with both self-speculative and draft-based decoding. On MS-COCO, self-speculative RRSD achieves speedups of 6.06× on LlamaGen-XL and 6.25× on Lumina-mGPT over standard autoregressive decoding. On LlamaGen-XL, all four image quality scores improve even though the target model assigns lower likelihood to the generated tokens. On Lumina-mGPT, prompt alignment and aesthetic quality remain comparable to autoregressive decoding, while preference scores decline.",
+   "affiliations": [
+    "Indiana University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Indiana University"
+   ],
+   "institution_ids": [
+    "01kg8sb98"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16102",
+   "pdf_url": "https://arxiv.org/pdf/2612.16102"
+  },
+  {
+   "arxiv_id": "2612.16106",
+   "announced": "2026-12-11",
+   "title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
+   "authors": [
+    "Peiran Peng",
+    "Zhenghao Hu",
+    "Shiqi Huang",
+    "Haolin Song",
+    "Runqin Xu",
+    "Pin Lv"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "accepted by AAAI2027",
+   "journal_ref": null,
+   "venue": "AAAI 2027",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16106v1",
+   "abstract": "Round-the-clock wide-area surveillance often requires detecting targets only a few pixels wide under varying illumination, motivating paired visible--thermal (RGBT) sensing. On a size-stratified benchmark, pooled AP can conceal whether an improvement delivers consistent gains across size bins or merely redistributes accuracy among them. In RGBT detectors, recovering detail attenuated by downsampling and deciding how much each stream should be trusted are often coupled in a single cross-modal module, whose placement is typically inherited from architectural convention. For such tiny targets, the two roles are better addressed at different locations: recoverable evidence is concentrated in shallow, high-resolution stages, whereas modality contributions can be modeled when the streams are combined. We therefore propose RECON, a REcover-and-COnvert Network that assigns these roles to two dedicated steps. Cross-Modal Spatial-Frequency Enhancement recovers attenuated detail after every backbone stage, selecting spatial kernels per channel and spectral transforms per frequency bin under joint bimodal guidance. Modality-Aware Residual Fusion then converts the recovered evidence at each merge by jointly recalibrating channels and learning spatially varying modality contributions. Both components are introduced through zero-initialized residual paths, preserving the baseline function at initialization. RECON reaches 48.2 AP$^{s}$ on RGBT-Tiny and achieves 57.4 AP$_{50}$ on RGBTDronePerson. It achieves strong performance across four RGBT benchmarks, covering both tiny-object and general-scale detection scenarios.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16106",
+   "pdf_url": "https://arxiv.org/pdf/2612.16106"
+  },
+  {
+   "arxiv_id": "2612.16110",
+   "announced": "2026-12-11",
+   "title": "Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution",
+   "authors": [
+    "Meiling Li",
+    "Pietro Bongini",
+    "Kai Zeng",
+    "Zhenxing Qian",
+    "Xinpeng Zhang",
+    "Benedetta Tondi",
+    "Mauro Barni"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "Under Review",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16110v1",
+   "abstract": "Passive synthetic image source attribution (SIA) seeks to identify the generating source from observable forensic evidence. However, source identity is hierarchical: an unseen generator instance may still belong to a known family and generation paradigm. Existing benchmarks primarily adopt fixed-granularity labels, limiting the evaluation of what remains attributable under source novelty. To address this gap, we introduce HieraSIA-Bench, comprising 1.828 million synthetic images from 183 generator instances across 54 families and 3 generation paradigms. Our hierarchical evaluation protocol distinguishes known instances (Known), unseen instances within known families (U-L3), and unseen families within known paradigms (U-L2). We systematically evaluate classifier-based and reference-based approaches under sample-only source access, assessing valid-ancestor identification, unknown-source rejection, full-path correctness, and cross-level prediction consistency. Experiments reveal that strong known-source identification does not guarantee reliable ancestor recovery: a classifier achieving 97.14% family-level accuracy on Known queries attains only 39.98% on U-L3. At a 95% known-validation acceptance target, its full-path correctness reaches only 7.81% on U-L3 and 11.22% on U-L2. Moreover, independently inferred reference-based predictions can be hierarchically inconsistent even when derived from shared evidence. These findings demonstrate that hierarchical attribution reliability cannot be adequately characterized by isolated identification and rejection metrics. The HieraSIA-Bench dataset is available here (https://huggingface.co/datasets/Meilinger00/HieraSIA-Bench).",
+   "affiliations": [
+    "Fudan University",
+    "University of Siena"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Fudan University",
+    "University of Siena"
+   ],
+   "institution_ids": [
+    "013q1eq08",
+    "01tevnk56"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16110",
+   "pdf_url": "https://arxiv.org/pdf/2612.16110"
+  },
+  {
+   "arxiv_id": "2612.16112",
+   "announced": "2026-12-11",
+   "title": "BRAVER: Animating RGB References into Reusable RGBA Videos",
+   "authors": [
+    "Mingwei Li",
+    "Shuning Chang",
+    "Yi Yang"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "Project page: https://longxiang-ai.github.io/BRAVER",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16112v1",
+   "abstract": "Creating reusable RGBA animations from RGB references requires preserving the intended foreground and its transparency while separating it from the surrounding background. We introduce BRAVER, to our knowledge the first unified framework for text-conditioned RGBA generation, RGB-image-guided animation, and foreground extraction from RGB videos without input mattes. We propose region-aware alpha supervision that combines opaque-core gradient regularization with Fine-grained Alpha Detail Enhancement (FADE) to suppress opacity artifacts while preserving fine boundaries and graded translucency. A pretrained video prior is adapted to this RGBA representation through shared adaptation and task modulation. Background-diverse reference training pairs composited RGB inputs with their original RGBA targets, encouraging foreground preservation across varying backgrounds without a separate output-matting stage. We curate AlphaElements, with approximately 240K videos for reconstruction training and a 60K-pair video-text subset for conditional generation. Our VAE improves reconstruction PSNR over Wan-Alpha, and BRAVER leads the evaluated baselines on most text- and image-conditioned metrics. A direct alpha evaluation on 300 text prompts finds edge defects in 2.3% of its outputs, versus 20.3% for RGB generation followed by matting, and on 500 video cases it reduces alpha MAD by 66.9% and background leakage by 65.5% over the best baseline.",
+   "affiliations": [
+    "Zhejiang University",
+    "ByteDance Inc"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University",
+    "ByteDance"
+   ],
+   "institution_ids": [
+    "00a2xv884",
+    "04m8av638"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16112",
+   "pdf_url": "https://arxiv.org/pdf/2612.16112"
+  },
+  {
+   "arxiv_id": "2612.16118",
+   "announced": "2026-12-11",
+   "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+   "authors": [
+    "Zhongxiang Xie",
+    "Shuangxi Miao",
+    "Pinzhou Guan",
+    "Yelu Zeng",
+    "Wei Su",
+    "Jianxi Huang",
+    "Pedram Ghamisi",
+    "Jón Atli Benediktsson",
+    "Jing Yao"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "13 pages, 5 figures, 7 tables",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16118v1",
+   "abstract": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented framework that enhances semantic grounding and asymmetric change perception for trustworthy change captioning. Specifically, TrustCC mines scene-level semantic priors from bi-temporal images via a vision-language foundation model (VLM) and grounds them into visual features to alleviate semantic ambiguity. It further introduces a semantic-guided asymmetric change perception operator that decomposes temporal differences into \"addition\" and \"removal\" streams for more explicit transition modeling. A visual-semantic fusion decoder then adaptively integrates cross-modal contexts for caption generation. Crucially, we adapt Caption Hallucination Assessment with Image Relevance (CHAIR) to the RSICC evaluation protocol for reference-based object hallucination assessment, complementing conventional captioning metrics. Extensive experiments on LEVIR-CC and WHU-CDC demonstrate that TrustCC achieves competitive scores of 79.79 and 88.91 on the unified captioning metric $S_m^*$, while reducing instance-level $CHAIR_i$ to 8.72% and 10.87%, respectively. Code and weights will be available at https://github.com/zxXie-Air/TrustCC after a possible publication.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16118",
+   "pdf_url": "https://arxiv.org/pdf/2612.16118"
+  },
+  {
+   "arxiv_id": "2612.16135",
+   "announced": "2026-12-11",
+   "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model",
+   "authors": [
+    "Sichen Zhu",
+    "Leslie Famularo",
+    "Andrea Fanelli"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Sound (cs.SD)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16135v1",
+   "abstract": "Reinforcement learning (RL) with reward models improves pretrained image and video generative models, but a general-purpose video-to-audio (V2A) generative model must serve various audio domains that may disagree on what to reward. Some rewards apply to only one audio domain. A shared reward can be valued in opposite directions in different domains. Domains also need different amounts of RL training. We introduce AudioMixdown, a post-training recipe built on this observation and the final video-to-audio model it produces. We train one expert per audio domain from the same pretrained weights, each with diffusion RL on its own mix of general and domain-specific rewards, and keep a checkpoint at its own step. We then distill the domain experts into a single student model by routed on-policy distillation: the student generates its own samples and, at every sampler timestep, matches the velocity of the expert for each sample's domain. In our experiments, the distilled model preserves most of the experts' gains in their domains, resulting in a unified model that improves on the base model in every expert's audio domain. We apply the proposed recipe to AudioX for sound effects, instrument music, and background music video-to-audio generation, exploring an effective recipe to keep RL affordable on the 2.2B-parameter model. The resulting AudioMixdown model improves on its base model on almost every metric in each input mode, including metrics never used as rewards, and outperforms PrismAudio, the prior RL-trained video-to-audio model, on most evaluation metrics.",
+   "affiliations": [
+    "Georgia Institute of Technology",
+    "Dolby Laboratories"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Georgia Institute of Technology",
+    "Dolby Laboratories"
+   ],
+   "institution_ids": [
+    "01zkghx44",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16135",
+   "pdf_url": "https://arxiv.org/pdf/2612.16135"
+  },
+  {
+   "arxiv_id": "2612.16139",
+   "announced": "2026-12-11",
+   "title": "MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction",
+   "authors": [
+    "Sk. Sabit Bin Mosaddek",
+    "Jai Nilesh Vasi",
+    "Akshat Dave"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "Project page: https://sa011.github.io/MirR3R/",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.16139v1",
+   "abstract": "A pixel on a mirror is not one 3D point but three: the mirror surface, the virtual object behind it, and the real object it reflects. Yet feed-forward 3D models output only one point per pixel, so they read the mirror as a portal or as a poster. We introduce MirR3R, a plug-and-play method that makes any feed-forward 3D model mirror-aware through fine-tuning with two-pass inference. The first pass reads the mirror as a portal and predicts the transmitted points behind it. With the mirror masked, the second pass reads it as a poster and predicts the mirror points. Reflecting the transmitted points across the mirror plane gives the reflected points. We build MirRooms-Syn, which procedurally places mirrors in indoor scenes for training, and MirRooms-Real, which scans each real room twice, with the mirror exposed and covered, for evaluation. Across single-view, pair-view, and multi-view models, MirR3R reduces the combined relative depth error by 60-92% on synthetic and real data, while mostly preserving performance on scenes without mirrors. Project page: https://sa011.github.io/MirR3R/",
+   "affiliations": [
+    "Stony Brook University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Stony Brook University"
+   ],
+   "institution_ids": [
+    "05qghxh33"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16139",
+   "pdf_url": "https://arxiv.org/pdf/2612.16139"
+  },
+  {
+   "arxiv_id": "2612.15512",
+   "announced": "2026-12-11",
+   "title": "Caught on Camera: Toward Evaluating and Defending On-screen Deepfakes With Mobile and Wearable Camera Devices",
+   "authors": [
+    "Shuhao Zhang",
+    "Pai Zheng",
+    "Yuanzhe Yang",
+    "Qinhong Jiang",
+    "Yan Long"
+   ],
+   "primary_subject": "Computers and Society (cs.CY)",
+   "subjects": [
+    "Computers and Society (cs.CY)",
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "29 pages,7 figures,RAID2026",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "cs.CY",
+   "html_url": "https://arxiv.org/html/2612.15512v1",
+   "abstract": "Existing deepfake detection is assumed to operate solely in the digital regime where the detector has direct access to generated fake media files. This paper investigates an emerging new threat model in the mobile and wearable computing era, where users encounter and verify suspicious content displayed on adversary-controlled screens through smartphone and smart glasses cameras. Failure or unreliable detection of on-screen in public settings could amplify misinformation and mislead high-stakes decision-making. Given this gap of display-recapture deepfake detection model, which has received limited systematic investigation, we present a large-scale measurement of display-mediated deepfake attacks across 103 recaptured experimental configurations, spanning two smartphones, two smart-glasses devices, six public display devices, and variations in viewing distance, angle, lighting, and other impactful imaging conditions. Tests with three most representative deepfake detectors on the Celeb-DF-v2 subset reveal significant detection performance degradation, sometimes down to random guesses. Based on controlled factor analysis and empirical modeling, we develop a Caught-on-Camera mitigation pipeline as a plug-and-play, selective data augmentation module that is capable of enhancing any existing detectors without collecting display and camera-specific data. Evaluation on 29,900 physically collected images shows an average accuracy increase from 65.6% to 89.5% on even the least robust detector. We further highlight the remaining gaps, such as unique time-varying color patterns of conference room projector images that lend adversaries extra advantages and require follow-up dedicated defensive research. In summary, we intend for this work to serve as a wake-up call for defensive attention to display-mediated deepfake threats in public-communication settings.",
+   "affiliations": [
+    "The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China",
+    "National University of Singapore, Singapore",
+    "The Hong Kong Polytechnic University, Hong Kong SAR, China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "National University of Singapore",
+    "Hong Kong Polytechnic University"
+   ],
+   "institution_ids": [
+    "050h0vm43",
+    "01tgyzw49",
+    "0030zas98"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15512",
+   "pdf_url": "https://arxiv.org/pdf/2612.15512"
+  },
+  {
+   "arxiv_id": "2612.15560",
+   "announced": "2026-12-11",
+   "title": "Evaluating the Impact of Gender on Facial Expression Recognition",
+   "authors": [
+    "Abdul-Qadir Mohammed",
+    "Mustafa Atay"
+   ],
+   "primary_subject": "Computers and Society (cs.CY)",
+   "subjects": [
+    "Computers and Society (cs.CY)",
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "IEEE SoutheastCon 2025",
+   "journal_ref": "SoutheastCon 2025, Concord, NC, USA, 2025, pp. 906-911",
+   "venue": null,
+   "cross_list_from": "cs.CY",
+   "html_url": null,
+   "abstract": "Facial expression recognition (FER) is a critical technology with applications in healthcare, security, and media. However, variations in facial images and biased datasets, particularly concerning gender, often lead to inconsistent predictions. This research evaluates the impact of gender on FER using five deep learning models: Sequential, ResNet-50, DenseNet, MobileNetV2, and InceptionV3. These models were trained and tested on male-only, female-only, and mixed datasets to identify gender bias, determine which algorithms mitigate bias most effectively, and understand which facial expressions are more susceptible to bias. The study employs bias measures like accuracy difference, F-1 score difference and disparate impact. The findings aim to contribute to the development of fairer and more accurate FER systems by addressing gender bias and improving recognition across diverse demographic groups.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15560",
+   "pdf_url": "https://arxiv.org/pdf/2612.15560"
+  },
+  {
+   "arxiv_id": "2612.15572",
+   "announced": "2026-12-11",
+   "title": "DSTFT: A Dual-Stream Time-Frequency Transformer for EEG-Based Alzheimer's and Frontotemporal Dementia Detection",
+   "authors": [
+    "Narendra Natha Mishra",
+    "Yashwant Gutulla",
+    "Gourav Siddhad"
+   ],
+   "primary_subject": "Signal Processing (eess.SP)",
+   "subjects": [
+    "Signal Processing (eess.SP)",
+    "Artificial Intelligence (cs.AI)",
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "7 pages, 1 figure",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "eess.SP",
+   "html_url": "https://arxiv.org/html/2612.15572v1",
+   "abstract": "Differentiating Alzheimer's disease (AD) from frontotemporal dementia (FTD) is a clinical priority because their long-term prognoses and pharmacological interventions differ, yet their early cognitive and electrophysiological signatures overlap. Electroencephalography (EEG) is a non-invasive, low-cost modality well suited to support differential screening, but most deep architectures for EEG either operate in the temporal or the spectral domain, not both. We propose the Dual-Stream Time-Frequency Transformer (DSTFT), a compact architecture that processes raw EEG and its logarithmic magnitude spectrum through two parallel convolutional branches, fuses the resulting features with a learned multiplicative gating mechanism, and refines the joint representation with a two-layer pre-norm Transformer encoder. Training-time band-specific spectral noise injection perturbs FFT-bin-fraction-defined partitions of the EEG spectrum with magnitudes scaled by cumulative-FFT-bin fraction, encouraging representations that are invariant to plausible spectral variation. We evaluate DSTFT against EEGNet, ShallowFBCSPNet, and EEGConformer under strict subject-independent 5-fold cross-validation on the public ADFTD dataset across four binary classification tasks. DSTFT, with 9,762 parameters, attains the highest accuracy on the two clinically most demanding tasks: AD vs FTD (59.68 +- 4.82%) and Dementia vs Control screening (73.32 +- 4.96%), while being 3 to 9 times smaller than the CNN and Transformer baselines, respectively.",
+   "affiliations": [
+    "School of Computer Science and Information Technology, Symbiosis University of Applied Sciences, Indore, 453112, India",
+    "Department of Computer Science and Engineering, Indian Institute of Technology, Roorkee, 247667, India"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Symbiosis University of Applied Sciences",
+    "Indian Institute of Technology Roorkee"
+   ],
+   "institution_ids": [
+    "03t7n7h72",
+    "00582g326"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15572",
+   "pdf_url": "https://arxiv.org/pdf/2612.15572"
+  },
+  {
+   "arxiv_id": "2612.15587",
+   "announced": "2026-12-11",
+   "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
+   "authors": [
+    "Lakmali Nadeesha Kumari Rathukohe Mudiyanselage",
+    "Jiangyue Zhu",
+    "Yuriko Katsumata",
+    "David W. Fardo",
+    "Ryan K. Shahidehpour",
+    "Sen-Ching S. Cheung",
+    "Peter T. Nelson"
+   ],
+   "primary_subject": "Populations and Evolution (q-bio.PE)",
+   "subjects": [
+    "Populations and Evolution (q-bio.PE)",
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Neurons and Cognition (q-bio.NC)"
+   ],
+   "comments": "44 pages, 7 figures, 5 tables; includes supplementary material. Regional lesion measures derived from whole-slide image analysis; introduces CONTINUUM, a variational subtype-and-stage model. Code: https://github.com/lakmali240/continuum",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "q-bio.PE",
+   "html_url": "https://arxiv.org/html/2612.15587v1",
+   "abstract": "The anatomical pattern of Alzheimer's disease neuropathologic change (ADNC) varies from person to person, yet the genetic factors influencing the distribution of neocortical ADNC remain poorly understood. We analyzed Aβ amyloid plaque and neurofibrillary tangle (NFT) densities in eight brain regions from the University of Kentucky Alzheimer's Disease Research Center, and correlated the results with ADNC-associated gene variants. In a discovery cohort (n = 259) with ADNC lesions quantified by digital image analysis, an unsupervised subtype-and-stage model, blind to genetic and clinical data, identified five subgroups based on regional distribution of NFTs. A non-overlapping validation cohort (n = 226), with lesions scored by manual counts, showed a similar structure with a five-subgroup model. Two subgroups in the discovery cohort showed varying neocortical NFT distributions, either occipital-biased (n = 50) or frontal-biased (n = 34), a contrast not seen for Aβ plaques. A comparison of these groups across 19 ADNC-associated single nucleotide polymorphisms (SNPs) nominated four SNP candidates in the discovery cohort for group-level allelic differences. Of these, the genotype distribution of SNP rs7384878 (in a gene-dense region near PILRB and SPDYE3, on Chr. 7) also differed between frontal- and occipital-biased cases in the validation cohort (Bonferroni-corrected p = 0.0019). Dosage of the A allele of SNP rs12590654 (within SLC24A4, on Chr. 14) was higher in frontal-biased cases in both cohorts (validation p = 0.037, nominal; pooled Bonferroni-corrected p = 0.0081). We conclude that common genetic variation may influence the neocortical distribution, and not only the presence, of NFT pathology.",
+   "affiliations": [
+    "Department of Electrical and Computer Engineering, University of Kentucky, Lexington, KY 40506, USA",
+    "Sanders-Brown Center on Aging, University of Kentucky, Lexington, KY 40536, USA",
+    "Division of Biomedical Informatics, University of Kentucky, Lexington, KY 40536, USA",
+    "Department of Biostatistics, University of Kentucky, Lexington, KY 40536, USA",
+    "Department of Pathology and Laboratory Medicine, University of Kentucky, Lexington, KY 40536, USA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "institutions": [
+    "University of Kentucky",
+    "University of Kentucky",
+    "University of Kentucky",
+    "University of Kentucky",
+    "University of Kentucky"
+   ],
+   "institution_ids": [
+    "02k3smh20",
+    "02k3smh20",
+    "02k3smh20",
+    "02k3smh20",
+    "02k3smh20"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15587",
+   "pdf_url": "https://arxiv.org/pdf/2612.15587"
+  },
+  {
+   "arxiv_id": "2612.15943",
+   "announced": "2026-12-11",
+   "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+   "authors": [
+    "Amirhossein Abaskohi",
+    "Yuhang He",
+    "Neel Joshi",
+    "Peter West",
+    "Giuseppe Carenini",
+    "Vibhav Vineet"
+   ],
+   "primary_subject": "Computation and Language (cs.CL)",
+   "subjects": [
+    "Computation and Language (cs.CL)",
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "cs.CL",
+   "html_url": "https://arxiv.org/html/2612.15943v1",
+   "abstract": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at the start but afterwards only around the agent, a few latents are carried across moves as a memory, and reinforcement learning refines the agent on its own play. On harder puzzles unseen in training, PLAR with Qwen3-VL-4B reaches 60% success with only 10 latents per move, versus 49% for action-only fine-tuning and 32% for a text world model writing 486 tokens per move, and outperforms latent reasoning without step targets (e.g., Coconut) and latents that predict future screen features, across five models from three families. With the same number of latents, the gain comes from looking ahead: latents that only encode the current board help little, and success grows with more lookahead steps at test time. On memory puzzles, the memory raises success from 34% to 72% over the same training without it, and reinforcement learning lifts the harder puzzles from 60% to 67%.",
+   "affiliations": [
+    "The University of British Columbia"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of British Columbia"
+   ],
+   "institution_ids": [
+    "03rmrcq20"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.15943",
+   "pdf_url": "https://arxiv.org/pdf/2612.15943"
+  },
+  {
+   "arxiv_id": "2612.16143",
+   "announced": "2026-12-11",
+   "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+   "authors": [
+    "Hyeonbeom Choi",
+    "Daechul Ahn",
+    "Taewook Kang",
+    "Jonghyun Choi"
+   ],
+   "primary_subject": "Robotics (cs.RO)",
+   "subjects": [
+    "Robotics (cs.RO)",
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "Project page: https://hyeonbeomchoi.github.io/projects/vsas/",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "cs.RO",
+   "html_url": null,
+   "abstract": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from failures typically rely on auxiliary models, labeled failure data, or repeated policy forward passes, limiting their practicality at deployment. In such loops, we instead look inside the policy and observe that its visual state and action-related visual attention jointly change little across decisions, a phenomenon we coin Visual State-Attention Stagnation (VSAS). Building on this, we propose a training-free failure detector that accumulates a per-decision VSAS score over time and raises a failure alarm when VSAS persists. To break these loops, we further propose AVS (Amplified Visual State), a training-free method that amplifies the small differences in the visual state, gated by the stagnation score, aiming to make the outcome of the policy's attempts stand out and shift its attention and, with it, its action. Experiments with four VLA policies show that our detector outperforms existing failure detectors, including training-based ones, and that AVS improves task success in in-distribution and out-of-distribution settings and on a real robot, rivaling training-based mitigation methods, both with a single forward pass per decision.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-11"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.16143",
+   "pdf_url": "https://arxiv.org/pdf/2612.16143"
+  }
+ ]
+}

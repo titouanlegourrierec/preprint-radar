@@ -3097,11 +3097,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "16 pages, 14 figures. Code and data: https://github.com/Jamekais/SAGE",
+   "comments": "16 pages, 14 figures. Updated CRediT contribution statements for all authors; scientific content and results unchanged. Code and data: https://github.com/Jamekais/SAGE",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11022v1",
+   "html_url": "https://arxiv.org/html/2612.11022v2",
    "abstract": "Visual reinforcement learning often suffers from poor sample efficiency because extracting control-relevant features from high-dimensional images is difficult. Simulator-provided physical state vectors can support training even when the deployed policy must act from images alone. We propose State-Assisted Guidance for Efficient visual reinforcement learning (SAGE), which uses these vectors to improve visual representation and policy learning. Asymmetric contrastive learning aligns visual features with state features, while auxiliary dynamics and reward prediction regularize both encoders. A jointly trained state-based teacher provides action targets for policy distillation and value targets for a separate visual critic. SAGE progressively increases the visual student's share of environment interaction, reducing the distribution mismatch between teacher-assisted data collection and vision-only deployment. Experiments on the DeepMind Control Suite, Meta-World, and Adroit show improved sample efficiency and final performance over the evaluated visual reinforcement learning baselines. Comparisons with state-assisted methods and component ablations support the coordinated use of representation, action, and value guidance with progressive policy handover. Only the image encoder and visual actor are required at evaluation time.",
    "affiliations": [
     "Beijing Institute of Technology, 5 Zhongguancun South Street, Haidian District, Beijing, 100081, China",
@@ -5535,7 +5535,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10485v1",
+   "html_url": "https://arxiv.org/html/2612.10485v2",
    "abstract": "Molecular property predictors typically encode the final structure of a molecule. MolREA adds reaction context to this representation at prediction time. During pretraining, its reaction branch learns to predict descriptor differences in recorded reactant-product pairs. For each target molecule, one-step retrosynthesis provides candidate precursors. The final predictor combines their features and task-adapted reaction signals with the product embedding. On QM9, MolREA reduces RMSE in 58 of 60 encoder-property pairs, with a mean relative reduction of 28.8%. It ranks first by mean performance among the compared models on four of seven MoleculeNet tasks. Across all five evaluated MoleculeACE datasets, MolREA yields lower RMSE on activity-cliff molecules than the three reaction-aware baselines.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5862,22 +5862,24 @@
    "authors": [
     "Minjie Chen",
     "Jiawei Xin",
-    "Chengfeng Wu"
+    "Chengfeng Wu",
+    "Linzhu Li"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "29 pages (23 pages main text and references, 6 pages supplementary material), 9 figures. Code and reproducibility benchmark: https://github.com/whiteicey/welllog-reservoir-hybrid",
+   "comments": "26 pages (21 pages main text and references, 5 pages supplementary material), 9 figures. v2: added Section 4 specifications, and refined prose and figures. Code: https://github.com/whiteicey/welllog-reservoir-hybrid",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10411v1",
+   "html_url": "https://arxiv.org/html/2612.10411v2",
    "abstract": "Predicting petrophysical reservoir properties from wireline logging curves is challenging due to co-existing continuous regression targets, discrete default-state boundaries, and asymmetric operational tolerance metrics where standard squared-error loss diverges from industrial utility. We investigate a modular framework coupling target-specific gradient-boosted trees, whole-well deep sequence networks, conditional distribution estimation, and metric-aligned action decoding. Across two offline benchmarks, the public North Sea Volve/PDDA dataset (9 training, 4 test wells) and an internal industrial dataset (80 training, 10 blind wells), the methods show distinct representation regimes. On Volve, a target-specific tree with a joint water-saturation gate attains a pooled RMSE of 0.10619, outperforming the five-log random-forest baseline (0.11082) and an 18-stage dual-backbone sequence chain trained from scratch (0.14695). On the internal benchmark, hierarchical tree-sequence fusion elevates the five-fold well-grouped composite score from 80.88 to 81.63. Controlled leave-one-module-out ablations, factorial interaction tests, and sensitivity sweeps under frozen base learners confirm that gains are target-dependent: sequence models add vital context across thin beds (below 0.5 m), lithologic transitions, and fluid boundary gates, yet contribute zero gain to continuous porosity regression in homogeneous intervals, while the full sequence pipeline fails to transfer to the small public set. Grounded across 94 boreholes, this study establishes metric-aligned decoding and complementary fusion as conditionally robust strategies while delineating explicit transfer boundaries for deep sequence architectures.",
    "affiliations": [
     "PetroChina Southwest Oil & Gasfield Company, Chengdu, 610051, China",
-    "China Telecom Corporation Limited Beijing Branch, Beijing, China"
+    "China Telecom Corporation Limited Beijing Branch, Beijing, China",
+    "Civil, Urban & Environmental Engineering Department, New York University, 6 MetroTech Center, Brooklyn, NY, 11201, USA"
    ],
    "author_affiliations": [
     [
@@ -5888,13 +5890,18 @@
     ],
     [
      0
+    ],
+    [
+     2
     ]
    ],
    "institutions": [
     "PetroChina Southwest Oil & Gasfield Company",
-    "China Telecom Corporation Limited Beijing Branch"
+    "China Telecom Corporation Limited Beijing Branch",
+    "New York University"
    ],
    "institution_ids": [
+    null,
     null,
     null
    ],
@@ -5902,11 +5909,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-08"
+     "at": "2026-12-11"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-09"
+     "at": "2026-12-11"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.10411",
@@ -17028,7 +17035,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.11249v1",
+   "html_url": "https://arxiv.org/html/2612.11249v2",
    "abstract": "Benchmarks of abstract reasoning, like ARC-AGI or ConceptARC, express concepts such as counting or ordering through rules that transform integer grids, usually rendered as colored grids. These concepts also arise in everyday life images, where objects and their relationships may make the underlying rules easier to formulate. Therefore, we test whether photorealistic analogies can help large reasoning models solve abstract reasoning tasks. For that purpose, we design Photo-ConceptARC, a human-reviewed photorealistic adaptation of all 160 ConceptARC tasks. Then, we vary the support examples shown to four open-weight reasoning models, ask them to infer the rule underlying the tasks, and to apply their rules to held-out integer-grid queries. We found that adding our photos to integer-grid supports improves exact query accuracy for all four models, and that combining integer grids, rendered grids, and photos gives the highest performance for the best three models. To examine what models infer from photos alone, we asked human raters to assess their rules. They judged a vast majority of the rules consistent with the support examples and, in an exploratory automated evaluation of photorealistic queries, we found that models have significant visual analogical reasoning capabilities, although there is room for improvement in both the models and the evaluation process. All in all, by expressing the same tasks as grids and everyday scenes, Photo-ConceptARC makes it possible to study how the way a problem is presented shapes both the rules models infer and the tasks they solve. The dataset is available on Hugging Face at https://huggingface.co/datasets/AdrienDeliege/Photo-ConceptARC .",
    "affiliations": [
     "University of Liège",
@@ -23296,11 +23303,11 @@
     "Information Retrieval (cs.IR)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "To appear in NeurIPS 2026. Project page: https://minghongfang.com/paper/matracer/",
+   "comments": "Accepted at NeurIPS 2026. Project page: https://minghongfang.com/paper/matracer/",
    "journal_ref": null,
    "venue": "NeurIPS 2026",
    "cross_list_from": "cs.CR",
-   "html_url": "https://arxiv.org/html/2612.09438v1",
+   "html_url": "https://arxiv.org/html/2612.09438v2",
    "abstract": "LLM-based multi-agent systems extend single agents with role specialization and inter-agent communication, but they also expand the attack surface: an attacker can compromise an externally writable module of one agent, and the malicious payload may propagate across communication hops before some downstream agent invokes an attacker-chosen tool. Existing defenses against such attacks can often be circumvented by stronger or adaptive attacks, which motivates a complementary forensic capability that traces an incorrect tool invocation back to its root cause. We formulate this task as three-level forensic localization, where the goal is to jointly identify the source agent that the attacker compromises, the specific module of this agent that is exploited, and the exact units inside this module carrying the malicious payload. To enable systematic evaluation, we construct MAFL-Bench, the first forensic localization benchmark for LLM-based multi-agent systems, which spans three application scenarios, four communication structures, and twelve attack instances, with 21,200 interaction logs annotated at the agent, module, and unit levels. We further propose MATracer, a black-box forensic framework that resolves the three-level attribution through a coarse-to-fine cascade driven by log-likelihood queries on a proxy LLM, progressively localizing the source agent, the compromised module, and the contaminated units. Extensive experiments show that MATracer accurately localizes the attack across diverse multi-agent settings, outperforms ten baselines on nearly every configuration and attack, and remains robust under adaptive attacks. Our code and data are available at https://github.com/kalis757/MAFL-Bench.",
    "affiliations": [
     "University of Louisville",

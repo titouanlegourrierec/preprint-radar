@@ -1290,7 +1290,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.06207v1",
+   "html_url": "https://arxiv.org/html/2612.06207v2",
    "abstract": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further substantiating our principle.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2883,11 +2883,12 @@
     "Zheng Zhang",
     "Yiyi Yao",
     "Feng Tang",
-    "Siyu Chen",
-    "Yujin Wang",
     "Luning Wang",
     "Shiao Xie",
+    "Siyu Chen",
+    "Yujin Wang",
     "Jin Bu",
+    "Jianwei Lv",
     "Bo Yuan"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -2900,12 +2901,15 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05874v1",
+   "html_url": "https://arxiv.org/html/2612.05874v2",
    "abstract": "Skin diseases are common, and patients often assess skin lesions themselves before deciding whether to seek medical care. We frame this initial assessment as a set of closed-ended questions about a dermatological photograph, each requiring an answer together with an associated confidence. In this work, we present Cutivis, the first decision model specialized for dermatology. It is obtained by further post-training JEV-27B-VL, a decision model built on the Qwen3.8-27B backbone. For each user-submitted image-based query, Cutivis computes a probability distribution over the candidate answers in a single causal forward pass. We evaluate Cutivis on six question types built from Derm1M: three in a multiple-choice format and three in a yes/no format. Extensive experiments demonstrate that our Cutivis achieves the highest overall accuracy in both formats and the best calibration across all reported calibration metrics. Moreover, under an answer-or-defer rule, Cutivis answers only the 50% of multiple-choice questions for which its predictions have the highest confidence, achieving 98.96% accuracy on this subset. For the remaining questions, it recommends clinical consultation. These findings suggest that confidence-guided responses could support dermatological triage and help patients with mild skin conditions assess and manage their symptoms.",
    "affiliations": [
     "Baidu"
    ],
    "author_affiliations": [
+    [
+     0
+    ],
     [
      0
     ],
@@ -2953,11 +2957,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-04"
+     "at": "2026-12-11"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-04"
+     "at": "2026-12-11"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.05874",
@@ -4361,7 +4365,7 @@
   {
    "arxiv_id": "2612.05650",
    "announced": "2026-12-04",
-   "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+   "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA",
    "authors": [
     "Aniello Raffaele Patrone"
    ],
@@ -4371,11 +4375,11 @@
     "Machine Learning (cs.LG)",
     "Robotics (cs.RO)"
    ],
-   "comments": "11 pages, 5 figures, 5 tables. Code, configurations and per-episode results: https://github.com/nellopai/pusht-vla",
+   "comments": "15 pages, 6 figures, 6 tables. v2 adds a second task (ALOHA transfer cube) and an analysis of image resolution and blur",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05650v1",
+   "html_url": "https://arxiv.org/html/2612.05650v2",
    "abstract": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA (450M parameters) with Diffusion Policy trained from scratch on PushT, using 100 evaluation episodes on fixed start positions, three training seeds for every headline configuration and paired significance tests. The answer depends on what is held equal and on how each method is configured. At equal training steps SmolVLA wins clearly (42% vs. 10% success) and needs fewer demonstrations. Its default recipe, however, keeps the vision encoder frozen: it collapses under pixel noise and without its training instruction, and at equal training compute Diffusion Policy matches it. Adapting only the vision encoder makes SmolVLA the most accurate and most robust policy in our study (68% success, 54-61% under perturbations) and at least as good as Diffusion Policy at equal compute. Conversely, Diffusion Policy's apparent inference cost disappears with a 10-step DDIM sampler (212 ms per action chunk on a laptop GPU). We release code, configurations and per-episode results.",
    "affiliations": [
     "Independent Researcher"
@@ -10581,7 +10585,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05038v1",
+   "html_url": "https://arxiv.org/html/2612.05038v2",
    "abstract": "Autonomous-driving vision-language models (VLMs) increasingly answer 3D spatial queries, yet existing benchmarks equate absent surface returns with empty space and conflate geometric occlusion, occluded-zone occupancy risk, and model predictive uncertainty. Across 4,649 SemanticKITTI SSC keyframes, we audit 36,134 diagnostic QA pairs and build OccReason-KITTI-Clean (21,049 train / 4,716 Val 08) with single-scan visible anchors, chance-level text/letter probes, and 1:1 matched-occluded-zone occupancy tests (ENV), where 10-feature geometric rules reach 54.68% AUROC. We propose Dual-Head QG-3DGC, uniting 3D frustum completion, paraxial Beer-Lambert attenuation, Metric 3D RoI context-halo pooling, stop-gradient heads, and a 36-token Qwen2.5-VL-7B LoRA bridge. On Val 08, RGB-Only LoRA leads All-6, whereas pure-3D QG-3DGC reaches 72.05% ENV AUROC (75.00% 1:1 bipartite matching, 4.6* lower ECE), cuts horizon MAE to 2.66 m (+17.06%), and cuts AURC to 30.50%, while 36-token LoRA attains 57.55% All-6, 68.83% ENV AUROC, and 27.23% AURC.",
    "affiliations": [
     "Shandong Academy of Sciences"

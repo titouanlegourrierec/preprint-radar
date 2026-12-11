@@ -1099,8 +1099,8 @@
    "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
    "authors": [
     "Mateusz Pyla",
-    "Stanisław Jastrzębski",
-    "Igor Podolak"
+    "Igor Podolak",
+    "Stanisław Kamil Jastrzębski"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -1112,7 +1112,7 @@
    "journal_ref": "OPT, Neurips 2026",
    "venue": "NeurIPS 2026",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.05919v1",
+   "html_url": "https://arxiv.org/html/2612.05919v2",
    "abstract": "Increasing the learning rate (LR) tends to improve generalisation and robustness. We investigate the role of step size for Mixture of Experts (MoE) models - an increasingly popular paradigm in modern deep learning. Apart from standard learning dynamics, the MoE layers make explicit, in spectable decision for every input. In this work, we analyze mostly MoE ResNets on CIFAR dataset. We observe that larger LR induces route independence for models with equal training error and load balanced. These are particularly visible at the distribution shift cases. We provide geometry-based rationale supporting this phenomenon. We show that the effect is noticeable across various settings with multiple control experiments offering comprehensive empirical benchmarking.",
    "affiliations": [],
    "author_affiliations": null,
@@ -1121,7 +1121,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-04"
+     "at": "2026-12-11"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.05919",
@@ -4668,8 +4668,8 @@
     "Ruilin Hu",
     "Jun Zhang",
     "Xinle Du",
-    "Jie Zhang",
-    "Wei Zhang",
+    "Ge Shuang",
+    "Lei Chen",
     "Yue Li",
     "Mingcheng Wan"
    ],
@@ -4681,7 +4681,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.04850v1",
+   "html_url": "https://arxiv.org/html/2612.04850v2",
    "abstract": "Post-training quantization (PTQ) compresses large language model weights to 4 bits, sharing one low-precision scale across a small block in MXFP4 and NVFP4: E8M0 for MXFP4, E4M3 plus an FP32 multiplier for NVFP4. That scale cannot be optimized continuously and rounded afterwards, because a new scale moves the boundary that decides the codes and new codes move the best scale. We present CHALICE, which optimizes the deployable configuration—codes, stored scales, and global multiplier—under one frozen quadratic objective on the layer output, for symmetric and asymmetric calibration alike. Existing PTQ algorithms generate candidates; one criterion accepts them. The global multiplier is solved in closed form per candidate, an incremental verifier scores candidates exactly at a cost quadratic in the move support rather than in the layer, and a coupled sweep over codes and scales returns an ε-locally optimal configuration on a declared neighborhood. Across ten model--format blocks (three Qwen, two Llama-3.1), perplexity stays within 0.09 of the strongest baseline in eight, and CHALICE leads the average in four blocks and AIME25 in three, by up to 2.6 points on Qwen3.5-9B at NVFP4; an ablation there lowers calibration layer loss from 3.82 to 3.13 and WikiText-2 perplexity from 9.28 to 8.81.",
    "affiliations": [
     "Qwen Business Unit of Alibaba"
@@ -4731,11 +4731,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-04"
+     "at": "2026-12-11"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-04"
+     "at": "2026-12-11"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.04850",
@@ -5885,7 +5885,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.04462v1",
+   "html_url": "https://arxiv.org/html/2612.04462v2",
    "abstract": "Policy optimization should account for how parameter updates change the policy distribution rather than their magnitude in parameter space. Natural policy gradient (NPG) and policy mirror descent (PMD) achieve this through parameter-space and state-wise curvature, respectively, and yield the same Boltzmann policy update for tabular softmax policies. This update determines the target logits only up to a state-dependent offset (SDO), since adding a common constant to all logits leaves the policy unchanged. While therefore negligible in the tabular setting, we show that the SDO becomes consequential under function approximation: fixing it during target fitting alters the curvature beyond the local Fisher geometry. We introduce LOCAL (Local-Curvature Advantage Logit Regression), which analytically profiles out the SDO and regresses only the policy-relevant relative logit changes. We show that the resulting objective preserves the local Fisher curvature in logit space and that its local linearization recovers NPG. We further derive a first-order implementation and a Top-K approximation that makes the method practical for very large action spaces. LOCAL outperforms strong baselines on Atari and Procgen and performs comparably to PPO and GRPO in LLM post-training with RLHF and RLVR, showing that properly handling this seemingly redundant degree of freedom is important for policy learning with function approximation.",
    "affiliations": [
     "University of Manchester, United Kingdom",
@@ -6896,7 +6896,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.06207v1",
+   "html_url": "https://arxiv.org/html/2612.06207v2",
    "abstract": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further substantiating our principle.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8561,7 +8561,7 @@
   {
    "arxiv_id": "2612.05650",
    "announced": "2026-12-04",
-   "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+   "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA",
    "authors": [
     "Aniello Raffaele Patrone"
    ],
@@ -8571,11 +8571,11 @@
     "Machine Learning (cs.LG)",
     "Robotics (cs.RO)"
    ],
-   "comments": "11 pages, 5 figures, 5 tables. Code, configurations and per-episode results: https://github.com/nellopai/pusht-vla",
+   "comments": "15 pages, 6 figures, 6 tables. v2 adds a second task (ALOHA transfer cube) and an analysis of image resolution and blur",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.05650v1",
+   "html_url": "https://arxiv.org/html/2612.05650v2",
    "abstract": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA (450M parameters) with Diffusion Policy trained from scratch on PushT, using 100 evaluation episodes on fixed start positions, three training seeds for every headline configuration and paired significance tests. The answer depends on what is held equal and on how each method is configured. At equal training steps SmolVLA wins clearly (42% vs. 10% success) and needs fewer demonstrations. Its default recipe, however, keeps the vision encoder frozen: it collapses under pixel noise and without its training instruction, and at equal training compute Diffusion Policy matches it. Adapting only the vision encoder makes SmolVLA the most accurate and most robust policy in our study (68% success, 54-61% under perturbations) and at least as good as Diffusion Policy at equal compute. Conversely, Diffusion Policy's apparent inference cost disappears with a 10-step DDIM sampler (212 ms per action chunk on a laptop GPU). We release code, configurations and per-episode results.",
    "affiliations": [
     "Independent Researcher"

@@ -5367,7 +5367,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14590v1",
+   "html_url": "https://arxiv.org/html/2612.14590v2",
    "abstract": "Diffusion models learn to generate natural images by transforming Gaussian noise into samples from a complex image distribution. While previous studies mainly exploit this forward generation process, we ask whether the inverse trajectory can reveal information about the observed image itself. We discover that diffusion inversion provides a measurable signal of observation-prior compatibility: high-quality images that better agree with the learned image distribution tend to recover terminal latents with Gaussian-like statistics, whereas low-quality images induce increasingly atypical latent distributions. Based on this finding, we introduce Diffusion Inversion Gaussianity Score (DIGS), a training-free measure that evaluates image quality by quantifying the deviation of inversion latents from the intrinsic Gaussian prior. Beyond marginal statistics, we further characterize channel-wise and spatial deviations to obtain DIGS$^{*}$. Extensive experiments demonstrate that diffusion inversion statistics correlate strongly with human perceptual judgments across authentic and synthetic distortions and achieve state-of-the-art (SOTA) performance among training-free no-reference image quality assessment methods, without reference images, or additional training. Our results reveal diffusion inversion as a new measurement space for probing how observations interact with learned generative priors.",
    "affiliations": [
     "Shanghai Jiao Tong University",
@@ -8158,7 +8158,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.14314v2",
    "abstract": "Audio-visual forgery detectors increasingly achieve high detection accuracy, but forensic analysis requires more than deciding whether a video is manipulated: it requires localising the evidence in space and time, attributing it to a source when possible, and recognising when that evidence does not match known manipulations. We address these tasks through a unified memory-guided architecture with evolving manipulation-family evidence for localisation and discovery, and stable source-specific evidence for attribution. Forensic-consistency gating evolves known-family evidence using representation compatibility, localisation reliability, and cross-modal consistency, while label-free discovery expands the taxonomy for unexplained deployment evidence. We also introduce FOCAL, a controlled benchmark spanning face-region, off-face, and narrative-audio manipulations with matched controls. Across LAV-DF, AV-Deepfake1M, and DDL, our method improves temporal localisation, with particularly large gains at strict temporal IoU: AP@0.95 reaches 69.21 versus 45.84 on LAV-DF and 38.95 versus 12.13 on AV-Deepfake1M. On FOCAL, the margin over the strongest baseline increases as the manipulated evidence moves away from conventional face and voice priors. Existing baselines do not jointly provide generator attribution and open-world forensic discovery; our frozen attribution bank achieves 90.8% generator attribution accuracy, while unseen generators are routed to their correct family at 96.5–97.8% and a fully held-out manipulation family is recovered with an OSCR of 0.75 or above.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8373,11 +8373,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Project page: https://runyih.github.io/r2v_lidargen/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14275v1",
+   "html_url": "https://arxiv.org/html/2612.14275v2",
    "abstract": "Large-scale and diverse LiDAR data are crucial for autonomous driving, but collecting vehicle-side LiDAR at scale requires repeated deployment of instrumented vehicles, resulting in substantial acquisition costs. Roadside sensors provide elevated, broad-coverage observations that can be reused to synthesize LiDAR from multiple target-vehicle viewpoints. Existing geometry-based roadside-to-vehicle (R2V) methods, however, are limited to transforming observed measurements and cannot reliably recover weakly observed structures or reproduce the sampling characteristics of real vehicle-mounted LiDAR. To address these limitations, we propose R2V-LiDARGen, a generative framework that converts synchronized roadside observations into vehicle-side LiDAR. R2V-LiDARGen combines geometry-aware pseudo-image projection with pseudo-to-camera latent adaptation and leverages a vehicle-domain generative prior to preserve scene correspondence while modeling target-sensor characteristics. To the best of our knowledge, R2V-LiDARGen is the first generative framework specifically designed for roadside-to-vehicle LiDAR generation. Experiments on the R2V-Dataset show that R2V-LiDARGen achieves state-of-the-art performance among the evaluated roadside-to-vehicle LiDAR generation methods, with an overall Chamfer Distance (CD) of 1.7035, reducing CD by 2.56% relative to geometry-based RS2AD-LiDAR and 30.34% relative to an adapted RangeLDM, demonstrating the effectiveness of the proposed method.",
    "affiliations": [
     "State Key Laboratory of Intelligent Green Vehicle and Mobility, Tsinghua University, Beijing, 100084, China",
@@ -9677,7 +9677,7 @@
    "journal_ref": null,
    "venue": "NeurIPS 2026 Workshop",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14150v1",
+   "html_url": "https://arxiv.org/html/2612.14150v2",
    "abstract": "Vision Language Models (VLMs) have extensive clinical applications, resulting in an increasing demand for medical VLMs. Despite their promising results, VLMs are susceptible to hallucinations that are clinically dangerous and poorly captured by text generation metrics. Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process. In this work, we use Visual RAG (VRAG) on the CheXpert Plus corpus with LLaVA 1.5-7B as the backbone, and measure hallucination directly through a controlled probing protocol. This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs. LLaVA is first finetuned on frontal chest X-ray images paired with their raw reports, and then trained for VRAG. VQA test pairs are automatically constructed from the radiology reports, and three models are evaluated: a base model, a domain adapted model, and a VRAG finetuned model. All are evaluated under three retrieval conditions: no retrieval, VRAG retrieval, and a random-retrieval control. On CheXpert Plus, V-RAG finetuning with retrieval raises finding level precision from 0.549 to 0.844 and MCC from +0.159 to +0.472, corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no-retrieval < random < VRAG holds for both trained models on CheXpert Plus, MIMIC-CXR and IU X-Ray datasets. We found that retrieval relevance with visual grounding drives hallucination reduction. The generated reports are further grounded visually using MAIRA-2, which localizes the image region of each finding so that human evaluators can verify the reports in an interactive application we developed. We further use Reinforcement Learning with Verifiable Reward (RLVR) to reason about when retrieval is worth invoking.",
    "affiliations": [
     "Indian Institute of Technology Hyderabad, Hyderabad 502284, India",
@@ -10612,11 +10612,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Revised method removes bounding-box supervision during training. Project page: https://github.com/AnghongDu/GroupMedSAM",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14050v1",
+   "html_url": "https://arxiv.org/html/2612.14050v2",
    "abstract": "Foundation models such as SAM and MedSAM have exhibited strong out-of-distribution generalization for medical image segmentation; however, their reliance on geometric prompts limits their ability to resolve nested anatomical ambiguities (e.g., discriminating the left ventricle from the surrounding myocardium). Recent text-guided models, including BiomedParse and SAM3, alleviate this limitation but require hundreds of millions of parameters and costly training. To address these challenges, we propose GroupMedSAM, a lightweight framework that enables class-specific text-driven segmentation while keeping the LiteMedSAM backbone frozen. It introduces a 4.8M-parameter Group Fusion Layer that aggregates encoder features into structure-aware tokens and integrates them with BiomedCLIP text embeddings. Instead of requiring explicit geometric prompts at inference, GroupMedSAM maps text-conditioned structural representations into the prompt-embedding space of the frozen LiteMedSAM decoder, allowing textual queries to guide segmentation analogously to box prompts. To the best of our knowledge, GroupMedSAM is the first MedSAM-based framework to support class-specific text-driven segmentation through prompt-embedding adaptation without backbone fine-tuning. By injecting semantic guidance into the frozen decoder, it provides a lightweight mechanism for effectively alleviating nested anatomical ambiguity caused by purely geometric prompting. With only 4.8M trainable parameters, GroupMedSAM outperforms MedSAM across five benchmarks (ACDC, MSD Liver, MSD Brain Tumor, G1020, and UK Biobank) and achieves performance comparable to large text-guided segmentation models, while using less than 1.1% of their trainable parameters. The code is released at https://github.com/AnghongDu/GroupMedSAM.",
    "affiliations": [],
    "author_affiliations": null,

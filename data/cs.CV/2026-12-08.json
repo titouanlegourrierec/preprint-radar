@@ -1609,7 +1609,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08149v1",
+   "html_url": "https://arxiv.org/html/2612.08149v2",
    "abstract": "Speculative Jacobi Decoding (SJD) has recently emerged as an efficient way to accelerate autoregressive image generation by refining multiple tokens in parallel. Recent multi-candidate extensions further improve SJD by introducing alternative continuations, yet their efficiency depends critically on how auxiliary candidates are organized. We argue that existing multi-candidate SJD strategies treat additional speculation as uniformly beneficial, overlooking that the contribution of candidate expansions varies substantially along the Jacobi trajectory. To address this issue, we propose FlexJacobi, a training-free framework that rethinks draft topology construction from the perspective of speculative candidate efficiency. Instead of treating all candidate expansions equally, FlexJacobi devises Verification-aware Topology Shaping (VTS), which derives candidate priorities from current draft distributions and distributes a fixed auxiliary-node budget across the Jacobi trajectory to favor more promising continuation slots. To further improve the effectiveness of these continuations, Context-guided Hybrid Drafting (CHD) is further proposed, which exploits predictive-context consistency with previously generated visual tokens to select continuation entry tokens, while reusing cached draft distributions for the continuation tails. Comprehensive experiments show that FlexJacobi consistently improves decoding efficiency while maintaining competitive generation quality, matching or surpassing SJD-PAC with only 22% of its auxiliary nodes.",
    "affiliations": [
     "School of Computer Science and Technology, University of Chinese Academy of Sciences",
@@ -7678,7 +7678,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11249v1",
+   "html_url": "https://arxiv.org/html/2612.11249v2",
    "abstract": "Benchmarks of abstract reasoning, like ARC-AGI or ConceptARC, express concepts such as counting or ordering through rules that transform integer grids, usually rendered as colored grids. These concepts also arise in everyday life images, where objects and their relationships may make the underlying rules easier to formulate. Therefore, we test whether photorealistic analogies can help large reasoning models solve abstract reasoning tasks. For that purpose, we design Photo-ConceptARC, a human-reviewed photorealistic adaptation of all 160 ConceptARC tasks. Then, we vary the support examples shown to four open-weight reasoning models, ask them to infer the rule underlying the tasks, and to apply their rules to held-out integer-grid queries. We found that adding our photos to integer-grid supports improves exact query accuracy for all four models, and that combining integer grids, rendered grids, and photos gives the highest performance for the best three models. To examine what models infer from photos alone, we asked human raters to assess their rules. They judged a vast majority of the rules consistent with the support examples and, in an exploratory automated evaluation of photorealistic queries, we found that models have significant visual analogical reasoning capabilities, although there is room for improvement in both the models and the evaluation process. All in all, by expressing the same tasks as grids and everyday scenes, Photo-ConceptARC makes it possible to study how the way a problem is presented shapes both the rules models infer and the tasks they solve. The dataset is available on Hugging Face at https://huggingface.co/datasets/AdrienDeliege/Photo-ConceptARC .",
    "affiliations": [
     "University of Liège",
@@ -12140,7 +12140,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10663v2",
+   "html_url": "https://arxiv.org/html/2612.10663v3",
    "abstract": "Multi-frame infrared small target (MIRST) detection requires both effective use of temporal evidence to distinguish dim targets from dynamic clutter and efficient frame-wise inference for practical deployment. Temporal-window methods preserve fine-grained evidence but require multi-frame buffering and redundant computation over overlapping windows, whereas streaming detectors support efficient long-horizon modeling through one-pass processing and cached states but may attenuate weak target cues through recurrent compression. To bridge this accuracy--efficiency gap, we propose Asymmetric Temporal Modulation Distillation (ATMD), which transfers temporal discrimination from Temporal Guided Spatial Mamba Network (TGSMNet), a temporal-window teacher that converts window-level temporal evidence into spatial modulation, to TGSMNet-S, a lightweight streaming student that preserves the same spatial-recalibration mechanism through recurrent state updates. Despite their different temporal mechanisms, both models expose temporally generated scale--shift coefficients that form a functionally aligned distillation interface without architecture-specific feature matching. Through this interface, ATMD imposes teacher-relative directional constraints that penalize student coefficient deficits in target regions and excesses in background regions. Across three public MIRST benchmarks, TGSMNet achieves favorable target-recovery and false-alarm trade-offs, while TGSMNet-S retains competitive detection using 73.4% fewer parameters and 75.7% fewer GFLOPs, with up to 5.1× higher throughput and 4.4×--8.3× lower peak memory than its teacher.",
    "affiliations": [],
    "author_affiliations": null,
@@ -19481,11 +19481,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "22 pages, 14 figures",
+   "comments": "Project page: https://kowoonho.github.io/Worlds-at-Anchor/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09618v1",
+   "html_url": "https://arxiv.org/html/2612.09618v2",
    "abstract": "Multi-agent video world models generate future observations for agents moving through a shared environment. A central challenge is maintaining scene consistency across agents, especially when generating regions not visible in their initial frames. Existing approaches share information across agents but leave spatial correspondences between their video tokens largely implicit. We propose a multi-agent video world model with 3D Anchor Attention, which uses shared 3D anchors to guide information exchange across agents according to scene geometry. These anchors gather features from video tokens and share them across agents for consistent scene generation. We sample anchors along target camera rays and refine uncertain anchor depths along each ray during generation, aligning anchors with scene surfaces to connect video tokens corresponding to the same scene locations across agents. We collect two-agent video datasets for static and dynamic scenes and introduce SharedScene-Bench for evaluating cross-agent scene consistency. Experiments show that our model outperforms prior multi-agent video world models in scene consistency across both static and dynamic scenes, while achieving superior visual quality in static scenes.",
    "affiliations": [
     "Yonsei University"
@@ -22368,11 +22368,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Quantitative Methods (q-bio.QM)"
    ],
-   "comments": "84 pages, 5 figures, 19 supplementary figures; 5 supplementary videos and Supplementary Data 1 as ancillary files. Demo: https://huggingface.co/spaces/bellmake/SAM3-NORTH-video-segmentation-tracking",
+   "comments": "83 pages, 5 figures, 19 supplementary figures; 5 supplementary videos and Supplementary Data 1 as ancillary files. Project page: https://bellmake.github.io/NORTH/ Demo: https://huggingface.co/spaces/bellmake/SAM3-NORTH-video-segmentation-tracking v2: text and layout corrections; HTML figures fixed; project page added. Results unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09021v1",
+   "html_url": "https://arxiv.org/html/2612.09021v2",
    "abstract": "Segment Anything Model 3 (SAM3) segments and tracks objects from a text prompt, but near-identical mice, occlusion and glass-wall reflections can produce false objects and identity errors. NORTH (Near-identical Object mask Recovery and Tracking Harness) combines frozen SAM3 with a training-free vision harness. Given the number of mice, the harness controls prompts, re-runs SAM3 when needed, filters masks and keeps identity records. It also links outputs across overlapping video chunks. We evaluated eight two-minute windows per view from one side-view recording of three mice and one top-view recording of five mice. Dense ground truth was made from NORTH proposals through AI-assisted editing and nonblinded human review using tail marks. A false object is an output mask with IoU below 0.1 with every ground-truth mouse. In the side view, versus SAM3, false objects fell from 43.3% to 3.8% of output masks, and frames with a false object fell from 91.1% to 10.0%. Detection accuracy increased from 49.1 to 75.1 and identity precision from 40.5% to 75.5%. A frame is fully matched when every mouse is matched one-to-one at IoU >= 0.5 with no extra output (defined post hoc). Fully matched frames increased from 7.7% to 66.1%, and from 5.5% to 42.8% when identities also had to agree. All six improvements occurred in every side-view window and were significant in both Holm-adjusted paired t and Wilcoxon tests. The cost was more missed mouse-frames (4.0% to 13.0%). Against a per-frame known-count area cap, NORTH also had a lower false-object share (3.8% vs 10.4%; both tests significant). Identity continuity (AssA, identity recall, switches) did not detectably change. No top-view contrast was significant. The area cap alone reproduced most of the detection gain (DetA 72.5 vs 75.1, n.s.).",
    "affiliations": [],
    "author_affiliations": null,
@@ -24971,7 +24971,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08678v1",
+   "html_url": "https://arxiv.org/html/2612.08678v2",
    "abstract": "Reconstructing editable, physically grounded 4D multi-object interactions from a monocular video is vital for embodied simulation. Neural 4DGS pipelines (e.g., HAT-4D) lack watertight collision meshes and require manual clicks under heavy occlusion, whereas blind video-to-Blender agents (e.g., Mini-BVB) suffer depth-scale illusions, inter-object penetration, solid-object engulfment, and pale-contour washout. We present Harness4D, a two-stage agentic Real2Sim framework lifting a single RGB video into an editable 4D Blender scene with zero human clicks and zero multi-view GT at inference. In Stage I (Harness4D v2), a multimodal coding agent runs inside a closed-loop harness uniting honest 4D sensing (obs4d: VGGT-1B, SAM 2.1, CoTracker3 with depth erosion and explicit NaN occlusion ledgers), 12+4 event sampling, on-demand track4d, and a SHA-256-gated verifier (check4d) auditing Collection-grouped BVH collisions, 6-ray Jordan-Brouwer solid containment, real-RGB studio backgrounds, and CIE Lab contrast. In Stage II, frozen-parent branching pairs source-only refinement (FTCD) and ray-visibility occlusion memory (M) with regression-gated rollback (Meta-Harness) plus dedicated kernels for cutting, pressing, and bilateral grasping. Across 40 disjoint MVOIK-4D clips (Drive-20 and Core-20) and non-rigid suites, Harness4D v2 cuts inter-entity penetration from 78.23% to 9.48% (16/20 zero) and solid containment from 17.71% to 0.42% (19/20 zero) on Drive-20, lifting 4-view Masked PSNR by +0.69 dB, V-JEPA 2.1 to 0.9003, and Dual-VQA retention to 98.08%. On Core-20, it surpasses L4GM and Mini-BVB in Relation (6.96), Deform (7.91), FVD (441.1), and long-term memory (0.4756), while mechanism kernels cut fruit-flesh intersections (67 to 12/256) and native slice shrinkage (5.77% to 0.00002%).",
    "affiliations": [],
    "author_affiliations": null,
