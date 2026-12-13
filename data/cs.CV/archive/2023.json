@@ -4216,6 +4216,70 @@
    "pdf_url": "https://arxiv.org/pdf/2312.10113"
   },
   {
+   "arxiv_id": "2312.09800",
+   "announced": "2023-12-15",
+   "title": "Deep Event Visual Odometry",
+   "authors": [
+    "Simon Klenk",
+    "Marvin Motzet",
+    "Lukas Koestler",
+    "Daniel Cremers"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Robotics (cs.RO)"
+   ],
+   "comments": "Accepted by 3DV 2024",
+   "journal_ref": null,
+   "venue": "3DV 2024",
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Event cameras offer the exciting possibility of tracking the camera's pose during high-speed motion and in adverse lighting conditions. Despite this promise, existing event-based monocular visual odometry (VO) approaches demonstrate limited performance on recent benchmarks. To address this limitation, some methods resort to additional sensors such as IMUs, stereo event cameras, or frame-based cameras. Nonetheless, these additional sensors limit the application of event cameras in real-world devices since they increase cost and complicate system requirements. Moreover, relying on a frame-based camera makes the system susceptible to motion blur and HDR. To remove the dependency on additional sensors and to push the limits of using only a single event camera, we present Deep Event VO (DEVO), the first monocular event-only system with strong performance on a large number of real-world benchmarks. DEVO sparsely tracks selected event patches over time. A key component of DEVO is a novel deep patch selection mechanism tailored to event data. We significantly decrease the pose tracking error on seven real-world benchmarks by up to 97% compared to event-only methods and often surpass or are close to stereo or inertial methods. Code is available at https://github.com/tum-vision/DEVO",
+   "affiliations": [
+    "Munich Center for Machine Learning",
+    "Technical University of Munich"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Munich Center for Machine Learning",
+    "Technical University of Munich"
+   ],
+   "institution_ids": [
+    "02nfy3535",
+    "02kkvpp62"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-13"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-13"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2312.09800",
+   "pdf_url": "https://arxiv.org/pdf/2312.09800"
+  },
+  {
    "arxiv_id": "2312.09681",
    "announced": "2023-12-15",
    "title": "Urban Region Embedding via Multi-View Contrastive Prediction",
@@ -8793,7 +8857,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -13806,7 +13870,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -14452,7 +14516,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -17156,6 +17220,94 @@
    },
    "abs_url": "https://arxiv.org/abs/2312.09788",
    "pdf_url": "https://arxiv.org/pdf/2312.09788"
+  },
+  {
+   "arxiv_id": "2312.09608",
+   "announced": "2023-12-01",
+   "title": "Faster Diffusion: Rethinking the Role of the Encoder for Diffusion Model Inference",
+   "authors": [
+    "Senmao Li",
+    "Taihang Hu",
+    "Joost van de Weijer",
+    "Fahad Shahbaz Khan",
+    "Tao Liu",
+    "Linxuan Li",
+    "Shiqi Yang",
+    "Yaxing Wang",
+    "Ming-Ming Cheng",
+    "Jian Yang"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "NeurIPS 2024",
+   "journal_ref": null,
+   "venue": "NeurIPS 2024",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2312.09608v1",
+   "abstract": "One of the main drawback of diffusion models is the slow inference time for image generation. Among the most successful approaches to addressing this problem are distillation methods. However, these methods require considerable computational resources. In this paper, we take another approach to diffusion model acceleration. We conduct a comprehensive study of the UNet encoder and empirically analyze the encoder features. This provides insights regarding their changes during the inference process. In particular, we find that encoder features change minimally, whereas the decoder features exhibit substantial variations across different time-steps. This insight motivates us to omit encoder computation at certain adjacent time-steps and reuse encoder features of previous time-steps as input to the decoder in multiple time-steps. Importantly, this allows us to perform decoder computation in parallel, further accelerating the denoising process. Additionally, we introduce a prior noise injection method to improve the texture details in the generated image. Besides the standard text-to-image task, we also validate our approach on other tasks: text-to-video, personalized generation and reference-guided generation. Without utilizing any knowledge distillation technique, our approach accelerates both the Stable Diffusion (SD) and DeepFloyd-IF model sampling by 41% and 24% respectively, and DiT model sampling by 34%, while maintaining high-quality generation performance.",
+   "affiliations": [
+    "VCIP,CS, Nankai University",
+    "Mohamed bin Zayed University of AI",
+    "Linkoping University",
+    "Harbin Engineering University",
+    "Universitat Autònoma de Barcelona"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     1,
+     2
+    ],
+    null,
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nankai University",
+    "Zayed University",
+    "Linköping University",
+    "Harbin Engineering University",
+    "Universitat Autònoma de Barcelona"
+   ],
+   "institution_ids": [
+    "01y1kjr75",
+    "03snqfa66",
+    "05ynxx418",
+    "03x80pn82",
+    "052g8jq94"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-13"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-13"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2312.09608",
+   "pdf_url": "https://arxiv.org/pdf/2312.09608"
   },
   {
    "arxiv_id": "2312.09570",
@@ -23152,7 +23304,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -24762,7 +24914,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -25616,7 +25768,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -25926,7 +26078,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -26823,7 +26975,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -35234,7 +35386,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -36825,7 +36977,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -38667,7 +38819,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -42847,89 +42999,6 @@
    },
    "abs_url": "https://arxiv.org/abs/2311.16512",
    "pdf_url": "https://arxiv.org/pdf/2311.16512"
-  },
-  {
-   "arxiv_id": "2311.16511",
-   "announced": "2023-11-01",
-   "title": "GPT4Video: A Unified Multimodal Large Language Model for lnstruction-Followed Understanding and Safety-Aware Generation",
-   "authors": [
-    "Zhanyu Wang",
-    "Longyue Wang",
-    "Zhen Zhao",
-    "Minghao Wu",
-    "Chenyang Lyu",
-    "Huayang Li",
-    "Deng Cai",
-    "Luping Zhou",
-    "Shuming Shi",
-    "Zhaopeng Tu"
-   ],
-   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
-   "subjects": [
-    "Computer Vision and Pattern Recognition (cs.CV)"
-   ],
-   "comments": "ACM MM 2024, Oral",
-   "journal_ref": null,
-   "venue": "ACM MM 2024",
-   "cross_list_from": null,
-   "html_url": null,
-   "abstract": "While the recent advances in Multimodal Large Language Models (MLLMs) constitute a significant leap forward in the field, these models are predominantly confined to the realm of input-side multimodal comprehension, lacking the capacity for multimodal content generation. To fill this gap, we present GPT4Video, a unified multi-model framework that empowers Large Language Models (LLMs) with the capability of both video understanding and generation. Specifically, we develop an instruction-following-based approach integrated with the stable diffusion generative model, which has demonstrated to effectively and securely handle video generation scenarios. GPT4Video offers the following benefits: 1) It exhibits impressive capabilities in both video understanding and generation scenarios. For example, GPT4Video outperforms Valley by 11.8% on the Video Question Answering task, and surpasses NExt-GPT by 2.3% on the Text to Video generation task. 2) it endows the LLM/MLLM with video generation capabilities without requiring additional training parameters and can flexibly interface with a wide range of models to perform video generation. 3) it maintains a safe and healthy conversation not only in output-side but also the input side in an end-to-end manner. Qualitative and qualitative experiments demonstrate that GPT4Video holds the potential to function as a effective, safe and Humanoid-like video assistant that can handle both video understanding and generation scenarios.",
-   "affiliations": [
-    "University of Sydney",
-    "Tencent"
-   ],
-   "author_affiliations": [
-    [
-     0,
-     1
-    ],
-    [
-     1
-    ],
-    [
-     0,
-     1
-    ],
-    [
-     1
-    ],
-    [
-     1
-    ],
-    [
-     1
-    ],
-    [
-     1
-    ],
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     1
-    ]
-   ],
-   "institutions": [
-    "University of Sydney",
-    "Tencent"
-   ],
-   "institution_ids": [
-    "0384j8v12",
-    "00hhjss72"
-   ],
-   "provenance": {
-    "affiliations": {
-     "source": "openalex"
-    },
-    "institutions": {
-     "source": "openalex"
-    }
-   },
-   "abs_url": "https://arxiv.org/abs/2311.16511",
-   "pdf_url": "https://arxiv.org/pdf/2311.16511"
   },
   {
    "arxiv_id": "2311.16510",
@@ -48072,7 +48141,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -51966,7 +52035,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -61958,7 +62027,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -63334,7 +63403,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -65960,7 +66029,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -70700,7 +70769,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -71016,7 +71085,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -73632,7 +73701,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -80869,7 +80938,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -84544,7 +84613,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -88018,6 +88087,54 @@
    },
    "abs_url": "https://arxiv.org/abs/2308.11186",
    "pdf_url": "https://arxiv.org/pdf/2308.11186"
+  },
+  {
+   "arxiv_id": "2308.11184",
+   "announced": "2023-08-22",
+   "title": "ReFit: Recurrent Fitting Network for 3D Human Recovery",
+   "authors": [
+    "Yufu Wang",
+    "Kostas Daniilidis"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "ICCV 2023",
+   "journal_ref": null,
+   "venue": "ICCV 2023",
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "We present Recurrent Fitting (ReFit), a neural network architecture for single-image, parametric 3D human reconstruction. ReFit learns a feedback-update loop that mirrors the strategy of solving an inverse problem through optimization. At each iterative step, it reprojects keypoints from the human model to feature maps to query feedback, and uses a recurrent-based updater to adjust the model to fit the image better. Because ReFit encodes strong knowledge of the inverse problem, it is faster to train than previous regression models. At the same time, ReFit improves state-of-the-art performance on standard benchmarks. Moreover, ReFit applies to other optimization settings, such as multi-view fitting and single-view shape fitting. Project website: https://yufu-wang.github.io/refit_humans/",
+   "affiliations": [
+    "University of Pennsylvania"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Pennsylvania"
+   ],
+   "institution_ids": [
+    "00b30xv10"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-13"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-13"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2308.11184",
+   "pdf_url": "https://arxiv.org/pdf/2308.11184"
   },
   {
    "arxiv_id": "2308.11165",
@@ -91757,7 +91874,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -97040,7 +97157,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -109981,7 +110098,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "openalex"
@@ -120733,7 +120850,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -121297,7 +121414,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -124183,6 +124300,74 @@
    },
    "abs_url": "https://arxiv.org/abs/2306.04236",
    "pdf_url": "https://arxiv.org/pdf/2306.04236"
+  },
+  {
+   "arxiv_id": "2306.04811",
+   "announced": "2023-06-07",
+   "title": "Generative Text-Guided 3D Vision-Language Pretraining for Unified Medical Image Segmentation",
+   "authors": [
+    "Yinda Chen",
+    "Che Liu",
+    "Wei Huang",
+    "Sibo Cheng",
+    "Rossella Arcucci",
+    "Zhiwei Xiong"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Vision-Language Pretraining (VLP) has demonstrated remarkable capabilities in learning visual representations from textual descriptions of images without annotations. Yet, effective VLP demands large-scale image-text pairs, a resource that suffers scarcity in the medical domain. Moreover, conventional VLP is limited to 2D images while medical images encompass diverse modalities, often in 3D, making the learning process more challenging. To address these challenges, we present Generative Text-Guided 3D Vision-Language Pretraining for Unified Medical Image Segmentation (GTGM), a framework that extends of VLP to 3D medical images without relying on paired textual descriptions. Specifically, GTGM utilizes large language models (LLM) to generate medical-style text from 3D medical images. This synthetic text is then used to supervise 3D visual representation learning. Furthermore, a negative-free contrastive learning objective strategy is introduced to cultivate consistent visual representations between augmented 3D medical image patches, which effectively mitigates the biases associated with strict positive-negative sample pairings. We evaluate GTGM on three imaging modalities - Computed Tomography (CT), Magnetic Resonance Imaging (MRI), and electron microscopy (EM) over 13 datasets. GTGM's superior performance across various medical image segmentation tasks underscores its effectiveness and versatility, by enabling VLP extension into 3D medical imagery while bypassing the need for paired text.",
+   "affiliations": [
+    "University of Science and Technology of China",
+    "Imperial College London"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Science and Technology of China",
+    "Imperial College London"
+   ],
+   "institution_ids": [
+    "04c4dkn09",
+    "041kmwe10"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-13"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-13"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2306.04811",
+   "pdf_url": "https://arxiv.org/pdf/2306.04811"
   },
   {
    "arxiv_id": "2306.04632",
@@ -127094,7 +127279,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -128279,7 +128464,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -132602,7 +132787,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -137813,7 +137998,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -137881,7 +138066,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -144426,7 +144611,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -144668,7 +144853,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -146409,7 +146594,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -155616,7 +155801,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -165083,7 +165268,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -168109,7 +168294,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -170975,7 +171160,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -184151,7 +184336,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -187323,7 +187508,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -193521,7 +193706,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -204751,7 +204936,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "openalex"
@@ -207317,7 +207502,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -220270,7 +220455,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -222492,7 +222677,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -229198,7 +229383,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
@@ -233000,7 +233185,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-06"
+     "at": "2026-12-13"
     },
     "institutions": {
      "source": "ror",
