@@ -3816,7 +3816,7 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "22 pages, 6 figures",
+   "comments": "20 pages, 7 figures. Updated the CogVideoX-2B experimental results following a training code fix and retraining. Revised the corresponding analysis, corrected the Joint LoRA rank description and several reported numerical values, and updated the presentation",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -6511,7 +6511,7 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "10 pages, 9 figures",
+   "comments": "This manuscript has been withdrawn by the authors because it was made publicly available prematurely, before the research was fully finalized",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -6553,6 +6553,7 @@
     "05p67dv18",
     "01yqg2h08"
    ],
+   "withdrawn": true,
    "provenance": {
     "affiliations": {
      "source": "html"
@@ -16510,9 +16511,9 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Accepted by AAAI2027",
    "journal_ref": null,
-   "venue": null,
+   "venue": "AAAI 2027",
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.33353v1",
    "abstract": "Multi-class anomaly classification in industrial vision remains challenging due to noisy/incomplete anomaly representations and the unknown number of anomaly classes. To overcome this, we propose MACO, a novel multi-class anomaly classification framework that learns comprehensive representations and dynamically estimates class number without prior knowledge. First, a soft-focus attention uses anomaly maps to concentrate on relevant abnormal regions, while suppressing background noise. Second, auxiliary classification ([A-CLS]) tokens complement the [CLS] token. They collectively attend to diverse anomaly sub-regions, yielding more holistic and discriminative features. These [A-CLS] tokens are also effective across more tasks and domains. To infer the class number, we propose Correlation-based Number Estimation strategy. It computes the average correlation among labeled classes and transfers its separability cue to the unlabeled set. Experiments on MVTec AD and MTD datasets demonstrate our superiority. Under known class number, MACO improves ARI by 6.5% and 16.3% on both datasets, respectively. In the more challenging unknown number scenario, it achieves an 11.2% NMI gain on MTD and outperforms existing number estimation strategies by 24.1% UPS on MVTec AD. Code will be released at https://github.com/HUST-SLOW/MACO.",
@@ -26161,9 +26162,9 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Graphics (cs.GR)"
    ],
-   "comments": "23 pages. Accepted to ACM Transactions on Graphics (SIGGRAPH Asia 2026)",
+   "comments": "The authors have voluntarily withdrawn this paper due to inadvertent lapses in model labeling, documentation of data sources, and citation of prior work",
    "journal_ref": null,
-   "venue": "SIGGRAPH Asia 2026",
+   "venue": null,
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.31755v1",
    "abstract": "Panoramic 360° scene understanding increasingly relies on icosphere transformers, but a state-of-the-art spherical model loses more than half of its segmentation accuracy when the camera rotates by 90°, and controlled ablations identify gauge dependence in its relative-position bias as a major contributor. We propose gauge-equivariant relative position encoding (GE-RPE): a parameter-free Reynolds average of the bias over a finite cyclic subgroup $C_n⊂SO(2)$ of gauge rotations. Plugged into a SphereUFormer backbone the change is invisible at deployment—zero added parameters and 1.5–4.4% forward latency—and the matched three-seed GE-RPE model records a 1.3% drop; the published SphereUFormer checkpoint records 53% under the same stress protocol but a different training recipe. Once the gauge defect is removed and a teacher-token permutation $π_R$ aligns the SSL views to the rotated student frame, iBOT+MAE pretraining stops being a liability and becomes a clean low-label lever: the full framework EquiSSL (GE-RPE + $π_R$ + iBOT+MAE) tightens the drop to 0.8% at 68.30% val mIoU and lifts 1%-label fine-tuning by +2.39 mIoU on the $N{=}373$ test split (and by +4.10 on the smaller $N{=}40$ val split); the same fix carries over to monocular depth and to zero-shot Structured3D segmentation. The construction is provably $C_n$-invariant and $O(n^{-2})$-close to the continuous SO(2) average, making the resulting model a usable 360° visual-computing primitive across panoramic relighting, immersive video, and cross-dataset transfer. Code is available at https://github.com/Jaywalk18/equissl-release.",
@@ -26193,6 +26194,7 @@
     "05d2yfz11",
     "01y0j0j86"
    ],
+   "withdrawn": true,
    "provenance": {
     "affiliations": {
      "source": "html"

@@ -4535,7 +4535,7 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "24 pages",
+   "comments": "24 pages. Code available at https://github.com/RoboProbe/RoboProbe . Companion blog at https://roboprobe.org/blog/gpt-6-astra-eval/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -6523,9 +6523,9 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Technical Report",
+   "comments": "AAAI 2027",
    "journal_ref": null,
-   "venue": null,
+   "venue": "AAAI 2027",
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.23733v1",
    "abstract": "Feed-forward visual geometry models such as the Visual Geometry Grounded Transformer (VGGT) have recently enabled direct 3D reconstruction from multi-view images. Despite their promising performance, these models scale quadratically with the number of input views due to their global attention mechanism, resulting in substantial latency for long sequence inputs. There have been some recent efforts to accelerate VGGT, but they primarily focus on reducing token redundancy through token merging or key/value sparsification. Our work resolves this bottleneck from a different perspective by investigating architectural redundancy in visual geometry transformers. We show that the multi-head attention modules in VGGT's global-attention layers contain substantial architectural redundancy, with only a subset of heads carrying critical geometric information. In light of this observation, we propose VGGT-Prime, a compute-adaptive mixture-of-heads model that resolves this redundancy to accelerate visual geometry transformers while maintaining competitive reconstruction quality. The key idea of VGGT-Prime is to estimate the appropriate computation level for each global-attention head using a lightweight router and then dynamically assign each head to different computation modes. Extensive experiments on multiple datasets demonstrate that VGGT-Prime can achieve an 8× inference speedup over VGGT while maintaining competitive performance on camera pose, depth, and point-cloud predictions. We further show that VGGT-Prime is complementary to existing acceleration methods, such as token merging, further improving inference speed by up to $14{×}$ over VGGT. An overview of our work is available on our project page (https://vggt-prime.github.io).",
@@ -7519,7 +7519,7 @@
     "Robotics (cs.RO)"
    ],
    "comments": "8 pages, 7 figures. Accepted to IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)",
-   "journal_ref": null,
+   "journal_ref": "Proceedings of the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 6878-6885",
    "venue": "IROS 2026",
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2609.23565v1",
@@ -8142,9 +8142,9 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "2026 IEEE 9th International Conference on Electronic Information and Communication Technology (ICEICT 2026)",
+   "comments": "Accepted for publication at the 2026 IEEE 9th International Conference on Electronic Information and Communication Technology (ICEICT 2026)",
    "journal_ref": null,
-   "venue": null,
+   "venue": "ICEICT 2026",
    "cross_list_from": null,
    "html_url": null,
    "abstract": "The increasing reliance on mobile phones has made phone-induced pedestrian distraction increasingly prevalent. Activities such as texting, watching videos, and making phone calls have become significant contributors to traffic accidents. Reliable detection of pedestrian distraction is essential for autonomous vehicles, as it improves situational awareness and enables timely risk assessment, thereby supporting safe motion planning and vehicle control. We propose a multimodal fusion Transformer (MFT) for detecting phone-induced pedestrian distraction. MFT jointly extracts skeletal dynamics from body pose keypoints and visual appearance features from pedestrian images, effectively leveraging the complementary information provided by the two modalities. A cross-modal attention module is proposed to capture inter-modal dependencies through multi-head cross-attention, facilitating effective fusion of complementary information across the two modalities. Then, a temporal attention fusion module, implemented with a Transformer encoder, is employed to capture temporal dependencies. MFT is trained and evaluated on a manually annotated dataset comprising 287 pedestrian instances with 20,741 images. Extensive experiments demonstrate that MFT attains an overall accuracy of 95%, exceeding the performance of six baseline approaches by 6%.",
