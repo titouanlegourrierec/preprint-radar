@@ -441,6 +441,24 @@ cache service). *Update data* uploads a copy on Mondays (the `front-matter` arti
 90 days) and restored it: the pages read since that Monday are downloaded again, 50 a day.
 Without a copy, every page is: run `make reextract` where the pages are cached (OPS-1).
 
+## Dependabot's pull requests
+
+*Merge Dependabot* (`dependabot-merge.yml`, OPS-16) runs when CI completes on a Dependabot
+pull request and squash-merges it when every update is minor or patch: the weekly groups of
+`.github/dependabot.yml`, which CI tests end to end (the e2e included). A major version waits
+for a review. Its token merges without triggering other workflows, so an update of `web/`
+dispatches *Deploy site* itself.
+
+**Signal.** A notice `Merged` on its run: nothing to do. A change CI does not exercise (an
+action only the data workflows use) shows at their next run; revert the merge if it breaks.
+
+**Signal.** A notice `Not merged`, with the reason: a major version (`review it`), a pull
+request moved on since CI passed (its next CI run merges it), or anything GitHub does not
+vouch for. Review it by hand.
+
+**Signal.** The run is red after `gh pr merge`: GitHub refused the merge (a conflict, the
+branch moved). A comment "@dependabot rebase" on the pull request runs CI again, then the merge.
+
 ## Repository settings
 
 Not in git, set on 2026-11-02 (PUB-3); check them after any change to the workflows:

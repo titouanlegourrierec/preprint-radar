@@ -480,6 +480,8 @@ Use the Makefile; `make help` lists every target (`install`, `build`, `clean`, `
     `GITHUB_TOKEN`).
   - `canary.yml` (Wednesdays): the network tests against the live arXiv (a red canary is a
     layout change to look at before it reaches the data), and the repository size.
+  - `dependabot-merge.yml` (after CI on a Dependabot pull request): squash-merges minor and
+    patch updates, a major left for a review (OPS-16, `docs/operations.md`).
   - `extraction-diff.yml` (by hand, on a branch): what its extraction changes against
     `main`'s over the daily runs' page cache, before a heuristic is merged.
   - Sizes (ARCH-1): `deploy.yml` fails a site above 800 MB (Pages refuses 1 GB) and warns
