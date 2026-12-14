@@ -26,6 +26,7 @@ from preprint_radar.collect import (
     HtmlReading,
     OpenAlexReport,
     Ror,
+    ScholarReport,
     Stop,
     UpdateReport,
 )
@@ -1032,9 +1033,59 @@ def test_citations_fetches_the_missing_counts_of_each_category(
     assert main(["citations", "--data-dir", str(store.root), "--max-minutes", "10"]) == 0
     assert main(["citations", "--data-dir", str(store.root), "-c", "cs.LG", "--all"]) == 0
 
-    assert calls == [("cs.CV", False, "test-key", 600), ("cs.LG", True, "test-key", None)]
+    assert calls == [("cs.CV", False, "test-key", pytest.approx(600)), ("cs.LG", True, "test-key", None)]
     assert capsys.readouterr().out.count("citation counts for 3 of 3 papers") == 2
     assert summary.read_text(encoding="utf-8").count("**Citation counts.** cs.CV: citation counts") == 1
+
+
+@pytest.mark.parametrize("command", ["citations", "scholar"])
+def test_semantic_scholar_budget_is_shared_between_categories(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, command: str
+) -> None:
+    # --max-minutes is the command's: each category gets an even share of the time left,
+    # the second also what the first left. Each once had all of it, and on 2026-12-14
+    # the step ran past its timeout (OPS-15).
+    budgets: list[float | None] = []
+    clock = iter([1000.0, 1000.0, 1450.0])
+    monkeypatch.setattr("preprint_radar.cli.time.monotonic", lambda: next(clock))
+
+    def update_citation_counts(
+        _: PaperStore,
+        category: str,
+        __: HttpClient,
+        *,
+        key: str | None,
+        refresh: bool,
+        max_seconds: float | None,
+    ) -> CitationsReport:
+        assert (key, refresh) == (None, False)
+        budgets.append(max_seconds)
+        return CitationsReport(category=category, asked=0, found=0)
+
+    def update_scholar_records(
+        _: PaperStore, category: str, __: HttpClient, *, key: str | None, max_seconds: float | None
+    ) -> ScholarReport:
+        assert key is None
+        budgets.append(max_seconds)
+        return ScholarReport(category=category, asked=0, found=0, dois=0, venues=0, gained=0)
+
+    monkeypatch.setattr("preprint_radar.cli.update_citation_counts", update_citation_counts)
+    monkeypatch.setattr("preprint_radar.cli.update_scholar_records", update_scholar_records)
+    args = [
+        command,
+        "--data-dir",
+        str(tmp_path / "data"),
+        "-c",
+        "cs.CV",
+        "-c",
+        "cs.LG",
+        "--max-minutes",
+        "20",
+    ]
+
+    assert main(args) == 0
+    # 1,200 s from 1000: cs.CV gets half; cs.LG, starting at 1450, the 750 s left.
+    assert budgets == [600.0, 750.0]
 
 
 def test_affiliations_asks_openalex_for_each_category(

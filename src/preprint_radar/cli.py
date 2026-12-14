@@ -7,10 +7,11 @@ import os
 import re
 import signal
 import time
-from collections.abc import Callable, Generator, Iterable, Sequence
+from collections.abc import Callable, Generator, Iterable, Iterator, Sequence
 from contextlib import contextmanager
 from dataclasses import replace
 from datetime import UTC, date, datetime, timedelta
+from itertools import repeat
 from pathlib import Path
 
 from rich.table import Table
@@ -1275,19 +1276,31 @@ def _semantic_scholar() -> tuple[HttpClient, str | None]:
     return client, key
 
 
+def _budget_shares(minutes: float | None, count: int) -> Iterator[float | None]:
+    """The time budget of each of ``count`` categories in turn: an even share of what is left.
+
+    ``--max-minutes`` is the command's, as the workflow step's timeout is: each category
+    once had all of it, and on 2026-12-14 a refusing Semantic Scholar took cs.CV's 20
+    minutes, then cs.LG's, past the step's 25 (OPS-15). The time one leaves goes to the next.
+    """
+    if minutes is None:
+        yield from repeat(None, count)
+        return
+    deadline = time.monotonic() + 60 * minutes
+    for left in range(count, 0, -1):
+        yield max(0.0, deadline - time.monotonic()) / left
+
+
 def _run_citations(args: argparse.Namespace) -> int:
     store = PaperStore(args.data_dir)
     categories: list[str] = args.categories or store.categories()
     client, key = _semantic_scholar()
     with client:
-        for category in categories:
+        for category, seconds in zip(
+            categories, _budget_shares(args.max_minutes, len(categories)), strict=True
+        ):
             report = update_citation_counts(
-                store,
-                category,
-                client,
-                key=key,
-                refresh=args.all,
-                max_seconds=None if args.max_minutes is None else 60 * args.max_minutes,
+                store, category, client, key=key, refresh=args.all, max_seconds=seconds
             )
             line = format_citations_report(report)
             console.print(line)
@@ -1300,14 +1313,10 @@ def _run_scholar(args: argparse.Namespace) -> int:
     categories: list[str] = args.categories or store.categories()
     client, key = _semantic_scholar()
     with client:
-        for category in categories:
-            report = update_scholar_records(
-                store,
-                category,
-                client,
-                key=key,
-                max_seconds=None if args.max_minutes is None else 60 * args.max_minutes,
-            )
+        for category, seconds in zip(
+            categories, _budget_shares(args.max_minutes, len(categories)), strict=True
+        ):
+            report = update_scholar_records(store, category, client, key=key, max_seconds=seconds)
             line = format_scholar_report(report)
             console.print(line)
             github_summary(f"**Published versions.** {line}")

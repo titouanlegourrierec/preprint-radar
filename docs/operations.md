@@ -37,7 +37,8 @@ and caches, never read or push code). It expires: renew it before, in both jobs.
 
 A dispatched run always goes on. A scheduled one first runs the `guard` job
 (`.github/scripts/skip-if-done.sh`), which stops it once a run of the same workflow
-succeeded that day (UTC). *Archive*'s Saturday catch-up (CI-8) looks back to Sunday, and
+succeeded that day (UTC): the day it was scheduled, which a run GitHub starts after midnight
+counts from (OPS-15). *Archive*'s Saturday catch-up (CI-8) looks back to Sunday, and
 runs while the counts of failed Sunday runs are still cached (7 days). In a fork, every
 scheduled run stops (notice `Fork`) and the *arXiv canary* skips its scheduled jobs.
 
@@ -258,7 +259,7 @@ the next weekday's listing has it, or dispatch *Update data* now.
 the weekly *Fetch the published versions* step.
 
 It answered 429 until the step's budget ran out (10 minutes, 20 for the published
-versions): the papers left get their counts, DOI and venue on a later run. Harmless and
+versions, shared by the categories in turn, OPS-15): the papers left get their counts, DOI and venue on a later run. Harmless and
 green; if counts stop arriving, the summary warns `Stale citation counts` after 14 days.
 
 **Signal.** `cannot answer for` (a warning, with what Semantic Scholar answered), or

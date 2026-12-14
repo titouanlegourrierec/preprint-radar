@@ -265,3 +265,29 @@ def test_a_scheduled_run_says_when_the_workflow_was_not_dispatched(run_guard: Ca
     assert guard.output == {"run": "true"}
     assert "::warning title=Dispatch missing::No dispatch of update.yml today" in guard.log
     assert "::warning" not in run_guard("schedule", dispatched="0", prints="1").log
+
+
+def test_a_scheduled_run_started_the_next_day_counts_from_its_day(run_guard: Callable[..., Guard]) -> None:
+    # Sunday's archive fallback of 09:41 started at 01:21 on Monday (2026-12-14), found no
+    # success "today" and ran the archive again (OPS-15): it counts from the day before.
+    now = datetime.now(UTC)
+    if now.hour == 23:  # no later hour to schedule it at
+        pytest.skip("no cron later today")
+    payload = {**NOT_A_FORK, "schedule": f"0 {now.hour + 1} * * *"}
+    guard = run_guard("schedule", prints="1", payload=payload)
+
+    assert guard.output == {"run": "false"}
+    yesterday = (now - timedelta(days=1)).date().isoformat()
+    assert f"Scheduled the day before: counting from {yesterday}" in guard.log
+    assert guard.gh_args is not None
+    assert f">={yesterday}" in guard.gh_args
+
+
+@pytest.mark.parametrize("schedule", ["0 0 * * *", "*/5 * * * *", ""], ids=["midnight", "not a time", "none"])
+def test_a_scheduled_run_on_time_counts_from_today(run_guard: Callable[..., Guard], schedule: str) -> None:
+    guard = run_guard("schedule", prints="1", payload={**NOT_A_FORK, "schedule": schedule})
+
+    assert guard.output == {"run": "false"}
+    assert "Scheduled the day before" not in guard.log
+    assert guard.gh_args is not None
+    assert f">={datetime.now(UTC).date().isoformat()}" in guard.gh_args

@@ -261,7 +261,7 @@ def test_cli_fetches_the_records_of_each_category(
     assert main(["scholar", "--data-dir", str(store.root), "--max-minutes", "20"]) == 0
     assert main(["scholar", "--data-dir", str(store.root), "-c", "cs.LG"]) == 0
 
-    assert calls == [("cs.CV", "test-key", 1200), ("cs.LG", "test-key", None)]
+    assert calls == [("cs.CV", "test-key", pytest.approx(1200)), ("cs.LG", "test-key", None)]
     assert capsys.readouterr().out.count("Semantic Scholar knows 3 of 4 papers") == 2
 
 

@@ -15,6 +15,12 @@
 # next weekday); a holiday costs a second run. And one that goes on says so when the outside
 # scheduler did not dispatch the workflow today, whose token expires (OPS-5).
 #
+# A scheduled run counts its days from the day it was scheduled, not the day it started:
+# GitHub started Sunday's archive fallback of 09:41 at 01:21 on Monday (2026-12-14), which
+# found no success "today" and ran the archive again, past its step's timeout (OPS-15). A run
+# that starts before its cron's time of day was scheduled the day before; GitHub's delays
+# are hours, never a day.
+#
 # Usage: skip-if-done.sh <workflow file> [days back, 0 by default: today], with GH_TOKEN
 # (actions: read), GITHUB_REPOSITORY, GITHUB_EVENT_NAME and GITHUB_EVENT_PATH (all set by
 # Actions). Writes run=true or run=false to $GITHUB_OUTPUT.
@@ -61,11 +67,27 @@ dispatched_since() {
   [ "$count" -gt 0 ]
 }
 
+# Whether a scheduled run started on a later day than scheduled: before its cron's time of
+# day ("41 9 * * 0" is 09:41 UTC), from the event's payload. Unknown: on time.
+started_late() {
+  local cron minute hour now
+  cron=$(jq -r '.schedule | values' "${GITHUB_EVENT_PATH:-/dev/null}" 2>/dev/null) || return 1
+  read -r minute hour _ <<<"$cron" || return 1
+  [[ "$minute" =~ ^[0-9]+$ && "$hour" =~ ^[0-9]+$ ]] || return 1
+  now=$((10#$(date -u +%H) * 60 + 10#$(date -u +%M)))
+  [ "$now" -lt $((10#$hour * 60 + 10#$minute)) ]
+}
+
 workflow=$1
 back=${2:-0}
+late=0
+if [ "${GITHUB_EVENT_NAME:-}" = schedule ] && started_late; then
+  late=1
+  echo "Scheduled the day before: counting from $(days_ago 1)"
+fi
 run=true
 if [ "${GITHUB_EVENT_NAME:-}" = schedule ]; then
-  since=$(days_ago "$back")
+  since=$(days_ago $((back + late)))
   if is_fork; then
     run=false
     echo "::notice title=Fork::$GITHUB_REPOSITORY is a fork, so this scheduled run stops; run $workflow by hand to collect data"
