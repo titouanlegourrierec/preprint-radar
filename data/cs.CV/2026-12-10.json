@@ -4093,7 +4093,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14816v1",
+   "html_url": "https://arxiv.org/html/2612.14816v2",
    "abstract": "Reliable benchmarks are essential for developing and evaluating fake news video detection (FNVD) methods, especially as short-video platforms become major news channels and generative AI is increasingly used in both misinformation and legitimate journalism. However, existing FNVD benchmarks include AI-generated videos only as fake-news examples. Methods trained on these benchmarks may therefore learn a provenance-as-falsity shortcut, treating AI-generated content as evidence of misinformation. Consequently, they may misclassify factual AI-generated news and even penalize the transparent disclosure of AI use. Rigorously investigating this possibility requires paired authentic and AI-generated videos with the same claim and truth label. Yet, our pilot study shows that directly generating factual news videos with text-to-video models is challenging, as the models often distort news details and reduce complex events to generic footage. To overcome it, we propose ANCHOR, a role-specialized multi-agent framework that separates factual constraint extraction, shot planning, and claim-faithfulness auditing, for claim-preserving regeneration of factual news videos. Using ANCHOR, we construct FactSynth, a plug-in benchmark of 1,068 claim-matched authentic-synthetic video triplets built on FakeSV and WildFakeBench. Experiments on 11 state-of-the-art detectors show that replacing authentic videos with synthetic realizations increases false positives on verified news in 21 of 22 model-benchmark settings and flips up to 90.85% of previously accepted real claims when provenance is disclosed. Moreover, holding visual content fixed, visible AI-generation disclosure amplifies rather than mitigates this effect. These results provide empirical evidence that current FNVD detectors are vulnerable to a provenance-as-falsity shortcut.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7898,7 +7898,8 @@
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
-    "Computer Vision and Pattern Recognition (cs.CV)"
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Image and Video Processing (eess.IV)"
    ],
    "comments": "24 pages, 15 figures. Accepted to AAAI 2027 (Main paper and Supplementary Material)",
    "journal_ref": null,
@@ -8610,7 +8611,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14252v1",
+   "html_url": "https://arxiv.org/html/2612.14252v2",
    "abstract": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only in part or not at all. A frozen vision-language model (VLM) agent uses this belief as its single interface for spatial reasoning and active exploration, and the distribution spreads quantify estimation uncertainty, telling it where to look and when to stop. Trained on 3D annotations alone, BEEP leads twelve of thirteen benchmarks of passive spatial question answering, 3D grounding from unposed RGB, and active embodied question answering and goal navigation, including our new BEEP-Bench, and improves on the best prior method by 8.1 points on ReVSI, 5.5 on Multi3DRefer and 24.9 on BEEP-Bench.",
    "affiliations": [
     "Yale University",
@@ -8966,7 +8967,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14232v1",
+   "html_url": "https://arxiv.org/html/2612.14232v2",
    "abstract": "Standard convolutional kernels in pansharpening often face challenges due to spatial invariance, resulting in limited adaptability and efficiency in feature extraction. To tackle these issues, we introduce an innovative approach called Diffusion-driven Guidance-modulated Adaptive Convolution (DiGAConv), which utilizes structural guidance to modulate convolutional kernels. In our method, guidance is extracted from ground truth (GT) images during the training phase, while during inference, a diffusion model generates similar guidance conditioned solely on the available inputs. Our approach is supported by Singular Value Decomposition (SVD) analysis, demonstrating that such guidance can elevate kernel rank when appropriate, addressing insufficient feature extraction in heterogeneous fusion tasks. We have designed a comprehensive three-stage training strategy to ensure robust guidance generation and present DGNet, a highly efficient network constructed using DiGAConv. Extensive experimental evaluations on WorldView-3, GaoFen-2, and QuickBird datasets reveal consistently competitive performance in both reduced and full-resolution scenarios. Additionally, the extension of our method to the hyperspectral image super-resolution on CAVE and HARVARD datasets further confirms the generalization capabilities of our approach. To the best of our knowledge, this represents the first work to incorporate GT-derived guidance into adaptive convolutions specifically for pansharpening. Code will be available at https://github.com/detimage123/DiGAConv.",
    "affiliations": [
     "School of Sciences, Xihua University, Chengdu 610039, China"
@@ -9259,7 +9260,7 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "Presented at Latin.Science 2026, 23rd Latin American Congress on Free Software and Open Technologies (Latinoware 2026). 10 pages, 2 figures, 7 tables",
+   "comments": "Presented at http://Latin.Science 2026, 23rd Latin American Congress on Free Software and Open Technologies (Latinoware 2026). 10 pages, 2 figures, 7 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -9323,7 +9324,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14195v1",
+   "html_url": "https://arxiv.org/html/2612.14195v2",
    "abstract": "Reasoning-based image quality assessment (IQA) methods leverage Group Relative Policy Optimization (GRPO) to improve interpretability and generalization. However, GRPO optimizes local relative winners within sampled group trajectories and employs only a single final score to reward the entire reasoning process, which fails to sample globally optimal trajectories for challenging cases and provide faithful supervision for the reasoning process. To address these limitations, we propose Q-Compass, which leverages quality labels to construct a label-conditioned teacher policy to steer trajectory exploration and guide reasoning optimization during reinforcement learning, thereby improving quality-score prediction. Specifically, a label-directed trajectory exploration strategy samples anchor trajectories near the ground-truth label, effectively exploring valuable label-directed trajectories while maintaining policy compatibility, thereby preventing suboptimal local convergence. Moreover, label-calibrated reasoning distillation provides label-aware token-level supervision by distilling the label-conditioned teacher policy into the original policy, promoting faithful and quality-calibrated reasoning. Extensive experiments show that Q-Compass improves score accuracy and generalization, offering a reliable paradigm for reasoning-based IQA.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9830,11 +9831,11 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "30 pages, including supplementary material",
+   "comments": "30 pages, including supplementary material. v2 clarifies that Yue Yu and Jingqi Liu contributed equally",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14144v1",
+   "html_url": "https://arxiv.org/html/2612.14144v2",
    "abstract": "Comparisons that place child-trained vision encoders far behind web-trained ones at word learning keep the encoder frozen. We measure what freezing costs. On BabyView head-camera video, we adapt a child-trained encoder with LoRA on the utterance-frame pairs that two VLM judges mark as referential, and compare it with a frozen control: the same pipeline with the encoder frozen, read out with the best of four frozen readouts. Both arms are scored on SAMEHOME, whose foils all come from the target child's own videos: with foils from other children, a scorer that sees only the home of each image reaches 41.3% at 25% chance. On these in-domain items, whose targets the same judges proposed, adaptation gains +7.1 points on new videos from the recording days of training children and +6.6 on 14 new children (registered tests, five seeds). The gain remains under a retrained readout and in an encoder pretrained without any test data. On the 500 targets that two annotators confirmed, the gain is +3.8 [-0.6, 8.2]. Under a trained word readout, adaptation does not close the gap: a web-trained encoder gains from the same adaptation and, even frozen, leads the adapted child-trained one. With class-mean prototypes, which need no readout training, the frozen child-trained encoder is level with or ahead of the frozen web-trained one. Accuracy on object photographs does not change detectably. An adaptation gain in this setting should be measured against a frozen control of the same pipeline, with foils from the target's own home.",
    "affiliations": [
     "Emory University",
@@ -13313,7 +13314,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.14021v1",
+   "html_url": "https://arxiv.org/html/2612.14021v2",
    "abstract": "Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes photorealistic, pixel-aligned video frames grounded in the references. RobotDLSS outperforms existing image-editing, video-generation, and neural-rendering methods on image quality for static and moving cameras over diverse robots, while running at 14.5 FPS on a single H100. We demonstrate two robotics applications: (i) RobotDLSS generates realistic training data. We train diffusion policy, $π_{0.5}$ and MolmoBot entirely on simulated data. They generalize to real-robot manipulation tasks and improve significantly over ray-tracing with texture-swap augmentation. (ii) RobotDLSS enables accurate evaluation of real robot policies in simulation, outperforming hand-tuned visual matching in SIMPLER. Code and models: https://allenai.github.io/RobotDLSS",
    "affiliations": [
     "Allen Institute for AI",

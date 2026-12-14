@@ -1621,7 +1621,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.15032v2",
+   "html_url": "https://arxiv.org/html/2612.15032v3",
    "abstract": "Estimating heterogeneous treatment effects under multiple continuous treatments is challenging but important across domains. Under multiple continuous treatments, the target estimand is the heterogeneous dose-response surface (HDRS), a high-dimensional causal surface over the joint treatment space. Existing methods mainly aim at improving estimation accuracy while still relying on sufficient overlap over the full treatment space. However, under limited overlap, learning the HDRS is difficult not only because estimating a high-dimensional surface is statistically challenging, but also because the corresponding parts of the surface are not identifiable from observational data. To address this, we propose a structured solution based on blockwise projected causal surfaces defined on low-dimensional treatment subsets. These projected surfaces induce an exact decomposition of the global HDRS. By imposing a structural prior on the active treatment blocks, we reduce the original full-dimensional problem to a collection of lower-dimensional causal tasks that require overlap only at the block level. The reconstruction is exact under block sparsity and incurs an explicit structural approximation error otherwise. We further develop an orthogonal estimator for the active blockwise components and establish functional $L_2$ guarantees for both the blockwise estimators and the reconstructed global HDRS. Experiments on synthetic and semi-synthetic data show improved robustness and accuracy under limited overlap and increasing treatment dimension.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2934,7 +2934,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14607v2",
+   "html_url": "https://arxiv.org/html/2612.14607v3",
    "abstract": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global illumination in seconds into one shared O(1) GPU scene cache, fusing it in CUDA registers by metric depth with dynamic robots, objects, and peer agents stepped by any physics backend. Compatible with Unreal Engine 5, Isaac Lab, RoboLab, and MuJoCo in two lines of Python, SpatialRT unlocks 65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators) across datacenter and desktop GPUs. SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench. Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x, and enables co-resident 6B world-action model post-training on headless 80 GiB GPUs (5.6x render, 3.3x coupled speedup) with zero-shot transfer to live Unreal Engine 5.8.2.See the code and project page: https://github.com/xkqin/SpatialRT",
    "affiliations": [
     "Shanghai Artificial Intelligence Laboratory",
@@ -10148,11 +10148,11 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "30 pages, including supplementary material",
+   "comments": "30 pages, including supplementary material. v2 clarifies that Yue Yu and Jingqi Liu contributed equally",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.14144v1",
+   "html_url": "https://arxiv.org/html/2612.14144v2",
    "abstract": "Comparisons that place child-trained vision encoders far behind web-trained ones at word learning keep the encoder frozen. We measure what freezing costs. On BabyView head-camera video, we adapt a child-trained encoder with LoRA on the utterance-frame pairs that two VLM judges mark as referential, and compare it with a frozen control: the same pipeline with the encoder frozen, read out with the best of four frozen readouts. Both arms are scored on SAMEHOME, whose foils all come from the target child's own videos: with foils from other children, a scorer that sees only the home of each image reaches 41.3% at 25% chance. On these in-domain items, whose targets the same judges proposed, adaptation gains +7.1 points on new videos from the recording days of training children and +6.6 on 14 new children (registered tests, five seeds). The gain remains under a retrained readout and in an encoder pretrained without any test data. On the 500 targets that two annotators confirmed, the gain is +3.8 [-0.6, 8.2]. Under a trained word readout, adaptation does not close the gap: a web-trained encoder gains from the same adaptation and, even frozen, leads the adapted child-trained one. With class-mean prototypes, which need no readout training, the frozen child-trained encoder is level with or ahead of the frozen web-trained one. Accuracy on object photographs does not change detectably. An adaptation gain in this setting should be measured against a frozen control of the same pipeline, with foils from the target's own home.",
    "affiliations": [
     "Emory University",

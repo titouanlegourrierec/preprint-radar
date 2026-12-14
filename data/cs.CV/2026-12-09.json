@@ -4094,11 +4094,11 @@
     "Sound (cs.SD)",
     "Image and Video Processing (eess.IV)"
    ],
-   "comments": "24 pages, 23 figures, 6 tables. Code: https://github.com/ZhenxianLi/Mesh2PinnaLandmark ; labels, predictions, models and simulation results: https://doi.org/10.5281/zenodo.24894321",
+   "comments": "24 pages, 23 figures, 6 tables. v2: revised acknowledgment. Code: https://github.com/ZhenxianLi/Mesh2PinnaLandmark ; labels, predictions, models and simulation results: https://doi.org/10.5281/zenodo.24894321",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.12910v2",
    "abstract": "Pipelines that compute individual head-related transfer functions (HRTFs) from 3D head scans use pinna landmarks for anthropometry, parametric pinna models and mesh processing. We present an estimator for the dense 205-point scheme of Fantini et al. on 3D head meshes. It fits a dense shape model as a prior, refines it with a DiffusionNet on the ear mesh and with heatmap networks on multi-view depth renders, and fuses the two estimates. As we know of no public benchmark for dense pinna landmarks on 3D meshes, we evaluate it on one built from public data: we lift the published labels from lateral depth images of the HUTUBS head meshes onto the meshes, and fix five subject folds, a metric that separates the error along a contour from the error across it, and six baselines. In subject-level cross-validation on 55 subjects, the estimator reaches 1.65 mm (95% subject-bootstrap interval 1.53-1.77 mm). The shape-model fit, an active shape model, a PointNet++-style regression and a single-view network reach 2.07, 3.12, 3.15 and 1.88 mm. In registered ablations, three elements of the design brought at most 0.007 mm. Of the squared error, 83% lies along the contours. To check what this error does to the HRTF, we warp 10 real scans, selected across the error range without the 8 largest errors, by their out-of-fold residuals and simulate them with the boundary-element method: the HRTF changes by a median of 1.99 dB (range 1.51-3.82) and its first notch moves by 2.6%, against 5.98 dB and 17.0% between subjects. We release the code, lifted labels, folds, out-of-fold predictions, trained models and simulation results.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4474,8 +4474,8 @@
    "authors": [
     "Chanyeong Park",
     "Dongyoung Kim",
-    "Joonki Paik",
-    "Hyunsun Park"
+    "Hyunsun Park",
+    "Joonki Paik"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
@@ -4485,7 +4485,7 @@
    "journal_ref": null,
    "venue": "AAAI",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12868v1",
+   "html_url": "https://arxiv.org/html/2612.12868v2",
    "abstract": "Pseudo-labeling is essential for Sparsely Annotated Oriented Object Detection (SAOOD), but selecting reliable pseudo labels remains challenging. Many existing pipelines determine pseudo-label reliability primarily from confidence or consistency signals produced by the teacher detector. However, objects in remote-sensing imagery vary widely in scale and orientation, and their surrounding context is informative. Even high-confidence predictions can therefore contain incorrect orientations or misaligned boxes. We address this limitation by reformulating pseudo-label selection as an external semantic verification problem rather than a detector-internal confidence estimation problem. Specifically, we propose a two-stage external verification framework. We first adapt CLIP into a detector-external verifier using sparse annotations and then integrate it into a teacher-student pipeline for pseudo-label selection. To support oriented object detection, we further introduce a geometry-aware representation that renders the oriented bounding box and angle direction on a context-aware crop. Based on this representation, the verifier jointly assesses class consistency, orientation correctness, and localization plausibility. By decoupling pseudo-label selection from detector confidence, the proposed method provides richer and more reliable pseudo supervision. Experiments show consistent gains across diverse annotation ratios. These results demonstrate the effectiveness of external semantic verification for robust learning in SAOOD.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4494,7 +4494,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-09"
+     "at": "2026-12-14"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.12868",
@@ -9768,7 +9768,7 @@
   {
    "arxiv_id": "2612.12129",
    "announced": "2026-12-09",
-   "title": "SAM 4D: Temporally Coherent Online Object Reconstruction",
+   "title": "SAM 3D-Video: Temporally Coherent Online Object Reconstruction",
    "authors": [
     "Artur Jesslen",
     "Berke Ceylan",
@@ -9779,11 +9779,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Project page: https://genintel.github.io/SAM4D",
+   "comments": "Project page: https://genintel.github.io/SAM3D-V",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12129v1",
+   "html_url": "https://arxiv.org/html/2612.12129v2",
    "abstract": "Run frame by frame on a video, a single-image 3D generator such as SAM 3D returns a complete object, with shape, texture and pose, in every frame, but nothing ties these objects together over time. To restore consistency, prior works add external estimators, such as monocular depth or feed-forward multi-view reconstruction models (e.g. VGGT). We hypothesize that this machinery re-estimates externally what the generator already represents internally, since completing an object from a single view plausibly requires telling apart the surfaces it observed from those it has to generate. We confirm this by showing that this knowledge is linearly decodable from SAM 3D's internal representation with no extra pose input, test-time fitting or forward pass, and that it predicts visibility better than the geometric pipeline that supervised it. The architecture tells us what to make consistent: because pose tokens attend to shape tokens but not the reverse, stabilizing the shape is what stabilizes the pose. Building on both observations, we introduce SAM4D, which turns SAM 3D into an online video model, reconstructing each frame from past frames only, following a simple principle: what the video has seen should be preserved, and only what remains unseen should be freely generated. SAM4D starts each frame from the previous frame's latent (warm start) and accumulates decoded visibility over time; through partial forcing, it holds the shape tokens this evidence marks as observed and lets all others be generated freely. SAM4D requires no fine-tuning and no inputs beyond those of SAM 3D. On objects with ground-truth geometry and on in-the-wild videos spanning fifty categories, it returns objects with shape and texture consistent across frames and a stable canonical orientation, improving accuracy over existing approaches while providing an explicit per-voxel record of what the video has observed.",
    "affiliations": [
     "University of Freiburg"

@@ -6866,7 +6866,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11389v1",
+   "html_url": "https://arxiv.org/html/2612.11389v2",
    "abstract": "Point cloud Transformers achieve strong performance but often rely on specialized spatial data structures, sparse convolutions, and multiscale backbones. We present Just Point Transformers (JPT), a flat Transformer backbone with fixed spatial resolution and channel width, built from standard attention and tensor operations. We aggregate local geometry with progressive patch projections and use cross-attention to reduce the number of tokens processed by the Transformer. A single z-order serialization supports both patch projection and attention, while axial 3D rotary positional encoding captures relative geometry without sparse convolutions. We evaluate JPT on indoor and outdoor benchmarks for semantic segmentation, instance segmentation, and object detection. JPT achieves state-of-the-art segmentation performance on larger datasets with tens of thousands of training samples, including Waymo, nuScenes, and Structured3D. It remains competitive on smaller datasets with around 1k training samples, such as ScanNet and ScanNet200. These results demonstrate that a simple 3D Transformer can deliver strong performance across diverse point cloud understanding tasks. Our code and models are available at https://github.com/octree-nn/jpt.",
    "affiliations": [
     "Peking University, China"
@@ -12140,7 +12140,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10663v3",
+   "html_url": "https://arxiv.org/html/2612.10663v4",
    "abstract": "Multi-frame infrared small target (MIRST) detection requires both effective use of temporal evidence to distinguish dim targets from dynamic clutter and efficient frame-wise inference for practical deployment. Temporal-window methods preserve fine-grained evidence but require multi-frame buffering and redundant computation over overlapping windows, whereas streaming detectors support efficient long-horizon modeling through one-pass processing and cached states but may attenuate weak target cues through recurrent compression. To bridge this accuracy--efficiency gap, we propose Asymmetric Temporal Modulation Distillation (ATMD), which transfers temporal discrimination from Temporal Guided Spatial Mamba Network (TGSMNet), a temporal-window teacher that converts window-level temporal evidence into spatial modulation, to TGSMNet-S, a lightweight streaming student that preserves the same spatial-recalibration mechanism through recurrent state updates. Despite their different temporal mechanisms, both models expose temporally generated scale--shift coefficients that form a functionally aligned distillation interface without architecture-specific feature matching. Through this interface, ATMD imposes teacher-relative directional constraints that penalize student coefficient deficits in target regions and excesses in background regions. Across three public MIRST benchmarks, TGSMNet achieves favorable target-recovery and false-alarm trade-offs, while TGSMNet-S retains competitive detection using 73.4% fewer parameters and 75.7% fewer GFLOPs, with up to 5.1× higher throughput and 4.4×--8.3× lower peak memory than its teacher.",
    "affiliations": [],
    "author_affiliations": null,
@@ -15516,7 +15516,7 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Project page: TEMPER-RELEASE.github.io",
+   "comments": "Project page: http://TEMPER-RELEASE.github.io",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -22031,7 +22031,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09088v1",
+   "html_url": "https://arxiv.org/html/2612.09088v2",
    "abstract": "Existing fairness methods in image classification are typically trained and evaluated on the same dataset, where all splits are drawn from the same distribution. As a result, these methods only ensure in-distribution fairness, which may not generalize to data from unseen distributions. In this paper, we study the challenging setting of learning image classifiers whose predictive utility and fairness can generalize across real-world datasets under unknown distribution shifts without using any additional data beyond training. To achieve this, we propose a novel knowledge distillation framework in which the image classifier (student) is regularized by a fair semantic subspace constructed from a pretrained vision-language model (teacher). This subspace serves as a representation-level regularization on the student to reduce overfitting of both predictive utility and fairness to the training distribution without introducing any additional loss terms. Extensive experiments across multiple image datasets, covering multi-class classification tasks with multi-group sensitive attributes as well as both group and intersectional fairness notions, demonstrate that our method consistently achieves a better utility-fairness trade-off than recent fairness methods.",
    "affiliations": [],
    "author_affiliations": null,
@@ -22904,7 +22904,7 @@
   {
    "arxiv_id": "2612.08952",
    "announced": "2026-12-08",
-   "title": "GlanceAttn: Glance-Compensated Sparse Attention for Fast and Accurate Video Diffusion",
+   "title": "GlanceAttn: Glance-Compensated Sparse Attention for Video Diffusion",
    "authors": [
     "Enhuai Liu",
     "Yunke Wang",
@@ -22920,7 +22920,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08952v1",
+   "html_url": "https://arxiv.org/html/2612.08952v2",
    "abstract": "Full 3D self-attention over tens of thousands of tokens consumes more than half of inference time in Video Diffusion Transformers (DiTs). Training-free sparse attention computes exact attention only on important token pairs, but existing methods trade quality for speed. Fixed-size blocks run fast on GPUs yet drop skipped blocks or summarize them by unweighted means, while online clustering approximates skipped tokens accurately at a runtime cost that erodes the speedup. We observe that mean compensation is a first-order expansion of each skipped block's log-partition function around the zero query, where every token in the block receives equal weight, so accuracy hinges on how close the expansion point is to the queries it serves. GlanceAttn (Glance-Compensated Sparse Attention) keeps fixed-size blocks but expands around a nearby query instead. Adjacent query blocks share one group query that glances at each skipped block through a single exact softmax at under 0.3% of dense FLOPs, pooling it into a Virtual KV whose log-weight is exact at the group query and adapts linearly to each query in the group. Virtual KVs join the selected blocks in one online softmax pass, and an offline solver fixes the density of every denoising step, layer, and head so that each sparse layer runs as a static CUDA Graph. Across six video DiTs spanning diverse backbones, model scales, and step counts, GlanceAttn delivers up to 2.51× speedup, improves PSNR by 3.6-8.4 dB over fixed-block baselines, and runs 19%-56% faster than the clustering-based SVG-EAR at higher PSNR.",
    "affiliations": [
     "University of Sydney"
@@ -24971,7 +24971,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08678v2",
+   "html_url": "https://arxiv.org/html/2612.08678v3",
    "abstract": "Reconstructing editable, physically grounded 4D multi-object interactions from a monocular video is vital for embodied simulation. Neural 4DGS pipelines (e.g., HAT-4D) lack watertight collision meshes and require manual clicks under heavy occlusion, whereas blind video-to-Blender agents (e.g., Mini-BVB) suffer depth-scale illusions, inter-object penetration, solid-object engulfment, and pale-contour washout. We present Harness4D, a two-stage agentic Real2Sim framework lifting a single RGB video into an editable 4D Blender scene with zero human clicks and zero multi-view GT at inference. In Stage I (Harness4D v2), a multimodal coding agent runs inside a closed-loop harness uniting honest 4D sensing (obs4d: VGGT-1B, SAM 2.1, CoTracker3 with depth erosion and explicit NaN occlusion ledgers), 12+4 event sampling, on-demand track4d, and a SHA-256-gated verifier (check4d) auditing Collection-grouped BVH collisions, 6-ray Jordan-Brouwer solid containment, real-RGB studio backgrounds, and CIE Lab contrast. In Stage II, frozen-parent branching pairs source-only refinement (FTCD) and ray-visibility occlusion memory (M) with regression-gated rollback (Meta-Harness) plus dedicated kernels for cutting, pressing, and bilateral grasping. Across 40 disjoint MVOIK-4D clips (Drive-20 and Core-20) and non-rigid suites, Harness4D v2 cuts inter-entity penetration from 78.23% to 9.48% (16/20 zero) and solid containment from 17.71% to 0.42% (19/20 zero) on Drive-20, lifting 4-view Masked PSNR by +0.69 dB, V-JEPA 2.1 to 0.9003, and Dual-VQA retention to 98.08%. On Core-20, it surpasses L4GM and Mini-BVB in Relation (6.96), Deform (7.91), FVD (441.1), and long-term memory (0.4756), while mechanism kernels cut fruit-flesh intersections (67 to 12/256) and native slice shrinkage (5.77% to 0.00002%).",
    "affiliations": [],
    "author_affiliations": null,
@@ -26253,7 +26253,7 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "24 pages, 3 figures, 6 tables. Analysis plan pre-registered as commit 927e44b of github.com/athakur569/stainrob-benchmark",
+   "comments": "24 pages, 3 figures, 6 tables. Analysis plan pre-registered as commit 927e44b of http://github.com/athakur569/stainrob-benchmark",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -30002,7 +30002,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.09283v1",
+   "html_url": "https://arxiv.org/html/2612.09283v2",
    "abstract": "Camouflaged Object Detection (COD) aims to segment objects that blend into their surroundings. Birdfocused benchmarks complement general-purpose COD datasets by enabling a closer examination of segmentation errors in structures such as tails, legs, and beaks. We introduce Camo-Birds, a benchmark for camouflaged bird detection derived from the Caltech-UCSD Birds-200-2011 (CUB-200-2011) dataset. Images are selected automatically using the perceptually validated camouflage score proposed by Lamdouar et al. This score combines reconstruction fidelity, which assesses how well the bird can be reconstructed from its surrounding background, with boundary visibility, which assesses how detectable its contour is. Applying a combined-score threshold of 0.75 yields 1,062 images with pixel-level masks. We evaluate fourteen segmentation methods using seven standard metrics to characterise their performance on this bird-focused benchmark. Camo-Birds is publicly available on GitHub: https://cod-espol.github.io/Camo-Birds/.",
    "affiliations": [
     "Escuela Superior Politécnica del Litoral, ESPOL, Campus Gustavo Galindo Km. 30.5 Vía Perimetral, Guayaquil, Ecuador",
