@@ -4,6 +4,227 @@
  "year": 2025,
  "papers": [
   {
+   "arxiv_id": "2512.12799",
+   "announced": "2025-12-14",
+   "title": "DrivePI: Spatial-aware 4D MLLM for Unified Autonomous Driving Understanding, Perception, Prediction and Planning",
+   "authors": [
+    "Zhe Liu",
+    "Runhui Huang",
+    "Rui Yang",
+    "Siming Yan",
+    "Zining Wang",
+    "Lu Hou",
+    "Di Lin",
+    "Xiang Bai",
+    "Hengshuang Zhao"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Although multi-modal large language models (MLLMs) have shown strong capabilities across diverse domains, their application in generating fine-grained 3D perception and prediction outputs in autonomous driving remains underexplored. In this paper, we propose DrivePI, a novel spatial-aware 4D MLLM that serves as a unified Vision-Language-Action (VLA) framework that is also compatible with vision-action (VA) models. Our method jointly performs spatial understanding, 3D perception (i.e., 3D occupancy), prediction (i.e., occupancy flow), and planning (i.e., action outputs) in parallel through end-to-end optimization. To obtain both precise geometric information and rich visual appearance, our approach integrates point clouds, multi-view images, and language instructions within a unified MLLM architecture. We further develop a data engine to generate text-occupancy and text-flow QA pairs for 4D spatial understanding. Remarkably, with only a 0.5B Qwen2.5 model as MLLM backbone, DrivePI as a single unified model matches or exceeds both existing VLA models and specialized VA models. Specifically, compared to VLA models, DrivePI outperforms OpenDriveVLA-7B by 2.5% mean accuracy on nuScenes-QA and reduces collision rate by 70% over ORION (from 0.37% to 0.11%) on nuScenes. Against specialized VA models, DrivePI surpasses FB-OCC by 10.3 RayIoU for 3D occupancy on OpenOcc, reduces the mAVE from 0.591 to 0.509 for occupancy flow on OpenOcc, and achieves 32% lower L2 error than VAD (from 0.72m to 0.49m) for planning on nuScenes. Code will be available at https://github.com/happinesslz/DrivePI",
+   "affiliations": [
+    "University of Hong Kong",
+    "Tianjin University",
+    "Huazhong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Hong Kong",
+    "Tianjin University",
+    "Huazhong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "02zhqgq86",
+    "012tb2g32",
+    "00p991c53"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-14"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-14"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2512.12799",
+   "pdf_url": "https://arxiv.org/pdf/2512.12799"
+  },
+  {
+   "arxiv_id": "2512.12751",
+   "announced": "2025-12-14",
+   "title": "GenieDrive: Towards Physics-Aware Driving World Model with 4D Occupancy Guided Video Generation",
+   "authors": [
+    "Zhenya Yang",
+    "Zhe Liu",
+    "Yuxiang Lu",
+    "Liping Hou",
+    "Chenxuan Miao",
+    "Siyi Peng",
+    "Bailan Feng",
+    "Xiang Bai",
+    "Hengshuang Zhao"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "The project page is available at https://huster-yzy.github.io/geniedrive_project_page/",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Physics-aware driving world model is essential for drive planning, out-of-distribution data synthesis, and closed-loop evaluation. However, existing methods often rely on a single diffusion model to directly map driving actions to videos, which makes learning difficult and leads to physically inconsistent outputs. To overcome these challenges, we propose GenieDrive, a novel framework designed for physics-aware driving video generation. Our approach starts by generating 4D occupancy, which serves as a physics-informed foundation for subsequent video generation. 4D occupancy contains rich physical information, including high-resolution 3D structures and dynamics. To facilitate effective compression of such high-resolution occupancy, we propose a VAE that encodes occupancy into a latent tri-plane representation, reducing the latent size to only 58% of that used in previous methods. We further introduce Mutual Control Attention (MCA) to accurately model the influence of control on occupancy evolution, and we jointly train the VAE and the subsequent prediction module in an end-to-end manner to maximize forecasting accuracy. Together, these designs yield a 7.2% improvement in forecasting mIoU at an inference speed of 41 FPS, while using only 3.47 M parameters. Additionally, a Normalized Multi-View Attention is introduced in the video generation model to generate multi-view driving videos with guidance from our 4D occupancy, significantly improving video quality with a 20.7% reduction in FVD. Experiments demonstrate that GenieDrive enables highly controllable, multi-view consistent, and physics-aware driving video generation.",
+   "affiliations": [
+    "University of Hong Kong",
+    "Huazhong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Hong Kong",
+    "Huazhong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "02zhqgq86",
+    "00p991c53"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-14"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-14"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2512.12751",
+   "pdf_url": "https://arxiv.org/pdf/2512.12751"
+  },
+  {
+   "arxiv_id": "2512.02792",
+   "announced": "2025-12-14",
+   "title": "HUD: Hierarchical Uncertainty-Aware Disambiguation Network for Composed Video Retrieval",
+   "authors": [
+    "Zhiwei Chen",
+    "Yupeng Hu",
+    "Zixu Li",
+    "Zhiheng Fu",
+    "Haokun Wen",
+    "Weili Guan"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Multimedia (cs.MM)"
+   ],
+   "comments": "Accepted by ACM MM 2025",
+   "journal_ref": null,
+   "venue": "ACM MM 2025",
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Composed Video Retrieval (CVR) is a challenging video retrieval task that utilizes multi-modal queries, consisting of a reference video and modification text, to retrieve the desired target video. The core of this task lies in understanding the multi-modal composed query and achieving accurate composed feature learning. Within multi-modal queries, the video modality typically carries richer semantic content compared to the textual modality. However, previous works have largely overlooked the disparity in information density between these two modalities. This limitation can lead to two critical issues: 1) modification subject referring ambiguity and 2) limited detailed semantic focus, both of which degrade the performance of CVR models. To address the aforementioned issues, we propose a novel CVR framework, namely the Hierarchical Uncertainty-aware Disambiguation network (HUD). HUD is the first framework that leverages the disparity in information density between video and text to enhance multi-modal query understanding. It comprises three key components: (a) Holistic Pronoun Disambiguation, (b) Atomistic Uncertainty Modeling, and (c) Holistic-to-Atomistic Alignment. By exploiting overlapping semantics through holistic cross-modal interaction and fine-grained semantic alignment via atomistic-level cross-modal interaction, HUD enables effective object disambiguation and enhances the focus on detailed semantics, thereby achieving precise composed feature learning. Moreover, our proposed HUD is also applicable to the Composed Image Retrieval (CIR) task and achieves state-of-the-art performance across three benchmark datasets for both CVR and CIR tasks. The codes are available on https://zivchen-ty.github.io/HUD.github.io/.",
+   "affiliations": [
+    "Shandong University",
+    "City University of Hong Kong",
+    "Harbin Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Shandong University",
+    "City University of Hong Kong",
+    "Harbin Institute of Technology"
+   ],
+   "institution_ids": [
+    "0207yh398",
+    "03q8dnn23",
+    "01yqg2h08"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-10-11"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-10-11"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2512.02792",
+   "pdf_url": "https://arxiv.org/pdf/2512.02792"
+  },
+  {
    "arxiv_id": "2512.12080",
    "announced": "2025-12-12",
    "title": "BAgger: Backwards Aggregation for Mitigating Drift in Autoregressive Video Diffusion Models",
@@ -6868,7 +7089,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -7323,7 +7544,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -12487,7 +12708,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -13602,7 +13823,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -17073,7 +17294,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -19538,7 +19759,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -23453,7 +23674,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -25835,7 +26056,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -25917,64 +26138,6 @@
    },
    "abs_url": "https://arxiv.org/abs/2510.18873",
    "pdf_url": "https://arxiv.org/pdf/2510.18873"
-  },
-  {
-   "arxiv_id": "2510.18775",
-   "announced": "2025-10-21",
-   "title": "UltraGen: High-Resolution Video Generation with Hierarchical Attention",
-   "authors": [
-    "Teng Hu",
-    "Jiangning Zhang",
-    "Zihan Su",
-    "Ran Yi"
-   ],
-   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
-   "subjects": [
-    "Computer Vision and Pattern Recognition (cs.CV)"
-   ],
-   "comments": null,
-   "journal_ref": null,
-   "venue": null,
-   "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2510.18775v1",
-   "abstract": "Recent advances in video generation have made it possible to produce visually compelling videos, with wide-ranging applications in content creation, entertainment, and virtual reality. However, most existing diffusion transformer based video generation models are limited to low-resolution outputs (<=720P) due to the quadratic computational complexity of the attention mechanism with respect to the output width and height. This computational bottleneck makes native high-resolution video generation (1080P/2K/4K) impractical for both training and inference. To address this challenge, we present UltraGen, a novel video generation framework that enables i) efficient and ii) end-to-end native high-resolution video synthesis. Specifically, UltraGen features a hierarchical dual-branch attention architecture based on global-local attention decomposition, which decouples full attention into a local attention branch for high-fidelity regional content and a global attention branch for overall semantic consistency. We further propose a spatially compressed global modeling strategy to efficiently learn global dependencies, and a hierarchical cross-window local attention mechanism to reduce computational costs while enhancing information flow across different local windows. Extensive experiments demonstrate that UltraGen can effectively scale pre-trained low-resolution video models to 1080P and even 4K resolution for the first time, outperforming existing state-of-the-art methods and super-resolution based two-stage pipelines in both qualitative and quantitative evaluations.",
-   "affiliations": [
-    "Zhejiang University",
-    "Shanghai Jiao Tong University"
-   ],
-   "author_affiliations": [
-    null,
-    [
-     0
-    ],
-    [
-     1
-    ],
-    [
-     1
-    ]
-   ],
-   "institutions": [
-    "Zhejiang University",
-    "Shanghai Jiao Tong University"
-   ],
-   "institution_ids": [
-    "00a2xv884",
-    "0220qvk04"
-   ],
-   "extractor": 24,
-   "provenance": {
-    "affiliations": {
-     "source": "html",
-     "at": "2026-11-04"
-    },
-    "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
-    }
-   },
-   "abs_url": "https://arxiv.org/abs/2510.18775",
-   "pdf_url": "https://arxiv.org/pdf/2510.18775"
   },
   {
    "arxiv_id": "2510.18692",
@@ -28522,7 +28685,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -32650,7 +32813,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -46237,7 +46400,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -54655,7 +54818,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -55786,7 +55949,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -56176,7 +56339,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -57189,7 +57352,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -68752,7 +68915,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -69716,7 +69879,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -75217,7 +75380,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -76524,7 +76687,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -80755,7 +80918,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -87370,7 +87533,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -89422,7 +89585,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -89541,7 +89704,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -90220,7 +90383,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -104234,7 +104397,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -106513,7 +106676,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -106582,7 +106745,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -108043,7 +108206,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -109324,7 +109487,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -111452,7 +111615,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -119273,7 +119436,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -121401,7 +121564,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -121976,7 +122139,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -127549,7 +127712,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -127881,7 +128044,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -128196,7 +128359,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -134115,7 +134278,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -137328,7 +137491,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -138894,7 +139057,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -142801,7 +142964,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -146118,7 +146281,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -160007,7 +160170,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -170678,7 +170841,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -175839,7 +176002,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -177153,7 +177316,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -184486,7 +184649,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -195297,7 +195460,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -196360,7 +196523,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
@@ -199610,7 +199773,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "openalex"
@@ -204565,7 +204728,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-13"
+     "at": "2026-12-14"
     },
     "institutions": {
      "source": "ror",
