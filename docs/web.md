@@ -398,6 +398,10 @@ pipeline and `validate` never see these. `base: "./"` keeps the site working und
   script and the site is one page, so every link shows that card. On a coarse pointer, Share
   opens the system share sheet (`native-share.ts`, Web Share API); elsewhere, or when it
   fails, the link is copied.
+- **A pinned dependency** (SEC-11): `package.json`'s `overrides` pins `css-what` at 8.1.0
+  (GHSA-4x64-245j-54h4): the preset's prerender plugin brings `css-select` 5, which asks for
+  `css-what` 6, and Dependabot cannot cross that major. The site does not prerender, and `css-select` 5 loads the ESM-only
+  8 on Node 22.12 and later (CI's 24). Drop it once `@preact/preset-vite` brings `css-what` 8.
 
 ## In this browser only
 
