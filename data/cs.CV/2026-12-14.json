@@ -969,7 +969,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18809v1",
+   "html_url": "https://arxiv.org/html/2612.18809v2",
    "abstract": "When a part's exact geometry is not available, because the file is a mesh, or the user has a photograph, a screenshot or a 3D scan, a CAD library can only be searched by how parts look. We ask how far open image encoders go at this without any training, using a benchmark with known answers built on a 400-part library and on public real data. The retrieval method is deliberately simple and close to OSCAR's: render every library part, embed the renders with a frozen encoder and rank parts by their best-matching view; the contribution is the benchmark and what it shows. Unseen views drawn like the library reach the top five 93–97% of the time (chance 1.25%), but pictures from another renderer only 38–63%, and the gap is mostly a viewpoint gap: edge-on views, which the library never shows, score 17–37%. Rendering the library from 30 angles in two styles adds 15–22 points for unseen angles, yet a renderer that drew none of the library still costs 25 points on rotated parts. Pictures carry no scale, so size has to come from CAD facts: a rough size of the part lifts pictures from unseen angles to 97% top five. Without training, 92% of real T-LESS objects find their part in the top five among the dataset's 30 parts (chance 16.7%) and 81–84% among 430 parts; 84% do when an open-vocabulary detector boxes them in cluttered photographs; 90% of real Topex photographs find their part, and 29 of 30 real 3D scans do once a size measured on the scan narrows the library, a feasibility test on 30 objects. Saying ``no close match'' remains open: SigLIP~2's top score separates absent parts at an AUROC of 0.90, a learned combination 0.94, and fusing encoders by rank drops it to 0.77. Every number is traceable to a stored run, with paired tests for the main comparisons.",
    "affiliations": [
     "FutureCraft",
@@ -6284,7 +6284,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.17794v1",
+   "html_url": "https://arxiv.org/html/2612.17794v2",
    "abstract": "Mobile augmented reality needs accurate, timely object poses to keep virtual content attached to moving objects. For depth-assisted tracking, generating depth for every frame can exceed mobile compute budgets, while waiting for offloaded inferences delays pose updates. We present RivetAR, a client-edge system for continuous dynamic anchoring through prior-free object tracking. The RivetAR client reuses 3D points reconstructed from earlier depth to estimate current poses, while the edge renews reference geometry and corrects pose estimates. We further design tracking-guided cropping and task coordination to reduce the cost and delay of reference updates. Qualitative results from two recorded sequences show that RivetAR keeps virtual content aligned with a LEGO vehicle during rotation and translation. In controlled simulations of 30 synthetic sequences with depth generation included, RivetAR reduces mean pose latency by 85.4% and query-time translation RMSE by 61.0% compared with FoundationPose, which uses a CAD model as a prior.",
    "affiliations": [
     "Worcester Polytechnic Institute, Worcester, MA, USA",

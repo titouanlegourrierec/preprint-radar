@@ -4483,7 +4483,8 @@
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
-    "Machine Learning (cs.LG)"
+    "Machine Learning (cs.LG)",
+    "Numerical Analysis (math.NA)"
    ],
    "comments": "19 pages (9 pages main text + references and appendices), 8 figures. Code: https://github.com/AI-Conditioner/deep-biharmonic-spring-falm ; Homepage: https://ai-conditioner.github.io/",
    "journal_ref": null,
@@ -12226,11 +12227,11 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "8 pages. Measurement preprint: Qwen3-235B-A22B top-8 routing traces, expert-union law U(k), greedy CPU-stream decode on 32 GB host memory. Companion: arXiv:2608.18261. Code: https://github.com/Shriniwas410/capacity-law-serving",
+   "comments": "8 pages. v2 corrects e-mail/affiliation, units (checkpoint 132.4 GiB, repack buffer 110.6 GB, GiB printed as GB, fio sizes MiB) and slab sizes; withdraws the v1 prefetch results (Sec. 8); adds disclosures (teacher-forced traces, build provenance, page cache, 30B check); fixes EdgeMoE description. Trace, U(k), admission, tok/s unchanged. Code: https://github.com/Shriniwas410/capacity-law-serving",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.DC",
-   "html_url": "https://arxiv.org/html/2612.15529v1",
+   "html_url": "https://arxiv.org/html/2612.15529v2",
    "abstract": "Qwen3-235B-A22B stores 235B parameters and activates about 22B per token. In 4-bit GGUF form the checkpoint is 133 GB -- larger than a 32 GB desktop's RAM. We serve it on one Windows/WSL2 workstation (RTX 3070 8 GB idle; CPU-only llama.cpp) by streaming MoE experts from NVMe with O_DIRECT. Random 3.5/10/16 MB O_DIRECT QD8 reads on the ext4 VHDX measure 2.34-2.37 GB/s. CPU decode with an 8-slot expert cache is 0.29 tok/s; a 12-slot cache that still fits in 21 Gi of WSL RAM reaches 0.38 tok/s (peak RSS 16.70 GiB). Full CPU mmap dies allocating a 105 GB CPU_REPACK buffer. We release 94-layer top-8 routing traces (4 x 2048 tokens). Mean unique experts over a 4-token window is U(4)=18.98, so mean unique demand exceeds 16 slots (naive k=4 still fits 23% of 16-slot windows). Identical lag-1 expert sets occur 0.26% of the time; an 8-slot admission cap has mean admitted length T=1.003. Causal lag-2 prefetch recovers 0% of the LRU-OPT gap on these traces. Per-layer-mean oracle admission at 12 slots gives T=1.54 for k=2; the engine-relevant aggregate is the minimum over 94 layers, T=1.001 (p(T>=2)=0.12%). This paper measures that geometry. Engine work that tries to speculate under the law is a separate manuscript.",
    "affiliations": [
     "University of Cumberlands, Williamsburg, USA"
@@ -12247,6 +12248,7 @@
     null
    ],
    "extractor": 24,
+   "withdrawn": true,
    "provenance": {
     "affiliations": {
      "source": "html",
