@@ -651,7 +651,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18836v1",
+   "html_url": "https://arxiv.org/html/2612.18836v2",
    "abstract": "Fairness guarantees in machine learning are typically established in a fixed data-generating environment. Yet models are deployed across organizations, regions and time with possibly changing data-generating mechanisms. We ask when a predictor that is causally fair in a source environment remains fair under distribution shift. In the standard fairness model, we formalize the absence of disparate treatment and disparate impact, under business necessity considerations, as vanishing direct and indirect causal effects of a sensitive attribute on the prediction. We show that every admissible linear predictor either discards the mediator or removes the average effect of the sensitive attribute on it, and introduce causal invariance classes to characterize which shifts preserve admissibility. The former remain admissible under every shift, the latter exactly when this average effect is preserved, failing linearly otherwise. Since this average depends on the composition of the population, a change in composition alone can break fairness. Relaxing exact admissibility to a tolerance, we derive an invariance-accuracy frontier connecting the two forms, with the exact price of full invariance and a computable invariance radius. Experiments support these claims.",
    "affiliations": [
     "Department of Statistics, TU Dortmund University, Dortmund, Germany",
@@ -1067,7 +1067,6 @@
    "authors": [
     "Mohan Wang",
     "Yanran Li",
-    "Fengxiang He",
     "Fengshuo Liu",
     "Jing Wang",
     "Atsushi Suzuki",
@@ -1080,16 +1079,15 @@
     "Machine Learning (cs.LG)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": null,
+   "comments": "Substantially revised manuscript with improved presentation, clarified methodological descriptions, expanded discussion, and updated figures and tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18672v1",
+   "html_url": "https://arxiv.org/html/2612.18672v2",
    "abstract": "Looped language models enable test-time compute scaling through depth extrapolation, but whether safety alignment generalizes beyond the training depth remains unclear. We find a fundamental dissociation between refusal representations and refusal behavior: information distinguishing harmful from benign requests can remain linearly decodable even when coherent refusal breaks down, with generation degeneration masking behavioral failure behind low attack success rates. Our analysis identifies two contributing mechanisms: rotation of the refusal direction before substantial loss of linear separability, and bidirectional coupling between the refusal coordinate and its orthogonal complement. Notably, restoring linear separability at the final loop recovers less than a quarter of the lost effective refusal rate in Ouro-1.4B. To investigate whether preserving the refusal coordinate throughout recurrent computation can recover behavior, we introduce SafeLoop, a training-free, input-adaptive activation intervention. SafeLoop improves effective refusal by 29 percentage points in Ouro-1.4B at six times its training depth, with smaller gains in converted models. Its benefits are limited by generation degeneration and existing readout alignment, and can come at the cost of over-refusal. These findings suggest that reliable safety alignment across inference depths requires both representational alignment and generation stability.",
    "affiliations": [
     "Shanghai UnitaryLab Quantum Technology Co., Ltd",
     "University of Bedfordshire",
-    "University of Edinburgh",
     "Imperial College London",
     "University of Greenwich",
     "University of Hong Kong",
@@ -1116,19 +1114,15 @@
      5
     ],
     [
-     6
+     5
     ],
     [
      6
-    ],
-    [
-     7
     ]
    ],
    "institutions": [
     "Shanghai UnitaryLab Quantum Technology Co. Ltd",
     "University of Bedfordshire",
-    "University of Edinburgh",
     "Imperial College London",
     "University of Greenwich",
     "University of Hong Kong",
@@ -1138,7 +1132,6 @@
    "institution_ids": [
     null,
     "0400avk24",
-    "01nrxwf90",
     "041kmwe10",
     "00bmj0a71",
     "02zhqgq86",
@@ -1149,11 +1142,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-14"
+     "at": "2026-12-15"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-14"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.18672",
@@ -1245,7 +1238,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18647v1",
+   "html_url": "https://arxiv.org/html/2612.18647v2",
    "abstract": "Accurate transition-state generation for a known reactant-product pair does not establish recovery of the alternatives associated with a reaction. Measuring this broader capability requires a benchmark whose unit is the reaction and whose output is a set. We introduce TREK (Transition-state Recovery for Ensemble Kinetics), a benchmark for budgeted TS-ensemble recovery from complete retained reactant and product conformer sets. Constructed from 10,073 Transition1x reactions via GOAT-inspired endpoint exploration, same-level GFN2-xTB source control, and 0.10 \\AA re-clustering, TREK organizes 1,666 reactions and 19,812 candidate endpoint pairs around 5,793 reference targets: 1,666 original source TSs plus 4,127 newly discovered geometry families. Two controlled tasks distinguish known-pair single-proposal generation from reaction-level recovery with target-blind pair selection and a shared budget. Pair-aware one-to-one matching measures reference recovery, while stagewise decomposition attributes gaps to selection, capacity, and geometry/diversity. Across five generators, leading models achieve 82.8-88.7% known-pair hit rates on source-test reactions at 0.50 \\AA, alongside 52.5-61.0% complete-set recovery. Selection and geometry/diversity dominate over slot capacity, and candidate deduplication separates single-shot precision from effective exploration. Even the five-model union leaves 352 reactions incompletely recovered despite hitting every reaction at least once. Frozen ORCA/B97-3c and bidirectional IRC audits over 287 reference candidates and 83 stratified model guesses further distinguish structural matching from full-chain physical refinement. The TREK dataset is publicly available at https://huggingface.co/datasets/yaotianvector/Trek.",
    "affiliations": [
     "Tsinghua University",
@@ -2559,6 +2552,7 @@
    "authors": [
     "Ruoyu Zhang",
     "Zhaocen Liu",
+    "Muyun Dai",
     "Huan Zhong"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
@@ -2569,7 +2563,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18285v1",
+   "html_url": "https://arxiv.org/html/2612.18285v2",
    "abstract": "Language models can now rank the genes most likely to matter in a CRISPR screen, and their rankings beat chance by a wide margin. It is unclear how much of that score comes from reading the experiment and how much from knowing which genes matter in most experiments. We separate the two with a swap test, which scores a model's answer for one screen against the measured hits of a different screen that studies the same kind of trait under other conditions. Across 30 models and 334 held-out AssayBench screens, the borrowed answer keeps about half of the score. Better models raise this shared floor far less than their own score (3.6-fold versus 8.5-fold across models); most of their advantage comes from a condition-specific part on top of it, which grows steadily with scale. In direct prompt edits on open models of up to 7B parameters, the models react when the whole experiment changes and show no detectable reaction when a single condition, such as the drug or the screen objective, changes. We propose reporting the swap gap next to utility for any AI system that makes predictions for a specific experiment.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2578,7 +2572,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-14"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.18285",
@@ -4430,7 +4424,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.17707v1",
+   "html_url": "https://arxiv.org/html/2612.17707v2",
    "abstract": "PATE (Private Aggregation of Teacher Ensembles) is a canonical framework for differentially private learning, but it depends on unlabeled public data from the same distribution as the private training data. This requirement is often unrealistic in sensitive domains and limits the applicability of PATE in distributed collaborative learning. To solve the problem, we introduce the DIET-PATE framework that removes this assumption on public in-distribution data. Therefore, it jointly leverages (1) programmatically generated synthetic data to pretrain teachers and student without consuming privacy budget, and (2) data-free knowledge distillation to mitigate the covariate shift when transferring knowledge using out-of-distribution synthetic queries. Furthermore, we show that our approach seamlessly extends to CaPC (Confidential and Private Collaborative) learning, where only PATE can be used to provide privacy guarantees since teacher models are trained by different entities and exchange knowledge only via labels. Therefore, we propose DIET-CaPC, which replaces CaPC's encrypted private queries with non-private synthetic queries and trains a single shared student model from privately aggregated labels. This removes the main computational bottleneck of private inference in CaPC while preserving PATE-style differential privacy guarantees. Together, DIET-PATE and DIET-CaPC make PATE-based private learning practical without public in-distribution data.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9154,7 +9148,7 @@
   {
    "arxiv_id": "2612.17976",
    "announced": "2026-12-14",
-   "title": "Probe-Free Structure-Preserving Secure Aggregation with Dual-Sided Error Feedback for Heterogeneous Federated LoRA",
+   "title": "On the Observability of Heterogeneous Federated LoRA under Secure Aggregation via Tangent-Space Error Feedback",
    "authors": [
     "Shuai Wang",
     "Zuobin Ying",
@@ -9172,7 +9166,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CR",
-   "html_url": "https://arxiv.org/html/2612.17976v1",
+   "html_url": "https://arxiv.org/html/2612.17976v2",
    "abstract": "Single-invocation, fixed-width additive secure aggregation (SecAgg) imposes an observability boundary on heterogeneous-rank federated LoRA: which product-space updates can be measured linearly without exposing client ranks, and when can omitted directions re-enter the global adapter? Factor averaging incurs bilinear cross-client errors, pre-product masking leaves non-canceling cross-terms, two-stage sketches abort under inter-stage dropout, and oblique sketches amplify low-bit noise via pseudoinverses. We propose \\method{}, pairing a static frozen-tail Common Function Origin (\\cfodelta{}) with orthonormal tangent aggregation and dual-sided error feedback in one SecAgg call. Truncated-SVD alignment bounds sub- and equal-rank normal residuals by $O(H^2η_{loc}^2)$ while super-rank slots admit first-order normal innovation. On regular rounds after bootstrap, clients upload orthonormal tangent projections at 1.00× the rank-k interface with unit fixed-basis perturbation gain ($κ{=}1.0$, zero inversion), while private normal caches and a server truncation buffer carry omitted directions across rounds. We prove full-participation conservation and partial-participation drift, a fixed-width linear observability bound ($≤k^2$ normal dimensions) with an unobservable kernel trajectory and conditional L-step release contraction, and conditional Riemannian tangent stationarity under idealized local SGD. Experiments on Qwen2.5-1.5B, OpenChat-3.5-7B, and native Flower SecAgg+ verify competitive utility at lower SecAgg upload, matched 8-bit accuracy at 61% less upload than shrunk sketches, and stronger dropout resilience.",
    "affiliations": [
     "Guizhou University, Guiyang, China",
@@ -11044,7 +11038,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.17480v1",
+   "html_url": "https://arxiv.org/html/2612.17480v2",
    "abstract": "Speech recognisers trained mostly on Western English make many errors on East African accented English, and offline phone assistants cannot fix this with larger models. We adapt English-only Whisper tiny, base and small models in two steps, first to the accent and then to the individual user, and run the second step on the phone. On the East African subset of AfriSpeech-200 (eight accents, 83 unseen test speakers) we report dataset issues that change conclusions: recordings duplicated across splits, read-aloud punctuation that the references omit, and glued words. A LoRA adapter on whisper-small.en lowers word error rate from 0.279 to 0.169, better than a full fine-tune of whisper-medium, but raises LibriSpeech error from 0.036 to 0.055; halving the update before merging removes the forgetting and lowers accented error to 0.153. For the user, the assistant enrols the voice from five minutes of read sentences and trains a personal adapter on the device, with a backward pass written in whisper.cpp's tensor library whose gradients match PyTorch. On ten held-out speakers this lowers base.en error by 3.4 percent relative on top of the accent model, and from 0.329 to 0.202 on the stock model for all ten; twelve held-out sentences decide whether the personal model is used. In a first on-device enrolment, word errors on those sentences fell from 22 to 10 of 109. A wake-word detector for the assistant's name makes 0.53 false accepts per hour on held-out East African speech at 89 percent recall. The models run unchanged in whisper.cpp after quantisation; on a 2017 phone the adapted tiny.en is more accurate than stock base.en at half its latency.",
    "affiliations": [
     "Department of Electronics and Computer Engineering, Soroti University, Soroti, Uganda"

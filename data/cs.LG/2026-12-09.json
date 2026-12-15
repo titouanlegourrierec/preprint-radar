@@ -2223,7 +2223,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12933v2",
+   "html_url": "https://arxiv.org/html/2612.12933v3",
    "abstract": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE's frequency hierarchy into local-to-global lookback windows across heads, and rescales each head's output projection to match the initial variance of uniform attention. On a 5B-parameter MoE activating 8 of 512 routed experts per token, our initialization reaches the 20k-step validation loss of standard, local-convolution, and auxiliary-loss baselines using 39%, 26%, and 18% fewer tokens, respectively. It also activates attention across all layers and keeps shallow experts actively learning without altering the model architecture or training objective. This approach is motivated by our finding that in bias-free rotary attention, purely positional scoring starts at a zero-gradient saddle point that deeper layers escape first. Once deeper layers monopolize local context, earlier attention layers stay idle and pass only single-token inputs to shallow experts, starving them of learnable signal.",
    "affiliations": [
     "Independent Researcher",
@@ -2406,11 +2406,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "17 pages. Accepted at KDD 2027. Supplementary material included as an ancillary PDF",
+   "comments": "Accepted at KDD 2027. 25 pages: 12 pages main paper including appendices, followed by 13 pages of supplementary material",
    "journal_ref": null,
    "venue": "KDD 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12883v1",
+   "html_url": "https://arxiv.org/html/2612.12883v2",
    "abstract": "Forecasts on dynamic graphs, such as taxi pickups in city zones, air quality at monitoring stations, or electricity load, often feed decisions that depend on the full forecast distribution, not only on its mean. Users then need to know which past observations a forecast relied on and how each of them changed the distribution, for example whether it raised the expected value or narrowed the spread. Graph neural forecasters do not answer this directly: they mix past observations inside hidden states, and attention weights show how much a past observation was used, but not what it changed. We introduce RouteNAM, a probabilistic graph forecaster whose explanation is part of its computation. It forecasts through a small number of learned concepts: each concept selects encoded past states of the graph with explicit probabilities, summarizes them in a scalar with its own uncertainty, and maps that scalar to separate effects on the parameters of the forecast distribution, such as its mean and spread. In a New York taxi forecast, one concept that draws on the zone's encoded state four hours before the forecast hour narrows the spread while barely changing the expected demand, which attention weights alone could not reveal. Among models that learn predictive distributions, RouteNAM achieves the best continuous ranked probability score (CRPS) on ten of eleven datasets. On all three datasets tested, removing the encoded states it ranks highest degrades the CRPS of the explained forecast more than removing matched control states.",
    "affiliations": [
     "Clausthal University of Technology (Teusch, Schleibaum, Hartmann)",
@@ -3446,7 +3446,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12582v1",
+   "html_url": "https://arxiv.org/html/2612.12582v2",
    "abstract": "An LLM agent is shaped not only by its language model, but also by the harness that runs it: the control logic that decides what context the model sees, which proposed commands are executed, when to call the model again, and when to stop. These decisions are central to long-horizon agent performance, yet existing harnesses are typically hand-engineered or obtained through search over harness programs, and remain fixed after deployment. We introduce HarnessNet, a neural feedback controller that learns the harness while keeping the LLM frozen. At each step, HarnessNet reads the interaction history and emits one executable control: request the LLM, execute a previously proposed command, read an environment output, or finish. Controls can reference earlier replies or observations instead of regenerating them, allowing long outputs to be reused exactly. The controller is first trained to imitate an engineered harness, then improved from task success by comparing multiple attempts on the same task, without gradients through the LLM or environment. On AppWorld, HarnessNet matches and then surpasses engineered control. Imitation alone reaches 86.0% success on all 57 development tasks, matching the Meta-Harness baseline under the same budgets. Two reward-driven updates from only 48 training attempts raise success to 91.2%, outperforming both the imitation controller in the same evaluation and the engineered harness. The newly solved tasks mainly come from cases where imitation previously produced invalid controls or exhausted its interaction budget, showing that learning improves how the agent is run rather than the frozen LLM itself.",
    "affiliations": [
     "Sun Yat-sen University",
@@ -4796,7 +4796,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.12284v3",
+   "html_url": "https://arxiv.org/html/2612.12284v4",
    "abstract": "Late in training, gradients can remain large while the loss barely falls. Has the optimizer exhausted the available descent and settled into an oscillation around a local minimum? To answer this, we ask what motion remains after several updates. Movement can cancel in one direction and accumulate in another. A steep valley makes this concrete. Large steps across its walls can undo one another while small steps down its sloping floor keep adding up. When the walls limit step length, further progress depends on how that step is allocated. Gradient alignment maximizes immediate descent. Effective exploration protects descent across feature directions before the optimizer knows which will persist. We measure this protection against one shared reference. Maximizing the signed floor $(Z_{YH})$ gives YHO and recovers exact Muon for isotropic inputs at zero signal scale. This allocation predicts an early cost and a later gain when dominant motion cancels and weak descent accumulates. On a nonconvex 64-layer chain plateau, a frozen direction lowers the actual loss at the original step size in each of 500 subsequent probes. Stronger exploration takes a net displacement lead before a loss lead in long continuations. Fast YHO lowers tail training loss at seven matched checkpoints of a 1.34B model. In 4B training from initialization, it starts behind Muon and leads in every trailing 500-update window from step 2,216 onward.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9894,7 +9894,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.13080v1",
+   "html_url": "https://arxiv.org/html/2612.13080v2",
    "abstract": "Pedestrian head protection for vehicle hoods is a safety-critical design task: before allocating scarce CAE resources to detailed head-impact analysis, engineers need an early view of the spatial distribution of Head Injury Criterion (HIC) values. We study a pre-CAE triage surrogate for early vehicle design using anonymized real development data from 22 vehicles of a single OEM and vehicle-level leave-one-out validation. The surrogate is not treated as a replacement for final CAE or certification; instead, we evaluate whether its deployment-time outputs can conservatively prioritize points for additional review. We define Green as HIC < 650 and make false-green points - predicted Green points that are truly non-Green - a primary target. Our central methodological finding is that average HIC error can be non-conservative for model selection: in our patch-baseline comparison, a lower-MAE model produced 51% more false greens. We compare image, node-level, and graph models over HIC evaluation points. Node-level models with a fixed-grid joint readout achieve better Green-region reconstruction and fewer total false greens than independent CNN patch regression. In retrospective triage, ranking all points using only predicted HIC, predicted Green mask, margin, boundary, and local inconsistency lets the top 20% of ranked points capture 67.7% (Structural-4 GraphSAGE) and 76.0% (Structural VGNN, saved single-seed) of false greens on vehicle-macro average, versus about 20% for random review. These results support a false-green-aware triage workflow that prioritizes candidate regions for designer review and additional CAE while keeping final safety judgment outside the surrogate.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9928,7 +9928,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.13076v1",
+   "html_url": "https://arxiv.org/html/2612.13076v2",
    "abstract": "This paper investigates the maximum likelihood estimation (MLE) of the covariance matrix for the matrix-variate centered t- distribution over $R^{p×n}$, an elliptical model with a shape parameter controlling the heaviness of its tails. The central contribution deals with the scenario where the shape parameter is unknown. Instead of performing joint estimation of the covariance matrix and the shape parameter, we propose a plug-in strategy. To justify this strategy, we study the behavior of the covariance MLE as a function of an arbitrary input shape parameter. The asymptotic estimation error incurred by using a misspecified shape parameter is explicitly characterized using the Fisher Information Metric distance, and an upper bound is derived. As a second contribution, we design three efficient methods to estimate the shape parameter, including two iterative algorithms, for which we provide theoretical guarantees of convergence and strong consistency. Numerical experiments on both simulated data and real electroencephalographic (EEG) recordings illustrate the theoretical findings and the benefits of accounting for the shape parameter in a brain-computer interface (BCI) classification task.",
    "affiliations": [
     "Univ. Lille, Inria, CNRS- CRIStAL, Centrale Lille",
@@ -12584,7 +12584,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.12320v1",
+   "html_url": "https://arxiv.org/html/2612.12320v2",
    "abstract": "Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different language models across all scenarios and settings (for a total of 2,880 agent-environment episodes). We find that all ten models incur losses when subject to adversarial business interactions, with loss rates ranging from 5.6% to 74.3%, while nine models incur economic loss even in genuine settings. Together, our results highlight the importance of studying the economic security of business agents as a distinct challenge, involving both failure to successfully accomplish business tasks and falling victim to adversarial business interactions.",
    "affiliations": [
     "Multiscalar Intelligence",

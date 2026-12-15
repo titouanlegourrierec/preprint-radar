@@ -1412,7 +1412,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.15991v1",
+   "html_url": "https://arxiv.org/html/2612.15991v2",
    "abstract": "Modern smartphone cameras achieve wide zoom ranges by combining optical and digital zoom. In digital zoom, the region of interest (ROI) is cropped from the sensor-captured frame and processed through an image signal processing (ISP) pipeline to upsample it to the desired resolution. State-of-the-art super-resolution (SR) algorithms take the low-quality (LQ) output of this pipeline as input. However, the lack of access to the discarded pixels outside the ROI causes these algorithms to miss rich surrounding context that could guide reconstruction. To address this limitation, we propose a novel image SR pipeline — Looking Outside the Box (LOB-SR) — that co-designs the capture-time ISP and the post-processing algorithm to leverage the surrounding context. At capture time, our system preserves surrounding context. To jointly process the cropped LQ image and its surrounding context, we introduce LOB-Gen, a generative super-resolution method built on a custom multi-stream Diffusion Transformer (DiT) backbone and smart fractional positional IDs (SmartRoPE). LOB-Gen effectively utilizes the surrounding semantic and structural signals from the context. Through extensive synthetic experiments, we demonstrate the effectiveness of LOB-SR, showing marked improvements in no-reference metrics (MUSIQ, MANIQA, and CLIPIQA) alongside significant qualitative enhancements on real smartphone captures.",
    "affiliations": [
     "University of Texas at Austin",
@@ -2047,7 +2047,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.16092v1",
+   "html_url": "https://arxiv.org/html/2612.16092v2",
    "abstract": "Plain radiography is widely used for musculoskeletal (MSK) assessment, including inflammatory joint-damage scoring, skeletal-maturity estimation, fracture characterization, and bone tumor evaluation. Unlike coarse abnormality recognition, these tasks require structured assessments that may combine localized findings, quantitative or ordinal estimates, multi-image comparison, and uncertainty-aware refusal. However, existing MSK imaging benchmarks mainly evaluate isolated prediction tasks, while current medical-agent benchmarks do not directly test whether agents can orchestrate imperfect image-analysis tools to produce standardized and auditable radiographic assessments. We introduce MSK-CRAFT, to our knowledge the first agent benchmark for structured MSK radiograph assessment using upper-extremity radiographs as a controlled MSK setting. MSK-CRAFT contains 18,351 question-answer pairs spanning five top-level tasks, 23 subtasks, and 27 raw question types, across five granularity levels (G0-G4), covering rheumatoid arthritis assessment using Sharp/van der Heijde (SvdH) scoring, bone-age assessment, fracture and bone tumor evaluation, and out-of-scope handling, with support for longitudinal and bilateral comparison. It provides 48 typed MCP-compatible tools with reliability information and a trace-grounded protocol for evaluating final accuracy, routing, tool use, calibration, refusal, and efficiency. Experiments on 574 expert-selected questions demonstrate the benefits of combining specialist perception with agent-mediated tool use, improving answer accuracy from 0.36 to 0.54 with the same Qwen3-VL backbone. Across ten tool-using agents, accuracy ranges from 0.47 to 0.58, with expected calibration error (ECE) values between 0.20 and 0.38. Further analysis identifies persistent limitations in evidence integration and case-level synthesis, even when agents have access to specialist tools.",
    "affiliations": [],
    "author_affiliations": null,
@@ -3995,11 +3995,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Project page: https://ahmedheakl.github.io/EfficientStream/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.17232v1",
+   "html_url": "https://arxiv.org/html/2612.17232v2",
    "abstract": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it. The fix for all three is to avoid redundant work, which a video assistant pays for at every chunk. We present EfficientStream, a streaming video LLM that does not rebuild its context at every step, stores each chunk once, and is trained to answer once per event. It caches the context and, in hybrid models, evicts old chunks only from the attention layers. Evicted keys and values go to disk, and a question about the past places them back without re-encoding any frame. We trace early and redundant answers to training streams that end at the answer and do not show the model its mistakes. Timing correction extends these streams past the answer and trains on the model's rollouts, relabeling only its wrong answers, which raises OVO-Timing F1 by 7.8%. By avoiding redundant work, EfficientStream sets a new accuracy-latency frontier among streaming video LLMs. On a GPU, caching makes EfficientStream-0.8B 2.6x faster than rebuilding its context, at comparable accuracy. On an iPhone 17 Pro, EfficientStream-0.8B streams live video for an hour on 8% of the battery, with a time to first token of 0.12 s. Code and models will be released. Code: https://github.com/ahmedheakl/EfficientStream",
    "affiliations": [
     "Mohamed bin Zayed University of Artificial Intelligence, UAE"
@@ -4103,7 +4103,7 @@
     "Ruixiang Ji",
     "Jiantao Zhang",
     "Cheng Da",
-    "Changqian Yu",
+    "Kai Wu",
     "Lianwen Jin"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -4115,7 +4115,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.17201v1",
+   "html_url": "https://arxiv.org/html/2612.17201v2",
    "abstract": "Color historical document restoration aims to recover legible content while preserving the original appearance of aged manuscripts. Progress faces two obstacles. On the data side, paired clean and degraded images do not exist, and rule-based synthesis cannot reproduce the diverse color degradations of real documents. On the model side, existing methods fail to exploit the radical-level structure of complex Chinese characters, so their restorations often lack fidelity. To this end, we present RealHDR, a framework that uses AIGC models to synthesize realistic degradations for color historical document restoration. On the data side, AIGC-based Realistic Degradation Synthesis (AIGC-RDS) adds diverse degradations, removes unreliable edits by quality screening, and restores intact-region consistency by damage-preserving color correction, yielding RealDeg-11K with 11,046 training pairs and a 1,000-pair synthetic test set. For the model side, a Radical-Aware Diffusion Transformer (RA-DiT) jointly models degraded-document context, target content, and character structure as in-context visual conditions. Since radical features are character-level and position-agnostic, a Spatially Aligned Radical Encoder (SARE) anchors each IDS-supervised feature to its target-character center, grounding it in the restoration region. We further curate RealHDR-Bench, a real-world benchmark of 340 genuinely damaged crops whose target characters are verified through historical literature. AIGC-RDS reduces FID by 47.7% over rule-based synthesis, and experiments on synthetic and real-world data show that RealHDR sets a new state of the art. Code and dataset resources are available at https://github.com/hehuiguo/RealHDR.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4124,7 +4124,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-11"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.17201",
@@ -4451,7 +4451,7 @@
   {
    "arxiv_id": "2612.17126",
    "announced": "2026-12-11",
-   "title": "Boosting Driving World Models with LiDAR Supervision",
+   "title": "JoLI: Boosting Driving World Models with LiDAR Supervision",
    "authors": [
     "Stéphane Eilles-Chan Way",
     "Nicolas Sereyjol-Garros",
@@ -4468,7 +4468,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.17126v1",
+   "html_url": "https://arxiv.org/html/2612.17126v2",
    "abstract": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate 360° LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to the best of our knowledge, the first open driving world model that jointly generates RGB videos and LiDAR range images. Our dual-stream architecture uses ray-based cross-modal attention to leverage LiDAR measurements for improved video generation, without requiring LiDAR observations at inference. We further propose trajectory-aligned AdaLN with raxel-based conditioning for spatially explicit motion guidance and a ray-local coordinate system for cross-modal geometric alignment. Extensive experiments show state-of-the-art video quality and trajectory adherence on nuScenes, achieving an FVD of 59 and reducing mean ADE by 43% compared with the strongest competing baseline. Our method also demonstrates strong zero-shot generalization across driving datasets, and competitive LiDAR generation. Code is available at https://github.com/stephecw/JoLI.",
    "affiliations": [
     "Valeo.ai, Paris, France",
@@ -5809,7 +5809,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.16913v2",
+   "html_url": "https://arxiv.org/html/2612.16913v3",
    "abstract": "3D scene editing enables users to modify existing 3D content through instructions, providing a convenient way to create 3D assets. Reconstructing edited scenes into refined meshes can further enhance visual realism in game asset creation and shape fidelity in 3D printing. However, existing 2D-prior-guided editing methods fail to translate appearance-level fine details into explicit surface geometry, making it difficult to convert edited Gaussian scenes into refined meshes. To address this limitation, we propose SculptGS, a Gaussian Splatting-based 3D scene editing framework that accurately sculpts local details from the edited appearance into refined meshes. SculptGS first edits the Gaussian scene, leveraging high-fidelity rendering to produce rich visual details, and reconstructs a coarse mesh from the edited scene. Building upon this coarse mesh, we design MegaSculpt to preserve the overall structure while translating local appearance details into vertex displacements, yielding a refined mesh consistent with the edited appearance. We further introduce Gaussian Edit Consensus (GEC) to adaptively modulate Gaussian parameter updates via multi-view supervision reliability, providing more reliable visual guidance for MegaSculpt to sculpt local details. Experimental results demonstrate that SculptGS achieves improvements of 9.3% and 28.0% in edited appearance quality and mesh quality, respectively, over the corresponding second-best methods, validating the superiority of our approach. Code: https://github.com/fbzahwy/SculptGS",
    "affiliations": [
     "School of Computer Science, Northwestern Polytechnical University, Xi’an 710072, China",
@@ -7318,7 +7318,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.16687v2",
    "abstract": "We present StyleLift3D, a plug-and-play feed-forward framework for transferring expressive 2D stylization to existing 3D Gaussian Splatting scenes. Existing methods typically require per-scene optimization or reconstruct a new stylized representation, while independently stylized multi-view images provide inconsistent supervision across viewpoints. StyleLift3D instead lifts such 2D style cues directly into a coherent 3D representation in a single forward pass. Our framework combines three components: Geometry-Aligned Style Lifting aligns multi-view style features with the content scene; Octree-Local Style Fusion establishes fine-grained style-content correspondence through scalable local cross-attention; and Structure-Preserving Gaussian Decoding predicts residual appearance and bounded geometry updates, with optional dynamic splitting for additional capacity. By performing style fusion directly in 3D, StyleLift3D preserves scene structure while maintaining consistent stylization across novel viewpoints. Experiments on diverse scenes, styles, and 2D stylizers demonstrate improved content fidelity, favorable overall user-study preference, efficient single-forward lifting, and plug-and-play compatibility with multiple 2D stylizers, compared with the evaluated optimization-based and feed-forward baselines. The code will be made publicly available upon acceptance.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8793,11 +8793,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "40 pages, 7 figures, 32 tables",
+   "comments": "41 pages, 7 figures, 32 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.16433v1",
+   "html_url": "https://arxiv.org/html/2612.16433v2",
    "abstract": "Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so scores cannot tell when costly screenshots beat text. A task tests pixel memory only when a visual item cannot be reopened and no text recorded at the time suffices. Auditing 5,152 tasks across 14 benchmarks, we find that every visual item outside MemU-Bench can be reopened; even within MemU-Bench, none of its five unrecoverable visual tasks keeps a pixel advantage over frontier task-blind captions. Still, a published screenshot memory (DualMem) beats captions on AndroTMem. We show this gain reflects trajectory context rather than item pixels, with annotated earlier screens adding nothing over nearby steps. By contrast, on our paired suite of unrecoverable visual items, drawn or photographed, screenshots far outscore optical character recognition (OCR) and unrelated screens, and DualMem's retrieved screenshots overtake captions on visual items. Task-blind captions fail on subtle differences unless frontier models list measurable attributes, and once the source screen shows 12 products, even detailed frontier captions costing more tokens than the screenshot trail it by about 20 points for frontier and open readers alike. The lead over OCR holds for live agents in an Android emulator. Testing pixel memory requires unrecoverable visual items on realistically dense screens, revealed as relevant only off screen, with OCR, attribute-listing caption, and neighbour controls.",
    "affiliations": [
     "Johns Hopkins University",
@@ -11092,7 +11092,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.16158v1",
+   "html_url": "https://arxiv.org/html/2612.16158v2",
    "abstract": "Vision-language models struggle to recover precise geometry from rasterized engineering drawings. We introduce AutoMind-DCAD, which combines rendered drawings with their native Drawing Exchange Format (DXF) representations for geometric question answering. DXF entities are serialized into compact geo tokens using base-1000 numeric encoding. These tokens enter the backbone's input sequence, while a bidirectional GeoEncoder supplies geometric memory through zero-initialized gated cross-attention. An eight-stage curriculum progressively develops numerical decoding, entity retrieval, and cross-modal grounding. We also construct the DeepGeoCAD benchmark from 904 real drawings, with color-anchored geometric questions and programmatically computed answers. On its 290-question held-out geometric test set, AutoMind-DCAD achieves 82.1% accuracy, compared with 79.0% for a raw-DXF text baseline fine-tuned on the same backbone and data, and 67.2% for zero-shot Qwen3.8-Max.",
    "affiliations": [],
    "author_affiliations": null,

@@ -907,11 +907,11 @@
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": null,
+   "comments": "Extended version of the AAAI 2027 paper, with full proofs and experimental details in the appendices. 28 pages, 1 figure. Code: https://github.com/magnetar-iiith/MAB/tree/main/NonStationaryBandits/HolderSmoothness",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11488v1",
+   "html_url": "https://arxiv.org/html/2612.11488v2",
    "abstract": "Non-stationary bandit algorithms often assume arbitrary distributional changes, which can yield overly conservative regret bounds that scale with the number of environmental shifts. We study a structured continuum-armed bandit setting that combines Lipschitz spatial smoothness with a Hölder gap environment (Suk, 2025), in which the suboptimality gap of every fixed arm evolves smoothly over normalized time. For every 0 < β< 2, we show that the Multi-Depth Bin Elimination (MDBE) algorithm (Nguyen et al., 2025), without knowing β or λ, achieves $\\widetilde{O}_β\\big(T^{2/3} + T^{\\frac{2β+1}{3β+1}} λ^{\\frac{1}{3β+1}}\\big)$ dynamic regret. A matching lower bound establishes minimax optimality in this regime up to logarithmic factors. For every fixed β≥2, we further prove the higher-order guarantee $\\widetilde{O}_β\\big(T^{2/3} + T^{5/7}(1+λ)^{1/7}\\big)$. For β≥2, this MDBE guarantee saturates at quadratic temporal regularity; whether the minimax rate itself exhibits such saturation remains open.",
    "affiliations": [
     "Machine Learning Lab",
@@ -1578,7 +1578,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11315v1",
+   "html_url": "https://arxiv.org/html/2612.11315v2",
    "abstract": "Large language models (LLMs) have demonstrated strong performance across diverse tasks. A typical training process of LLMs includes pre-training and post-training, where full fine-tuning parameters in pre-trained LLMs during post-training incurs substantial computational costs. To reduce the costs, parameter-efficient fine-tuning methods such as low-rank adaptation represents parameter updates with low-rank matrices. However, whether this representation captures the structure of parameter updates observed in post-trained LLMs remains underexplored. By examining 138,884 modules across 42 pairs of pre-trained and post-trained LLMs, here we show that the parameter updates are of high rank and that Hadamard division between parameter update and elementwise power of pre-trained parameters possesses power-law decayed spectra with decay exponents larger than 3, implying that it has low numerical rank. Built on this finding, we introduce HaFT, which formulates parameter updates as Hadamard product between the power of pre-trained parameters and learnable low-rank matrices. On several benchmarks, HaFT matches or exceeds the performance of full fine-tuning while reducing peak GPU memory usage by 67.13%-79.95%. Under memory-constrained settings, HaFT achieves training throughput up to 46.14x higher than full fine-tuning. This work helps build a more sustainable and energy-efficient post-training process for LLMs by optimizing the performance-cost trade-off.",
    "affiliations": [
     "Department of Computer Science and Engineering, Southern University of Science and Technology, Shenzhen, 518055, Guangdong, China",
@@ -3913,7 +3913,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10844v1",
+   "html_url": "https://arxiv.org/html/2612.10844v2",
    "abstract": "Prompt optimization refines instructions on the input side while keeping model weights frozen, adding prompt overhead at inference; output-side online reinforcement learning such as Group Relative Policy Optimization (GRPO) updates weights from outcome rewards, but fixes the prompt and requires multi-sample rollouts. We introduce Iterative-Prompt Distillation (IPD), an input-side online learning method for lightweight domain adaptation prior to fine-tuning. IPD maintains an evolving guidance state comprising cross-task rules, task hints, and solved examples, periodically validates teacher snapshots and guidance edits on a small dev set, and selectively runs the frozen guided teacher only on student mistakes. Verified corrections are distilled into a LoRA adapter via a three-term KL objective before discarding all guidance at deployment. Across 10 held-out targets in three domains on Qwen3-0.6B, IPD lifts default-prompt accuracy from 37.17% to 49.30% in 9.0 minutes total, running 2.01x faster than GRPO with higher overall accuracy, scaling to Qwen3.5-4B and Qwen3.5-9B, and improving downstream fine-tuning convergence.",
    "affiliations": [
     "Zhuiyi Technology Co., Ltd., Shenzhen"
@@ -5535,7 +5535,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10485v2",
+   "html_url": "https://arxiv.org/html/2612.10485v3",
    "abstract": "Molecular property predictors typically encode the final structure of a molecule. MolREA adds reaction context to this representation at prediction time. During pretraining, its reaction branch learns to predict descriptor differences in recorded reactant-product pairs. For each target molecule, one-step retrosynthesis provides candidate precursors. The final predictor combines their features and task-adapted reaction signals with the product embedding. On QM9, MolREA reduces RMSE in 58 of 60 encoder-property pairs, with a mean relative reduction of 28.8%. It ranks first by mean performance among the compared models on four of seven MoleculeNet tasks. Across all five evaluated MoleculeACE datasets, MolREA yields lower RMSE on activity-cliff molecules than the three reaction-aware baselines.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5924,7 +5924,7 @@
    "announced": "2026-12-08",
    "title": "The Missing Certificate: Sparse Sinkhorn for Semi-Relaxed Optimal Transport",
    "authors": [
-    "XiaXue Ouyang",
+    "Xiaxue Ouyang",
     "Xuan Jiang",
     "Jiadi Lv",
     "Jingyi Zhang",
@@ -5939,7 +5939,7 @@
    "journal_ref": null,
    "venue": "AAAI",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10410v2",
+   "html_url": "https://arxiv.org/html/2612.10410v3",
    "abstract": "Semi-relaxed optimal transport (SROT) enforces one marginal exactly while relaxing the other, making it suitable for comparing measures with unequal reliability. Although Sinkhorn iterations efficiently solve entropic SROT, each iteration requires dense Gibbs kernel actions with quadratic time complexity. Existing importance sparsification rules for OT do not directly extend to SROT: at the one-hard-marginal boundary, their sampling certificates degenerate to a trivial hard-marginal bound and lose the entrywise information required for effective kernel sampling. We introduce SparSROT, an importance-sparsified Sinkhorn method based on a new computable upper bound for the unknown optimal SROT plan. The resulting SROT-specific certificate combines both the distribution prior with local Gibbs geometry. By constructing a sparse kernel with $s=\\widetilde O(N)$ entries, SparSROT reduces the per-iteration cost from $O(N^2)$ to the near-linear complexity $\\widetilde O(N)$ with sample size N. Theoretically, we establish a high-probability guarantee showing that the sparse SROT value consistently approximates its dense counterpart. Experiments on synthetic benchmarks, generative modeling, and computer vision applications show that SparSROT achieves accurate approximation and favorable runtime scaling while preserving the task-level gains of dense SROT.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8024,7 +8024,7 @@
   {
    "arxiv_id": "2612.09837",
    "announced": "2026-12-08",
-   "title": "Near-Optimal Cosine Similarity Matrix Calibration",
+   "title": "Order-Optimal Cosine Similarity Matrix Calibration",
    "authors": [
     "Runsheng Yu",
     "Changyi Ma"
@@ -8037,7 +8037,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09837v1",
+   "html_url": "https://arxiv.org/html/2612.09837v2",
    "abstract": "We study cosine similarity matrix calibration from incomplete features, with each object normalized by its observed norm. Under independent object masks, pairwise independent feature indicators, and retention probability $q≥q_0>0$ with known lower bound $q_0$, we prove minimax mean squared error per entry $Θ_{q_0}(B(1-q))$, where B bounds the energy fraction in any coordinate. Our method estimates q from the observed masks, rescales the scores, and projects onto the correlation matrices. It attains this rate without knowing q or B. The matching lower bound holds even with access to masks and retained features. The raw cosine matrix has risk O(1-q), while calibration attains order (1-q)/d for flat objects. The same estimator also attains the minimax rates Θ(1-q) under arbitrary within-object dependence and $Θ(\\min{1,(sB)^2})$ for at most s adversarial erasures per object. Random-model risks are conditional on positive observed norms.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8624,7 +8624,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09719v1",
+   "html_url": "https://arxiv.org/html/2612.09719v2",
    "abstract": "Artificial intelligence agents increasingly carry out multistep tasks that require successive tool calls and feedback. To avoid storing complete interaction histories, agents can summarize progress, for example by the number of completed steps. Yet two executions at the same level of progress may call for continuation or for backtracking, and progress alone cannot distinguish them. Common evaluations of such representations settle once the progress probabilities become stationary, while early experiences can shape later states for much longer. Here we formulate this problem using reversible random walks on finite state spaces. On spherically symmetric trees, node depth represents progress and root branches represent early choices. Starting from a stationary depth marginal with all non-root mass in one branch, the depth distribution stays stationary while the branch bias decays on the timescale of the slowest state contrast. Spectral decomposition identifies this contrast, and a discrete Hardy inequality bounds its relaxation time, which can grow exponentially with tree depth under outward bias. To test whether the phenomenon persists when different operation sequences reach the same state, we compare full random walks on finite Cayley balls of the three- and four-strand braid groups with equilibrium models projected onto geodesic length. In the largest outward-biased balls, full relaxation times are 247.28 and 24.48 times those of the length-projected models. These results provide a computable spectral criterion for testing whether simplified state representations retain the historical information needed for long-term prediction.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9777,7 +9777,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09419v1",
+   "html_url": "https://arxiv.org/html/2612.09419v2",
    "abstract": "Modern drug recommendation systems provide essential clinical support, but their reliance on sensitive Electronic Health Records (EHRs) introduces privacy risks that necessitate attribute unlearning. Unlike traditional domains, medical applications require attribute unlearning to maintain exceptionally high recommendation performance, as any degradation in accuracy potentially leads to fatal clinical accidents. This performance requirement is further complicated by the nature of EHR data, which contains multiple sensitive attributes that must be efficiently unlearned to ensure privacy. Therefore, two fundamental challenges arise: i) CH1: how to maintain the high recommendation performance, thereby preventing medical accidents and ensuring patient safety, and ii) CH2: how to achieve efficient multi-attribute unlearning, thereby scalably eliminating the privacy risks in EHR data.To address these challenges, we propose MUSS, a Multi-attribute Unlearning framework for Safe and Scalable drug recommendation, consisting of two stages. Stage I (Representation Decomposition) applies a score-aligned decomposition to patient embeddings, restricting updates to an orthogonal residual component while bounding score perturbations to provide theoretical control over recommendation utility. Stage II (Joint Defense) constructs a multi-attribute-aware HSIC metric that captures the joint dependence between multiple attributes and patient embeddings, allowing us to reduce their collective inferability from patient embeddings in a single step, thereby achieving efficient multi-attribute unlearning. Extensive experiments on two real-world datasets under this shared adapter protocol demonstrate the effectiveness of our framework.",
    "affiliations": [],
    "author_affiliations": null,
@@ -12494,7 +12494,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08755v1",
+   "html_url": "https://arxiv.org/html/2612.08755v2",
    "abstract": "High-dimensional linear regression is a canonical model for studying streaming gradient-based algorithms and has attracted wide attention in recent years. Under the assumption that both the covariates and the target function admit standard power-law decays in the spectrum, it is known that Stochastic Gradient Descent (SGD) can achieve generalization under a wide range of settings even without an explicit regularizer. However, it remains largely open whether such gradient-based algorithms can achieve optimal generalization under all regimes. In this paper, we consider memory-constrained gradient-based algorithms. For an algorithm that requires storing O(m+1) vectors, we show that preconditioned momentum SGD achieves a convergence rate of $\\widetilde{O}(N^{-(b-1)/b}+N^{-(2a-1)(b-1)/a^2}(m+1)^{-(a-1)^2(b-1)/a^2})$, and when $m+1 \\gtrsim N^{[(a^2/b-(2a-1))/(a-1)^2]_+}$, attains statistically optimal rates up to logarithmic factors, with a>1 and b>1 being the decay rates of the covariates and the target function, respectively. Our results provide a strong theoretical justification for the preconditioning technique commonly used in machine learning.",
    "affiliations": [
     "School of Physics, Peking University",
@@ -17336,7 +17336,7 @@
    "journal_ref": null,
    "venue": "WSDM 2027",
    "cross_list_from": "cs.IR",
-   "html_url": "https://arxiv.org/html/2612.11153v2",
+   "html_url": "https://arxiv.org/html/2612.11153v3",
    "abstract": "Customer lifetime value (LTV) is the total value a user generates throughout their relationship with a business. Most existing LTV methods directly regress cumulative value at predefined horizons, compressing the underlying daily value trajectory into endpoint targets. In contrast, the generative paradigm explicitly models the future value trajectory, enabling a single model to derive cumulative LTV at any horizon within the prediction window. However, this formulation introduces three challenges. First, token-based autoregressive generation requires discretizing continuous daily value, but the standard categorical loss ignores numerical distances between value bins. Second, teacher forcing creates exposure bias through a train-inference mismatch, while the zero-inflated and long-tailed value distribution amplifies the resulting error propagation. Third, pointwise daily objectives penalize small shifts in purchase timing even when the predicted and ground-truth trajectories have the same cumulative value. To address these challenges, we propose LTV-GPT. Order-preserving tokenization replaces categorical loss with ordinal boundary losses, so errors spanning more bins are penalized across more thresholds, while an in-bin offset recovers continuous-value precision. Distribution-aware reinforcement learning reduces exposure bias by optimizing model-generated trajectories with a reward that decouples zero occurrence from positive amount. Aggregated value generation supervises consecutive-day block totals, making the generator's supervised target invariant to purchase-timing shifts within each block. Experiments on a public benchmark and two industrial datasets show that LTV-GPT accurately matches aggregate LTV while achieving the best overall balance of user-level prediction accuracy and ranking performance among the evaluated methods.",
    "affiliations": [
     "MBZUAI, Abu Dhabi, United Arab Emirates",
@@ -19190,7 +19190,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.10720v1",
+   "html_url": "https://arxiv.org/html/2612.10720v2",
    "abstract": "Gradient boosting is tuned with rules of thumb found by trial and error: use a small learning rate, fit each tree on a random subsample of the data, and stop early. We explain these rules when the number of features grows in proportion to the number of samples. With linear base learners, boosting acts on the data only through the eigenvalues and eigenvectors of the sample covariance matrix, and we derive its exact test accuracy with random matrix theory. The formula shows that the learning rate is not a regularizer: it only scales the noise added by a randomized base learner. Hence subsampling helps at small learning rates and hurts at large ones, and averaging M randomized trees per round is equivalent to dividing the learning rate by M. We confirm this equivalence for XGBoost, LightGBM and CatBoost on 13 datasets. Averaging M trees per round needs M times fewer rounds, which speeds up distributed training, where every round requires synchronizing the machines: in a simulation with 10 machines and 100 ms of latency, training is up to 7.7 times faster. We extend the theory to logistic boosting, AdaBoost, greedy feature selection and trees on real data.",
    "affiliations": [
     "Institution, Paris, France"
@@ -20029,7 +20029,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.10470v2",
+   "html_url": "https://arxiv.org/html/2612.10470v3",
    "abstract": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $π_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
    "affiliations": [
     "Yale University",
@@ -20497,7 +20497,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.IR",
-   "html_url": "https://arxiv.org/html/2612.10336v1",
+   "html_url": "https://arxiv.org/html/2612.10336v2",
    "abstract": "Learning Path Recommendation (LPR) is a central task in online education that aims to provide sequences of learning items tailored to each learner's knowledge state and goals. Existing methods construct learning paths step by step in a fixed left-to-right order. This autoregressive nature cannot prioritize pedagogically important positions and causes errors to accumulate over the path. To address these limitations, we propose LPR-Diff, a novel self-correcting discrete diffusion framework that formulates LPR as a sequence infilling problem, enabling flexible generation order and revision of earlier decisions. Building on this framework, we introduce two components for educationally appropriate paths: pedagogical structure-aware training incorporates conceptual similarity and prerequisite relations among learning items, and guidance sampling favors generation toward concepts that improve mastery of the target goals and match each learner's current mastery. Extensive experiments on two educational datasets demonstrate that LPR-Diff consistently outperforms existing methods, validating the effectiveness of self-correction and pedagogically aware guidance.",
    "affiliations": [],
    "author_affiliations": null,
@@ -24053,7 +24053,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.09275v1",
+   "html_url": "https://arxiv.org/html/2612.09275v2",
    "abstract": "The matrix-variate centered t-distribution is a heavy-tailed elliptical model over real p×n matrices, widely used to describe non-Gaussian multichannel signals. Estimating its covariance matrix by maximum likelihood amounts to solving a fixed-point equation, and the existence and uniqueness of its solution have so far been established only in the multivariate vector case (n=1) and in the regime n≥p. This letter closes the remaining gap. We introduce a single sample condition that generalizes the conditions previously used in these two regimes, and we prove that, under it, the covariance maximum likelihood estimator exists and is unique for arbitrary integers n and p. We further establish that the estimator is strongly consistent and asymptotically normal in this general setting, recovering as special cases the asymptotic results previously known for n=1 and n≥p. Numerical experiments illustrate its statistical behavior in the previously uncovered regime.",
    "affiliations": [
     "Univ. Lille, Inria, CNRS- CRIStAL, Centrale Lille",
@@ -24376,7 +24376,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.09209v1",
+   "html_url": "https://arxiv.org/html/2612.09209v2",
    "abstract": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find a model-free Zipf law of context: a word's topical specificity grows as a power of its frequency rank, roughly r^0.25, across four English corpora and German Wikipedia (exponent 0.22 vs. 0.23), while next-word predictability stays flat. Language models encode this law. In Phi-3.5 and Qwen3-4B, a rare word on its own strongly predicts its surrounding passage, yet is cheap to replace in running text, where context already supplies the topic; rare words also influence hidden states over longer distances, and occupy more isolated regions of embedding space beyond what frequency explains, across four model families. Following the curve past rare words does not lead to abstract concepts: across words, phrases, sparse-autoencoder features, sentence clusters and LLM-extracted ideas, rarer units are more specific, not more abstract, and abstraction tracks network depth instead. Finally, we show that power laws inside language models appear in relations (rank-probability curves, spectra, distance decay), not in marginal distributions, which are lognormal (0 of 18 statistics in Phi-3.5 and 0 of 13 in Qwen3-4B pass), and that an apparent document-scale break in context structure is a measurement artifact.",
    "affiliations": [
     "Komplex AI, La Jolla, CA"
@@ -25992,7 +25992,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.08723v1",
+   "html_url": "https://arxiv.org/html/2612.08723v2",
    "abstract": "Adjacent low-dose CT slices contain much of the same anatomy, but a structure visible on one slice may have no counterpart on the next. ADAPT restores a target slice from its noisy observation and at least one noisy neighbor, without pretraining. It estimates a sparse residual after alignment. The residual corrects the registration error; its magnitude determines how much the denoiser learns from the neighbor at each pixel. On AAPM-Mayo and Piglet, transferring the fitted networks to successive targets gave the highest mean PSNR among the evaluated methods that used no clean training targets. On LIDC-IDRI, ADAPT fitted from scratch to each target gave higher mean PSNR than the competing clean-target-free methods at all three photon counts. After an initial fit at the center of an AAPM-Mayo scan, 32 updates per subsequent target took 0.47 seconds, 21.0× faster than the fastest measured slice-wise test-time optimization baseline. Code will be released at https://github.com/cv-cho/ADAPT.",
    "affiliations": [],
    "author_affiliations": null,

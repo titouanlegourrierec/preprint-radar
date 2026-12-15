@@ -6434,6 +6434,7 @@
     "Zeyi Lu",
     "Na Nie",
     "Yijie Nie",
+    "Rui Peng",
     "Qile Su",
     "Jianxiong Wang",
     "Xu Wang",
@@ -6462,12 +6463,15 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11463v2",
+   "html_url": "https://arxiv.org/html/2612.11463v3",
    "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages—first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)—CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
    "affiliations": [
     "KlingAI Research"
    ],
    "author_affiliations": [
+    [
+     0
+    ],
     [
      0
     ],
@@ -6626,11 +6630,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-10"
+     "at": "2026-12-15"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-10"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.11463",
@@ -6655,7 +6659,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.11457v1",
+   "html_url": "https://arxiv.org/html/2612.11457v2",
    "abstract": "Atmospheric turbulence causes local warping, blur, and frame-to-frame instability that can persist in restored video. We introduce Latent Error Correction for Atmospheric Turbulence (LECAT), a module that adjusts the features a video restoration model passes to its decoder. The same decoder reconstructs the video from both the original and the adjusted features. The model computes a weighted average of the two reconstructions, predicting a separate weight for each pixel. We train LECAT and the restoration model together and keep their parameters fixed at test time. Across nine comparisons spanning three restoration models and three datasets (ATSyn, TSRWGAN, and TMT), models trained with LECAT improve peak signal-to-noise ratio significantly in eight comparisons, by up to +0.41 dB, over the same models trained separately without LECAT. On a subset of ATSyn videos, both models tested for temporal stability show less jitter in tracked points and less frame-to-frame variation in optical flow. The LECAT module is lightweight, adding 0.21 million parameters to MambaTM, a 2.95% increase.",
    "affiliations": [
     "Purdue University, West Lafayette, IN, USA"
@@ -8901,9 +8905,10 @@
     "Jiongquan Chen",
     "Xinling Meng",
     "Tong Zhang",
-    "Junnxuan Yu",
+    "Junxuan Yu",
     "Qiongying Ni",
-    "Tuhang ShaoHaoxin Xu",
+    "Tuhang Shao",
+    "Haoxin Xu",
     "Jian Wang",
     "Luping Zhou",
     "Tong Han",
@@ -8940,23 +8945,20 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted for publication in NPJ Digital Medicine. 39 pages, 8 figures, 4 tables",
+   "comments": "Accepted for publication in NPJ Digital Medicine. 8 figures, 4 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.11078v2",
    "abstract": "Carotid plaque rupture is a leading cause of ischemic stroke, yet the heterogeneity and complex morphology of plaques contribute to substantial diagnostic uncertainty. We developed a multi-view deep learning model (MVP) for carotid plaque risk assessment using ultrasound images, aiming to assist clinical plaque risk stratification. A total of 4,536 images from 2,019 participants across 10 Chinese hospitals were used for model development and testing. On the internal test set, MVP achieved an AUC of 0.922 (95% CI: 0.884-0.953), outperforming the best middle and junior radiologists (AUC: 0.841 and 0.722). On the external test set, MVP achieved an AUC of 0.869 (95% CI: 0.818-0.916), outperforming all middle and junior radiologists. AI-assisted diagnosis substantially improved radiologists' performance, with average ACC gains of 21% and 22% for middle radiologists on the internal and external test sets, respectively, and 31% and 16% for junior radiologists. Explainability analyses further demonstrated the model's capacity to integrate complementary multi-view information for improved diagnostic accuracy, reinforcing its clinical applicability. These findings highlight the value of AI-based multi-view analysis as a decision-support tool that can mitigate diagnostic subjectivity and reduce missed diagnoses among junior and middle radiologists.",
    "affiliations": [],
    "author_affiliations": null,
-   "institutions": [],
+   "institutions": null,
+   "extractor": 24,
    "provenance": {
     "affiliations": {
-     "source": "openalex",
-     "at": "2026-12-09"
-    },
-    "institutions": {
-     "source": "openalex",
-     "at": "2026-12-09"
+     "source": "html",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.11078",
@@ -14417,7 +14419,7 @@
   {
    "arxiv_id": "2612.10391",
    "announced": "2026-12-08",
-   "title": "FlashVoro: Fast and Memory-Efficient Training and Inference for Power Foam",
+   "title": "FlashVoro: Efficient Training and Inference for Power Foam",
    "authors": [
     "Tianyu Xiong",
     "Rui Li",
@@ -14431,7 +14433,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.10391v1",
+   "html_url": "https://arxiv.org/html/2612.10391v2",
    "abstract": "Power Foam fits a scene by rasterizing textured power cells and can render it by tracing their shared faces. FlashVoro exploits different forms of reuse in the two operations. Training kernels recompute directional weights at each texture site and sum geometry derivatives within each cell. At inference, a packed face walk fetches the neighbor only after choosing an exit, and one RTX ray-sphere query skips empty cells before the walk begins. With a fixed eye-cell start, the new implementation reduces mean tracing time from 5.541 to 1.627 ms on Kitchen and Garden. Sphere entry reduces it further to 1.254 ms. Eight-lobe directional appearance occupies 66 rather than 112 bytes per site. The training kernels reduce late-stage tensor allocation, although peak device memory over the full training command can increase. Across 11 scenes on one RTX PRO 6000 Blackwell, FlashVoro averages 11.93 minutes to train and 943 frames/s. VoroTracing takes 3.59 times as long to train and released Power Foam takes 2.74 times as long. FlashVoro renders at 1.41 times and 5.41 times their native frame rates, respectively. Mean held-out LPIPS is 0.266 for FlashVoro, 0.256 for VoroTracing, and 0.295 for Power Foam.",
    "affiliations": [
     "School of Computer Science, Northwestern Polytechnical University, Xi’an, China",
@@ -17480,7 +17482,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.09934v1",
+   "html_url": "https://arxiv.org/html/2612.09934v2",
    "abstract": "We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, parallelism strategies, etc. First, Video Sparse Attention (VSA) accelerates attention on GPU through dynamic block selection, but its GPU-oriented tiling yields scattered KV accesses and fragmented tiles on Ascend NPUs, limiting Cube utilization. To address these drawbacks, we redesign the VSA kernel to process selected KV blocks in groups and pack fragmented blocks into dense tiles suited to the NPU's Cube units. Second, we identify a trade-off in conventional coarse-to-fine generation: mild refinement can preserve the draft's layout while failing to recover fine structures that native high-resolution generation can produce, whereas stronger refinement can disrupt the original composition. We argue that a self-contained coarse layout is necessary for the refinement stage to recover high-resolution detail with only fine-grained corrections. To bring the best of both worlds, we therefore propose (1) cross-resolution distribution-matching distillation to improve coarse layouts under the guidance of a native high-resolution teacher, and (2) a Bezier-inspired refinement mechanism that restores fine details while preserving the draft's composition. Moreover, we improve inference efficiency through device-count-aware communication scheduling, layer pruning, quantization, and AdaLN precomputation. Experiments on a single Ascend 910B NPU show that Ascend-H3 achieves 24.7x and 66.3x speedups over MiniMax-H3 for 124- and 345-frame videos, respectively. Ascend-H3 also runs on a Huawei smartphone NPU and outperforms recent state-of-the-art baselines in generation quality.",
    "affiliations": [
     "School of Artificial Intelligence, Shanghai Jiao Tong University",
@@ -23473,11 +23475,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Added supplementary proofs and experiments",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08863v1",
+   "html_url": "https://arxiv.org/html/2612.08863v2",
    "abstract": "A defect detector can learn a product's normal appearance from a few images. Deploying it across a factory still requires enough normal examples to set reliable alarm thresholds for every product. Dividing this collection into separate product references wastes most of the available images at each inspection and limits how many defects the system can detect. We introduce CertDefect, which lets every product use the entire normal collection. It samples products in the proportions specified by the production schedule and ranks each new part against the shared reference. We establish a finite-sample guarantee for the number of false alarms in a shift, including the confidence needed to reuse a reference across shifts. Our analysis proves that sharing can detect more defects than any way of dividing the same images into independent product references. It also determines how many images a factory needs to collect. Evaluations across published visual detectors show large recall gains with fewer calibration images. CertDefect turns the production schedule into a practical way to make existing defect detectors substantially more effective.",
    "affiliations": [
     "Zhengzhou University of Aeronautics"
@@ -24525,7 +24527,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.08723v1",
+   "html_url": "https://arxiv.org/html/2612.08723v2",
    "abstract": "Adjacent low-dose CT slices contain much of the same anatomy, but a structure visible on one slice may have no counterpart on the next. ADAPT restores a target slice from its noisy observation and at least one noisy neighbor, without pretraining. It estimates a sparse residual after alignment. The residual corrects the registration error; its magnitude determines how much the denoiser learns from the neighbor at each pixel. On AAPM-Mayo and Piglet, transferring the fitted networks to successive targets gave the highest mean PSNR among the evaluated methods that used no clean training targets. On LIDC-IDRI, ADAPT fitted from scratch to each target gave higher mean PSNR than the competing clean-target-free methods at all three photon counts. After an initial fit at the center of an AAPM-Mayo scan, 32 updates per subsequent target took 0.47 seconds, 21.0× faster than the fastest measured slice-wise test-time optimization baseline. Code will be released at https://github.com/cv-cho/ADAPT.",
    "affiliations": [],
    "author_affiliations": null,
@@ -27464,7 +27466,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.11085v1",
+   "html_url": "https://arxiv.org/html/2612.11085v2",
    "abstract": "Large-rotation outdoor point cloud registration is a critical yet challenging problem for autonomous driving, long-term localization, loop closure, and large-scale mapping, where LiDAR scans may be captured from substantially different viewpoints without a reliable initial pose. In such scenarios, severe rotational discrepancies, sparse long-range geometry, partial overlap, and repetitive outdoor structures jointly make correspondence mining and pose estimation highly unstable. To address these challenges, we propose PRISM, a prompt-queried representation learning framework for robust outdoor point cloud registration under large rotations. PRISM introduces a Prompt-Queried Aggregation module to selectively capture salient intra-patch geometry and construct rotation-aware patch representations. Based on these representations, a Multi-scale Hypothesis Proposer generates pose hypotheses from global, patch, and point levels, combining global geometric consistency with local rotation equivariance. Finally, a Super-Resolution Refinement strategy reconstructs sub-voxel correspondences from original-resolution geometry for high-fidelity pose estimation. Experiments on KITTI and nuScenes demonstrate that PRISM consistently outperforms state-of-the-art methods, with particularly pronounced gains on the large-rotation benchmarks LaRotKITTI and LaRotNuScenes. Code is available at: https://ea510chan.github.io/PRISM.",
    "affiliations": [],
    "author_affiliations": null,
@@ -28693,7 +28695,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.10470v2",
+   "html_url": "https://arxiv.org/html/2612.10470v3",
    "abstract": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $π_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
    "affiliations": [
     "Yale University",

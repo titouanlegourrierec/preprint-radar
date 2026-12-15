@@ -1080,11 +1080,11 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Accepted to AAAI 2027. 17 pages (including appendix). Code: https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration",
+   "comments": "Accepted to AAAI 2027. 17 pages (including appendix). v2: updated BLIP-2 Wanda (MMMU) factorized calibration results in Tables 1, 2, 4, and Figure A2. Code: https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.15336v1",
+   "html_url": "https://arxiv.org/html/2612.15336v2",
    "abstract": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked design space and explore two fundamental questions: what calibration data should be used, and how should it be used across heterogeneous VLM modules? Specifically, across five VLM backbones spanning frozen and multimodally adapted language models, representative pruning families, and four evaluation benchmarks, we establish three key findings. First, task matching is an unreliable calibration-source heuristic. Input-representation proximity to the evaluation data does not predict post-pruning activation fidelity. Second, joint and factorized calibration are not interchangeable. A shared multimodal stream favors visual-token fidelity at the expense of textual representations, and the preferred stream is governed by whether the language model underwent multimodal adaptation during training. Third, factorization exposes asymmetric source requirements across modules that source diversity alone cannot explain. The vision encoder remains broadly robust across natural-image sources and visual domain shifts, whereas the language model degrades with generic web text and benefits from text that preserves visually grounded linguistic structure. Overall, our study reframes calibration from a fixed procedural step into a practical optimization dimension for VLM pruning, revealing cross-modal heterogeneity as a key to unlocking the performance potential of model compression.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4325,7 +4325,7 @@
   {
    "arxiv_id": "2612.14732",
    "announced": "2026-12-10",
-   "title": "Rethinking Capacity in Lightweight 3D Medical Image Segmentation",
+   "title": "MemoryPSI: Rethinking Capacity in Lightweight 3D Medical Image Segmentation",
    "authors": [
     "Xinyu Tong",
     "Meihua Zhou",
@@ -4345,7 +4345,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14732v1",
+   "html_url": "https://arxiv.org/html/2612.14732v2",
    "abstract": "Lightweight 3D medical image segmentation has largely advanced through architectural compression. We explore a complementary dimension of capacity: where reusable structural knowledge is maintained and how it is utilized. We propose MemoryPSI, a Memory-guided Prior-State Integration framework that rethinks capacity through parameter--knowledge decoupling. A compact network extracts patient-specific evidence, while a fixed-size persistent structural state accumulates reusable representations through reliability-aware, non-gradient consolidation during training and remains frozen at inference. Evidence-conditioned retrieval constructs patient-adaptive structural priors, and structure-guided bounded correction regulates their influence on current semantic features. Across four 3D medical segmentation benchmarks, MemoryPSI achieves state-of-the-art accuracy among lightweight models with substantial savings in computation, GPU memory, and inference latency. On BraTS2023, MemoryPSI reaches 91.32% average Dice with only 2.54M parameters and approximately 1/60 of the FLOPs of SegMamba. Smaller MemoryPSI models also outperform wider evidence-only backbones at lower computational cost. Controlled three-arm comparisons across four model scales further reveal that fixed-state interaction yields non-monotonic gains, whereas the incremental benefit of training-time consolidation increases with model capacity. These findings challenge the view that persistent information merely compensates for limited parametric capacity, establishing information allocation as a complementary design dimension alongside architectural compression.",
    "affiliations": [
     "UCAS",
@@ -4891,7 +4891,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14638v1",
+   "html_url": "https://arxiv.org/html/2612.14638v2",
    "abstract": "Incomplete multimodal learning aims to maintain robust prediction under arbitrary patterns of missing modalities. Existing imputation-based methods may reconstruct plausible yet sample-inconsistent modality-specific evidence, while imputation-free methods often face a trade-off between representation robustness and the preservation of complementary information. To address this challenge, we propose SAFE, a Shared-Anchored Framework that disentangles each modality into shared and specific representations with asymmetric predictive roles. Shared representations are aggregated into a stable prediction anchor, whereas specific representations serve as complementary residual corrections. When a modality is missing, SAFE estimates only its transferable shared representation from the observed modalities and omits the unavailable specific component. Residual corrections derived from observed specific representations are selectively incorporated through a shared-guided reliable fusion mechanism with a correction reliability constraint. This design preserves a stable prediction pathway across missing patterns while retaining reliable complementary evidence. Extensive experiments on multimodal classification and segmentation benchmarks demonstrate consistent improvements across both complete and incomplete settings.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5526,7 +5526,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14575v1",
+   "html_url": "https://arxiv.org/html/2612.14575v2",
    "abstract": "Visual outputs in AI typically come from trained neural decoders or scripts that call external vision tools. We introduce Code-Native Visual Intelligence (CVI), a third paradigm in which a multimodal LLM solves vision tasks directly by writing standalone programs that compute over pixels and draw on a fixed canvas, without external vision models. Studying vision through executable code reveals that visual knowledge and visual capability are distinct: perception, reasoning, and programming operationalize semantic knowledge, algorithmic knowledge, and implicit visual priors. Across twelve LLMs and 420 cases spanning nine tasks, performance tracks knowledge demands rather than output density. GPT-6 Astra surpasses referring and reasoning segmentation specialists (81.38% cIoU, 75.70% mIoU), and GPT-6.2 Sol matches frames for optical flow (1.928 px EPE), while monocular geometry and photographic appearance lag. Reference programs given targets attain 97.41% mask IoU, 0.0136 depth AbsRel, 0.094 px flow EPE, and 40.29 dB photographic PSNR. Yet models judge depth more accurately in text than in their own drawn maps (83.6% versus 78.5%): in three-model interventions, candidate outlines close Claude Fable 5.2's mask gap, sparse matches lower GPT-6.2 Sol's flow error to 1.233 px (while a prescribed matcher hurts the GPT models yet rescues Fable), and regional slopes bring GPT-6.2 Astra into the specialist range (0.103 AbsRel). Finally, iterative coding agents gain 21.8-28.5 normalized points on visually verifiable editing, with limited gains in geometry and generation alignment at 24-75 times the base token count.",
    "affiliations": [
     "Zhejiang University"
@@ -9992,11 +9992,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Added author institutions and restored the original CT panels in Figure 1 with attribution",
+   "comments": "v2 added author affiliations and restored the CT images in Figure 1. v3 restores 11 original images and their captions in Figure 4 and Appendix D, with attribution. Results are unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.14094v2",
+   "html_url": "https://arxiv.org/html/2612.14094v3",
    "abstract": "Humans' trust in radiological AI depends not only on correct diagnoses but also on accurate, consistent interpretation of supporting evidence. A model can diagnose correctly yet contradict itself across answers about the same lesion, a failure hidden by diagnosis accuracy alone. Existing benchmarks assess diagnoses, spatial or temporal observations, and reasoning steps; less explored is whether independently elicited answers jointly provide a complete and consistent interpretation of a longitudinal case. We introduce RadTrace, a benchmark of 1,000 longitudinal cases that independently probes diagnosis and imaging interpretation. Complete-case accuracy (CCA) requires both the diagnosis and all requested details to be correct; a complementary audit checks evidence support and answer consistency. Leading models show substantial diagnosis--CCA gaps: 89.6% vs. 56.4% for GPT-6.1 Sol, 81.0% vs. 25.3% for Gemini 3.8 Flash, and 79.3% vs. 38.1% for Claude Opus 5.5. These gaps extend beyond omitted details: audited failures include incorrect anatomical attribution, reversed temporal changes, and incompatible claims across independently answered questions. Models also differ in how much they benefit from additional images: some improve case completeness, while others show only limited gains, indicating that greater access to evidence does not ensure its effective use. These findings show diagnostic accuracy alone is insufficient to assess the reliability of image interpretation: whether models understand and use case evidence completely and consistently also matters for clinical trust.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11630,7 +11630,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.15420v1",
+   "html_url": "https://arxiv.org/html/2612.15420v2",
    "abstract": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures. Combined with a Vector Neuron (VN) encoder, the model guarantees invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0\\deg and 90\\deg, whereas the scene-graph model SG-DOR drops from 0.906 to 0.817. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans (0.939 and 0.833 versus 0.412 and 0.615), outperforming SG-DOR even after it is fine-tuned on these crops. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20% occlusion for 96.9% of fruits within three choices.",
    "affiliations": [
     "University of Bonn, Bonn, Germany",
@@ -12379,7 +12379,7 @@
    "title": "Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework",
    "authors": [
     "Xuan-Phuc Phan-Nguyen",
-    "Phu-QuocPham",
+    "Phu-Quoc Pham",
     "Thao Nguyen-Thi-Thanh",
     "Nga Ly-Tu"
    ],
@@ -12389,11 +12389,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Distributed, Parallel, and Cluster Computing (cs.DC)"
    ],
-   "comments": "15 pages, 6 figures, 17th International Conference on Computational Collective Intelligence",
+   "comments": "15 pages, 6 figures, 1 table, 1 algorithm, 17th International Conference on Computational Collective Intelligence",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.14697v1",
+   "html_url": "https://arxiv.org/html/2612.14697v2",
    "abstract": "Federated learning (FL) has been growing rapidly in recent years, thanks to its advantages in enhancing privacy and security while maintaining high accuracy. However, challenges such as overfitting, adaptive optimization, client heterogeneity, and communication efficiency impact real-world performance. Hence, optimizations for both the server and its clients play an important role in federated learning. This paper suggests FedSAP, a federated learning framework for training multiple models at once. To improve generalization and model convergence, we leverage enhancements such as warm-up rounds, pseudo-gradient, class weighting, and adaptive learning rates with dual cosine decay. Specifically, we conducted one simulated and two distributed experiments covering 7 optimizers, namely FedAvg, FedProx, SCAFFOLD, FedAvgM, FedOpt, FedAdam, and FjORD over 3 different datasets, including our RSSITag, VGG-Face2, and FERPlus, on various edge devices, from highcomputing-power devices like RTX 3090 Ti, 4060 and 4070 to resourceconstrained devices such as Jetson Orin Nano and Jetson Nano. Then, we present general criteria for non-IID data partitioning. Finally, our simulated results on the CIFAR-10 dataset achieve a 1.55% to 7.54%improvement in accuracy compared to the traditional FL framework.",
    "affiliations": [
     "International University, Ho Chi Minh City, Vietnam",
@@ -12426,11 +12426,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-10"
+     "at": "2026-12-15"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-10"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.14697",
@@ -12831,6 +12831,7 @@
     "Haocheng Tang",
     "Lihui Niu",
     "Shiyu Huang",
+    "Xiaofan Li",
     "Haoang Li",
     "Ping Luo",
     "Jiaqi Zhang",
@@ -12846,7 +12847,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.14377v1",
+   "html_url": "https://arxiv.org/html/2612.14377v2",
    "abstract": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
    "affiliations": [],
    "author_affiliations": null,
@@ -12855,7 +12856,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-10"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.14377",

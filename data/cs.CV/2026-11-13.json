@@ -597,7 +597,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17199",
@@ -1133,7 +1133,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17103",
@@ -1696,17 +1696,74 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Programmed death-ligand 1 (PD-L1) tumor proportion score (TPS) informs immunotherapy selection in non-small cell lung cancer. Near the 1% and 50% cutoffs, the score should also indicate when closer review is warranted. We designed a three-stage framework to follow the sequence of TPS assessment. Stage 1 identifies tumor regions and excludes macrophage-rich patches. Stage 2, a dual-branch cell counting network (D2Count-Net), counts PD-L1-positive and PD-L1-negative tumor cells in these regions to calculate TPS. Stage 3, TPS-Guard, an uncertainty-guided triage mechanism, reports model uncertainty as the disagreement among independently trained models, refers the most uncertain slides, and flags scores near the 1% or 50% cutoff when model estimates disagree across that cutoff. Flags state the reason for referral or alert the pathologist to possible scoring errors on auto-reported slides. In a retrospective, single-center study, 154 whole-slide images were scored by three pathologists, and the model and each pathologist were compared in turn with the mean of the other two. On the 114 slides unseen in training, model mean absolute error (MAE) was 6.96 percentage points, within the range of the three pathologists (4.24 to 8.29), and model uncertainty correlated with absolute TPS error (Spearman rho = 0.77) and inter-pathologist disagreement (rho = 0.71). After referral of the 15% most uncertain slides, model and pathologist MAE both decreased. Applied without retraining to an external, publicly available dataset, TPS-Guard still directed review to higher-error cases, and referring more uncertain cases raised sensitivity at the 50% cutoff. TPS-Guard provides reasons for reviewing individual automated scores and identifies slides that also produce greater disagreement among pathologists. Prospective reader studies should assess TPS-Guard's effect on TPS reporting.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Warwick",
+    "University Hospital Coventry",
+    "University Hospitals Coventry and Warwickshire NHS Trust",
+    "University Hospitals Birmingham NHS Foundation Trust",
+    "Royal Derby Hospital",
+    "Donghua University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4
+    ],
+    [
+     3
+    ],
+    [
+     5
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Warwick",
+    "University Hospital Coventry",
+    "University Hospitals Coventry and Warwickshire NHS Trust",
+    "University Hospitals Birmingham NHS Foundation Trust",
+    "Royal Derby Hospital",
+    "Donghua University"
+   ],
+   "institution_ids": [
+    "01a77tt86",
+    "025821s54",
+    "025n38288",
+    "014ja3n03",
+    "005r9p256",
+    "035psfh38"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16907",
@@ -2375,14 +2432,83 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.16748v2",
    "abstract": "Video generation models produce visually realistic videos but still struggle with physical dynamics and causal consistency. Learning from generated videos requires fine-grained physical supervision, yet reliable quality judgments, correction pairs, and controlled variations are difficult to obtain. Large language models (LLMs) possess physical knowledge, but struggle to reliably guide video generation models in producing their training videos. We present PhysLoop, a unified harness designed to support physically grounded self-improvement in video generation models. The harness guides and constrains LLMs throughout video generation, selection, and correction, distilling their physical knowledge into physically consistent videos. The framework supports controllable training-data construction and inference-time video repair. By identifying and correcting failures, PhysLoop marks a key milestone toward recursive self-improvement (RSI) in video generation models with limited human intervention. We release 100K videos spanning diverse, realistic indoor and outdoor scenes, along with generation tools and two evaluation datasets: PhysLoop-Gen and PhysLoop-Repair. We evaluate controllable generation and localized repair on these datasets, respectively, and assess physical behavior on the external Physics-IQ Verified benchmark.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "ByteDance",
+    "Hangzhou Normal University",
+    "University of California, Santa Barbara",
+    "Massachusetts Institute of Technology",
+    "Universität Hamburg"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     5
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "ByteDance",
+    "Hangzhou Normal University",
+    "University of California, Santa Barbara",
+    "Massachusetts Institute of Technology",
+    "Universität Hamburg"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "04m8av638",
+    "014v1mr15",
+    "02t274463",
+    "042nb2s44",
+    "00g30e956"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16748",
@@ -2625,14 +2751,62 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.16701v1",
    "abstract": "Image-to-3D generative models now produce asset-quality textured meshes, but at minutes per asset they remain slow to iterate with and costly to deploy. Prior work has mostly accelerated the sampling of the networks, and where it also optimizes the mesh processing, it trains its own generators. We instead start from a publicly released pipeline and ask how much of its end-to-end time can be saved. Profiling the public Pixal3D pipeline shows that its latency is dominated by what happens after the networks: the four rectified flows take 14% of the wall-clock time and mesh post-processing takes 85%, most of it in CPU-based UV unwrapping. We therefore first rebuild the mesh post-processing on the GPU and take it off the critical path, then cut the per-evaluation overhead of the flows and distill them from 76 to 8 network evaluations. The resulting pipeline, Sprint3D, reduces the median time per asset from 133 s to 4.05 s on one H200 GPU at the same export settings (33×). At the same time, on 2,653 held-out Toys4K objects it improves every input-view normal metric of the Pixal3D protocol, with a slightly lower mean silhouette IoU, lower point-cloud alignment scores and less fine texture detail. The rebuilt post-processing alone also speeds up TRELLIS.2, which uses the same export code, by 6.7× without a detectable change in the evaluated metrics.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Tokyo",
+    "University of California, Merced",
+    "National Yang Ming Chiao Tung University",
+    "Institute of Science Tokyo"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     2
+    ],
+    null,
+    null,
+    [
+     3
+    ],
+    null,
+    null
+   ],
+   "institutions": [
+    "University of Tokyo",
+    "University of California, Merced",
+    "National Yang Ming Chiao Tung University",
+    "Institute of Science Tokyo"
+   ],
+   "institution_ids": [
+    "057zh3y96",
+    "00d9ah105",
+    "00se2k293",
+    "05dqf9946"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16701",
@@ -2887,17 +3061,34 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "The spatial resolution of neutron images is of great importance for material defect diagnosis, structural characterization, and nondestructive testing. However, owing to limitations in neutron beam quality, scintillator conversion efficiency and light scattering, detector pixel size, and noise levels, conventional neutron images often suffer from speckle noise, blurred edges, and missing details, making them inadequate for high-precision analysis. To address these issues, an improved super-resolution model combining convolutional neural networks (CNNs) and Transformers is proposed. First, to overcome the difficulty of obtaining high-quality and clear training images for neutron imaging, a pretrained image restoration model is fine-tuned using real neutron images and then employed to enhance existing neutron images, thereby providing high-quality reference images for subsequent super-resolution model training. Second, an improved CRAFT-based super-resolution network is developed by incorporating a hybrid prior-guided channel fusion module (HPCF), a mean-standard deviation dual-statistics squeeze-and-excitation block (MS-SEBlock), and a partial convolution feed-forward network (PCFN), with the aim of improving the reconstruction of important information, such as textures and fine details, in neutron images. Simulation results demonstrate that, compared with bicubic interpolation, SRCNN, SRGAN-VGG, and other methods, the proposed network achieves superior performance in both full-reference metrics, including PSNR and SSIM, and no-reference metrics, including AGM and SMD. The visual quality and structural fidelity of the reconstructed images are also significantly improved. This study provides a new approach to improving neutron image quality.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Northeast Normal University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Northeast Normal University"
+   ],
+   "institution_ids": [
+    "02rkvz144"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16620",
@@ -3273,14 +3464,39 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.16534v1",
    "abstract": "Face presentation attack detection requires representations that distinguish physical spoofing cues across changes in acquisition devices, subjects, and attack media. Large visual encoders offer transferable representations, but conventional binary fine-tuning supervises their final decisions without explicitly constraining how local facial evidence is represented under partial observation. We present CP-JEPA, a context-predictive adaptation framework that combines low-rank tuning of a pretrained CLIP image encoder with a joint-embedding predictive objective. A student predicts complete-image teacher features at masked spatial locations, while unmasked classification, masked classification, and prediction consistency retain the connection to the live/spoof task. An exponential-moving-average teacher supplies evolving latent targets. The auxiliary components are used only during training; inference requires only the LoRA-adapted CLIP visual encoder and binary classifier. We evaluate CP-JEPA under single-source and multi-source OCIM transfer, additional CelebA-Spoof training, transfer to CelebA-Spoof, two-source training, and unseen-attack evaluation on SiW-Mv2. On the standard OCIM benchmark, CP-JEPA achieves 3.74% mean HTER and 98.73% mean AUC. Single-source evaluation achieves 11.36% mean HTER across twelve source--target combinations. With CelebA-Spoof added to the three OCIM training sources, CP-JEPA reduces mean HTER from 3.45% to 2.35% and increases mean AUC from 98.68% to 99.32%. On SiW-Mv2, it achieves 3.36% mean HTER across the held-out attack categories. Controlled loss ablations examine the contributions of latent prediction, masked classification, and prediction consistency. The results show that context-predictive adaptation can improve cross-dataset PAD performance, although the gains vary with the training sources and evaluation setting.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "King Fahd University of Petroleum and Minerals"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "King Fahd University of Petroleum and Minerals"
+   ],
+   "institution_ids": [
+    "03yez3163"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16534",
@@ -3319,7 +3535,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16517",
@@ -3837,7 +4053,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16417",
@@ -4117,7 +4333,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16393",
@@ -4192,14 +4408,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.16373v1",
    "abstract": "Accurate plant disease recognition is essential for intelligent agriculture, but few-shot settings provide limited labeled samples that may not capture diagnostic symptoms and intra-class variations. Pretrained vision-language models (VLMs), such as CLIP, offer transferable visual-semantic knowledge. However, existing CLIP-based methods often rely on coarse class semantics and global visual representations, overlooking disease-specific diagnostic information and fine-grained local cues. Excessive few-shot adaptation may also cause over-specialization and weaken the generalization ability of large-scale pre-training. We propose a description-guided, two-stage CLIP adaptation method to address these issues. Symptom and comparative descriptions enrich class semantics with typical visual symptoms and discriminative cues between similar diseases. The enhanced semantics guide the aggregation of class-relevant patch evidence to calibrate global image-text matching with fine-grained cues. For adaptation, we first update the vision-language encoders with lightweight parameters, then freeze them and train a linear classifier. At inference, the classifier is used for in-domain prediction, while class prototypes from the adapted text encoder support cross-domain prediction and retain vision-language transferability. Experiments with two backbones show that our method achieves the highest mean accuracy in most few-shot settings on PlantVillage, Cassava, and Pear, reaching 93.16%, 79.30%, and 96.56%, respectively, with ViT-L/14 under 16-shot. On class-aligned cross-domain evaluation across 21 shared PlantDoc classes, it achieves 56.96% accuracy, outperforming all compared methods. These results demonstrate its effectiveness in fine-grained few-shot plant disease recognition and cross-domain generalization.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Wuhan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Wuhan University"
+   ],
+   "institution_ids": [
+    "033vjfk17"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16373",
@@ -4350,7 +4586,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16310",
@@ -4597,7 +4833,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16236",
@@ -4713,14 +4949,69 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.16217v1",
    "abstract": "Multimodal coding agents decouple 4D world construction from visual generation, repurposing video models from world generators toward generative renderers. This division of labor raises a fundamental question: if code builds the world, can video models just render it? A reliable generative renderer hinges on two complementary criteria: (i) world preservation, retaining prescribed 4D kinematics and camera paths; and (ii) visual realization, persistently binding text-specified target attributes over time. To evaluate this capability, we introduce WorldDraft, a benchmark of 432 strictly paired test cases across 48 executable 4D world families spanning six dynamic challenge categories. Under a 3 ×3 factorial design, WorldDraft orthogonally crosses draft granularity (abstract proxy to previs) and appearance alignment (neutral to conflicting) under identical dynamics. Extensive evaluations across 12 representative models reveal that: (I) world preservation and visual realization remain in stark operational tension; (II) richer draft scaffolding anchors structure but paradoxically impairs appearance fidelity; and (III) conflicting source cues trigger severe source leakage (up to 64%), exposing fragile cross-modal disentanglement. To mitigate these bottlenecks, we propose WorldDraft-Primer, a plug-and-play visual prompting strategy that consistently improves both objectives across frozen video renderers. Together, WorldDraft and WorldDraft-Primer lay a foundation for bridging programmatic 4D simulation with video generation, advancing physically grounded generative rendering.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Southern University of Science and Technology",
+    "Hong Kong University of Science and Technology",
+    "Chinese University of Hong Kong",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Fairleigh Dickinson University",
+    "Zhejiang University",
+    "University of Central Florida"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    null,
+    [
+     6
+    ]
+   ],
+   "institutions": [
+    "Southern University of Science and Technology",
+    "Hong Kong University of Science and Technology",
+    "Chinese University of Hong Kong",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Fairleigh Dickinson University",
+    "Zhejiang University",
+    "University of Central Florida"
+   ],
+   "institution_ids": [
+    "049tv2d57",
+    "00q4vv597",
+    "00t33hh48",
+    "050h0vm43",
+    "04wkzvc75",
+    "00a2xv884",
+    "036nfer12"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16217",
@@ -5124,7 +5415,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16010",
@@ -5225,7 +5516,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15991",
@@ -5253,14 +5544,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15983v1",
    "abstract": "More text-to-video models are available, but many remain limited to low resolutions. Training them for higher resolutions is costly, while existing training-free methods still struggle with fine detail, scene structure, and efficiency. We propose TRACE, a training-free method that synchronizes low- and high-resolution generation trajectories. During early denoising, TRACE aligns predicted scene content at corresponding noise levels. It computes high-resolution updates from low-resolution predictions and the current high-resolution state, without high-resolution model inference. The high-resolution trajectory retains fine-grained variation for generating new details. Local window attention then refines fine details in a shared high-resolution latent state. TRACE checks suspected duplicate subjects against the corresponding low-resolution layout and corrects selected regions and their solver history while preserving detail elsewhere. Experiments across all kinds of video generation backbones and resolutions show improved perceptual quality and text-video alignment over FreeSwim, a state-of-the-art training-free method, with 2.0-2.9x end-to-end speedups. Our code and models will be released at https://github.com/libozhu03/TRACE.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "Huawei Technologies",
+    "Northwestern Polytechnical University",
+    "Xidian University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "Huawei",
+    "Northwestern Polytechnical University",
+    "Xidian University"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "00cmhce21",
+    "01y0j0j86",
+    "05s92vm98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15983",
@@ -5533,14 +5862,36 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15834v1",
    "abstract": "Generated touch could extend robot learning beyond recorded contacts. A tactile generator needs a latent space, and we choose one by testing whether a material classifier trained on real GelSight presses still works on encode-decode reconstructions from pretrained image models. On ObjectFolder Real, the classifier loses 6.5 to 9.7 points on reconstructions from three 16x discrete tokenizers and 0.3 points on those from the Stable Diffusion VAE (SD-VAE). The 16x tokenizers again lose far more on Touch and Go and on DIGIT object recognition (YCB-Slide). Retraining the classifier on reconstructions, with no new labels, narrows the discrete gap. SD-VAE reconstructions also keep object identity, with 76.7% object-matching accuracy against 78.9% for real touch and 67.0% for MAGVIT-v2. We therefore select SD-VAE latents and show a photo-to-touch generator trained in them. Code will be released upon acceptance.",
-   "affiliations": [],
+   "affiliations": [
+    "University of Maryland, College Park",
+    "Carnegie Mellon University",
+    "Texas A&M University",
+    "University of Alabama",
+    "Stanford University"
+   ],
    "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "institutions": [
+    "University of Maryland, College Park",
+    "Carnegie Mellon University",
+    "Texas A&M University",
+    "University of Alabama",
+    "Stanford University"
+   ],
+   "institution_ids": [
+    "047s2c258",
+    "05x2bcf33",
+    "01f5ytq51",
+    "03xrrjk67",
+    "00f54p054"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15834",
@@ -6135,7 +6486,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     },
     "institutions": {
      "source": "openalex",
@@ -6175,14 +6526,73 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15640v1",
    "abstract": "Streaming video understanding aims to continuously process incoming visual observations, making the retention and retrieval of relevant information increasingly important as the video history grows. Although existing benchmarks include memory-related questions, question-answering accuracy alone does not reliably measure memory capabilities. Incorrect predictions may arise from failures in visual understanding rather than forgetting, whereas correct predictions may rely on linguistic priors or recent observations without requiring historical memory. To address these ambiguities, we introduce MemInStream, a benchmark dedicated to evaluating memory capabilities in streaming video understanding. We develop an evidence-controlled validation protocol that associates each question with temporally localized evidence intervals. The protocol validates evidence solvability and memory necessity by retaining questions that models can answer from the annotated evidence but cannot resolve using recent observations, post-evidence observations, or textual input alone. This helps disentangle memory limitations from understanding failures while reducing memory-independent shortcuts. MemInStream provides a systematic evaluation of memory capabilities through four major categories, covering Episodic Retrieval, State Tracking & Updating, Multi-Evidence Integration, and Contextual Memory across diverse video scenarios. Overall, MemInStream provides a comprehensive and reliable benchmark for systematically evaluating memory capabilities in streaming video understanding.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology",
+    "Chinese University of Hong Kong",
+    "Huawei Technologies",
+    "City University of Seattle"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology",
+    "Chinese University of Hong Kong",
+    "Huawei",
+    "City University of Seattle"
+   ],
+   "institution_ids": [
+    "00q4vv597",
+    "00t33hh48",
+    "00cmhce21",
+    "008a9hf75"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15640",
@@ -6208,14 +6618,51 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15617v1",
    "abstract": "Content-style decomposition from a single image is a fundamental challenge in personalized image generation, aiming to separate subject identity from visual style for flexible recomposition. Existing approaches primarily operate in the spatial domain, without explicitly exploiting the distinct frequency characteristics naturally associated with content and style. In this paper, we propose WaveletLoRA, a novel frequency-aware framework for explicit content-style decomposition through wavelet-domain supervision. Specifically, we first apply a multi-level discrete wavelet transform (DWT) to decompose the reference image into low-frequency and high-frequency subbands. We then assign a dedicated LoRA branch to each subband, where the low-frequency branch models global appearance for style acquisition, while the high-frequency branches capture structural details for content preservation. To further improve disentanglement quality, we introduce a dense Mixture-of-Experts aggregation module together with a frequency-domain regularization objective, which reduces style leakage and enhance content fidelity. In addition, we establish WaveBench and develop a VLM-based evaluation protocol that explicitly measures both attribute similarity and attribute separation for disentanglement assessment. Extensive experiments demonstrate that WaveletLoRA consistently outperforms existing methods and produces results that better align with human preference.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "University of Chinese Academy of Sciences"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "institutions": [
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "University of Chinese Academy of Sciences"
+   ],
+   "institution_ids": [
+    "034t30j35",
+    "022c3hy66",
+    "05qbk4x57"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15617",
@@ -6404,14 +6851,62 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15602v1",
    "abstract": "Multiplayer generative world models must produce observations that agree on shared entities despite different camera motions and occlusions. Explicit world representations provide spatial control, but precise modeling of individual game maps limits scene diversity, while shared geometry alone cannot ensure consistent appearance across views. We present CoCode-World, a shared 3D proxy framework that separates structural control from visual synthesis for two-player video generation. Programmable proxies specify scene layout, motion, and occlusion, while RGB references guide character and scene appearance. To coordinate visual details across players, we concatenate paired proxy videos, appearance references, and target views in a consistent spatial layout and generate both views jointly with a pretrained video model. This formulation uses the model's native attention for cross-view communication within a single generation branch, with LoRA adaptation learning proxy adherence and appearance correspondence from paired observations. We construct a two-player GTA~V dataset that pairs synchronized RGB observations with proxy videos derived from shared map geometry and game-engine state. Experiments demonstrate appearance transfer to characters and scene styles unseen during training, with improvements in video quality and cross-view player identity over the evaluated baseline. Ablations further examine how proxy construction and cross-view communication affect generation. Project page: https://iapple233.github.io/CCW/.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "China Telecom",
+    "Cardiff University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "China Telecom",
+    "Cardiff University"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "05p67dv18",
+    "03kk7td41"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15602",
@@ -6765,14 +7260,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15526v1",
    "abstract": "Mamba-based methods for video-based 3D human pose estimation can model long sequences with linear complexity, but their selective state updates usually lack direct exploitation of skeletal relations. Meanwhile, stacking modeling blocks at the full temporal resolution leads to high computational overhead, while compressing the temporal sequence makes it difficult to retain per-frame details. To address these issues, we propose SCR-Mamba, whose core consists of Skeleton-Conditioned State Modeling (SCSM) and Cross-Scale Incremental Refinement (CSIR). SCSM generates a skeleton context from bone connections and left-right symmetry relations and generates the selective parameters of the spatial and temporal branches conditioned on it, so that structural relations are involved in the writing, propagation, and reading of state information. CSIR constructs multi-scale motion representations through content-adaptive aggregation and progressively refines the retained per-frame features with the increments produced by coarse-scale modeling, integrating long-range motion context while reducing full-resolution computation. On Human3.6M with Stacked Hourglass (SH) 2D detections and 243-frame inputs, SCR-Mamba-L achieves 36.8 mm MPJPE (P1) with 7.72 M parameters and 15.10 G MACs, less than 1/7 of the computational cost of StructMamPose-L with similar accuracy; SCR-Mamba-X further reaches 36.6 mm P1 and 30.9 mm P-MPJPE (P2), achieving state-of-the-art performance. On MPI-INF-3DHP, SCR-Mamba-X achieves a percentage of correct keypoints (PCK) of 99.3%, an area under the curve (AUC) of 88.1%, and an MPJPE of 14.2 mm.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "North China University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "North China University of Science and Technology"
+   ],
+   "institution_ids": [
+    "04z4wmb81"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15526",
@@ -7123,7 +7635,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15437",
@@ -7331,14 +7843,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15420v1",
    "abstract": "Reconstructing video from degraded measurements requires priors that capture both frame appearance and temporal dynamics. Many recent approaches combine pretrained image diffusion priors with motion guidance, sidestepping the costs of training large video models. Temporal consistency is often enforced via photometric losses or warping-based constraints, which implicitly assume that motion explains frame-to-frame or latent-to-latent changes up to small deviations, an assumption that fails under occlusions, lighting changes, and non-rigid deformation. In this paper, we propose to learn the coupling between motion and frame appearance as a generative prior. We learn the distribution of motion-induced appearance residuals with a conditional diffusion model and use it to regularize reconstruction in video inverse problems. Our motion-appearance prior acts as a plug-in regularizer for diffusion-based video reconstruction, preserving the benefits of image diffusion models while remaining compatible with existing appearance regularization techniques. Experiments on dynamic video inverse problems show that reconstruction with a learnt motion-appearance coupling prior outperforms photometric-consistency and noise-warping baselines, and that the approach also transfers to cardiac MRI reconstruction.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Technical University of Munich"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Technical University of Munich"
+   ],
+   "institution_ids": [
+    "02kkvpp62"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15420",
@@ -8835,14 +9364,41 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15146v2",
    "abstract": "High-dynamic-range (HDR) displays are now common, but most video content, such as archival footage, broadcast material, and the output of generative video models, exists only in standard dynamic range (SDR). The need is sharpest for generated video, which has no HDR master at all and is graded alongside live-action and visual-effects material finished in HDR. Converting SDR to HDR means undoing a tone-mapping operation that was never recorded, and clipping destroys the radiance wherever it acts, so HDR recovery is a blind inverse problem. Methods built on generative video priors fill clipped regions with plausible structure, but their reconstructions are systematically biased: in every public method we test, saturated content leans too bright or too dark, and the direction of the lean moves with the tone operator behind the input. We call this failure the luminance error, measure both its magnitude and its sign, and make it the focus of this work. Reframing ITM as posterior inference under an unknown operator locates the failure in two places and yields two corrections. A fixed affine functional of the video-diffusion latent reads log-luminance without decoding; on that coordinate an asymmetric loss selects an expectile of the posterior, applied only where clipping leaves luminance unconstrained. We also synthesize training SDR through an explicit family of tone operators, so the model marginalizes over what the observation cannot show. Trained this way, our luminance error stays flatter across operators and smaller on average than any public method, and the full system achieves the best perceptual quality on all three benchmarks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Seoul National University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Seoul National University"
+   ],
+   "institution_ids": [
+    "04h9pn542"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15146",
@@ -8874,7 +9430,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15143",
@@ -8924,7 +9480,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15131",
@@ -9258,14 +9814,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15069v1",
    "abstract": "Visual token pruning reduces the inference cost of multimodal large language models, but answer accuracy only partly reflects its effect. Pruning can change the probabilities of alternative response tokens even when greedy answers remain correct and unchanged. We compare full and pruned response distributions under shared reference prefixes. Average predictive drift grows with compression on fixed correctly answered samples. Separate analyses associate larger drift with more confidence-decision disagreements and sampling failures. We propose DiFiT (Distribution-Fidelity-guided Token pruning) to learn discrete selection from reference answers and full-token response distributions. Dual-View Distillation matches probabilities across the vocabulary, while answer supervision supports task quality. A learned scorer and differentiable Top-K learn which visual evidence to retain. A multi-budget mask objective supports different retention ratios through one shared ranking over a frozen model. On Qwen2.5-VL-7B, DiFiT reduces sampling-induced negative flips by 30.3% relative to FastV at 10% retention on four-task greedy-correct controls. It preserves 98.74% of baseline performance on MME at 30% retention.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Anhui University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Anhui University"
+   ],
+   "institution_ids": [
+    "05th6yx34"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15069",
@@ -9357,14 +9945,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.15047v2",
    "abstract": "Frozen vision-language models often match concepts mentioned in a caption without respecting their negation: a query \"a kitchen with no toaster\" favors an image containing a toaster. Yet these models are substantially stronger at matching affirmative descriptions. We exploit this asymmetry with Negation-Aware Evidence Scoring (NAES), which reformulates negated descriptions into affirmative queries and combines their evidence by caption structure. A lightweight text decomposer, NegSplit, identifies this structure by extracting negated spans and the remaining affirmative context. For captions with an affirmative remainder, NAES matches that content and applies a presence-based correction for the denial. When no affirmative content remains, it queries the denied object's presence and reflects the evidence around a reference to score the negated description. With LAION-2B CLIP, NAES achieves 82.4% accuracy on COCO-MCQ and 93.0% on VOC2007-MCQ, surpassing KTN by 2.9 and 0.9 percentage points; with OpenAI CLIP, it exceeds PeakPatch accuracy by 4.4 and 26.0 points, respectively. NAES also improves negated-description retrieval on COCO and MSR-VTT, with gains extending to SigLIP, SigLIP 2, and larger CLIP encoders. The strongest multiple-choice results use competing descriptions to center and align evidence; retrieval improvements persist without this conditioning. These findings show that explicitly separating affirmative matching from denied-object evidence can substantially improve negation-aware ranking.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Wyoming",
+    "Arizona State University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Wyoming",
+    "Arizona State University"
+   ],
+   "institution_ids": [
+    "01485tq96",
+    "03efmqc40"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15047",
@@ -9563,7 +10174,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     },
     "institutions": {
      "source": "openalex",
@@ -10631,14 +11242,61 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.14608v1",
    "abstract": "Existing shadow removal methods either perform global shadow removal or rely on precise shadow masks to guide restoration. Such paradigms limit their ability to selectively remove the shadow cast by a user-specified object in practical applications. To this end, we introduce an object-aware controllable shadow removal task, which allows users to specify a target object through a simple prompt and removes only its cast shadow while preserving other content. However, object-shadow asymmetry makes it challenging to establish accurate correspondence between the specified object and its spatially separated cast shadow and to confine restoration to the target shadow region. To address these challenges, we propose FreeDeshadow, a unified controllable shadow removal framework that supports both visual and textual prompts. It consists of an object-aware generator and a shadow-aware local refiner. The former interprets the user prompt and produces a high-quality shadow-free proposal, while the latter establishes the correspondence between the object and its cast shadow and constrains the generated changes to the target shadow region. To support training and evaluation, we further construct PCSRD+, a large-scale dataset containing 154,571 quadruples at 1024×1024 resolution and covering six types of user prompts. The visual prompts include a dot, a line, and an object mask, while the textual prompts describe the target object using attributes, spatial relations, or states. Extensive experiments demonstrate that FreeDeshadow accurately removes the shadow of the target object under both visual and textual prompts while effectively preserving non-target regions. It also outperforms existing methods in shadow removal performance and controllability. Project Page: https://wzlwlm13.github.io/FreeDeshadow",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanyang Technological University",
+    "University College London",
+    "United Arab Emirates University",
+    "Anhui University",
+    "Zhejiang University",
+    "Hefei University of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nanyang Technological University",
+    "University College London",
+    "United Arab Emirates University",
+    "Anhui University",
+    "Zhejiang University",
+    "Hefei University of Technology"
+   ],
+   "institution_ids": [
+    "02e7b5302",
+    "02jx3x895",
+    "01km6p862",
+    "05th6yx34",
+    "00a2xv884",
+    "02czkny70"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.14608",
@@ -11074,7 +11732,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.16639",
@@ -11802,7 +12460,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-15"
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.15217",
@@ -12155,14 +12813,55 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2611.14947v1",
    "abstract": "Deep-learning unrolled networks are the leading approach to accelerated MRI reconstruction. State-of-the-art models such as PromptMR+ learn a distinct block for every cascade, so their size grows with the number of cascades. Sharing one block across iterations avoids adding parameters, but earlier shared-weight models typically used a tiny block and produced worse images than models with distinct weights. Therefore, it remained unclear whether weight sharing itself or the choice of block was the problem. Recent advances in looped transformers, which reuse the same block across layers, show that they can match or outperform their distinct-weight counterparts on several tasks. Motivated by this, we propose LoopMR, which reuses a single Restormer block at every iteration as its core. Besides the current image estimate, the block receives data-consistency inputs and latent images. On four datasets covering the brain (CC359), knee (fastMRI), heart (CMRxRecon2023) and carotid (in-house), LoopMR significantly outperforms E2E-VarNet, PromptMR and PromptMR+ in PSNR and SSIM at every acceleration factor (p < 0.01), with about 1/9 of PromptMR+'s parameters (10.3M versus 92.9M). It also keeps its lead at unseen acceleration factors and on an unseen dataset. With our transformer block, the shared model matches or outperforms its distinct-weight counterpart at 6, 12 and 24 iterations. At a fixed number of iterations, shared transformer blocks match or outperform their distinct-weight versions, while shared CNN blocks perform worse. These results suggest that looping one well-chosen block can outperform stacking distinct cascades in MRI reconstruction, with a fraction of the parameters.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Cedars-Sinai Medical Center"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Cedars-Sinai Medical Center"
+   ],
+   "institution_ids": [
+    "02pammg90"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-15"
+     "source": "openalex",
+     "at": "2026-12-15"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-15"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.14947",
