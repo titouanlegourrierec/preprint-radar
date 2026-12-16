@@ -311,14 +311,50 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.18516v1",
    "abstract": "Screen history can serve as searchable visual memory for people and agents, but unlike an offline corpus, it must be encoded and indexed as each screenshot arrives. OCR-based indexing is fast but loses visual information; visual encoding takes over two seconds. Yet screens change incrementally: most pixels repeat within and across screenshots. This raises a question: do visual encoders need to recompute their representations from scratch for every new screenshot? We present StreamEmbed, a system for incremental visual embedding that exploits this redundancy. Guided solely by pixel differences, it combines spatial token pruning, which skips blocks that repeat a neighbor, with temporal KV reuse, which reuses cached keys and values for blocks unchanged across screenshots. A small learned adapter compensates for pruning and reuse to preserve fidelity to full-screenshot embeddings. On ScreenMemEval, our benchmark of 10,426 questions over 184 hours of screen histories from two humans and a computer-use agent, StreamEmbed sets a new accuracy-latency Pareto frontier on an M2 Pro GPU: it encodes up to 3.7x faster than full-screenshot encoding without sacrificing accuracy and improves accuracy over OCR-based indexing by up to 6.3 Recall@10 points at matched latency. A memory-efficient vector index stores a simulated year of screenshots in 0.13 GB of RAM. Together, these results make real-time indexing of screen history in its native visual form practical, laying a foundation for fully local visual assistants.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Seoul National University",
+    "University of California, Berkeley",
+    "Korea Advanced Institute of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Seoul National University",
+    "University of California, Berkeley",
+    "Korea Advanced Institute of Science and Technology"
+   ],
+   "institution_ids": [
+    "04h9pn542",
+    "01an7q238",
+    "05apxxy63"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.18516",
@@ -1130,14 +1166,60 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.18189v1",
    "abstract": "Sign language production (SLP) aims to generate sign pose sequences that faithfully express spoken-language text while preserving the rhythm and coordination patterns of signing. Common SLP methods learn text-to-pose mappings from training data but often suffer from semantic inaccuracies in long or complex sentences. Retrieval augmentation offers a way to introduce realistic signing priors to provide more explicit guidance for text-to-pose generation. However, existing retrieval-based SLP methods typically operate at the gloss or word level, relying on gloss-pose dictionaries or isolated sign segments that require costly annotations and fail to preserve continuous sentence-level dynamics. To bridge this gap, we propose SemRAG, a semantic-guided sentence-level retrieval-augmented framework that retrieves full-sentence signing templates as priors without constructing gloss/word-level sign dictionaries. While such templates preserve local motion patterns and global rhythm, they also introduce a semantic mismatch problem: irrelevant motions in the retrieved sentence may interfere with the target semantics. To address this issue, we introduce an SLT-guided template semantic localization module that identifies target-relevant temporal regions within the retrieved template while suppressing irrelevant signing content. To adaptively incorporate the template features into the generator, we further introduce layer-specific learnable gates that regulate their contribution across generator layers. Extensive experiments show that SemRAG improves semantic consistency and motion quality over baselines under both back-translation and motion accuracy metrics.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "State Key Laboratory of New Technology of Computer Software",
+    "Nanjing University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "State Key Laboratory of New Technology of Computer Software",
+    "Nanjing University"
+   ],
+   "institution_ids": [
+    "04xqp3a64",
+    "01rxvg760"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.18189",
@@ -1536,14 +1618,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.18078v1",
    "abstract": "Direct image-to-video diffusion models entangle pixel synthesis with implicit latent motion, precluding persistent 3D mechanical equilibrium, mid-rollout intervention, and counterfactual force control. Conversely, single-pass programmatic 3D reconstruction from an uncalibrated photograph leaves monocular depth and support clearance underconstrained, causing reconstructed scenes to interpenetrate or collapse under gravity. We present TelePhysica, a closed-loop framework that reconstructs an executable, multi-regime physical world from a single photograph to drive stateful 3D interaction and trajectory-grounded video synthesis. A vision-language coding agent synthesizes separable visual meshes and declarative physical models within a two-stage verification loop that pairs pixel-aligned silhouette critique with a zero-force gravitational equilibrium preflight. The verified world compiles into a unified solver coupling rigid bodies, articulated chains, co-dimensional cloth shells, and 3D tetrahedral elastodynamics, whose simulated rollouts condition pretrained video diffusion models through pixel-aligned structural streams. On a 100-scene single-image benchmark, closed-loop execution raises equilibrium-verified world recovery from 0% in single-pass synthesis to 81%. Controlled constitutive ablations show over an order-of-magnitude larger localized corner displacement and out-of-plane pleating in finite-element cloth than in matched rigid-plate proxies. Conditioning video diffusion on simulated trajectories increases dynamic motion-mask overlap by $2{×}--5{×}$ and preserves motion direction under counterfactual force reversals where direct image-to-video models fail.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "China Telecom"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "China Telecom"
+   ],
+   "institution_ids": [
+    "03jgnzt20"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.18078",
@@ -1623,14 +1734,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.18053v1",
    "abstract": "Hallucination benchmarks for text-to-image generation are predominantly designed around diffusion models, limiting their diagnostic value for visual autoregressive (VAR) models and the development of mitigation methods. We identify two limitations in existing prompt construction paradigms: many prompts are no longer challenging for modern generators, while category-based construction relies on recurring object-attribute-relation templates and rarely tests interactions among multiple visual requirements within a single image. We introduce InfiHall-Bench, a controlled benchmark of 411 prompts constructed by systematically composing five foundational and visually verifiable skills: attribute binding, spatial relation, action relation, part consistency, and scene consistency. Each prompt covers 4.05 annotated skills on average, enabling the evaluation of hallucinations under diverse combinations of visual requirements. Using this benchmark, we find that hallucinations in VAR models exhibit a scale-wise persistence pattern: semantic errors can emerge at different autoregressive scales and are rarely corrected by subsequent fine-scale steps. Motivated by this observation, we propose Confidence-Masked Hallucination Mitigation (CMHM), which estimates the prediction confidence of target visual tokens at each autoregressive scale during teacher-forced fine-tuning. CMHM downweights reliably predicted tokens, allowing optimization to focus on uncertain predictions across scales. Experiments show that InfiHall-Bench distinguishes models that existing compositional benchmarks rate as comparable, while CMHM consistently outperforms uniform LoRA fine-tuning for VAR-based text-to-image generation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology"
+   ],
+   "institution_ids": [
+    "01yqg2h08"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.18053",
@@ -1940,14 +2083,36 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.17966v1",
    "abstract": "Chinese Grammatical Error Correction (CGEC) is typically formulated as a text-to-text problem. While suitable for digital texts, this formulation falls short in real-world K-12 education, where AI-assisted corrections are expected directly on essay images, which are primarily handwritten and exhibit many irregularities. To bridge this gap, we introduce Grounded Chinese Grammatical Error Correction (G-CGEC), an image-to-grounded-edit task requiring systems to predict both corrections and their positions on essay images. We propose G-CGEC-Eval, a benchmark comprising real-world images of K-12 Chinese essays with fine-grained annotations. For evaluation, we adapt IoU-based metrics from object detection and propose a more tolerant alternative based on center-distance matching. Using this benchmark, we evaluate open-source and proprietary vision-language models under a direct single-pass setting, as well as settings with auxiliary components (OCR and character grounding) coordinated via pipelining or agentic harnessing. Results show that even top-tier proprietary models perform surprisingly poorly in the single-pass setting, while pipelining and agentic harnessing yield meaningful improvements. Notably, an error-type-based multi-agent workflow achieves the best performance, establishing it as the strongest baseline for future G-CGEC research. Through ablations and fine-grained analysis, we find the task remains far from solved, with linguistic error discovery and character-level grounding as the primary bottlenecks. This underscores the need for models that better integrate visual perception with linguistic reasoning and visual grounding.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Fudan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Fudan University"
+   ],
+   "institution_ids": [
+    "013q1eq08"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17966",
@@ -2029,14 +2194,48 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.17956v1",
    "abstract": "Deep learning-based hyperspectral unmixing (HSU) has followed a trajectory of increasing architectural complexity, from simple autoencoders to transformers and, most recently, Mamba-based models, each claiming to advance the state of the art. Contrary to this trend, we propose a lightweight CNN-based autoencoder, coined \"Not New Autoencoder Unmixing\" (nnAEU). It is derived from the backbone of UNMamba (2025) through a pruning study that removes the Mamba component entirely. nnAEU uses less than 10 times fewer parameters than UNMamba, and far fewer than other transformer- and GAN-based methods, while outperforming them in accuracy. We provide a complete, minimal, reproducible code, available at https://gitlab.telecom-paris.fr/ring/nnAEU.git.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Télécom Paris",
+    "Institut Polytechnique de Paris",
+    "Laboratoire Traitement et Communication de l’Information"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "institutions": [
+    "Télécom Paris",
+    "Institut Polytechnique de Paris",
+    "Laboratoire Traitement et Communication de l’Information"
+   ],
+   "institution_ids": [
+    "01naq7912",
+    "042tfbd02",
+    "057er4c39"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17956",
@@ -2121,14 +2320,44 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.17930v1",
    "abstract": "Attention is essential for modeling spatio-temporal dependencies in video diffusion transformers, but its quadratic cost makes it a major inference bottleneck. Its high sparsity offers an opportunity to accelerate generation by focusing computation on important interactions. However, accuracy and execution favor different granularities: each query attends to its own key tokens, whereas GPU kernels work on tiles. We present Token2Tile, a training-free sparse attention operator that combines per-query scoring and a per-query residual with tile execution. An online low-rank space, computed directly from queries and keys to preserve attention logits, makes clustering, scoring, and residual approximation efficient. Token2Tile unites query-specific selections to allocate exact work across query clusters, then packs the selected keys into GPU tiles. On MiniMax-H3 and Wan2.1-14B, Token2Tile delivers 1.48-1.54x end-to-end speedup over dense FlashAttention-3 with VBench scores within 0.5 points of dense. At comparable speeds on H3, it improves PSNR over SOL and SubBlock by 5.5-6.8 dB; on Wan, it exceeds SOL by 4.6-4.8 dB while running faster.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beijing Institute of Technology",
+    "Nvidia"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Beijing Institute of Technology",
+    "NVIDIA"
+   ],
+   "institution_ids": [
+    "01skt4w74",
+    "03jdj4y14"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17930",
@@ -2320,7 +2549,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-16"
+     "at": "2026-12-16"
     },
     "institutions": {
      "source": "openalex",
@@ -2777,7 +3006,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-16"
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17853",
@@ -2809,17 +3038,58 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Precise classification of laryngeal lesions is clinically crucial yet highly challenging, as inter-class visual differences are often subtle. While abnormalities in vocal fold vibratory dynamics provide complementary discriminative information, existing deep learning models predominantly rely on visual appearance and lack explicit mechanisms for modeling clinically meaningful vibratory dynamics. To address this, we propose PADSNet, a Physics-Aware Dual-Stream Network for laryngeal lesion classification that integrates visual representations with explicit biomechanical reasoning. Specifically, a Wavelet-Attention Enhancement Module (WAEM) is designed to bridge the spectral-semantic gap, enabling complementary learning of spatial texture and dynamic frequency representations. Meanwhile, a Knowledge Computing Module (KCM) extracts interpretable biomechanical indices from temporal glottal distance waveforms, including indicators of mobility, symmetry, glottal closure, and vibration stability. These descriptors are subsequently incorporated into a Physics-Aware Gating Module (PAGM) as biomechanical priors to adaptively recalibrate visual feature toward pathology-relevant vibratory patterns. Extensive experiments on a clinical dataset demonstrate that PADSNet achieves an accuracy of 0.8452, an F1-score of 0.8090, a sensitivity of 0.7953, and a specificity of 0.8866. These results indicate that explicitly integrating biomechanical priors with deep visual representations provides a more accurate, robust, and clinically interpretable framework for automated laryngeal lesion classification.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Xi'an University of Technology",
+    "Second Affiliated Hospital of Xi'an Jiaotong University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Xi'an University of Technology",
+    "Second Affiliated Hospital of Xi'an Jiaotong University"
+   ],
+   "institution_ids": [
+    "038avdt50",
+    "03aq7kf18"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-16"
+     "at": "2026-12-16"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-16"
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17852",
@@ -3099,7 +3369,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-16"
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17789",
@@ -3258,14 +3528,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.17762v1",
    "abstract": "Industrial design requires creative visual exploration while satisfying constraints that are often product-specific and implicit. Existing text-to-image (T2I) approaches can generate creative designs through concept blending or multi-agent self-enhancement, but they provide limited mechanisms for ensuring that generated designs remain consistent with such constraints. We focus on brand image as a representative design constraint and propose a framework for brand-aware redesign generation. Given a product name, the framework constructs a brand image survey report that summarizes product and market information, derives a creative direction from the report, and integrates this direction into a self-enhancement loop in which generated images are critiqued and prompts are revised. We evaluate the framework on 50 redesign tasks across five product categories, comparing it with Naive T2I, IP-Adapter/IT-Blender, and unconstrained self-enhancement under the same T2I backbone. By a VLM-as-Judge protocol to measure creativity and brand identifiability, the proposed framework achieves a more favorable trade-off between the two objectives, with particularly clear gains in highly constrained categories such as automotive and motorcycle, where the plausible design space is relatively limited compared with that of other product categories. These results suggest that dynamically eliciting and textualizing brand image can guide creative product design generation under brand image constraints.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Toyota Central Research and Development Laboratories"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Toyota Central Research and Development Laboratories"
+   ],
+   "institution_ids": [
+    "05mjgqe69"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17762",
@@ -4372,7 +4665,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-16"
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.18359",
@@ -5256,14 +5549,65 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.17598v1",
    "abstract": "Long-horizon navigation from indoors to outdoors remains an open problem for humanoid robots: one instruction covers rooms, doors and roads, and the camera moves with the gait. Worken, AGIBOT's measure of productive robot work, depends on robots that reach their workplaces autonomously. We present X-Nav, to our knowledge the first system to take a bipedal humanoid through a language-instructed long-horizon mission from indoors to outdoors. X-Nav covers a pipeline from data to deployment. Its data engine collects navigation data in open-source scenes, in digital twins of deployment sites and on real robots. Its navigation model, MELIOR, takes only RGB images from the robot's built-in camera and comes in two versions: MELIOR-A predicts actions, and MELIOR-N predicts a navigation goal. Its agentic workflow, X-Navarch, turns a brief human instruction into sub-tasks and deploys MELIOR on the robot with explicit target navigation and obstacle avoidance. On the Lingxi X2, X-Nav completes a mission of about a hundred metres from an office lobby to a store in a neighbouring building; LiDAR and odometry are used for target approach and low-level control. The mission is completed with both versions of MELIOR: the robot follows a change of destination and walks through a door from the lobby to the road, and with X-Navarch it also passes static and dynamic obstacles on the route. During deployment, MELIOR is adapted with data collected in a digital twin of the site; the adaptation raises its closed-loop success rate in the twin, and the adapted model is then deployed on the robot at the real site. In addition, MELIOR achieves competitive results on the R2R-CE and RxR-CE benchmarks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanyang Technological University",
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "University of Electronic Science and Technology of China",
+    "University of Macau",
+    "University of Melbourne",
+    "Wuhan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "Nanyang Technological University",
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "University of Electronic Science and Technology of China",
+    "University of Macau",
+    "University of Melbourne",
+    "Wuhan University"
+   ],
+   "institution_ids": [
+    "02e7b5302",
+    "0258gkt32",
+    "04qr3zq92",
+    "01r4q9n85",
+    "01ej9dk98",
+    "033vjfk17"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-16"
+     "source": "openalex",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17598",
@@ -5304,7 +5648,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-16"
+     "at": "2026-12-16"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.17468",

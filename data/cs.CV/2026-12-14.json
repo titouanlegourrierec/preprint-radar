@@ -1138,7 +1138,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18710v1",
+   "html_url": "https://arxiv.org/html/2612.18710v2",
    "abstract": "Deployment of streaming vision-language models (VLMs), especially on edge devices, is constrained by strict memory, power, and latency budgets. Processing videos at a fixed frame rate is computationally inefficient, particularly for those characterized by long static periods with brief task-relevant events. Prior work has shown that the optimal frame rate is highly task-dependent: denser sampling can capture fine-grained motion but may also introduce redundant visual context, reducing accuracy on static-content tasks. In this paper, we present a training framework that teaches streaming VLMs two coupled online controls: sensing, which selects the visual frame rate for the next video second, and discourse, which decides whether to generate a response at any given frame. We implement these controls through dedicated sensing and discourse control tokens, allowing the model to adapt its visual sampling rate and determine when to answer. To supervise these controls, we convert temporally grounded video annotations into multi-turn streaming conversations with frame-level control labels. We introduce StreamODA (Observe, Decide, Attend) by fine-tuning Qwen3 and Qwen3.5 models, and evaluate all three models on OVO-Bench and StreamingBench. In our experiments, StreamODA matches the accuracy of a strong fixed-frame-rate streaming baseline (AURA) while using a substantially smaller input token budget, whereas a random sensing policy with the same high-rate budget as our learned policy performs substantially worse.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2905,7 +2905,7 @@
   {
    "arxiv_id": "2612.18370",
    "announced": "2026-12-14",
-   "title": "TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)",
+   "title": "TNI-Seg: Textual Non-Interference for Robust Medical Vision-Language Segmentation (Extended Version)",
    "authors": [
     "Fan Zhang",
     "Shaolin Xin",
@@ -2920,7 +2920,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18370v1",
+   "html_url": "https://arxiv.org/html/2612.18370v2",
    "abstract": "Medical vision-language segmentation uses textual prompts to guide pixel-level prediction, yet many existing methods encode the entire prompt as a unified condition, allowing heterogeneous textual attributes to jointly affect the predicted mask. When the image and annotated target remain fixed, however, changes to diagnostic, uncertainty, severity, or redundant descriptions should not necessarily alter the segmentation boundary, while image-inconsistent text should not override the available visual evidence. To study this problem, we propose TNI-Seg, a framework for textual non-interference under prompt interventions. TNI-Seg first predicts an image-only base mask and then allows independently extracted, rule-based attribute phrases to modify it only through clause-local gated residuals. Counterfactual consistency is imposed on rule-defined mask-invariant edits, while residual-energy suppression is supervised using parser-identified negations. We evaluate clean-prompt segmentation, controlled mask-invariant edits, held-out image-inconsistent prompts, and selected out-of-domain visual shifts across multiple modalities, anatomical sites, and lesion types. The results show that TNI-Seg maintains competitive clean-prompt accuracy, preserves the utility of mask-relevant text, and reduces prediction changes induced by the evaluated mask-invariant and image-inconsistent prompts. This extended version presents additional matched controls, annotation audits, and evaluations of limited target-switching and free-form settings.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4312,10 +4312,10 @@
    "authors": [
     "Kaimin Liao",
     "Luchao Wang",
-    "Yaohua Tang",
     "Jing Feng",
     "Zhe Wang",
-    "Wei Lin"
+    "Wei Lin",
+    "Yaohua Tang"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
@@ -4325,48 +4325,11 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18122v1",
+   "html_url": "https://arxiv.org/html/2612.18122v2",
    "abstract": "Camera refinement is essential to Gaussian splatting, but large pose errors can misalign projected splats with image observations and weaken the photometric gradients needed for correction. We introduce ProbProj, a probabilistic projection framework for adaptive camera optimization. ProbProj represents each camera pose with a learnable distribution and propagates its covariance to projected splat centers. Marginalizing their coverage produces spatially varying, anisotropic smoothing with amplitude compensation. Jointly optimizing pose means and covariances allows this smoothing to expand under poor alignment and contract as alignment improves, without a prescribed schedule. The same model supports refinement against a fixed scene and joint camera--scene optimization. Integrations into three pipelines spanning VGGT-initialized refinement and COLMAP-free incremental reconstruction demonstrate improvements in camera accuracy and reconstruction quality. Controlled optimization trajectories illustrate adaptive uncertainty during alignment, while component ablations and camera-perturbation experiments examine its role in tracking and joint reconstruction.",
-   "affiliations": [
-    "Moore Threads AI"
-   ],
-   "author_affiliations": [
-    [
-     0
-    ],
-    [
-     0
-    ],
-    [
-     0
-    ],
-    [
-     0
-    ],
-    [
-     0
-    ],
-    [
-     0
-    ]
-   ],
-   "institutions": [
-    "Moore Threads"
-   ],
-   "institution_ids": [
-    "00ha2es44"
-   ],
-   "extractor": 24,
-   "provenance": {
-    "affiliations": {
-     "source": "html",
-     "at": "2026-12-14"
-    },
-    "institutions": {
-     "source": "ror",
-     "at": "2026-12-14"
-    }
-   },
+   "affiliations": null,
+   "author_affiliations": null,
+   "institutions": null,
    "abs_url": "https://arxiv.org/abs/2612.18122",
    "pdf_url": "https://arxiv.org/pdf/2612.18122"
   },

@@ -4220,11 +4220,11 @@
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "Accepted at AAAI 2027",
+   "comments": "Accepted at AAAI 2027. v2: updated appendix cross-references and funding acknowledgment",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.17759v1",
+   "html_url": "https://arxiv.org/html/2612.17759v2",
    "abstract": "Predicting the condition-specific phenotypic effects of gene deletions in yeast is a central task in functional genomics for characterizing gene function and prioritizing unmeasured perturbations. However, these prediction tasks are commonly formulated as regression problems and optimized and evaluated using sample-averaged objectives and metrics. Such averaging can place greater emphasis on densely populated response regions while obscuring systematic prediction failures in sparsely observed but potentially informative portions of the response range. We study this problem across ten yeast phenotype datasets, multiple sequence-derived gene representations, and several predictive architectures, and find that favorable aggregate performance consistently coexists with substantially poorer recovery in few-shot response regions. We introduce Response-Space Error-Adaptive Reweighting (RSER), which allocates baseline optimization effort according to numerical response-space coverage and dynamically adapts regional weights using a smoothed response-conditioned residual profile. Across the evaluated datasets, predictive backbones, and sequence-derived representations, RSER consistently improves prediction in under-recovered few-shot response regions. We further show that these improvements extend to biologically meaningful sparse responses. Code is available at https://github.com/uta-smile/RSER",
    "affiliations": [],
    "author_affiliations": null,
@@ -9577,7 +9577,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.17878v1",
+   "html_url": "https://arxiv.org/html/2612.17878v2",
    "abstract": "Self-training improves a language agent by fine-tuning it on its own trajectories. Questions that the agent fails to solve provide no verified trajectories for self-training. Existing methods obtain verified trajectories for these questions through additional guidance derived from the agent's failed trajectories. However, deriving guidance from failed trajectories faces two challenges: where a trajectory fails and how to correct it. We introduce HARVEST, a self-training framework that guides the agent on each failed question by analogy to similar situations in its verified trajectories on other questions. In each iteration, the agent first attempts the unsolved training questions without guidance. For the questions that it still fails, HARVEST performs analogical rescue: at every step, it guides the agent with actions retrieved from its verified trajectories on other questions, according to the similarity of the question, the previous action, and the previous observation. We retain the guided trajectories that pass verification and remove the guidance before training. The agent is then trained on these trajectories together with the verified trajectories of its attempts. We evaluate HARVEST on five benchmarks with three models. Compared with the strongest baseline for each setting, HARVEST raises average pass@1 by 4.9, 3.7, 2.3, 4.9, and 0.4 percentage points, pass@2 by 6.2, 4.3, 2.4, 3.8, and 0.7 points, and pass@3 by 6.3, 3.9, 1.9, 2.5, and 0.9 points on ToolQA-D, ToolQA, MATH, FinQA, and BIRD, while reducing training compute by 88%.",
    "affiliations": [
     "Cornell University"
@@ -11196,11 +11196,11 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "20 pages, 7 figures. Code: https://github.com/LeonardoCofone/dsalt. Library: https://github.com/LeonardoCofone/dsalt-library",
+   "comments": "21 pages, 7 figures. v2: rewritten as a method paper with a new abstract; corrected several statements and proofs; added the softmax-temperature limitation; main results unchanged. Code: https://github.com/LeonardoCofone/dsalt. Library: https://github.com/LeonardoCofone/dsalt-library",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.17467v1",
+   "html_url": "https://arxiv.org/html/2612.17467v2",
    "abstract": "Softmax attention never assigns an exact zero, so every token mixes with every earlier one and each layer pulls representations toward a common average. We measure this pull with the Dobrushin coefficient ρ of each attention matrix (ρ<1 means the layer contracts): dense attention contracts in every model we trained, most in the deepest (mean ρ=0.766±0.004 over 48 layers). To reduce this overlap without losing the distant context, we propose DSALT (Dynamic Sparse Attention with Landmark Tokens): each token attends to a local window whose size it predicts, plus a few distant landmark tokens chosen by a norm-based score, at a cost per token of O((w+k)d) instead of O(Ld). Distant tokens overlap only on the landmarks, and DSALT keeps ρ≥0.955 in every layer of every model. A high ρ alone proves little: a sliding window has ρ=1 because it never looks far. We thus replace the distant context with unrelated text: DSALT's predictions change and the sliding window's do not. We compare dense attention, DSALT, a sliding window, and a fixed-stride sparse Transformer in models trained from scratch at 4096 tokens (up to 48 layers, the deepest with three seeds) and grafted into Qwen2.5-3B. At the training length DSALT costs 1 to 3% in perplexity. At 131,072 tokens it reaches 23.9 against 79.6 for dense attention on the 48-layer model. On the seed where all four were trained, DSALT reaches 24.3, and the sliding window (25.8) and sparse Transformer (30.0) also beat dense (86.3): most of the gain is shared by restricted supports, and DSALT has the lowest perplexity among them while still depending on the distant context. At 131,072 tokens DSALT runs 3.6 to 7.3× faster than FlashAttention; at the training length it is 1.1 to 2.5× slower. The 48-layer perplexities use a causal landmark selection, within 2.3% of the whole-sequence one used for the latencies.",
    "affiliations": [
     "Independent Researcher, Trento, Italy"

@@ -10982,6 +10982,7 @@
     "Srishti Kaushik",
     "Aryan Das",
     "Koushik Biswas",
+    "Moloud Abdar",
     "Arnab Bhattacharya",
     "Vinay Kumar Verma"
    ],
@@ -10993,35 +10994,11 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.13987v1",
+   "html_url": "https://arxiv.org/html/2612.13987v2",
    "abstract": "Segmenting pulmonary infections from chest radiographs is challenging due to the graded and spatially heterogeneous nature of tissue involvement. We propose Radial Fuzzy (RaF) Network, a multimodal text-guided segmentation method that incorporates fuzzy reasoning to model uncertainty during cross-modal fusion. The architecture introduces a Deep State Space Token Mixer that adapts clinical text embeddings to each decoder resolution using stacked selective state space layers, enabling resolution-aware semantic alignment. To capture spatially varying infection patterns, we design Fuzzy Radial Routing Attention, which estimates token-level graded regional memberships via learnable radial basis functions and softly routes features between global linear attention and local depthwise convolution. These components are integrated within a Multimodal Fuzzy Fusion block to facilitate uncertainty-aware cross-modal interaction throughout decoding. Multiscale visual features are extracted using a self-supervised pretrained ConvNeXt backbone, and spatial resolution is progressively restored through transposed convolution and subpixel rearrangement. Extensive experiments on benchmark chest X-ray datasets demonstrate that RaF Network consistently outperforms competitive text-guided and deterministic baselines, achieving State-of-the-Art (SoTA) performance across standard segmentation metrics.",
-   "affiliations": [
-    "IGNOU, India",
-    "IIT Kanpur, India",
-    "IIIT Delhi, India"
-   ],
+   "affiliations": null,
    "author_affiliations": null,
-   "institutions": [
-    "IGNOU",
-    "Indian Institute of Technology Kanpur",
-    "IIIT Delhi"
-   ],
-   "institution_ids": [
-    null,
-    "05pjsgx75",
-    null
-   ],
-   "extractor": 24,
-   "provenance": {
-    "affiliations": {
-     "source": "html",
-     "at": "2026-12-10"
-    },
-    "institutions": {
-     "source": "ror",
-     "at": "2026-12-10"
-    }
-   },
+   "institutions": null,
    "abs_url": "https://arxiv.org/abs/2612.13987",
    "pdf_url": "https://arxiv.org/pdf/2612.13987"
   },
@@ -11707,7 +11684,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.15277v1",
+   "html_url": "https://arxiv.org/html/2612.15277v2",
    "abstract": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by using an external VLM to specify what to do, which object to interact with, and how to move. Steer-S1 translates this guidance into precise actions while retaining the efficiency of learned action priors. We enable this capability through Steerability Pretraining on our 6,500-hour SteerData corpus, which aligns heterogeneous robot demonstrations with subtask instructions, target boxes, and 2D end-effector trajectories. We further propose Guidance Progress Modeling (GPM), which jointly predicts actions and future visual states to capture scene dynamics and progress toward the guided objective. As pretraining data scales, downstream success rises by 55 percentage points with our approach versus 11 points with standard WAM pretraining. In simulation, Steer-S1 achieves 80.1% overall success on RoboTwin 2.0 (+13.8 points in randomized scenes via VLM guidance) and leads on RoboDojo while using over 96% fewer VLM tokens and up to 22× less wall-clock time per episode than direct VLM control. In real-world experiments, it performs fine manipulation independently and achieves over 85% success on complex reasoning and in-context learning tasks with VLM guidance.",
    "affiliations": [],
    "author_affiliations": null,
