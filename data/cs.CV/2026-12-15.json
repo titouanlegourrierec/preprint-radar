@@ -22855,9 +22855,43 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2612.20198v1",
    "abstract": "Vision-based tactile sensors can tell a robot exactly how it touches an object, resolving contact depth, surface normals and object pose at sub-millimeter scale, but learning this perception requires equally precise labels. Standard real-world sensor calibration pipelines derive labels from known object meshes via calibrated robot kinematics, yet calibration is costly and easily invalidated by kinematic errors or hardware changes. AlignTac turns a few calibrated touches into supervision for unlabeled contacts across sessions and held-out objects. We pair each calibrated tactile image with many perturbed poses of its object mesh and train an aligner to recover the known contact state. The aligned mesh supplies depth, normal, and planar pose labels without further kinematic calibration. Small registration errors harm contact reconstruction more than pose estimation. We therefore supervise pose with every aligned touch and supervise depth and normals only when rendered and observed tactile images agree closely. After remounting, AlignTac achieves higher contact overlap and lower rotation error with 25 calibrated touches per object (8% of the original labels) than a predictor trained on the full set. Adding unlabeled remount images raises direct pose success within 2° from 24.5% to 39.5%. Reusing the aligner at test time raises success to 91.6%. Our code will be released upon acceptance.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "Department of Robotics, University of Michigan, Ann Arbor, MI, USA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Michigan"
+   ],
+   "institution_ids": [
+    "00jmfr291"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.20198",
    "pdf_url": "https://arxiv.org/pdf/2612.20198"
   },
@@ -22879,9 +22913,31 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2612.20160v1",
    "abstract": "Computational ethology has converged on a default workflow: annotate keypoints, train a pose estimator, and infer behavior from coordinates. As vision-language models (VLMs) automate keypoint drafting and video reasoning, a foundational question comes into focus: when should we estimate pose at all, and when do sparse coordinates discard the biological signal? We develop an information-theoretic and V-information framework--the Q1-Q4 Representation-Task Phase Diagram--implemented in Annolid via dual-system routing, offline distillation, and Mondrian conformal calibration. Across four public benchmarks (44+ animals, >560,000 frames: Sturman OFT, CalMS21, coat-identical maDLC Tri-Mouse, and MARS), we establish four enduring findings: (i) sparse landmarks incur arena and morphological bottlenecks, yielding cross-camera collapse (69.7% to 63.4%), non-significant grooming bout correlation (r=0.30), and chance implant detection (45.0% vs. 100.0% zero-shot VLM); (ii) real Cutie segmentation rescues +35.1 pp human-GT F1 on mouse083 and achieves 100.0% zero-reset identity on coat-identical Tri-Mouse (luminance Re-ID: 28.7%); (iii) distilling recall-gated VLM labels with +20% active review beats 100/100 random draws (p_MC < 0.01) and matches 100%-human pose across four classifiers at >170-300x lower 100-hour cost; and (iv) Mondrian calibration on thinking_tokens achieves 90.6%-95.5% coverage (352 windows) without logits while documenting five negative results.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "Dept. of Psychology, Cornell University, Ithaca, NY 14853"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Cornell University"
+   ],
+   "institution_ids": [
+    "05bnh6r87"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.20160",
    "pdf_url": "https://arxiv.org/pdf/2612.20160"
   },
@@ -22904,9 +22960,35 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2612.20107v1",
    "abstract": "Coarse-to-fine organization of data is assumed by many methods, from hierarchical output layers and tree-structured priors to hyperbolic embeddings and hierarchical self-supervised learning, yet it has not been tested on the data distributions themselves. We state it as the hierarchical data hypothesis: broad categories capture what their subcategories share, each finer subdivision adds new variation while subcategories of one category remain more alike than those of different categories, and this pattern repeats across scales. We test it one parent-child relation at a time: without fitting a model, we compare the distributions of child categories with the energy distance and ask whether the parents group their children better than random regroupings of the same sizes. The hypothesis holds broadly in images, text, speech, and wrist accelerometry (18 of 22 relation-representation pairs), in raw inputs and pretrained representations, often at two successive scales of one taxonomy. The test can also fail: accelerometer recordings are organized by activity but not by the wearer, and the language of spoken digits groups the digit words no better than a random split. The organization also shows in learning: exactly where the test detects it, classifiers' errors stay substantially within the parent category, hierarchical self-supervised methods can benefit, and a label-free objective built from the energy distance repairs its late-block loss in DINOv2-L. Real-world data are thus structured not only in where they lie, as the manifold hypotheses describe, but also in how their categories relate across scales, and this structure shapes what models learn.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "Axym Labs",
+    "Department of Computer Science, TU Darmstadt"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Axym Labs",
+    "Technische Universität Darmstadt"
+   ],
+   "institution_ids": [
+    null,
+    "05n911h24"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.20107",
    "pdf_url": "https://arxiv.org/pdf/2612.20107"
   },
@@ -22931,9 +23013,16 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2612.20086v1",
    "abstract": "We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9–12 assessments and competitions across 11 subjects. It preserves required passages, equations, diagrams, charts, maps, and tables; 30.0% are open-ended and 26.7% require images. A reusable pipeline combines optical character recognition, source-specific preprocessing, large language model-based information extraction, and human validation. We evaluate 22 instruction-tuned and reasoning language and vision-language models in zero- and few-shot settings. Reasoning models lead on multiple-choice questions, but open-ended, image-based, and worked-solution tasks remain difficult, with inconsistent few-shot gains.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
    "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.20086",
    "pdf_url": "https://arxiv.org/pdf/2612.20086"
   },
@@ -22961,9 +23050,52 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2612.20084v1",
    "abstract": "Enabling UAVs to follow natural-language instructions and navigate safely through complex indoor environments remains a challenge. Although IndoorUAV provides an initial benchmark for indoor aerial vision-language navigation (VLN), its limited scene diversity and data scale, together with the absence of collision and aerodynamic modeling, restrict realistic training and evaluation. This paper introduces IndoorUAV-v2, a large-scale benchmark that combines diverse realistic indoor environments with physics-based flight simulation. Specifically, 10,000 indoor scenes are reconstructed using 2D Gaussian Splatting and paired with metric-aligned collision geometry. These scenes are integrated into Unreal Engine 5 to support continuous six-degree-of-freedom flight dynamics and rigid-body collision detection. An automated data construction pipeline further generates 2.7 million long-horizon, cross-region VLN tasks and 3.1 million fine-grained vision-language-action (VLA) tasks, accompanied by hierarchical instruction annotations. By integrating route planning with action execution, NavMaster is proposed as a competitive baseline that couples a high-level multimodal route planner with an action-level arbitration policy. Extensive experiments evaluate and compare NavMaster with representative navigation methods on the proposed benchmark. The results reveal persistent difficulties in precise instruction following and collision-free flight under continuous dynamics. To our knowledge, IndoorUAV-v2 is the largest dataset to date for indoor vision-language UAV navigation, providing a scalable testbed with greater scene diversity and physical fidelity for training and evaluation. Our code and data will be publicly available.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "Wangxuan Institute of Computer Technology, Peking University",
+    "School of Electronic Information and Communications, Huazhong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Huazhong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "00p991c53"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.20084",
    "pdf_url": "https://arxiv.org/pdf/2612.20084"
   },
@@ -22987,9 +23119,41 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2612.20083v1",
    "abstract": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4% to 56.5% on 17 RoboLab tasks and from 26.7% to 51.7% on 6 Ditto-Bench Hard tasks. Without access to the complete environment state, as is typical in real-world settings, RGB-D-based view generation retains much of the improvement (49.4% on RoboLab). We find that the policy identifies context-dependent visual information needs and selects viewpoints accordingly, with approximately 80% of requested views adequately revealing the intended targets and 15% partially revealing them. Beyond target visibility, 88% of requested views provide visual information complementary to existing observations. The policy leverages acquired visual evidence in action decisions, with active perception improving action success across manipulation phases and enabling more effective failure recovery. Nevertheless, failure cases reveal persistent limitations in visual interpretation, embodiment-aware planning, and reasoning about manipulation affordances.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "University of California, Los Angeles",
+    "Arena"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "University of California, Los Angeles",
+    "Arena"
+   ],
+   "institution_ids": [
+    "046rm7j60",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.20083",
    "pdf_url": "https://arxiv.org/pdf/2612.20083"
   },
@@ -23018,9 +23182,66 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2612.19862v1",
    "abstract": "Uniform patching and raster serialization in 3D medical vision--language models allocate tokens independently of anatomy and can interleave organ-specific evidence with background. We introduce the Anatomy-Guided Vision--Language Model (AG-VLM), which uses internally predicted anatomy to guide token allocation, sequence construction, and feature aggregation. Adaptive patching allocates finer spatial resolution to anatomical structures and reduces token allocation to background regions. Anatomical token sorting groups tokens by organ identity while retaining spatial ordering within each organ, forming contiguous anatomical subsequences for a bidirectional state-space backbone. An anatomy-guided readout then aggregates contextualized organ representations for alignment with corresponding radiology report text. These components integrate anatomical localization and volumetric encoding within a single network, without requiring externally supplied segmentation masks at inference. We train AG-VLM on two publicly available datasets, Merlin and CancerVerse, and evaluate zero-shot and supervised disease classification, alongside downstream anatomical segmentation probing. Qualitative comparisons further show that AG-VLM grounds zero-shot classification in the relevant anatomy, concentrating finding-specific score contributions within the target organs, while competing VLMs exhibit more diffuse and off-organ activations. Code for AG-VLM is publicly available at https://github.com/gmum/AGVLM.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "Jagiellonian University",
+    "Johns Hopkins University",
+    "Massachusetts General Hospital",
+    "Harvard Medical School"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Jagiellonian University",
+    "Johns Hopkins University",
+    "Massachusetts General Hospital",
+    "Harvard Medical School"
+   ],
+   "institution_ids": [
+    "03bqmcz70",
+    "00za53h95",
+    "002pd6e78",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.19862",
    "pdf_url": "https://arxiv.org/pdf/2612.19862"
   },
@@ -23096,9 +23317,43 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2612.19798v1",
    "abstract": "Vision-language-action (VLA) models have shown remarkable capability across diverse manipulation tasks. After deployment, however, a pretrained policy may encounter situations unseen during training, such as an unexpected obstacle that requires a change in its usual behavior. Existing approaches either intervene at inference time, leaving the policy unchanged, or fine-tune it on new demonstrations, which can disrupt its original capabilities. In this paper, we propose a localized behavior correction framework for flow-matching VLA policies. Given correction demonstrations, our framework learns the desired correction through a guided velocity target while preserving the policy's original competence through retain-subspace gradient projection. We further adapt the preservation strength across the correction trajectory, applying stronger protection to frames that demand larger corrections and are more likely to interfere with the original capabilities. Experiments on robot manipulation demonstrate that our method corrects deployed policies while preserving their original competence, with adaptive preservation further improving retention.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "National Taiwan University",
+    "NVIDIA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "National Taiwan University",
+    "NVIDIA"
+   ],
+   "institution_ids": [
+    "05bqach95",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.19798",
    "pdf_url": "https://arxiv.org/pdf/2612.19798"
   },
@@ -23125,9 +23380,46 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2612.19717v1",
    "abstract": "Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize physical consistency, yet it is prohibitively expensive for these autoregressive models, and mostly wasted: physically critical moments are sparse, so most frames carry little signal yet cost as much as the rest. We present KeyTree, which organizes each clip's rollouts as a physics-aware prefix tree: rooted at a key moment, it generates its shared prefix once and branches only where the physical outcomes of its leaves can diverge. Rollouts share one copy of the key-value cache, and training computes and back-propagates each shared prefix once. Since sharing favors a late branch, which narrows reward spread, KeyTree decides per clip when to branch, with a speculative fork that keeps a branch only if its probes differ, and where to inject noise, with a noise head that predicts the reward-sensitive region. On a 1B-parameter DROID world model, with the same frames and scored steps as vanilla GRPO, KeyTree runs each update up to 9.0× faster, and a policy trained in the world model post-trained by KeyTree succeeds in 65.0% of real-robot trials, against 40.0% for the same policy trained in the pretrained world model on the same tasks.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "UT Arlington, Arlington, TX, USA",
+    "Temple University, Philadelphia, PA, USA",
+    "Argonne National Laboratory, Lemont, IL, USA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Texas at Arlington",
+    "Temple University",
+    "Argonne National Laboratory"
+   ],
+   "institution_ids": [
+    "019kgqr73",
+    "00kx1jb78",
+    "05gvnxz63"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.19717",
    "pdf_url": "https://arxiv.org/pdf/2612.19717"
   },
@@ -23155,9 +23447,56 @@
    "cross_list_from": "physics.optics",
    "html_url": "https://arxiv.org/html/2612.19703v1",
    "abstract": "Fringe projection profilometry (FPP) is a dominant technique for non-contact, fast, and high-precision three-dimensional (3D) measurement, in which subpixel stereo matching between the phase distributions on the image planes of the projector and the camera is a key factor governing the achievable measurement precision. For physical fringe generation in FPP systems, digital projectors have become the mainstream device owing to their flexible encoding and high-speed switching capabilities. However, practical digital projectors cannot perfectly reproduce the designed fringe patterns owing to their local structural features, causing a mismatch between the phase distributions on the projector image plane in the physical system and those assumed in the algorithmic model, and thus introducing often-overlooked 3D measurement errors. In this paper, we establish an error propagation model linking the deviation between the designed and physically generated fringes on the projector image plane to the final depth data. Guided by this model, we then introduce two complementary strategies to reduce depth bias: designing fringe patterns based on the spatial arrangement of the micromirrors, and performing model-informed phase matching by mapping measured phases to projector coordinates via four-neighbor interpolation along the lines between adjacent micromirror centers. Systematic simulations validate the proposed error propagation model, and physical experiments further demonstrate that the two strategies together yield more precise reconstructions than conventional FPP, confirming the effectiveness of both the model and the proposed methods.",
-   "affiliations": null,
-   "author_affiliations": null,
-   "institutions": null,
+   "affiliations": [
+    "School of Optics and Photonics, Beijing Institute of Technology, Beijing, 100081, China",
+    "Nanyang Technological University, Singapore",
+    "School of Optoelectronic Engineering, Changchun University of Science and Technology, Changchun, 130022, China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Beijing Institute of Technology",
+    "Nanyang Technological University",
+    "Changchun University of Science and Technology"
+   ],
+   "institution_ids": [
+    "01skt4w74",
+    "02e7b5302",
+    "007mntk44"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.19703",
    "pdf_url": "https://arxiv.org/pdf/2612.19703"
   },
@@ -23186,9 +23525,16 @@
    "cross_list_from": "q-bio.QM",
    "html_url": "https://arxiv.org/html/2512.12184v1",
    "abstract": "Rehabilitation exoskeletons have shown promising results in promoting recovery for stroke patients. Accurately and timely identifying the motion intentions of patients is a critical challenge in enhancing active participation during lower limb exoskeleton-assisted rehabilitation training. This paper proposes a Dual-Channel Attentive Fusion Network (DCAF-Net) that synergistically integrates pre-movement surface electromyography (sEMG) and inertial measurement unit (IMU) data for lower limb intention prediction in stroke patients. First, a dual-channel adaptive channel attention module is designed to extract discriminative features from 48 time-domain and frequency-domain features derived from bilateral gastrocnemius sEMG signals. Second, an IMU encoder combining convolutional neural network (CNN) and attention-based long short-term memory (attention-LSTM) layers is designed to decode temporal-spatial movement patterns. Third, the sEMG and IMU features are fused through concatenation to enable accurate recognition of motion intention. Extensive experiment on 11 participants (8 stroke subjects and 3 healthy subjects) demonstrate the effectiveness of DCAF-Net. It achieved a prediction accuracies of 97.19% for patients and 93.56% for healthy subjects. This study provides a viable solution for implementing intention-driven human-in-the-loop assistance control in clinical rehabilitation robotics.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
    "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-16"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2512.12184",
    "pdf_url": "https://arxiv.org/pdf/2512.12184"
   }
