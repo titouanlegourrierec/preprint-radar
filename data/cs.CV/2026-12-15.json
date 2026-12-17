@@ -1062,6 +1062,7 @@
     "Andres Hernandez",
     "Josef Wagner",
     "Girmaw A. Tadesse",
+    "Anthony Ortiz",
     "Rahul Dodhia",
     "Inbal Becker-Reshef",
     "Juan M. Lavista Ferres"
@@ -1074,7 +1075,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.19155v1",
+   "html_url": "https://arxiv.org/html/2612.19155v2",
    "abstract": "Earth observation (EO) archives continue to grow rapidly, but curated reference labels remain scarce, expensive to create, and geographically concentrated. This limits the development of data-driven maps for important applications like agriculture, urban planning, and disaster response. Recent vision-language models (VLMs) show strong visual reasoning on general computer vision tasks, yet applying them to EO mapping workflows requires complex coordination of observations across resolutions, dates, and sensors. We present Distributed Imagery Reasoning Agents (DIRA), an open-source harness that coordinates parallel VLM agents to annotate EO imagery inside an active-learning loop. Here, agent annotations create a training set for a mapping model whose predictions guide subsequent labeling rounds, without human feedback or access to evaluation labels. On standalone benchmarks, the top VLM labelers reach 0.85 mean accuracy on field-surveyed crops and expert-labeled land cover, 0.766 IoU on floodwater polygons, and 0.817 F1@0.5 on building footprints. Inside the DIRA mapping loop across seven crop and building regions, adding agent tools raises the mean held-out score from 0.45 to 0.66, and uncertainty sampling adds +4.7 points (+2.8 to +6.6). After nine iterations in the DIRA loop, the resulting maps average 0.73, compared with 0.81 for classifiers trained on reference labels directly. At city scale, a U-Net trained on agent-generated building outlines over Lower Hutt, New Zealand, reaches 0.794 IoU on held-out cells. At national scale, a Random Forest trained on agent labels and pretrained EO embeddings maps 2026 long-rains maize across Kenya, achieving a log-scale Pearson correlation of r = 0.89 with official planted-area statistics at the county level. Our code is available at https://github.com/microsoft/DIRA.",
    "affiliations": [
     "Microsoft AI for Good Research Lab",
@@ -1095,6 +1096,7 @@
     null,
     null,
     null,
+    null,
     [
      0
     ]
@@ -1111,11 +1113,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-15"
+     "at": "2026-12-17"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-15"
+     "at": "2026-12-17"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.19155",
@@ -3500,11 +3502,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Accepted at AAAI 2027",
    "journal_ref": null,
-   "venue": null,
+   "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.19553v1",
+   "html_url": "https://arxiv.org/html/2612.19553v2",
    "abstract": "Low-light image enhancement (LLIE) remains challenging due to the severe ambiguity in under-exposed observations, where local image evidence is often insufficient for recovering reliable structures, textures, and illumination layouts. Recent methods leverage foundation models to provide semantic priors, but typically inject high-dimensional pretrained features into enhancement networks, introducing task-irrelevant semantics, backbone-specific fusion designs, and substantial computational overhead. In this paper, we propose PSIB, a Privileged Semantic Information Bottleneck framework for efficient LLIE. Instead of directly using foundation-model features, PSIB treats them as privileged information available only during training and compresses enhancement-relevant semantics into a compact stochastic bottleneck posterior. A teacher network learns this privileged posterior with access to frozen foundation-model embeddings, while a lightweight student prior generator predicts the posterior from the low-light image alone. The decoded student latent serves as a compact bottleneck prior and modulates existing LLIE backbones through lightweight adapters. During deployment, PSIB requires neither the foundation model nor the teacher network. Extensive experiments on paired and unpaired LLIE benchmarks show that PSIB consistently improves diverse enhancement backbones with only 27K additional parameters and negligible computational overhead, demonstrating the effectiveness, compactness, and reusability of the learned prior.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5326,7 +5328,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.22723v1",
+   "html_url": "https://arxiv.org/html/2612.22723v2",
    "abstract": "The rapid proliferation of text-to-image (T2I) models raises significant concerns about the biases they propagate, particularly across geographic contexts. While prior work has established that these models, when conditioned on country prompts, often produce stereotypical socioeconomic representations, the mechanisms underlying this remains poorly understood. We investigate whether such biases stem from limited representational capacity or emerge during the generation process itself. Notably, we find that these models do not necessarily lack the representational capacity to depict diverse portrayals, yet they default to overwhelmingly imbalanced outputs. We then examine two potential upstream sources of bias, including the training data and text conditioning, and find that although both encode socioeconomic associations, neither sufficiently explains the magnitude of bias observed in default generations. Finally, through controlled editing and attribution analyses, we perform a mechanistic dissection of the diffusion process. Our experiments reveal (i) that socioeconomic bias is distributed across multiple components of the generation pipeline, including text conditioning and learned visual priors, (ii) an asymmetric rigidity that makes affluent portrayals of Global South countries substantially harder to induce than the reverse transition, and (iii) distinct semantic directions associated with different geographic tokens. Together, these findings provide new insights into how socioeconomic bias emerges during diffusion and motivate more principled approaches to debiasing and controllable generation. Code: https://github.com/moha23/socioeco-priors-t2i",
    "affiliations": [
     "Vision and AI Lab, Indian Institute of Science, Bangalore",
@@ -6005,7 +6007,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.22608v1",
+   "html_url": "https://arxiv.org/html/2612.22608v2",
    "abstract": "Facial emotion recognition (FER) in virtual reality (VR) is challenging because head-mounted displays (HMDs) occlude the upper face, which carries important emotional information. Previous research shows that multimodal fusion of lower-face video and upper-face electromyography (EMG) can overcome this challenge for posed emotional expressions. This paper is a diagnostic study of that evaluation paradigm rather than a systems contribution: holding the model constant, we ask whether the same approach generalises to spontaneous expressions, and whether electrodermal activity (EDA) adds discriminative value. In a within-subject study (N=20), participants re-enacted emotional faces (posed) and reacted to affective scene images (spontaneous). Our central finding is negative but informative: posed-expression recognition (F1 = 0.44) substantially outperformed spontaneous recognition, with cross-domain transfer yielding only marginal absolute improvement (F1 = 0.12 to 0.21) - still near the seven-class chance level. Analysis of participants' self-reports shows that this gap is not solely a model limitation: stimulus-intended labels systematically diverged from subjective experience, with three of seven categories collapsing onto a single undifferentiated aversive response. This ground-truth ambiguity imposes a ceiling on achievable accuracy that is independent of model architecture. Adding EDA provided no discriminative information beyond video and facial EMG. We argue that evaluation paradigms based on posed expressions may systematically overestimate real-world FER capability, and derive concrete recommendations for stimulus selection, labelling, and evaluation of spontaneous FER in VR.",
    "affiliations": [
     "Fraunhofer Heinrich Hertz Institute (HHI), Berlin, Germany",
@@ -7578,11 +7580,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "22 pages, 4 figures, under review",
+   "comments": "23 pages, 4 figures, under review",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.22310v1",
+   "html_url": "https://arxiv.org/html/2612.22310v2",
    "abstract": "Accurate delineation of anatomical boundaries is critical in medical image segmentation, yet most segmentation architectures progressively downsample features on a fixed spatial grid and rely on a decoder to recover fine spatial detail. Native Segmentation Vision Transformers (SeNaTra) replace fixed grid-based downsampling with content-adaptive grouping, whose token assignments can be composed to propagate predictions through the feature hierarchy. We investigate this paradigm for medical image segmentation, finding that SeNaTra achieves strong segmentation performance and generalizes effectively across domain shifts, and introduce Med-SeNaTra, a lightweight adaptation that fuses predictions across the grouping hierarchy and replaces fixed patch-to-image interpolation with image-conditioned learned refinement. On brain and abdominal MRI and CT datasets from multiple acquisition domains, evaluated in-domain and zero-shot across sites and modalities, Med-SeNaTra is competitive with or outperforms established convolutional and transformer-based architectures. Code is available at https://github.com/lucadrole/Med-SeNaTra",
    "affiliations": [],
    "author_affiliations": null,
@@ -8928,7 +8930,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.21869v1",
+   "html_url": "https://arxiv.org/html/2612.21869v2",
    "abstract": "Flow matching methods have made advanced progress in image and video generation, yet their iterative sampling remains computationally expensive. Cache-based acceleration explores computational redundancy and approximates velocity in certain skipped steps. However, velocity approximation errors accumulate through sampler updates, resulting in the perturbed state for velocity prediction in cache refresh. To improve velocity prediction in cache refresh, the state displacement in the preceding updates should be adjusted. Moreover, we propose that the distribution of state and velocity updates is related along local generation trajectory. This distribution constraint can be easily applied on the estimation of velocity at reuse steps. Building on these insights, we propose RACE(Refresh-Anchored Cache), a training-free framework that combines state-guided velocity extrapolation with refresh-anchored integral correction. RACE uses the evolving state to guide velocity prediction and refresh-endpoint errors to compensate for state deviations accumulated during reuse steps. Each refresh step thus serves as an anchor both for subsequent velocity approximation and preceding state correction. RACE is compatible with existing cache schedulers and requires no additional network computation or hyper-parameters tuning. Extensive experiments on FLUX.1-dev, Wan 2.1, HunyuanVideo, and MiniMax-H3 demonstrate that RACE achieves state-of-the-art latency-fidelity trade-offs. Code is available at https://github.com/ysng123/RACE .",
    "affiliations": [
     "JD.com",
@@ -10800,7 +10802,7 @@
    "journal_ref": null,
    "venue": "ECCV 2026 Workshop",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.21588v1",
+   "html_url": "https://arxiv.org/html/2612.21588v2",
    "abstract": "Badminton is one of the fastest racket sports, making fine-grained stroke recognition challenging due to rapid motion, brief contact events, and subtle differences between visually similar strokes. Existing RGB-pose methods often combine appearance and skeleton features only after substantial spatial or temporal aggregation, limiting pose-guided access to local visual evidence. We propose JVC, a Joint Vision Cross-Attention model in which joint-aligned skeleton tokens query spatial visual tokens frame by frame, allowing body-structured motion cues to guide visual feature selection. The fused representations are further refined through divided joint-time attention and aggregated using motion-aware temporal weighting. On FineBadminton-20K, JVC achieves 79.00% eight-class stroke-recognition accuracy, outperforming the strongest RGB-pose fusion baseline by 1.76 percentage points and the strongest badminton-specific baseline by 3.14 points. These results demonstrate the effectiveness of joint-conditioned visual fusion for badminton stroke recognition.",
    "affiliations": [
     "University of Washington"
@@ -13994,7 +13996,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20806v1",
+   "html_url": "https://arxiv.org/html/2612.20806v2",
    "abstract": "Minimax H3 is the state-of-the-art video generation model. Meanwhile, it could also be used as an image generation model with some simple training-free modifications, which is not the same with recently released Minimax H3 Image model. Yet we found that H3 video models could not conduct style transfer tasks ideally, neither on video style transfer nor image style transfer. In this report, we demonstrate how to train a content-preserving image style transfer model based on the 33B Minimax H3 Video FL2VA model. This restyle model could also be used for multi-subject-driven image generation. The model was open-sourced a few months ago, thus this report serves as a brief introduction for the training method. We utilize the Anti-CFG-Distillation loss and distinguish content reference, style reference, target image via frame indices on temporal dimension. This is the first content-preserving style transfer model trained on H3 Video models.",
    "affiliations": [
     "StyleEMP.ai"
@@ -15177,7 +15179,7 @@
   {
    "arxiv_id": "2612.20616",
    "announced": "2026-12-15",
-   "title": "SignEcho: Asymmetric Unification and Bidirectional Verification for Sign Language Recognition and Generation",
+   "title": "SignEcho: Asymmetric Unification and Self-Verification for Isolated Sign Language Recognition and Generation",
    "authors": [
     "Chang Liu",
     "Niccolò Biondi",
@@ -15196,7 +15198,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20616v1",
+   "html_url": "https://arxiv.org/html/2612.20616v2",
    "abstract": "Recent efforts to unify sign language recognition and generation typically adopt a shared motion representation, either discrete tokens or continuous features. However, the two tasks have different modeling requirements, as recognition benefits from continuous features that keep the fine hand details separating similar signs, whereas generation favors discrete tokens that select one of the many valid motions of a gloss. Moreover, existing unified models largely focus on joint training, leaving their complementary capabilities underutilized at inference time. We introduce SignEcho, an asymmetric unified framework that addresses both limitations within a single language model. SignEcho uses continuous motion features for recognition and discrete motion tokens for generation. Because both directions share one model, SignEcho can perform training-free self-verification, where the model checks its own candidates in both directions, rescoring candidate glosses by how well they agree with the observed motion and selecting among candidate generated motions by how well they are recognized as the target sign. On the isolated sign benchmarks NationalCSL-DP and ASL Citizen, SignEcho achieves state-of-the-art performance in both tasks, with recognition accuracies of 94.61% and 82.16% and back-translation accuracies of 96.24% and 75.61% for its generated signs. Self-verification accounts for 2.4 and 14.1 points of these back-translation accuracies, without additional models or training.",
    "affiliations": [
     "University of Trento, Italy",
@@ -16358,9 +16360,9 @@
    "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
    "authors": [
     "Ziang Cui",
-    "ZhangZichuan",
+    "Zichuan Zhang",
     "Jiagang Zhu",
-    "Li Ang",
+    "Ang Li",
     "Tingdong Yu",
     "Guosheng Zhao",
     "Chaojun Ni",
@@ -16368,9 +16370,9 @@
     "Jiming Mao",
     "Guan Huang",
     "Weilong Hu",
-    "Fei Xiansong",
+    "Xiansong Fei",
     "Xiaoqi Jiang",
-    "Xiaxue",
+    "Xue Xia",
     "Zheng Zhu"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -16381,7 +16383,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20349v1",
+   "html_url": "https://arxiv.org/html/2612.20349v2",
    "abstract": "Recent advances in multimodal driving generation enable controllable synthesis of RGB videos and LiDAR sequences. However, maintaining cross-modal geometric agreement while preserving fine LiDAR structure remains challenging. In this paper, we propose UniDriveDreamer2, a geometry-guided dual-stream diffusion framework that jointly generates multi-view RGB videos and LiDAR sequences from a first-frame RGB-LiDAR reference, layout conditions, and ego motion. The framework comprises separate RGB and LiDAR diffusion transformers linked by bidirectional bridges. The RGB branch combines history conditioning with cross-view attention for temporal and surround-view consistency. The LiDAR branch couples metric BEV voxels with a ray-aware temporal VAE and surface-ray decoding to recover sub-voxel geometry and scan structure, while semantic and height-aware layouts provide precise object control. Calibrated projection, depth-guided feature selection, and shared geometric supervision align the two streams during denoising. Furthermore, we conduct extensive experiments on nuScenes and Waymo. Specifically, on nuScenes, UniDriveDreamer2 reduces FID, FVD, JSD, and MMD by 6.41%, 9.88%, 28.21%, and 33.33%, respectively, relative to UniDriveDreamer, while maintaining strong RGB-LiDAR consistency. Our jointly generated data further improve downstream mAP and NDS by 0.31 and 0.16 percentage points, respectively.",
    "affiliations": [
     "GigaAI",
@@ -16456,11 +16458,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.20349",
@@ -16522,7 +16524,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20330v1",
+   "html_url": "https://arxiv.org/html/2612.20330v2",
    "abstract": "Existing video grounding methods mostly rely on textual descriptions to specify target entities. However, human subjects usually separate identity from intent: using an image to refer to the entity while using language to specify the intent. Thus, we introduce Visual Reference-based Spatio-Temporal Grounding (VRef-STG), a task in which a reference image indicates the target entity and a textual query specifies the event of interest. Given a video and the image-text inputs, the model needs to determine whether the referenced entity participates in the queried event and predict its temporal interval and spatial locations at the interval endpoints. To enable learning and evaluation, we construct VRef-STG-55K, a training corpus featuring identity-preserving, pixel-disjoint reference images, and VRef-STG-Bench, a human-curated benchmark comprising 325 challenging positive cases with independently collected reference images, each paired with a negative case. We then develop VRef-STG-9B, a 9B vision-language baseline model through supervised cold-start training followed by reinforcement learning with verifiable rewards (RLVR), complemented by systematic empirical analyses of reference modalities, sources, and transfer for VRef-STG. On VRef-STG-Bench, VRef-STG-9B achieves the highest Joint Grounding Score (JGS), a newly proposed metric coupling temporal IoU with box IoU, yielding an 8.95% relative improvement over the strongest proprietary model. On OmniCompass, a recent benchmark including visual-reference-based STG, it surpasses all reported open-source models in TG mIoU (35.04) and SG mIoU (38.14) using up to 448 frames.",
    "affiliations": [],
    "author_affiliations": null,

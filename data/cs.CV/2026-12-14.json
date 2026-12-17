@@ -1457,11 +1457,11 @@
     "Graphics (cs.GR)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "18 pages, 14 figures, 15 tables",
+   "comments": "18 pages, 14 figures, 15 tables. Code and training pipeline: https://github.com/andrijaster/avatar-distill",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18661v1",
+   "html_url": null,
    "abstract": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one character into a 6.6M-parameter autoregressive step model that generates the full 416x720 frame from speech alone, at about 13x real time on a single GPU and with dozens of concurrent real-time streams per GPU after TensorRT compilation. The recipe is identical for every character and needs no landmarks, no 3D model and no per-character tuning: an autoencoder at 5 latents per second whose encoder sees a five-frame window, head stabilisation, an L1 step model trained free-running, a mouth expert trained with lip-sync and perceptual losses that never re-enters the history, and a reference decoder trained adversarially against discriminators on frozen DINOv3 features. We evaluate on six characters (two studio presenters, two photorealistic synthetic people, a stylised CGI character and an anime character) and compare with open-source lip-sync and talking-head methods. On the four characters trained with the full recipe, lip-sync confidence exceeds the teacher's on every character, and the reference decoder raises facial detail from 0.60 to 0.87 of the teacher's while halving FID. The face-detector-based methods we compare with cannot process the anime character without manual help, whereas the recipe applies unchanged. We also trace uneven motion of the student to dropping teacher frames and encoding keyframes only, and show that a five-frame encoder window at the native 25 fps makes the mouth motion as even as the teacher's. Code and an end-to-end training pipeline accompany the paper.",
    "affiliations": [
     "University of Belgrade, Faculty of Organizational Sciences, Jove Ilića 154, 11000 Belgrade, Serbia",
@@ -4084,11 +4084,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "34 pages, 11 figures",
+   "comments": "35 pages, 11 figures",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.18150v1",
+   "html_url": "https://arxiv.org/html/2612.18150v2",
    "abstract": "Foundation models for medical imaging now span self-supervised vision, dense supervision, and vision--language learning, offering complementary knowledge about structure, localization, and semantics. Clinical deployment, however, still favors compact vision-only models, and transferring from such heterogeneous teachers jointly is difficult because their modalities, objectives, and representation spaces do not match. We introduce HiPPO, an on-policy distillation framework that transfers heterogeneous multimodal foundation models into a compact vision-only student. Conditioned on the current student state, HiPPO samples candidate representations as binary selections over a unified codebook, scores each in the native space of every applicable teacher via teacher-specific projectors and compatibility functions, and reinforces candidates with stronger group-relative feedback. The selected representations drive position-wise visual distillation from frozen visual foundation models and privileged semantic distillation from a frozen medical vision--language model conditioned on annotation-derived views available only during training. We further establish MedBridge-Bench, spanning case-level disease diagnosis and voxel-level lesion recognition over more than 18,000 volumetric CT, MRI, and PET/CT studies. Across these settings, HiPPO improves compact medical vision models and attains competitive performance, while all teachers,privileged inputs, and policy modules are discarded at inference.",
    "affiliations": [
     "Zhejiang University",
@@ -9067,11 +9067,11 @@
     "Human-Computer Interaction (cs.HC)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "21 pages. Code: https://github.com/Dwell-Jing/vpebench ; data: https://huggingface.co/datasets/Whalesjyb/VPEBench",
+   "comments": "20 pages, 9 figures, 14 tables. v2: expanded leaderboard to 18 image editing models, refined analysis and figures, updated author notes. Code: https://github.com/Dwell-Jing/vpebench ; data: https://huggingface.co/datasets/Whalesjyb/VPEBench",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.HC",
-   "html_url": "https://arxiv.org/html/2612.17461v1",
+   "html_url": "https://arxiv.org/html/2612.17461v2",
    "abstract": "As instruction-based image editing models increasingly compete on user experience, some now let the user mark directly on the image: a single text instruction can be carried out in many ways, and a mark specifies the intended one. Several benchmarks already evaluate such visual prompts. However, their tasks are organized around editing operations rather than around what a user would ask for. A mark drawn on the source also has to be erased from the edited image, which none of them scores. We introduce VPEBench: 742 human-reviewed cases over 17 tasks, designed around the edits a user would ask for and the marks they would draw, scored on 5 diagnostic axes by a calibrated VLM judge. Across 10 mainstream-use models, the best mean score is 3.16 of 4; of the 5 axes, erasing the mark separates them most, while performing the change is the shared bottleneck. On that diagnosis we build MarkCheck, a repair harness that improves every model, more than tripling the score of the weakest on the cases we test it on.",
    "affiliations": [],
    "author_affiliations": null,

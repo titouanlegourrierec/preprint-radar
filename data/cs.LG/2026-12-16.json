@@ -4110,11 +4110,11 @@
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "41 page technical report",
+   "comments": "41 page technical report; v2: html formatting fix, pdf unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23735v1",
+   "html_url": "https://arxiv.org/html/2612.23735v2",
    "abstract": "No source on Earth produces more data than factories, 10,000 times more than all daily YouTube uploads combined, recorded to answer three important questions from a physical system: which operational regime it is in, whether it is drifting from nominal operation, and whether an event is coming. Most time-series benchmarks score value forecasting, rewarding statistical extrapolation suited to finance, retail, and web traffic rather than capturing the real physical dynamics that govern manufacturing, robotics, and energy infrastructure. A few others cover these three questions, but always one at a time, never together. The CAFE benchmark presented in this work closes this gap. Across sensor traces from 46 existing public datasets, a model's frozen representation is judged on how well it encodes the system dynamics needed to answer all three questions. Existing time-series foundation models do not learn better state representation for physical systems with scale, as those trained on hundreds of billions of observations lose to others a fraction of their size on CAFE. They spend their capacity reproducing the raw waveform rather than the dynamics that generate it. Saturn is built to learn a compact yet complete representation of the physical system. In latent space, it predicts one time-stretched copy of a window from the other, given the stretch between them, so the representation must carry that information, which is how fast the machine is running, while a contrastive term prevents collapse. Pretrained solely on synthetic data, Saturn-10M and Saturn-20M take the two highest Elo ratings on CAFE with up to 30 times fewer parameters than leading forecasters, a first step toward one model for all physical systems.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5341,7 +5341,7 @@
    "announced": "2026-12-16",
    "title": "AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains",
    "authors": [
-    "Oph{é}lia Miralles",
+    "Ophélia Miralles",
     "John Bjørnar Bremnes",
     "Aram Farhad Shafiq Salihi"
    ],
@@ -5382,11 +5382,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.23252",
@@ -5641,7 +5641,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23184v1",
+   "html_url": "https://arxiv.org/html/2612.23184v2",
    "abstract": "Logic gate networks run fast at inference with multiplier-free bitwise operations, yet training them typically relies on floating-point optimization. Continuous relaxations can require tens of gigabytes of memory at million-gate scale, whereas many existing discrete ${0, 1}$ methods either use a single gate primitive or have been demonstrated only on circuits with a few thousand gates. We present \\method\\anon{\\codefootnote} (Boolean Propagation, Accumulation, and Consolidation), a method that learns gate functions and wire connections directly in ${0, 1}$ without floating-point weights. Each step propagates exact bit-flip effects (preserving co-flips across reconvergent paths and reducing to an O(D) reverse AND sweep on single-wire spines), scores candidate edits in closed form from four truth-table buckets, and consolidates edits on a fixed holdout split. Using scalar loss differences at the output, in-memory \\method trains 10.24M deep gate slots to 58.64% on CIFAR-10 in 1.9 GB of GPU memory (versus 59.61% and 12.0 GB for 200-epoch continuous relaxation), while raw-image streaming lowers peak GPU memory to 56 MB at 57.45% accuracy. Allocating slots to four-layer width reaches 30.80% on CIFAR-100 at 10.24M slots (versus 30.60% for relaxation) and retains 10.84M active LUT-2 gates after pruning in 2.1 GB. Replacing scalar loss differences with binary margin masks eliminates floating-point arithmetic (54.45% streaming at 10.24M slots), enabling a zero-DSP FPGA trainer that learns $1{,}000$-gate MNIST circuits on-chip to 92.85% accuracy in 7.1 s.",
    "affiliations": [
     "Transfinis Quantum AI"
@@ -6031,11 +6031,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "12 pages, 6 figures. Pre-registered confirmation on 8 seeds. Also on Zenodo: https://doi.org/10.5281/zenodo.25080188",
+   "comments": "12 pages. Code: https://github.com/mirfan899/gaussw-optimizer; Zenodo: doi:https://doi.org/10.5281/zenodo.25080188",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23077v1",
+   "html_url": "https://arxiv.org/html/2612.23077v2",
    "abstract": "Adaptive optimizers set each weight's step size from a second-moment estimate of its gradient. We study a different signal: the weight's own position in its tensor. GaussW keeps a single momentum buffer, normalises the momentum to unit root-mean-square per tensor or per row, and multiplies each coordinate's step by a Gaussian of the weight's z-score, exp(-z^2/2tau^2), applied only to steps that move the weight away from the tensor mean. Without the Gaussian it reduces to normalised momentum SGD, which gives a direct ablation. In exploratory runs, GaussW reaches a lower validation loss than tuned AdamW on a small character-level GPT (1.448 against 1.496). A confirmation fixed in advance, with settings chosen on held-out data and 8 fresh seeds, does not reproduce an advantage: the 95% intervals of the paired difference to AdamW include zero on GPT, CIFAR-10 and SST-2, while GaussW beats SGD with momentum on all three and keeps half of AdamW's optimizer state. Removing the Gaussian makes GaussW worse on both from-scratch tasks. On a language model trained in a single pass over its data, where overfitting cannot help, AdamW is better than GaussW (test loss difference +0.044, interval [+0.036, +0.052]). A variant with gradient pre-normalisation and median-based z-scores, tested under a second pre-registration on 8 further seeds, is better than AdamW on CIFAR-10 (+0.59 points) but worse on the GPT and the language model, and tied on SST-2; on those seeds GaussW itself is also behind AdamW on the GPT and SST-2. No version of GaussW we tested is better than AdamW overall. All results are from small models.",
    "affiliations": [
     "Independent Researcher"
@@ -8712,11 +8712,11 @@
     "Information Retrieval (cs.IR)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "22 pages, 8 figures, 10 tables. Code and saved results: https://github.com/researchbackup27-sudo/mteb-probe-scale",
+   "comments": "24 pages, 8 figures, 11 tables. v2: official AmazonCounterfactual scores now use the English subset only; small changes to the ranking numbers, conclusions unchanged. Adds ten larger models. Code and saved results: https://github.com/researchbackup27-sudo/mteb-probe-scale",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.23818v1",
+   "html_url": "https://arxiv.org/html/2612.23818v2",
    "abstract": "Text-embedding models for routing and filtering documents are often chosen with the Massive Text Embedding Benchmark (MTEB). Its classification tasks score a model by training a logistic-regression probe with a fixed $ℓ_2$ penalty on a few frozen vectors per class, and rescaling the vectors by c is equivalent to dividing that penalty by $c^2$. An audit of the 254 English models with all classification scores finds 58 that return unnormalised vectors by their configuration and 7 more that probably do. Thirty-seven of them were re-scored through the benchmark's own pipeline with each vector normalised to unit length (83% of official task scores reproduce within half a point). At unit length, Banking77 accuracy falls for all 37 models and TweetSentimentExtraction accuracy rises for 35. In the seven-task classification ranking, Kendall's $τ_b$ is 0.955 and 715 model pairs swap order. Thirty of the 37 models fall, by up to 58 places, and six of the seven that rise are static word-embedding models; the best-ranked of the 37 is 79th. In a 115-model subset, 34 of 37 rank changes keep their sign at ten times unit length and 21 at one tenth. On the Polish suite (30 models re-scored), $τ_b$ is 0.928, supportive only, as just 76% of official scores reproduce. Standardising features before the probe makes it invariant to global scale; its scores are a median 0.37 points below the official probe's. Users should check whether each model normalises its output.",
    "affiliations": [
     "School of Computer Science Engineering and Information Systems",
@@ -12671,11 +12671,11 @@
     "Trading and Market Microstructure (q-fin.TR)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Accepted at the 7th ACM International Conference on AI in Finance (ICAIF 2026)",
-   "journal_ref": null,
+   "comments": "8 pages, 4 figures, 4 tables. Published at the 7th ACM International Conference on AI in Finance (ICAIF 2026)",
+   "journal_ref": "Proceedings of the 7th ACM International Conference on AI in Finance (ICAIF '26), 2026, pp. 287-294",
    "venue": "ICAIF 2026",
    "cross_list_from": "q-fin.TR",
-   "html_url": "https://arxiv.org/html/2612.22999v1",
+   "html_url": "https://arxiv.org/html/2612.22999v2",
    "abstract": "Candlestick images are increasingly used as inputs to financial prediction models, but an image contains both market information and arbitrary renderer choices. We ask whether lightweight models trained to forecast next-week realized volatility preserve their predictions when the identical market window is redrawn. We construct paired 64 x 64 renderings of 20-day windows from 37 diversified exchange-traded funds (ETFs) and reserve January-July 2026 as a sequestered out-of-time test containing 1,036 forecasts. A canonically trained convolutional neural network (CNN) attains 0.355 log-volatility mean absolute error (MAE) and 0.827 Spearman correlation on its native renderer, but its MAE becomes 0.731 in dark mode and its mean per-seed prediction drift is 0.727. We compare discrete style augmentation, paired consistency regularization, their combination with procedural renderer randomization, a fixed edge representation, a compact ResNet, and numerical twins receiving the same window. The combined randomized-consistency repair reduces dark-mode drift by 94.1% while retaining native MAE of 0.358. Grayscale normalization is a strong cheap repair, but leaves 0.062 ensemble drift versus 0.029 for consistency training. Across three mplfinance and Plotly compositions, worst-case drift falls only 36.1%, from 0.543 to 0.347. A nonlinear numerical twin obtains 0.345 MAE and is renderer-invariant by construction. Thus ordinary temporal accuracy does not certify representation stability: invariance can be substantially trained, but even independent rendering software leaves a measurable generalization boundary.",
    "affiliations": [
     "California Institute of Technology, Pasadena, California, United States"
@@ -12723,7 +12723,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.22997v1",
+   "html_url": "https://arxiv.org/html/2612.22997v2",
    "abstract": "A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We find that this optimistic view often does not play out in practice. This paper presents the first systematic, empirical study of how monitorability varies with task difficulty and CoT reliance. In hint-based monitorability evaluations, which monitor for a model's usage of a biasing input feature, increasing CoT reliance does not improve monitorability, and can even reduce it by up to 30 percentage points. In some settings, this decrease is correlated with models generating longer CoTs for more difficult tasks; we propose a simple truncation heuristic that recovers up to 16 percentage points. Increased CoT reliance proves more helpful in secret-side-task evaluations, which adversarially prompt the model to complete a side task without the monitor noticing. There, increased CoT reliance eliminates a model's ability to complete the side task without verbalization. We observe other strategies for monitor evasion that are not diminished by increased CoT reliance. Overall, while increased CoT reliance can improve the narrow class of monitor errors caused by non-verbalization, it alone does not guarantee CoT monitorability.",
    "affiliations": [
     "University of Maryland"
@@ -13268,7 +13268,7 @@
   {
    "arxiv_id": "2605.04721",
    "announced": "2026-12-16",
-   "title": "CoMaR: Defending Specific Emitter Identification Against Label Noise and Targeted Poisoning via Physics-Preserving Contrastive Margin",
+   "title": "CoMaR: Defending Specific Emitter Identification Against Label Noise and Targeted Poisoning via Contrastive Learning and Margin Weighting",
    "authors": [
     "Ruixiang Zhang",
     "Zinan Zhou",
@@ -13286,7 +13286,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "eess.SP",
-   "html_url": "https://arxiv.org/html/2605.04721v2",
+   "html_url": "https://arxiv.org/html/2605.04721v3",
    "abstract": "Specific Emitter Identification (SEI) provides physical-layer authentication by extracting hardware-intrinsic radio frequency fingerprints from raw baseband waveforms. Most existing approaches implicitly assume accurately annotated training and validation sets. In practical non-cooperative monitoring and open enrollment scenarios, however, training and validation labels are vulnerable to both untargeted corruption and targeted label-flipping poisoning, while the defender lacks clean validation data and prior knowledge of the corruption rate. Existing robust learning and SEI defenses remain vulnerable under these constraints: supervised sample selection amplifies confirmation bias and sacrifices victim availability, vision-oriented contrastive pipelines do not directly transfer to complex baseband waveforms, and uncorrected neighborhood voting collapses under targeted class-prior skew. To overcome these limitations, we propose CoMaR, a three-stage framework based on Contrastive Margin and Regularization. First, a physics-preserving self-supervised encoder learns label-independent complex representations on normalized waveforms, preventing early confirmation bias. Second, a prior-corrected, class-balanced soft neighborhood margin identifies corrupted and poisoned samples without fixed thresholds or known noise rates. Third, dual-view bounded consistency fine-tuning with uniform class-prior regularization suppresses late-epoch memorization. Extensive experiments across three real-world radio frequency datasets against ten baselines demonstrate the superiority of CoMaR in both identification accuracy and targeted poisoning suppression.",
    "affiliations": [
     "School of Instrument Science and Engineering, State Key Laboratory of Comprehensive PNT Network and Equipment Technology, and Key Laboratory of Micro-Inertial Instrument and Advanced Navigation Technology, Ministry of Education, Southeast University, Nanjing 210096, China",

@@ -141,7 +141,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.22921v1",
+   "html_url": "https://arxiv.org/html/2612.22921v2",
    "abstract": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared encoder of actor-critic agents throughout continual training. We find that forgetting is far from uniform. The critic's value error rises first, the policy's divergence follows, and the shared representation still encodes past-task information after task performance has collapsed. Yet when the same protection budget is placed on one component at a time, protecting the actor preserves past-task performance and protecting the critic preserves the least. Guided by these findings, we introduce COMPASS (Component-wise Protection Assignment). During training, COMPASS measures how far each component has moved from what it learned on past tasks and spends a single function-space protection budget accordingly. Across task sequences with reward, dynamics, and observation shifts, COMPASS preserves past-task performance as well as the best hand-picked protection while learning new tasks about as quickly as an unprotected agent. Moreover, COMPASS outperforms methods that protect only the actor when training steps per task are limited and the next goal conflicts with the protected goals.",
    "affiliations": [],
    "author_affiliations": null,
@@ -575,7 +575,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.22708v1",
+   "html_url": "https://arxiv.org/html/2612.22708v2",
    "abstract": "Inverse folding is the task of designing protein sequences compatible with a given backbone and molecular environment. Leading approaches choose residues autoregressively, in a number of steps that grows with sequence length. In this work, we introduce InverseFlow, a message-passing neural network that updates all residues in parallel through continuous flow matching. We propose a simple formulation of assignment flow matching where the flow velocity is a closed-form function of the categorical denoising posterior, learned by cross-entropy. This lets us derive a second-order sampler that is accurate with few network evaluations. We benchmark InverseFlow on 1172 protein complexes from FoldBench. At matched diversity, InverseFlow improves native sequence recovery by 1.6-2.3 percentage points and refolding rate by 1.2-5.3 percentage points over LigandMPNN, while generating designs in a third of the GPU time.",
    "affiliations": [
     "Ellison Institute of Technology"
@@ -2574,7 +2574,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.22051v1",
+   "html_url": "https://arxiv.org/html/2612.22051v2",
    "abstract": "Hyper-relational knowledge graphs (HKGs) effectively represent complex facts. While inferring new knowledge in HKGs is a critical problem, current methods cast it as a simple link prediction, assuming that nearly all entities and relations within a fact are known, leaving only a single blank to be filled. However, this restricted assumption may not hold in real-world scenarios in which multiple, or even all, constituent components of a fact may be missing simultaneously. To bridge this gap, we introduce a task called fact generation: generating a valid hyper-relational fact from an arbitrarily masked query, i.e., completing a partially observed fact or generating a fact from scratch. We propose MUZE, the first generative representation learning method for HKGs that learns to model the probability distributions of missing components conditioned on the local fact components and global structure of HKGs via a masked discrete diffusion. MUZE models both the intra-fact dependencies by contextual message passing and inter-fact correlations by aggregating stochastically sampled contexts. MUZE seamlessly unifies link prediction and fact generation within a single training framework, achieving state-of-the-art performance on standard HKG link prediction benchmarks and outperforming LLM-based baselines in generating novel and correct facts.",
    "affiliations": [
     "School of Computing, KAIST, Daejeon, South Korea",
@@ -13176,11 +13176,11 @@
     "Machine Learning (cs.LG)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "20 pages, 11 figures",
+   "comments": "20 pages, 12 figures. v2: added a citation to Orly et al. (NeurIPS 2026) in Section 4.3, removed leftover placeholder notes from two figures and two table captions, refined related-work attributions and wording; results unchanged",
    "journal_ref": null,
-   "venue": null,
+   "venue": "NeurIPS 2026",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.19439v1",
+   "html_url": "https://arxiv.org/html/2612.19439v2",
    "abstract": "Reinforcement learning with verifiable rewards raises a model's pass@1; whether it also raises pass@k at large k, and so expands what the model can solve, is disputed. We test this question where the alternatives can be made exact. On Countdown, with one model (Qwen3-0.6B), one split, one GRPO recipe and two output formats, we compute exact target-blind chance curves, pair every trained model against the identically decoded base with simultaneous bands over k at n = 2048 samples per problem, and treat training seeds as replicates. Two verdicts result. With answer-only outputs, GRPO collapses onto one answer per problem: pass@1 rises from 0.025 to 0.117 and the base is certified ahead from k = 18 on, in every seed and checkpoint. With a reasoning prompt, the same recipe lifts the whole curve (pass@1 from 0.166 to 0.422; pass@1024 from 0.743 to 0.862), certified ahead at every k up to 1024 against the base at either decoding temperature. In both formats, what changes is how a sample is spent: the reasoning policy tries more candidates and answers only after a verified hit; the answer-only policy keeps one better-informed guess. A sampler that never reads the target overtakes both models from k = 512 at the default decoding, so a large-k gain counts as capability only against such a curve. Each verdict is bounded by the base's decoding, the token budget and training time.",
    "affiliations": [
     "Columbia University"
@@ -20025,8 +20025,8 @@
    "authors": [
     "Ziyu Cheng",
     "Chang Han",
-    "Mingyan Li",
     "Songtao Guo",
+    "Mingyan Li",
     "Wenhan Yu",
     "Ying Zhou"
    ],
@@ -20039,7 +20039,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.20946v1",
+   "html_url": "https://arxiv.org/html/2612.20946v2",
    "abstract": "Large language model (LLM)-based agents typically solve tasks through sequential decision processes, repeatedly observing context and reasoning about the next action. Speculative planning (SP) accelerates this process by drafting and executing multiple actions in parallel, but the SP and dynamic SP baselines remain round-based, starting the next iteration only after the current action batch has been verified. Although dynamic-horizon SP methods trade off short-horizon action starvation against long-horizon mismatch-induced waste, they still decide how many actions to draft per round rather than when to generate new candidates, leaving cross-round parallelism underexploited. In this paper, we introduce RH-Spec, a Rolling-Horizon action Speculation scheduler that replaces isolated speculation rounds with a temporal rolling window and spatial branch-list rescue to enhance draft-verify overlap. The rolling window lets a faster draft model advance through consecutive candidates while adapting the window size based on recent verifier feedback. Moreover, to enable quick recovery after draft-verify mismatches, RH-Spec prepares multiple alternative speculative branches at each lookahead position in the rolling window, with the branch budget controlled by a cost-aware multi-armed bandit. Our empirical evaluations demonstrate that RH-Spec achieves the lowest average normalized latency across four agent setting-model combinations, reducing latency over SP (k = 2) by 32.5%, 16.5%, 34.0%, and 19.5%, respectively. Ablations show that rolling refill reduces latency by 1.2%-7.5% for fixed-horizon SP and by 8.3%-25.4% for RH-Spec with branch-list rescue, relative to their respective round-based variants.",
    "affiliations": [],
    "author_affiliations": null,
@@ -20048,7 +20048,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.20946",
@@ -25213,11 +25213,11 @@
     "Distributed, Parallel, and Cluster Computing (cs.DC)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "40 pages, 11figures",
+   "comments": "43 pages, 12 figures. v2: revised text throughout, new Section 6.2 with a new figure, corrected one number (5.8% -> 6.3%) and several citation attributions, revised abstract",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.19411v1",
+   "html_url": "https://arxiv.org/html/2612.19411v2",
    "abstract": "Reward curves over training updates hide the systems cost of reinforcement learning (RL) post-training. This cost depends on the algorithm, rollout schedule, and token work the evolving policy generates. We measure this cost in 243 Qwen3 runs at 0.6B, 1.7B, and 4B parameters. We cross PPO, GRPO, and DAPO with synchronous, tail batching, and SortedRL style on-policy schedules, using three seeds for default comparisons and six workload sweeps per pair. We separately track attempted and accepted tokens, phase times, request idle, memory, and accuracy. Algorithm choice dominates. Synchronous PPO takes 237 seconds per update versus 168 for GRPO at 0.6B, and 414 versus 266 at 4B. Synchronous DAPO discards 58-62% of its generated response tokens. Lower request idle can still mean slower training. Sorted cuts GRPO request idle from 51.2% to 30.7%, yet raises update time to 203 seconds and is the slowest GRPO and PPO schedule at all three sizes. From 0.6B to 1.7B, update time grows far more slowly than parameter count: a 2.89x larger model costs a median 1.23x as much per update. A cost model that splits each update into phases and uses work derived from the model architecture explains the cost of unseen workloads at 0.6B with 3.45% MAPE. When fitted at one size, however, it overestimates every 1.7B configuration by 1.9-3.3x because time per FLOP did not transfer. Fitted on 0.6B and 1.7B and fixed before any 4B measurement, it forecasts 4B cost with 12.0% MAPE overall and 2.2% at the default workload. In this regime, budget attempted token work instead of request idle or GPU utilization.",
    "affiliations": [
     "Columbia University"

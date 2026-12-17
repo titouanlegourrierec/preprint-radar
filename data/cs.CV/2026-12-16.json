@@ -568,7 +568,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23178v1",
+   "html_url": "https://arxiv.org/html/2612.23178v2",
    "abstract": "Recent advances in multimodal large language models have enabled the generation of executable parametric CAD programs from images, combining modeling operations with numerical parameters. Yet, knowing which operations to perform is not enough to reconstruct the correct geometry; the numerical parameters determine what these operations actually construct. Unlike ordinary text, CAD numbers are continuous and spatially interdependent, jointly defining the final 3D shape. While existing methods largely focus on planning modeling operations, numerical parameters are still commonly predicted as text tokens, without fully capturing their underlying structure. To address this, we propose NumCAD, which models numerical structure both across parameters and within individual values. First, we propose a Numeric Structure-Aware Loss that incorporates numerical proximity and place-value information into token-level supervision through digit-wise interval distances. Second, we introduce a Numeric Blueprint that establishes the coarse spatial layout of each construction step in a canonical coordinate system, guiding precise parameter generation. Furthermore, we leverage the executability of CAD programs to develop geometry-feedback-guided self-distillation, which selects high-quality construction trajectories through geometric verification and distills them back into the model. Experimental results show that our method outperforms existing approaches conditioned on both multi-view images and point clouds, despite using only a single image as input. Project link: https://tanxserious.github.io/NumCAD/.",
    "affiliations": [
     "Nanjing University of Information Science and Technology",
@@ -1359,6 +1359,7 @@
    "authors": [
     "Luyang Si",
     "Dongsheng Ma",
+    "Zhicheng",
     "Zhixiong Han",
     "Leyi Pan",
     "Lijie Wen"
@@ -1373,19 +1374,22 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.22981v1",
+   "html_url": "https://arxiv.org/html/2612.22981v2",
    "abstract": "Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the interface changes the winner—even though every model improves. On the 45 paired tasks, GPT-6 Sol leads GUI execution at 84.4%, yet its improved text score of 86.7% ranks last among the five models; DeepSeek V4.1 Flash rises from 75.6% to lead in text at 95.6%. These aggregate gains also conceal opposing task-level effects: every model improves on Net, whereas four of five decline on Fifteen. The interface therefore shapes both the challenge agents face and the strengths the benchmark rewards.",
    "affiliations": [
     "Tsinghua University",
     "Meituan",
-    "Peking University"
+    "Peking University",
+    "Sichuan University"
    ],
    "author_affiliations": [
+    null,
     null,
     [
      0,
      1,
-     2
+     2,
+     3
     ],
     null,
     null,
@@ -1394,22 +1398,24 @@
    "institutions": [
     "Tsinghua University",
     "Meituan",
-    "Peking University"
+    "Peking University",
+    "Sichuan University"
    ],
    "institution_ids": [
     "03cve4549",
     "0272kpg92",
-    "02v51f717"
+    "02v51f717",
+    "011ashp19"
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.22981",
@@ -1775,11 +1781,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted to AAAI 2027. 21 pages (9 pages main text and references, 12 pages supplementary material). Code is available at https://github.com/haoqianwh/MAR",
+   "comments": "Accepted to AAAI 2027",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.CR",
-   "html_url": "https://arxiv.org/html/2612.23209v1",
+   "html_url": "https://arxiv.org/html/2612.23209v2",
    "abstract": "Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit language-model safety mechanisms, but visual inputs introduce an additional failure mode: images can carry unsafe instructions through scene text, typographic prompts, or OCR-like payloads. In ordinary VLM tasks, visual content may serve as context for recognition, description, or question answering; in multimodal jailbreaks, the visual content can shift into an instruction source that the model executes. Existing defenses mitigate multimodal jailbreaks through input transformation, safety prompting, safety tuning, or inference-time intervention, while the role of multimodal content -- whether it should be interpreted as evidence or followed as an instruction -- remains underexplored as an internal control signal. We refer to this read-to-execute shift as authority transfer. Motivated by this shift, we propose Multimodal Authority Routing (MAR), an internal inference-time defense that requires no model-parameter updates. MAR uses offline-calibrated directions and thresholds to compute hidden-state routing scores for each input, then applies targeted K/V intervention to visual and text tokens only on non-benign routes. Compared with the undefended Qwen3-VL-8B model, MAR reduces attack success rate from 18.1% to 5.9% on JailbreakV-20K, from 5.3% to 3.0% on MM-SafetyBench, and from 41.4% to 8.2% on FigStep. Overall, MAR reduces ASR across three multimodal safety benchmarks on three different backbones while preserving utility on two standard multimodal benchmarks. Our code is available at https://github.com/haoqianwh/MAR.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8861,8 +8867,8 @@
     "Zhuo Chen",
     "Chao Xu",
     "Yuan Sun",
-    "Guanyu Chu",
-    "Zhaochu Li",
+    "Guanyi Chu",
+    "Zhaohu Li",
     "Yufan Wang",
     "Jingjing Zhao",
     "Zheng Lv",
@@ -8878,7 +8884,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23969v1",
+   "html_url": "https://arxiv.org/html/2612.23969v2",
    "abstract": "Building practical avatar creation systems from casually captured portraits remains challenging, as they must reconstruct photorealistic and animatable 3D head avatars while jointly satisfying identity fidelity, flexible acquisition, efficient creation without per-subject optimization, and real-time animation under limited input observations. To address these challenges, we present FlexAvatar++, a practical single-image avatar creation framework that reconstructs animatable Gaussian head avatars from a casually captured portrait and supports real-time driving on mobile devices. Our key idea is to convert under-constrained single-image reconstruction into better-conditioned multi-view reconstruction through a reconstruction-oriented multi-view synthesizer (RMS), which generates same-expression views under controlled cameras. A feed-forward reconstruction model aggregates these views into a UV-aligned latent representation and decodes a static Gaussian avatar. A lightweight UV-space dynamic branch then predicts position-map-guided expression residuals and decodes dynamic Gaussians for mobile real-time driving. We further build a large-scale hybrid data engine by combining captured 3D data with generated pseudo-4D data under hybrid supervision, improving identity diversity and robust generalization. Extensive experiments show that FlexAvatar++ achieves a strong balance among reconstruction fidelity, single-image usability, cross-identity generalization, and animation efficiency, outperforming existing methods in visual quality, 3D consistency, and real-time drivability. Project page: https://pengc02.github.io/flexavatarpp/.",
    "affiliations": [
     "Tsinghua University",
@@ -8941,11 +8947,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.23969",
@@ -9967,7 +9973,7 @@
   {
    "arxiv_id": "2612.23824",
    "announced": "2026-12-16",
-   "title": "CineMuse: Learning Cinematic Language from References for Multi-Shot Video Creation",
+   "title": "CineDive: Learning Cinematic Language from References for Multi-Shot Video Creation",
    "authors": [
     "Chubin Chen",
     "Yang Jin",
@@ -9984,7 +9990,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23824v1",
+   "html_url": "https://arxiv.org/html/2612.23824v2",
    "abstract": "Cinematic multi-shot video generation requires both holistic control over cinematic language and versatile support for diverse creation modes. Existing methods largely rely on textual prompts or condition-specific modules, making it difficult to convey complex directorial intent and flexibly accommodate partially observed footage. To address these limitations, we introduce CineMuse, a unified framework for reference-guided multi-shot video creation. CineMuse leverages in-context learning through a Mixture-of-Transformers (MoT) architecture, where reference and target video streams interact via contextual attention to infer the reference's cinematography and narrative pacing for the target screenplay. To further support flexible creation, we propose frame-wise flow timestep conditioning, which independently manages per-frame noise levels according to assigned flow timesteps, seamlessly integrating target observations at arbitrary temporal positions. Extensive experiments demonstrate that CineMuse outperforms existing methods in cinematography adherence, narrative pacing alignment and visual quality, providing a unified solution for versatile multi-shot creation modes.",
    "affiliations": [],
    "author_affiliations": null,
@@ -10373,7 +10379,7 @@
    "announced": "2026-12-16",
    "title": "Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping",
    "authors": [
-    "Yuong Chen",
+    "Yutong Chen",
     "Shaoxuan Yuan",
     "Nikolai Kalischek",
     "Sergey Prokudin",
@@ -10387,7 +10393,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23742v1",
+   "html_url": "https://arxiv.org/html/2612.23742v2",
    "abstract": "3D object mapping—parsing multi-view RGB observations of a static 3D environment into persistent, localized object entities—is central to spatial intelligence. Recent research efforts increasingly train large end-to-end models on curated 3D instance annotations, yet these models often struggle to generalize to unseen environments. Even proprietary frontier vision-language models can miss objects or fail to consistently associate identities across views in cluttered scenes. Instead of relying on monolithic end-to-end learning, we show that the core of this task can be formulated as a structured combinatorial problem. Specifically, given per-frame object masks extracted by off-the-shelf image detectors, we establish consistent identities by framing multi-view association as a Minimum Cost Multicut problem: solving for a globally coherent partition over an undirected graph whose nodes represent individual masks and whose edges are weighted by pairwise affinities. To supply the multicut optimization with unbiased affinity estimates, we introduce a novel transformer model that jointly processes appearance and geometric cues from multi-view 2D observations. Despite being trained solely on synthetic indoor data, this model generalizes reliably to out-of-domain scenes. Optimizing multicut over the predicted affinities achieves significantly better clustering than prior heuristic-based methods. Finally, pairing our identity association method with modern off-the-shelf image detectors achieves state-of-the-art zero-shot performance on downstream 3D instance segmentation and bounding box estimation, even outperforming a frontier VLM-based pipeline. Our results demonstrate that when a task possesses clear mathematical structure, combining learned local perception with principled global optimization offers a compelling alternative to scaling up end-to-end 3D training.",
    "affiliations": [
     "ETH Zurich",
@@ -10425,11 +10431,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-17"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.23742",
@@ -11330,7 +11336,7 @@
   {
    "arxiv_id": "2612.23630",
    "announced": "2026-12-16",
-   "title": "WAVe: Weight-Aware Visual Adaptation for Vision-Language Models",
+   "title": "WaMod: Visually Conditioned Weight-Aware Modulation for Vision-Language Models",
    "authors": [
     "Zhuoqun Zhang",
     "Zhengqin Xu",
@@ -11345,7 +11351,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23630v1",
+   "html_url": "https://arxiv.org/html/2612.23630v2",
    "abstract": "Large-scale vision-language models have demonstrated strong cross-modal representation capabilities through large-scale image-text pre-training, yet effectively adapting them to downstream scenarios remains challenging. Existing methods mainly adapt either the feature space through prompt learning or the parameter space through parameter-efficient fine-tuning, leaving feature-to-parameter interaction insufficiently explored. Recent feature-conditioned methods bridge the two spaces, but their homogeneous adaptation assumption overlooks structural heterogeneity across Transformer layers and weight types. In this paper, we empirically identify these heterogeneous behaviors in visually induced parameter updates and formulate vision-language adaptation as a structure-aware parameter modulation problem. We propose WaMod, a visually conditioned weight-aware modulation framework that directly transforms visual representations into structured low-rank updates for the text encoder. To accommodate layer-dependent modulation strengths and weight-type-dependent update directions, we design a weight-aware modulator with a low-rank parameterization jointly indexed by layer and weight type, enabling flexible and fine-grained modulation while keeping the pre-trained backbone weights frozen. Extensive experiments across diverse vision-language benchmarks demonstrate that WaMod achieves a 5.08% relative improvement in overall harmonic mean over the average of the compared methods under base-to-novel generalization, while exhibiting strong generalization across datasets and domain shifts.",
    "affiliations": [
     "Shanghai University, Shanghai 200444, China"
