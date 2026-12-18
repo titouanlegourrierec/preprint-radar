@@ -619,7 +619,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.27115v1",
+   "html_url": "https://arxiv.org/html/2612.27115v2",
    "abstract": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand.",
    "affiliations": [
     "Carnegie Mellon University",
@@ -1858,7 +1858,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26873v1",
+   "html_url": null,
    "abstract": "Full-reference image quality assessment (IQA) metrics are typically trained and compared with one correlation per dataset, which hides differences in scale, viewing geometry, measurement noise and overlap between training and test data. We present the Unified IQA Benchmark (UIB), which treats 14 subjective datasets as measurements of one quantity, guided by perceptual sensitivity. Without new experiments, eight datasets with a true zero at the undistorted reference (17,446 distorted images, 79 distortion types and 430 type-by-amplitude cells) are placed on one just-objectionable difference (JOD) scale with a single factor each (tier A). Six further datasets keep only their orderings and serve as an external test on new distortions, viewing distances, small images and preferences (tier B). For every subset the UIB gives three points of comparison (a noise ceiling, a ceiling against a different experiment and a single-observer baseline), splits grouped by reference across datasets, the viewing geometry of each experiment and an evaluation in four components (all distorted images, between cells, within types and within cells). We benchmark 21 full-reference metrics, from classical and early-vision models to deep features. On single datasets some metrics exceed the cross-experiment ceiling, following the conditions of that experiment. On the UIB no single metric reaches it: the best reach 0.83-0.84 over all distorted test images (ceiling 0.92). Within cells the best metric correlation falls to 0.57 (ceiling 0.89) on the distorted images it was not trained on, and matches a single observer in only 60% of their cells. The UIB is publicly released.",
    "affiliations": [
     "Image Processing Lab, Universitat de València, València, Spain",
@@ -2013,6 +2013,7 @@
     "Zhoujun Ying",
     "Qing Chang",
     "Linzhou Li",
+    "Jiahao Geng",
     "Qiming Hou",
     "Yao-Xiang Ding",
     "Zhong Ren"
@@ -2021,15 +2022,16 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "21 pages, 8 figures, 8 tables",
+   "comments": "21 pages, 8 figures, 8 tables. Updated author list. No changes to the technical content",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26847v1",
+   "html_url": "https://arxiv.org/html/2612.26847v2",
    "abstract": "Facial landmark detectors achieve high accuracy within their training domains, but they often degrade under unseen changes in facial appearance and geometry. Existing cross-domain solutions typically address this issue through target-domain supervision, adaptation, or synthetic data generation, which limits their applicability in zero-shot scenarios. We explore an alternative direction: using the broad visual knowledge of Vision-Language Models (VLMs) to enhance a specialist landmark detector without target-domain fine-tuning. We propose VLMark, a VLM-guided grounding framework that bridges coarse facial geometry from a fine-tuned VLM and pixel-level evidence from the pretrained detector. The VLM provides a coarse landmark prediction, which is stabilized across equivalent image presentations and selectively grounded through the detector's coordinate or heatmap predictions. This enables the detector to preserve precise localization while benefiting from transferable structural knowledge. Experiments on 300W, COFW, ArtFace, and CariFace demonstrate consistent improvements across landmark protocols and detector architectures. With the same decoding parameters on both targets, VLMark reduces NME relative to STAR by 12.0% on ArtFace and 11.0% on CariFace, showing that VLM-based geometric guidance can effectively improve landmark localization under severe appearance and shape changes. Code: https://github.com/Tony-yzj/VLMark.",
    "affiliations": [
     "State Key Lab of CAD&CG",
-    "Zhejiang University"
+    "Zhejiang University",
+    "Faceunity Inc, Hangzhou, China"
    ],
    "author_affiliations": [
     [
@@ -2043,6 +2045,9 @@
     [
      0,
      1
+    ],
+    [
+     2
     ],
     [
      0,
@@ -2059,21 +2064,23 @@
    ],
    "institutions": [
     "State Key Lab of CAD&CG",
-    "Zhejiang University"
+    "Zhejiang University",
+    "Faceunity Inc"
    ],
    "institution_ids": [
     null,
-    "00a2xv884"
+    "00a2xv884",
+    null
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-17"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-17"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.26847",
@@ -2358,11 +2365,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "This paper has been accepted to Data4VFM workshop at the IEEE/CVF Winter Conference on Applications of Computer Vision 2027 (WACV 2027)",
    "journal_ref": null,
-   "venue": null,
+   "venue": "WACV 2027 Workshop",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26751v1",
+   "html_url": "https://arxiv.org/html/2612.26751v2",
    "abstract": "Film records of nuclear tests can be a useful source of data to inform vision models regarding the existence and analysis of such rare events. Computer vision techniques have the potential to expedite the analysis of those records, yet there is a scarcity of properly annotated imagery sets. This paper presents the Annotated Nuclear Cloud (ANuC) dataset, a collection of 896 nuclear cloud annotated images from 113 films of 40 atmospheric nuclear detonations. The dataset provides labels for key observable features found in the evolution of an above-ground explosion cloud, namely its components (the cap, stem, and pedestal), as well as the overall cloud structure. In addition to serving as a benchmark, the dataset may support the training and fine-tuning of object detectors in a domain where labeled data is scarce. To showcase the practicality of this, we fine-tune several object detectors on the dataset, with RF-DETR-L achieving the highest mAP50:95 score of 0.761. Furthermore, these results indicate that the annotations are suitable for semi-automated pre-annotation of similar cloud imagery to expand the dataset, and for subsequently tuning explosion cloud detection models with significantly less effort.",
    "affiliations": [
     "Oak Ridge National Laboratory, 1 Bethel Valley Rd, Oak Ridge, TN 37830, USA"
@@ -4529,10 +4536,10 @@
    "authors": [
     "Junsong Zhang",
     "Ziyang Wang",
-    "Zhijie Shen",
-    "Yinxi He",
     "Chunyu Lin",
     "Lang Nie",
+    "Zhijie Shen",
+    "Yinxi He",
     "Rongxin Xu",
     "Tao Hu",
     "Huaida Liu",
@@ -4542,11 +4549,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Project page: https://oceanwzy.github.io/Lorikeet/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26249v1",
+   "html_url": "https://arxiv.org/html/2612.26249v2",
    "abstract": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitched equirectangular projection (ERP) inputs, leaving dual-fisheye stitching as a separate step, and cover limited types of tasks. We present Lorikeet, which incorporates panoramic photography tasks like stitching, and further bridges panoramic perception and editing, making it the first multimodal model to unify 13 tasks in the panoramic community. The model unifies panoramic vision tasks through prompt-guided generation on an ERP canvas and supports panoramic language tasks through view-consistent text generation across spherical orientations. Beyond unifying these tasks, Lorikeet extends input format to camera-native, unstitched dual-fisheye views while remaining compatible with a single ERP image. All tasks and both input formats share the same framework, without task-specific output heads or adapters. We also build a panoramic multi-task dataset for joint training. Our results on the constructed test set and public benchmarks demonstrate competitive performance compared with the specialized models. To promote the development of the panoramic community, we will release the code, model, and dataset.",
    "affiliations": [
     "Beijing Jiaotong University",
@@ -4558,12 +4565,12 @@
     null,
     null,
     null,
-    null,
-    null,
     [
      0,
      1
     ],
+    null,
+    null,
     null,
     null,
     null,
@@ -4585,11 +4592,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-17"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-17"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.26249",

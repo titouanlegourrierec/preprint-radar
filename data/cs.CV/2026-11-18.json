@@ -80,14 +80,50 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.23226v1",
    "abstract": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models are orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autoregressive video diffusion models that achieves interactive latency without compromising quality. We profile the inference pipeline of state-of-the-art models and find that operations often treated as fixed implementation details, such as VAE decoding and KV cache updates, in fact account for over half of end-to-end inference latency. We challenge the assumption that these components are indispensable and replace them with lightweight alternatives. Our 1.3B variant runs at 36 ms per frame, or 28 responses per second (RPS), on a single B200 GPU while matching the generation quality of a state-of-the-art model that is nearly 8x slower. Our 14B variant runs at 45 ms per frame, or 22 RPS, on an 8x B200 GPU node and yields significantly better visual quality and realism. We show that FastFrames enables real-time interaction in applications such as camera-conditioned and physics-conditioned video generation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Cornell University",
+    "Apple"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Cornell University",
+    "Apple"
+   ],
+   "institution_ids": [
+    "05bnh6r87",
+    "059hsda18"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23226",
@@ -116,14 +152,53 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.23212v2",
    "abstract": "Histopathological analysis of whole-slide images (WSIs) plays a critical role in cancer diagnosis, and multiple instance learning (MIL) is widely adopted for WSI analysis under weak supervision. As new tumor subtypes are introduced, extending existing MIL models requires learning new classes while retaining knowledge of previously learned ones. This presents a class-incremental learning challenge, where models must acquire new classes with limited access to historical training data and recognize all learned classes without task identifiers at inference. A major obstacle is forgetting, as updates to feature aggregation and prediction modules can degrade performance on previously learned classes. To address this challenge, we propose EviSlide-MIL, a class-incremental WSI framework that integrates multiple learnable queries per class with a shared prediction module. The queries aggregate frozen patch features into class-specific representations, while the shared prediction module limits parameter growth across incremental stages. By freezing queries associated with previously learned classes, EviSlide-MIL preserves their attention patterns for identical inputs, while experience replay and knowledge distillation further mitigate forgetting as shared parameters are updated. Experiments on eight tumor subtypes from The Cancer Genome Atlas demonstrate that EviSlide-MIL achieves improved performance and reduced forgetting compared with competing methods across most learning settings, demonstrating its potential for scalable and knowledge-preserving WSI classification. Code and pretrained models will be released.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Duke University",
+    "University of California, Irvine",
+    "National University of Singapore",
+    "Northwest University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    null,
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Duke University",
+    "University of California, Irvine",
+    "National University of Singapore",
+    "Northwest University"
+   ],
+   "institution_ids": [
+    "00py81415",
+    "04gyf1771",
+    "01tgyzw49",
+    "00z3td547"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23212",
@@ -220,14 +295,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.23209v1",
    "abstract": "Human visual reasoning is driven by systematic exploration and extraction of task-relevant visual evidence. Human gaze provides a window into this process, making gaze a useful source of guidance for visually-grounded reasoning in vision-language models (VLMs). However, human gaze also includes noise and redundancies that may transfer poorly to VLMs. In this work, we investigate how human gaze data can be effectively leveraged to improve visual reasoning in VLMs, while maintaining alignment with human behavior. We collect 7,109 human gaze trials from a diverse and challenging set of visual reasoning tasks, and train grounded reasoning models with different forms of gaze guidance. Across evaluations in chart understanding, visual search, and counting, we find that using human gaze as a prior for grounded reasoning consistently outperforms supervision using the full gaze sequence. Based on these findings, we introduce GGR (Gaze-Guided Reasoner), which achieves greater human alignment and more reliable visual grounding while matching or outperforming leading grounded-reasoning baselines in accuracy. Reinforcement learning further improves task accuracy, gaze alignment, and grounding quality despite using no gaze supervision. Behavioral analyses show that gaze supervised models exhibit more visual exploration before arriving at an answer. Our results suggest that the value of human gaze lies in guiding spatial exploration and shaping reasoning behavior without requiring complete imitation of human behavior.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Princeton University",
+    "Carnegie Mellon University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Princeton University",
+    "Carnegie Mellon University"
+   ],
+   "institution_ids": [
+    "00hx57361",
+    "05x2bcf33"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23209",
@@ -1928,7 +2041,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
@@ -2094,7 +2207,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22981",
@@ -2306,14 +2419,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.22962v1",
    "abstract": "Pixel-space diffusion learns visual representations and image generation jointly in a single end-to-end training stage, without a separately pretrained visual encoder. However, plain pixel-space Transformers still trail leading two-stage latent diffusion models in generation quality and training efficiency. We hypothesize that part of this gap arises from retaining one token per patch throughout the backbone, which does not explicitly encourage a visual hierarchy that summarizes related content at progressively coarser levels. To address this, we introduce Hierarchical Diffusion Transformers (HiT), which progressively group related tokens and represent each group with a single token. The main Transformer bottleneck processes these compact group tokens, and ungrouping restores features to their original image positions. A compression budget regulates the average compression ratio across the batch, allowing group memberships and counts to vary across images and diffusion timesteps during both training and generation. The model exhibits emergent semantic structure, learning to group coherent objects and object parts without segmentation labels. In text-to-image generation, HiT further learns to group caption words with image patches depicting the same concepts, without region annotations. HiT achieves 1.48 FID on ImageNet 256×256 and reaches comparable generation quality to JiT using approximately 40% of its cumulative training FLOPs. For text-to-image generation, HiT exceeds UniLiP's average score across five benchmarks with roughly 6× fewer denoiser parameters and 3× fewer forward FLOPs. These results suggest that learning a visual hierarchy within the generator breaks down the barrier to stronger image generation without external visual pretraining.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Carnegie Mellon University",
+    "Rice University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Carnegie Mellon University",
+    "Rice University"
+   ],
+   "institution_ids": [
+    "05x2bcf33",
+    "008zs3103"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22962",
@@ -2395,7 +2543,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22953",
@@ -2523,7 +2671,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22922",
@@ -2791,17 +2939,31 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Accurate semantic segmentation of road-scene images is essential for road safety research; however, polygon-level annotation remains labor-intensive and limits labelled dataset development. This study presents RoadAnnoter v1.0, an open-source desktop application integrating six human-in-the-loop annotation modes: manual polygon delineation, SAM Prompt, Smart Select, Edge Fill, pretrained semantic segmentation using Cityscapes-trained SegFormer models, and task-specific segmentation using TinySegNet, a lightweight MobileNetV3-Small-based network trained with accumulated annotator-generated labels. SAM-based modes use promptable segmentation with SAM and MobileSAM, while Edge Fill combines Canny edge detection with colour-similarity-based flood filling in CIELAB colour space. SegFormer generates suggestions for common road-scene categories, whereas TinySegNet supports adaptation to project-specific features through iterative training. All six modes use a shared mask-to-polygon pipeline comprising morphological processing, Gaussian smoothing, contour extraction, and Douglas-Peucker simplification; annotations are exported in YOLO segmentation format. RoadAnnoter was used to annotate Google Street View images from recorded road accident locations in Bangladesh for a vision-language model-based investigation of free-flow speed estimation. Qualitative assessment across representative scenes demonstrated the complementary applicability of the annotation modes to diverse feature geometries. Visual comparison with Roboflow indicated similar qualitative boundary characteristics for principal road-scene regions, although no quantitative accuracy assessment was conducted. RoadAnnoter provides a locally operated framework for developing road-scene segmentation datasets for transportation engineering and road safety research.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Bangladesh University of Engineering and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Bangladesh University of Engineering and Technology"
+   ],
+   "institution_ids": [
+    "05a1qpv97"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22884",
@@ -6057,14 +6219,54 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.22504v1",
    "abstract": "Medical vision-language models (VLMs) capture cross-modal relationships between image and text, yet their adaptation to institution-specific clinical tasks remains underexplored. In this study, we fine-tuned a pretrained 3D medical VLM for hepatocellular carcinoma (HCC) classification using paired abdominal CT scans and radiology reports from a different institution with acquisition characteristics that differ from the model's original pretraining corpus. We compared two adaptation strategies: full fine-tuning and parameter-efficient fine-tuning (PEFT), motivated by the common use of PEFT to reduce computational cost and enable adaptation under limited-data constraints. Both approaches achieve strong downstream HCC classification performance despite the cross-institutional domain shift, with PEFT reaching an AUC of 0.79 and F1 of 0.70, and full fine-tuning achieving an AUC of 0.82 and F1 of 0.71. Although these results remain below the performance reported by supervised HCC classification approaches, our method achieves improvements over the pretrained model through CT-report contrastive learning without requiring lesion-level annotations or HCC classification labels as training targets. Full fine-tuning converges rapidly but overfits within a few epochs, whereas PEFT (ConvLoRA for the image encoder and LoRA for the text encoder) attains comparable performance while updating approximately 1% of the model parameters, although requiring more training steps. We also examine the role of contrastive temperature, observing that temperature initialization significantly affects classification performance. This study demonstrates that a 3D medical VLM can be efficiently adapted to institution-specific HCC classification using self-supervised CT-report contrastive learning, while highlighting the practical trade-offs between full fine-tuning and parameter-efficient fine-tuning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Chang Gung Memorial Hospital",
+    "Keelung Chang Gung Memorial Hospital",
+    "Chang Gung University",
+    "Linkou Chang Gung Memorial Hospital"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     0,
+     3
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Chang Gung Memorial Hospital",
+    "Keelung Chang Gung Memorial Hospital",
+    "Chang Gung University",
+    "Linkou Chang Gung Memorial Hospital"
+   ],
+   "institution_ids": [
+    "02verss31",
+    "020dg9f27",
+    "00d80zx46",
+    "02dnn6q67"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22504",
@@ -6258,17 +6460,45 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Efficient medical image segmentation is essential for clinical applications requiring fast and accurate delineation, such as surgical navigation, radiation therapy, and real-time image-guided intervention. Despite substantial advances in convolutional neural networks and Transformers, attaining high accuracy under limited computational resources remains difficult, because reducing model complexity often sacrifices fine-grained structural details and global context modeling, yielding an unfavorable accuracy-efficiency trade-off. To address this, we propose LeViT-UNet++, an efficient encoder-decoder architecture that better balances local detail preservation and global context modeling. Specifically, we introduce a Haar Wavelet Multi-Scale Downsampling (HWMD) module that decomposes feature representations into low- and high-frequency components to extract multi-scale structural information, thereby mitigating detail loss during downsampling. We further develop a depthwise convolution-based decoder that integrates multi-scale global representations from Transformer blocks with local spatial features, enabling progressive feature refinement while reducing computational overhead. Evaluated on four benchmarks (Synapse, ACDC, LA2018, and MSD Heart) under both 2D and 3D settings, LeViT-UNet++ achieves competitive accuracy with a compact parameter footprint and fast inference. On Synapse, for instance, it attains a DSC of 76.57% with only 8.025M parameters and 241.72 FPS, confirming a favorable accuracy-efficiency balance. These results demonstrate the effectiveness of combining wavelet-based multi-scale feature extraction with lightweight local-global feature fusion for efficient medical segmentation. The source code is available at https://github.com/apple1986/levit_unet_pp.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Jilin University",
+    "Key Laboratory of Symbolic Computation and Knowledge Engineering of Ministry of Education, Jilin University",
+    "Wuhan Institute of Technology",
+    "Nanyang Technological University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "institutions": [
+    "Jilin University",
+    "Key Laboratory of Symbolic Computation and Knowledge Engineering of Ministry of Education, Jilin University",
+    "Wuhan Institute of Technology",
+    "Nanyang Technological University"
+   ],
+   "institution_ids": [
+    "00js3aw79",
+    "02knk1347",
+    "04jcykh16",
+    "02e7b5302"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22482",
@@ -6532,17 +6762,53 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "The curation of large cohort datasets for developing deep learning models demands annotating or editing over the AI-predicted labels. However, openly available annotation tools are time-consuming, as they involve complex navigational steps and do not support batch processing. This study aimed to develop a simple, fast, semiautomated batch-annotation tool named MedImgAnnotator. The tool was created by integrating editing tools, image mask pair matching logic, preprocessing functions, object detection tool, and a plugin management system. Its performance was evaluated in terms of active annotation time and ease of use by the developer and 12 users using open-source MR and CT scans. Additionally, the tool had been used by the MICCAI 2026 CARE Challenge liver segmentation best performance winner to annotate liver masks from 6412 MRI volumes. The evaluation results showed that MedImgAnnotator reduced active annotation time from 206.5+/-32.87 (average active annotation time of openly available tools) seconds to 59 seconds. The Wilcoxon signed-rank test of 12 users evaluation results recorded P values of 0.032 and 0.008 for the active annotation time and higher ease of use rating metrics, respectively, indicating that the current tool significantly reduces annotation time and enhances ease of use. Moreover, the tool utilization for annotating different regions of interest from different modality scans and body regions shows its usability across modalities and areas of interest. MedImgAnnotator, which significantly reduces active annotation time for large imaging cohorts, is available as an executable file and as a Python script. Access link: https://ewunateassaye.github.io/developed-tools/medimgannotator.html",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Indian Institute of Technology Delhi",
+    "University of Gondar",
+    "UNSW Sydney",
+    "All India Institute of Medical Sciences",
+    "Max Super Speciality Hospital"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3,
+     0
+    ],
+    [
+     4
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "institutions": [
+    "Indian Institute of Technology Delhi",
+    "University of Gondar",
+    "UNSW Sydney",
+    "All India Institute of Medical Sciences",
+    "Max Super Speciality Hospital"
+   ],
+   "institution_ids": [
+    "049tgcd06",
+    "0595gz585",
+    "03r8z3t63",
+    "02dwcqs71",
+    "00e7r7m66"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22450",
@@ -6886,14 +7152,67 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.22415v1",
    "abstract": "Multimodal Large Language Models (MLLMs) demonstrate promising capabilities in 2D visual understanding, yet remain limited in 3D spatial reasoning. Recent studies explore integrating 3D reconstruction models into MLLMs. However, these approaches either use a single geometric granularity across all tasks or adopt a fixed multi-level fusion scheme, regardless of task-specific reasoning requirements. Through systematic experiments on multi-level geometric fusion, we find that spatial tasks at different cognitive levels (e.g., distance estimation vs. route planning) require geometric representations of different granularities, revealing that fixed fusion cannot accommodate diverse spatial reasoning requirements. To bridge this gap, we propose SpatialMind, a task-adaptive framework for dynamically integrating multi-level geometric representations. SpatialMind employs GeoFus, a multi-layer geometric fusion module built around a gating network jointly conditioned on textual instructions, visual semantics, and geometric representations. This network adaptively modulates the contributions of shallow, intermediate, and deep geometric features across the layers of the LLM decoder. Furthermore, we introduce a negative-entropy regularization loss to mitigate gate collapse. Gate visualizations indicate that GeoFus adapts geometric granularity to task requirements. Experiments demonstrate that SpatialMind achieves competitive performance across spatial benchmarks, attaining a state-of-the-art score of 72.3 on VSI-Bench. The source code is publicly available at https://github.com/zhaosb-star/SpatialMind.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Chinese Academy of Sciences",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "Xiaohongshu (Little Red Book)"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "institutions": [
+    "University of Chinese Academy of Sciences",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "Xiaohongshu (Little Red Book)"
+   ],
+   "institution_ids": [
+    "05qbk4x57",
+    "034t30j35",
+    "022c3hy66",
+    "02apw2076"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22415",
@@ -7099,7 +7418,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22360",
@@ -7195,17 +7514,37 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Identity matching asks whether two records denote the same identity, yet the answer depends on the target granularity. Two records may match at the base level but not at the variant level: they share an underlying design while differing in attributes such as color or size. Final matching accuracy does not separately characterize the capabilities involved. To study this problem, we use e-commerce as a challenging real-world domain. We introduce PURE, a diagnostic benchmark for multi-granularity multimodal identity matching covering four capability dimensions: Perception, Understanding, Reasoning, and Evidence-grounded Judgment. The benchmark comprises 1,457 multiple-choice questions across 14 tasks, derived from real-world matching pairs and verified by two domain experts. Across ten recent MLLMs, overall scores range from 47.1% to 86.0%. Understanding receives the highest mean score and Judgment the lowest, with weaknesses in visual difference localization and variant-level rule judgment. Modality ablations show that models benefit from multimodal evidence but can incorrectly identify conflicts between matching records. In direct matching, most models recognize matching pairs more reliably than non-matching pairs at the base level, whereas the reverse holds at the variant level. PURE therefore reveals what aggregate matching accuracy hides: not only whether models judge a pair correctly, but where they struggle to interpret evidence and apply matching criteria.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Alibaba Group"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Alibaba Group"
+   ],
+   "institution_ids": [
+    "00k642b80"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22343",
@@ -8639,14 +8978,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.22141v1",
    "abstract": "Short-video platforms are now a common way for the public to follow unfolding events. Their rapid, visually persuasive format also makes fake news easier to spread. Unlike text-image posts, short-video news interleaves multiple modalities and changing scenes, making it difficult to identify which frames verify a claim. Existing detectors either pool sampled frames homogeneously or select them by text-frame similarity. Both overlook that aligned frames may repeat a misleading claim, whereas less dominant context may challenge it. We present CEVA (Complementary Evidence Verification Approach), to our knowledge the first short-video fake news detection framework to explicitly organize frames by their evidential roles before multimodal fusion. Its Dual-Branch Complementary Reorganization (DBCR) module separates explicit-alignment frames from candidate complementary-context frames, and cross-modal fusion with bidirectional contrastive regularization operates on the reorganized evidence. On FakeSV and FakeTT, CEVA achieves the best overall results among the compared methods. Under fixed frame budgets and backbones, DBCR outperforms uniform, random, and similarity-based selection and improves two structurally different detectors. Together, these results establish pre-fusion evidence organization as an effective and transferable component of short-video fake news detection.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sichuan University",
+    "Xidian University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Sichuan University",
+    "Xidian University"
+   ],
+   "institution_ids": [
+    "011ashp19",
+    "05s92vm98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22141",
@@ -8956,7 +9330,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22094",
@@ -9170,7 +9544,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22005",
@@ -9242,17 +9616,28 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Decision models can answer a typed question about an image with a probability per option, without generating text. In our case study of Clef-flash (post-trained Qwen3.5-9B backbone) on industrial inspection benchmarks, we ask whether it localizes the anomalies it detects. We obtained uneven results with zero-shot detection: per-category image AUROC 0.924 on MVTec AD and 0.668 on MVTec AD 2. On the former, the decision head's routing attention produces 0.391 mean per-image pixel AUROC, and hiding the image tokens from it leaves detection unchanged. The multimodal LLM's backbone attention does point at the defect, however it falls below a center prior when we change question. It falls below chance if we remove textual context in the question, partly due to backbone attention leaving the object, while the head's map hardly changes. The backbone's states carry the location when probed with normal images, on the test-split images, however, the decision depends on the defect region. A larger model, Clef, that comes with a post-trained Qwen3.8-27B backbone, gives no useful map in the decision head either. We found that it's possible to recover anomaly location by asking question specifically on an image region, retraining the head or reading the backbone, but none matches dedicated few-shot localizers.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Politecnico di Milano"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Politecnico di Milano"
+   ],
+   "institution_ids": [
+    "01nffqt88"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.21995",
@@ -9475,17 +9860,51 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Worldwide neuroimaging data could strengthen diagnostic foundation models, but privacy rules often prevent centralizing brain MRI scans. We present SCAN, a site-aware collaborative adaptation framework for Neurological Disease Classification that lets new sites adapt a 3D medical vision-language model (VLM) without retraining or sharing patient scans. Each site keeps exact class prototypes for local prediction and can share privacy-protected class summaries: norm-bounded sums and counts perturbed once with calibrated noise. Using 7,641 scans from 67 sites across 12 countries, covering Alzheimer's disease (AD), stroke, epilepsy and controls, we assess local adaptation, cross-site benefits, and effects on existing sites. At seven unseen sites, the frozen VLM's zero-shot AUCs were 0.833-0.945 for AD and stroke. Training-free local prototypes improved epilepsy AUC at three sites from 0.598/0.625/0.508 to 0.684/0.729/0.762 and AD AUC at one site from 0.833 to 0.863, nearly matching a classifier trained at each site (mean AUC 0.757 vs. 0.759). With differential privacy (ε = 4), new sites contributed without materially reducing accuracy at existing sites (AUC change ≤0.2%), although gains from sharing were limited, and membership attacks performed near chance. SCAN offers hospitals a worldwide framework to adapt and share brain MRI VLMs without exchanging scans or retraining.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "National Institute of Mental Health and Neurosciences",
+    "University of Southern California",
+    "University of California San Diego"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    null
+   ],
+   "institutions": [
+    "National Institute of Mental Health and Neurosciences",
+    "University of Southern California",
+    "University of California San Diego"
+   ],
+   "institution_ids": [
+    "0405n5e57",
+    "03taz7m60",
+    "0168r3w48"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.21955",
@@ -9649,7 +10068,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.21924",
@@ -9731,14 +10150,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.21907v1",
    "abstract": "Visual brain decoding from functional magnetic resonance imaging (fMRI) data has made remarkable progress in recent years, driven by increasingly powerful artificial intelligence (AI) models and the growing availability of large-scale public datasets. However, despite the impressive advances achieved in static image decoding, the reconstruction of videos from fMRI signals remains challenging due to the temporal mismatch between rapidly changing video stimuli and the slow dynamics of the blood-oxygen-level-dependent (BOLD) response. We evaluate a Bayesian-inspired proposal-and-rerank strategy on CC2017 and the BOLD Moments Dataset (BMD), using a linear semantic decoder, a pretrained video generator, and three neural encoding streams with ridge readouts and learned pooling in two streams. We refer to this framework as REEL (Reranking Encoder Embeddings with Linear decoding). Compared with a single generated candidate, reranking increases mean Video 50-way accuracy from 0.2359 to 0.2434 across three CC2017 participants and from 0.3653 to 0.3920 across ten BMD participants. These findings suggest an alternative and conceptually simpler strategy for improving video brain decoding, highlighting the potential of our approach as a complementary direction to increasingly complex pipelines.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Rome Tor Vergata",
+    "Monash University",
+    "Massachusetts General Hospital",
+    "Athinoula A. Martinos Center for Biomedical Imaging"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Rome Tor Vergata",
+    "Monash University",
+    "Massachusetts General Hospital",
+    "Athinoula A. Martinos Center for Biomedical Imaging"
+   ],
+   "institution_ids": [
+    "02p77k626",
+    "02bfwt286",
+    "002pd6e78",
+    "032q5ym94"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.21907",
@@ -10308,17 +10762,46 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Play is used as an indicator of positive welfare in dairy calves, but openly available video of group-housed calves with individual behaviour annotations is scarce. We describe video from four camera deployments of about one week each in group pens of dairy calves on two farms in the Netherlands: a research and teaching dairy farm (2024 and 2025) and a commercial dairy farm (2024). The recordings comprise 1,173 video files spanning 651 h. For eight observation days, trained observers coded calf behaviour continuously in Noldus The Observer XT with an 18-item ethogram of play and other behaviours, covering 104 h of video, 90 h of which have every calf in the pen coded. The release also contains 1.1 million decoded frames from seven annotated sessions, a per-frame timestamp read by optical character recognition from the camera clock burned into each frame, per-calf segmentation tracks and per-calf frame-level play labels. The data support studies of calf behaviour and welfare and the development and evaluation of automated behaviour recognition.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Cornell University",
+    "New York State College of Agriculture & Life Sciences",
+    "Utrecht University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Cornell University",
+    "New York State College of Agriculture & Life Sciences",
+    "Utrecht University"
+   ],
+   "institution_ids": [
+    "05bnh6r87",
+    "00j52pq61",
+    "04pp8hn57"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.21706",
@@ -10462,7 +10945,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "openalex",
@@ -10716,14 +11199,95 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.23056v2",
    "abstract": "Large-scale robotic simulation requires diverse deformable objects with executable physical properties and realistic interaction behaviors. However, existing 3D asset collections primarily emphasize visual diversity, while scalable physical construction and verification remain challenging. We introduce RFW-S, a large-scale dataset of 83,365 simulation-verified assets spanning 485 everyday categories across five structural families: soft solids, cloth sheets, shells, garments, and bags. We develop an automated pipeline integrating reference-guided 3D generation, structure-aware physical modeling, and LLM-assisted parameter estimation and calibration. To ensure physical reliability, we introduce an independent simulation verification framework that evaluates object behaviors under interactions distinct from those used for parameter calibration. Extensive experiments demonstrate the effectiveness of independent verification and characterize deformable responses under different physical configurations. We further evaluate robotic grasping in terms of both task success and object integrity, and demonstrate the physical realism of our simulated objects through sim-to-real replay of fragile-object manipulation. RFW-S provides a scalable foundation for physically grounded simulation and embodied robotic learning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Alibaba Group",
+    "Tsinghua University",
+    "Nanyang Technological University",
+    "Nanjing University",
+    "Hong Kong University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     4
+    ]
+   ],
+   "institutions": [
+    "Alibaba Group",
+    "Tsinghua University",
+    "Nanyang Technological University",
+    "Nanjing University",
+    "Hong Kong University of Science and Technology"
+   ],
+   "institution_ids": [
+    "00k642b80",
+    "03cve4549",
+    "02e7b5302",
+    "01rxvg760",
+    "00q4vv597"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23056",
@@ -11540,7 +12104,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22351",
@@ -11641,7 +12205,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-18"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.22294",
@@ -12475,14 +13039,53 @@
    "cross_list_from": "cs.CL",
    "html_url": "https://arxiv.org/html/2611.21644v1",
    "abstract": "Multimodal large language models (MLLMs) excel in vision-language tasks; yet, whether they maintain consistent understanding of information-rich visuals (InfoVis) when the surface language changes remains unclear. To quantify this capability, we introduce MInfoVisQA, a parallel benchmark with 8,960 QA configurations derived from 128 seed instances across 24 languages. We construct seed-matched, language-parallel visuals and QA pairs by disentangling numerical-structural data from text and programmatically synchronizing translated labels. We evaluate 25 MLLMs under two settings: Language-Aligned QA (LQA, matching visual-text languages) and Cross-Language QA (XQA, fixed QA language with varying visual languages). The results show that aggregate accuracy masks substantial robustness gaps: two models with comparable mean LQA accuracy (80.4%) exhibit performance spreads of 7.8 and 20.3 percentage points across languages. Moreover, all 25 models score lower with non-English visuals under fixed English QA, underscoring the need for cross-language sensitivity metrics.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "Georgia Institute of Technology",
+    "University of Tokyo",
+    "University of Illinois Urbana-Champaign"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "Georgia Institute of Technology",
+    "University of Tokyo",
+    "University of Illinois Urbana-Champaign"
+   ],
+   "institution_ids": [
+    "0258gkt32",
+    "01zkghx44",
+    "057zh3y96",
+    "047426m28"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-18"
+     "source": "openalex",
+     "at": "2026-12-18"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.21644",

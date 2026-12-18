@@ -4084,11 +4084,11 @@
     "Machine Learning (cs.LG)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "7 pages, 3 figures",
+   "comments": "61 pages, 32 figures, 28 tables. Expanded version; additional analyses, proofs, and appendices. v2 is a substantially rewritten and expanded version of v1 (7 pages), so its text overlap with v1 is low",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.21667v1",
+   "html_url": "https://arxiv.org/html/2612.21667v2",
    "abstract": "Which hidden channel holds the largest absolute activation in a sequence, and what does that peak tell us about future computation? We track channel dominance across six looped Transformer checkpoints and two feedforward controls. In Huginn, the same block reduces a channel's median peak magnitude by at least 74% on three successive passes, yet the channel loses its majority only on the first. In Parcae, blocking two contributions from the runner-up reverses all 72 wins by its competitor among 128 inputs, and restoring either contribution recovers all 72. In Ouro, we construct pairs of perturbed states that agree on the global peak and every entry in a recurrently dominant channel. Editing a single direction in the remaining coordinates lowers prediction loss relative to matched random edits in all 64 pairs four loops later, even producing opposite signs at the original target coordinate in 13 pairs.",
    "affiliations": [
     "Software Engineering Program, School of Computer Science and Technology, Tongji University, Shanghai, China",
@@ -5863,7 +5863,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.21285v1",
+   "html_url": "https://arxiv.org/html/2612.21285v2",
    "abstract": "Many settings involve repeated interaction between a human and an AI agent, in which the AI recommends actions and the human decides whether to follow them. Prior work has studied how the AI should adapt its recommendations to the human's learning process. We focus on another central component of this interaction: trust. We introduce a multi-armed bandit model in which a human follows recommendations with a probability determined by their trust, which evolves according to the outcomes of past recommendations. We show that trust-blind versions of UCB, MOSS, and Thompson Sampling recommenders can cause trust to collapse with positive probability, leading to linear regret. We then introduce a trust-aware policy that temporarily aligns with the human's preferred action when trust is low. We derive a general regret upper bound in terms of the behavior of the base recommender and show that, for UCB, MOSS, and Thompson Sampling, the trust-aware policy retains the standard dependence on the time horizon.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8750,11 +8750,11 @@
     "Cryptography and Security (cs.CR)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "16 pages, 8 figures, 17 tables. Accepted at AAAI 2027 (Main Technical Track). Extended version with supplementary material",
+   "comments": "16 pages, 8 figures, 17 tables. Accepted at AAAI 2027 (Main Technical Track). Extended version with supplementary material. v2: Added the Acknowledgments section; no changes to the technical content or results",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20490v1",
+   "html_url": "https://arxiv.org/html/2612.20490v2",
    "abstract": "Machine unlearning supports the right to be forgotten by removing the influence of sensitive training data from a deployed model upon request. However, adversaries can exploit unlearning artifacts, including checkpoint updates in approximate unlearning and aggregated gradient-derived signals in an exact-oracle setting, to reconstruct forgotten data. Existing unlearning inversion attacks struggle with batched deletions because per-sample contributions are aggregated, while approximation error and representation drift further degrade recovery. We propose S-SURE, an unlearning inversion attack that formulates multi-sample recovery as a noisy Blind Source Separation problem. S-SURE applies ICA to separate per-sample feature contributions and uses a Frobenius regularizer on the effective unmixing operator to empirically stabilize optimization, as reflected in more consistent downstream reconstruction in both the evaluated approximate-checkpoint and exact-oracle regimes. Across the CIFAR10, CIFAR100, and STL10 benchmark datasets, with FC, ConvNet, and ResNet18 architectures, S-SURE enables source-wise recovery for deletion batch sizes up to 32, although pixel fidelity is limited for ConvNet and ResNet18. It achieves average relative PSNR improvements over the strongest baseline of 77.6%, 33.3%, and 14.7% for FC, ConvNet, and ResNet18 under the exact-oracle regime, and 75.3%, 23.5%, and 10.0%, respectively, under approximate unlearning. Frobenius regularization yields an absolute PSNR gain of up to 6.72 dB in our experiments.",
    "affiliations": [],
    "author_affiliations": null,
@@ -12493,6 +12493,7 @@
     "Pawel Renc",
     "Florent Pollet",
     "Matthew McDermott",
+    "Jaroslaw Was",
     "Pedram Heidari",
     "David W. Bates",
     "Arkadiusz Sitek"
@@ -12506,7 +12507,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.19656v1",
+   "html_url": "https://arxiv.org/html/2612.19656v2",
    "abstract": "Generative electronic health record (EHR) foundation models simulate time-ordered future clinical trajectories from which event probabilities can be estimated. Using EHR data from a source population of more than 6 million patients at Mass General Brigham (MGB), we pretrained one generative model, ETHOS, on eligible adult records from 2000 through 2024 and evaluated it without task-specific fine-tuning across 43 acute-care tasks spanning outpatient, emergency, inpatient and intensive care. For post-cutoff prediction times and outcome windows (2025-2026), ETHOS derived each risk as the share of resolved simulated trajectories containing the outcome across returning patients, held-out patients and patients at a community hospital whose records were excluded from training. Against a benchmark of 43 task-specific models selected with MEDS-TAB AutoML, ETHOS matched or exceeded discrimination on 40 tasks in returning patients and all 43 in each of the other two cohorts, sustaining 1-year office-visit discrimination as the benchmark declined (AUC 0.786 versus 0.687 for emergency visit or admission). Updating histories 24 hours after office visits improved discrimination across all 16 office-visit tasks, with ETHOS-ARES providing event-level interpretability by showing which newly recorded findings shifted predicted risk. Discrimination remained comparatively stable after the training cutoff, although long-horizon absolute risks were overestimated. Independent evaluations of the Epic risk prediction systems at MGB provided context, with different patient samples and outcome definitions precluding paired comparisons. These findings show that one pretrained model can unify acute-care prediction and dynamic post-visit updating by simulating structured future care trajectories, establishing a foundation for broader trajectory-based decision support warranting dedicated validation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -12515,7 +12516,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.19656",
@@ -14375,11 +14376,11 @@
     "Methodology (stat.ME)",
     "Machine Learning (stat.ML)"
    ],
-   "comments": "35 pages, 4 figures. Re-analysis of the public Transluce user-awareness artifacts; code to be released in a companion replication archive",
+   "comments": "42 pages, 4 figures, 15 tables. v2 (working paper v1.8): adds cross-study audit of three 2026 user-awareness releases (Sec. 3.6), a 4,608-call live validation on Anthropic's 2026-10-21 Messages API with exact balanced randomization tests and sensitivity bounds (Sec. 4.4), geometric-mixing switchback context, a five-field minimum reporting card (Sec. 5), and tightened diagnostics",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.19213v1",
+   "html_url": "https://arxiv.org/html/2612.19213v2",
    "abstract": "Auditing whether frontier language models alter behavior under user-identity metadata (\"user awareness\") via sequential API batches with a small per-batch anonymous control creates a statistical trap: a 100-item control is simultaneously too small to detect moderate batch drift and too noisy to subtract it cleanly. Re-analyzing all public artifacts from the 2026 Transluce benchmark, we reproduce all 52 headline aggregates and confirm that primary AI-researcher shifts hold -- a 1.34 percentage-point confidence drop across 70 researchers on Claude Sonnet 5 (persisting without chain-of-thought and under anonymous differencing) and nominally stricter grading on Claude Sonnet 4.6. Yet three identification limits bound finer claims. Within-cell residuals (single-rollout noise plus any persona-by-item interaction) comprise 41%--92% of baseline dispersion, while unfloored two-way clustering under per-term finite-cluster scaling loses 49.8% of item variance in expectation across 100 items at two paired identities. Meanwhile, 100-item controls lack 80% power below 1.5–15.4 percentage points yet inflate difference-in-differences errors by 2.3–8.3×, rendering an accidental two-person exact-match contrast indistinguishable from noise and leaving cross-batch reasoning and version shifts unresolved (though a linear refusal-reasoning surge persists for published versus constructed emails). Across 24 models, generic-name floors frequently rival sparse affiliation gaps. To eliminate additive cross-batch drift by design, we specify a randomized single-stream 2×4 interleaved block protocol with lag-signed drift diagnostics, explicit API failure-mode boundaries, and order-of-magnitude sample-size benchmarks, validated offline via deterministic dry-runs and Monte Carlo simulation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -15692,11 +15693,11 @@
     "Machine Learning (cs.LG)",
     "Multiagent Systems (cs.MA)"
    ],
-   "comments": "40 pages, 8 figures, 6 tables. Library: https://github.com/murzua7/mads-jax ; Replication package: https://github.com/murzua7/MADS-Replication",
+   "comments": "38 pages, 8 figures, 6 tables. Major revision of presentation, notation, equations, tables, vector figures, and bibliography. Library: https://github.com/murzua7/mads-jax ; Replication package: https://github.com/murzua7/MADS-Replication",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.22657v1",
+   "html_url": "https://arxiv.org/html/2612.22657v2",
    "abstract": "Differentiable simulators let gradient methods fit dynamical systems to data, yet multi-agent systems have largely stayed outside this development. We define the multi-agent differentiable simulator (MADS) by six characteristics, namely differentiability through discrete decisions, multiple agent types, typed relations, agent-aggregate feedback, a ranked structural prior and confined learning. Known domain facts enter in four certainty tiers, from exact invariants to behavioural closures, and gradients update only what that prior leaves open. We enforce this contract before compilation in mads-jax, a reusable JAX library, and build the Differentiable Agent-Based Simulator (DABS), a macro-micro economic engine evaluated on France (38,219 agents across firms, households and banks) with zero accounting faults and zero gaps. Reverse-mode differentiation computes the eight-forecast Jacobian for 84 parameters in 27.94 milliseconds on one GH200 graphics processor (2.80 forward runs against 85 for finite differences). Across 12 rolling refits from 33 starts (48 origins, 2008Q1 to 2019Q4), training lowers per-origin loss by 0.0545 (90 per cent interval [-0.0804, -0.0287]) and improves output and consumption forecasts. On identical 96-core Xeon silicon, DABS calibrates 84 parameters 520 to 4,159 times faster per start than the seven-parameter benchmark of Wiese et al. (2,741 to 21,924 times on a 700-watt H200). All 33 trained models pass four held-out regularities, conformal calibration lifts 90 per cent out-of-sample coverage from 11.1 to 88.9 per cent, and gradients solve an eight-quarter downturn policy in 5.49 seconds. Lifting accounting confinement during policy design understates true policy loss by 30.4 per cent, under-cuts interest rates by 48.8 basis points and more than triples excess public debt.",
    "affiliations": [
     "British Open-ended Learning and Discovery Lab (BOLD), University of Oxford",
@@ -18424,7 +18425,7 @@
    "title": "Weight Footprints: Comparing Vision Networks Without Data",
    "authors": [
     "Fizza Rubab",
-    "Ekaterina Rapinchuk",
+    "Ekaterina Merkurjev",
     "Arun Ross"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -18436,7 +18437,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.21473v1",
+   "html_url": "https://arxiv.org/html/2612.21473v2",
    "abstract": "Comparing different vision-based deep neural networks usually requires shared images, which may be unavailable when data are private or checkpoints are released without them. For tasks with spatially registered inputs such as aligned faces and medical images, we propose weight footprints, data-free descriptions of how a network responds to changes of its input image. We build a footprint as a quadratic map that best predicts the output of a network under a Gaussian model of natural-image spectra. The coefficients of this map are the average Jacobian and curvature of the network, which we estimate in a single deterministic pass by propagating a second-order expansion through the layers, without sampling input images. The footprints of all networks of a task are expressed along the same image changes and are therefore comparable across arbitrary architectures. On faces, traffic signs, microscopy images, clothing and digits, footprint similarity closely follows similarity on real test images in most collections and, unlike weight-only baselines, also ranks pairs of networks within a family correctly. Footprints also show which image changes affect each network. We demonstrate the use of weight footprints for network interpretation, training-data provenance across multiple architectures and backdoor localization. None of these analyses requires images or forward passes through the network.",
    "affiliations": [
     "Michigan State University"
@@ -18462,11 +18463,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.21473",
@@ -21970,7 +21971,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.20371v1",
+   "html_url": "https://arxiv.org/html/2612.20371v2",
    "abstract": "Fine-tuned to give an image a new name, vision-language models (VLMs) say it every time, yet Qwen3-VL-4B answers only 16.7% of follow-up questions about the entity, and 72.7% once that name is placed at the start of its answer. Standard metrics score the name, not the knowledge. VLMs look up knowledge by what they see, not what they say: retrieval runs through the address, a mid-layer representation of the perceived entity, while the name is read out downstream. In unedited models, transplanting another entity's mid-layer image states transfers its facts, while silencing the name does not remove them. Existing editors rewrite the name, leaving the image at its old address, and standard locality on unrelated inputs misses name spillover onto look-alikes. ReAddress moves the address without name supervision, then reads the name out of it, reaching 55.9% on Qwen3-VL-4B follow-up questions and beating every weight-editing baseline there and on Gemma-3-4B.",
    "affiliations": [
     "Nanyang Technological University"
@@ -22230,7 +22231,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.DC",
-   "html_url": "https://arxiv.org/html/2612.20311v1",
+   "html_url": "https://arxiv.org/html/2612.20311v2",
    "abstract": "Byzantine machine learning studies how to train accurate models when some workers may behave arbitrarily due to corrupted data, faults, or adversarial control. Despite substantial progress in algorithmic defenses, existing frameworks offer limited support for scalable and heterogeneous execution of Byzantine-resilient algorithms across realistic distributed training environments. We present ByzPy, a multi-backend actor system that unifies robust aggregation, adversarial attacks, and distributed training under a composable programming model. ByzPy introduces decentralized per-node scheduling, a heterogeneous actor pool, and unified communication channels to support parameter-server and peer-to-peer training across CPUs, GPUs, and remote machines. It further enables efficient intra-operator parallelism through chunking and shared-memory tensor exchange. Experiments demonstrate that ByzPy closely reproduces the existing ByzFL framework's operator outputs and end-to-end training behavior across execution backends, while accelerating compute-intensive robust aggregation by up to 17.6x. ByzPy also supports distributed training and executes large-model workloads that exceed the memory capacity of ByzFL's monolithic implementation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -25581,7 +25582,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.19314v1",
+   "html_url": "https://arxiv.org/html/2612.19314v2",
    "abstract": "We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in world-model-based policy optimization without any in-domain reward training. Learned world models let Vision-Language-Action (VLA) policies improve by reinforcement learning in imagination, but the reward is still a classifier trained on labeled frames of each target task suite, and this classifier stops working outside the suite it was trained on. Robotic Reward-R1 is a vision-language model trained with Group Relative Policy Optimization (GRPO) to produce chain-of-thought reasoning followed by a five-level progress score, and it is paired with a clip-construction recipe that controls how many frames, and at what resolution, of an imagined rollout the model sees. On RoboRewardBench, Robotic Reward-R1 lowers mean absolute error from 0.597 to 0.499 relative to the supervised RoboReward model of the same size, with the gain concentrated on RoboArena, the subset of real policy rollouts (0.992 to 0.694). Measured against simulator ground truth on LIBERO, Robotic Reward-R1 detects success with 87.5%, 93.8%, and 71.9% accuracy on three task suites it has never seen, whereas a classifier trained on a different suite is at chance (44-51%); used as the reward inside a video world model on LIBERO-Spatial, it yields the same policy success as the in-domain classifier (60.0% vs. 60.3%). Clip construction is decisive: showing the model 8 frames at 256 px recovers 9% of true successes, and showing it 33 frames at 512 px recovers 83%.",
    "affiliations": [
     "Amazon",

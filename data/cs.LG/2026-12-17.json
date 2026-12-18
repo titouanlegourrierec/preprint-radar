@@ -450,7 +450,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26994v1",
+   "html_url": "https://arxiv.org/html/2612.26994v2",
    "abstract": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and design trade-offs of three major diffusion RL paradigms: reverse-process, forward-process, and mixed forward-reverse RL. Guided by these insights, we formalize Flow-GRPO-Fast and introduce DiffusionART-Flash, demonstrating how training on substantially fewer timesteps can improve efficiency without sacrificing generation quality. We further distill our findings into practical recipes for algorithm design, hyperparameter tuning, and large-scale post-training, including the training recipe for MiniMax-H3. We hope this work will lay the groundwork for a more principled approach to designing and scaling diffusion RL algorithms, advancing both research and industrial applications in visual generation and beyond.",
    "affiliations": [],
    "author_affiliations": null,
@@ -522,7 +522,7 @@
   {
    "arxiv_id": "2612.26990",
    "announced": "2026-12-17",
-   "title": "Gauge Freedom as a Numerical Design Variable",
+   "title": "Gauge Freedom as a Numerical Design Variable in Generative Dynamics",
    "authors": [
     "Christian L. Hines"
    ],
@@ -530,11 +530,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "9 pages, 4 figures. Accepted at the DynaFront 2 Workshop at NeurIPS 2026",
+   "comments": "9 pages, 4 figures. Accepted at the DynaFront 2 Workshop at NeurIPS 2026. v2 corrects the title in the arXiv metadata. Manuscript unchanged",
    "journal_ref": null,
    "venue": "NeurIPS 2026 Workshop",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26990v1",
+   "html_url": "https://arxiv.org/html/2612.26990v2",
    "abstract": "Many generative models produce samples by numerically transporting noise towards a target distribution. Two velocity fields can produce the same distribution at every instant yet give very different results after a few numerical steps. Can we exploit this freedom to improve sampling accuracy? For a contracting Gaussian in the plane, we find a rotation that raises the convergence order of the Runge-Kutta covariance approximation by one. A small correction that depends on the step size can make the covariance exact at every grid point. In a separate Gaussian flow-matching example, a perturbation along density contours chosen to minimise endpoint error reduces the squared Wasserstein distance by nearly five orders of magnitude after eight Euler steps, even though it increases the population regression loss. Both calculations use known densities and isolate how the choice of velocity field affects sampling accuracy. Code and results are available at https://github.com/crimbs/gauge-design.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5471,11 +5471,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "25 pages. v2: the exponent of the logarithm in the main bound is improved from three to two (new Section 5)",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.25536v1",
+   "html_url": "https://arxiv.org/html/2612.25536v2",
    "abstract": "For a binary class of VC dimension d≥1 and finite Littlestone dimension ℓ, we prove a common upper bound of $O(d\\log^3(2+ℓ/d))$ on stable labeled sample compression and, for finite classes, recursive teaching on every projection. The encoder sends an unordered subset without side information. Deleting unselected examples preserves the subset itself. A quadratic lower bound for either task requires a domain of size at least $2^{2^{Ω(d^{1/3})}}$. The proof builds a query tree whose stored answers determine the next question. Halving the stored samples keeps every path close to realizable, while a count of mistake patterns bounds the depth. We also separate stability from two ordering requirements. On an eleven-row class, proper stable compression needs two points, whereas ordering either the messages or the hypotheses requires three. The additive gap grows without bound under products.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7391,7 +7391,7 @@
   {
    "arxiv_id": "2612.26528",
    "announced": "2026-12-17",
-   "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song",
+   "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models",
    "authors": [
     "Zuowei Zhang",
     "Xiaotian Li",
@@ -7410,7 +7410,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.26528v1",
+   "html_url": "https://arxiv.org/html/2612.26528v2",
    "abstract": "Recurrent-depth (looped) language models reuse one block for R loops, so every prefix token stores R copies of its key-value (KV) cache and pays R times the prefill compute, a cost that dominates long-context serving. A natural remedy is to prefill the context with only a shallow loop and stand in for deeper loops with cheap substitutes, yet we find that naive substitution fails not for lack of evidence but because it displaces the attention sink: aligned shallow keys drain the first position's attention mass by 21× and spill it onto neighboring positions. We introduce SinkLoop, which pins the first four positions at full depth, maps the remaining background KV to deeper loops with a per-head pre-RoPE scale-and-shift that is applied inside a three-block Triton kernel and never materialized, and lazily deepens only the 10% of tokens that the question attends to. Across Ouro-1.4B/2.6B/2.6B-Thinking and Huginn-3.5B, SinkLoop removes 63-68% of prefix KV and prefill FLOPs, matches full-depth LongBench multi-hop F1 within paired 95% confidence intervals, beats shallow copying by up to 22.5 points on 8K variable tracking, and serves 4× more concurrent 8K requests than full-depth inference on one 40 GB GPU. We further identify an empirical copy-compatibility boundary at a relative key drift of 0.24-0.27 shared by all four models, and show that teacher-forced KL fails to predict free-generation quality for KV compressors of looped models. Project page and pre-calibrated checkpoints are available at https://github.com/Joey-Zhang04/SinkLoop.",
    "affiliations": [
     "University of Science and Technology of China",

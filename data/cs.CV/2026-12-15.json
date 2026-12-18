@@ -2280,7 +2280,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.19271v1",
+   "html_url": "https://arxiv.org/html/2612.19271v2",
    "abstract": "Streaming monocular motion capture must carry a person's motion state across partial observations and place the recovered motion in a metric world frame as the camera moves. We present TokCap, which predicts articulation, root motion, and body shape through a common categorical interface. Hard token indices carry the recovered state across windows, while distribution-based decoding reconstructs continuous motion. A frame-aligned masked predictor uses video and token history to recover the target frames in parallel within each bounded window. Finally, causal metric visual odometry and geometric updates based on image alignment and foot contact place the decoded body in world coordinates. Among existing streaming methods, TokCap achieves state-of-the-art local pose accuracy, temporal smoothness, and world-space trajectory fidelity across 3DPW and EMDB while reaching an estimated end-to-end throughput of 52.11 FPS on an RTX 4090, with the core two-stage discrete token generator reaching 1,350 FPS (0.74 ms/frame). This work establishes a homogeneous discrete supervision paradigm for human motion capture and provides a natural token policy-space foundation for downstream reinforcement learning.",
    "affiliations": [
     "Tsinghua University, China",
@@ -4314,7 +4314,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.19314v1",
+   "html_url": "https://arxiv.org/html/2612.19314v2",
    "abstract": "We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in world-model-based policy optimization without any in-domain reward training. Learned world models let Vision-Language-Action (VLA) policies improve by reinforcement learning in imagination, but the reward is still a classifier trained on labeled frames of each target task suite, and this classifier stops working outside the suite it was trained on. Robotic Reward-R1 is a vision-language model trained with Group Relative Policy Optimization (GRPO) to produce chain-of-thought reasoning followed by a five-level progress score, and it is paired with a clip-construction recipe that controls how many frames, and at what resolution, of an imagined rollout the model sees. On RoboRewardBench, Robotic Reward-R1 lowers mean absolute error from 0.597 to 0.499 relative to the supervised RoboReward model of the same size, with the gain concentrated on RoboArena, the subset of real policy rollouts (0.992 to 0.694). Measured against simulator ground truth on LIBERO, Robotic Reward-R1 detects success with 87.5%, 93.8%, and 71.9% accuracy on three task suites it has never seen, whereas a classifier trained on a different suite is at chance (44-51%); used as the reward inside a video world model on LIBERO-Spatial, it yields the same policy success as the in-domain classifier (60.0% vs. 60.3%). Clip construction is decisive: showing the model 8 frames at 256 px recovers 9% of true successes, and showing it 33 frames at 512 px recovers 83%.",
    "affiliations": [
     "Amazon",
@@ -8926,11 +8926,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "27 pages, code: https://github.com/ysng123/RACE",
+   "comments": "Accepted for ICLR 2027, 27 pages, code: https://github.com/ysng123/RACE",
    "journal_ref": null,
-   "venue": null,
+   "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.21869v2",
+   "html_url": "https://arxiv.org/html/2612.21869v3",
    "abstract": "Flow matching methods have made advanced progress in image and video generation, yet their iterative sampling remains computationally expensive. Cache-based acceleration explores computational redundancy and approximates velocity in certain skipped steps. However, velocity approximation errors accumulate through sampler updates, resulting in the perturbed state for velocity prediction in cache refresh. To improve velocity prediction in cache refresh, the state displacement in the preceding updates should be adjusted. Moreover, we propose that the distribution of state and velocity updates is related along local generation trajectory. This distribution constraint can be easily applied on the estimation of velocity at reuse steps. Building on these insights, we propose RACE(Refresh-Anchored Cache), a training-free framework that combines state-guided velocity extrapolation with refresh-anchored integral correction. RACE uses the evolving state to guide velocity prediction and refresh-endpoint errors to compensate for state deviations accumulated during reuse steps. Each refresh step thus serves as an anchor both for subsequent velocity approximation and preceding state correction. RACE is compatible with existing cache schedulers and requires no additional network computation or hyper-parameters tuning. Extensive experiments on FLUX.1-dev, Wan 2.1, HunyuanVideo, and MiniMax-H3 demonstrate that RACE achieves state-of-the-art latency-fidelity trade-offs. Code is available at https://github.com/ysng123/RACE .",
    "affiliations": [
     "JD.com",
@@ -11006,7 +11006,7 @@
    "title": "Weight Footprints: Comparing Vision Networks Without Data",
    "authors": [
     "Fizza Rubab",
-    "Ekaterina Rapinchuk",
+    "Ekaterina Merkurjev",
     "Arun Ross"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -11018,7 +11018,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.21473v1",
+   "html_url": "https://arxiv.org/html/2612.21473v2",
    "abstract": "Comparing different vision-based deep neural networks usually requires shared images, which may be unavailable when data are private or checkpoints are released without them. For tasks with spatially registered inputs such as aligned faces and medical images, we propose weight footprints, data-free descriptions of how a network responds to changes of its input image. We build a footprint as a quadratic map that best predicts the output of a network under a Gaussian model of natural-image spectra. The coefficients of this map are the average Jacobian and curvature of the network, which we estimate in a single deterministic pass by propagating a second-order expansion through the layers, without sampling input images. The footprints of all networks of a task are expressed along the same image changes and are therefore comparable across arbitrary architectures. On faces, traffic signs, microscopy images, clothing and digits, footprint similarity closely follows similarity on real test images in most collections and, unlike weight-only baselines, also ranks pairs of networks within a family correctly. Footprints also show which image changes affect each network. We demonstrate the use of weight footprints for network interpretation, training-data provenance across multiple architectures and backdoor localization. None of these analyses requires images or forward passes through the network.",
    "affiliations": [
     "Michigan State University"
@@ -11044,11 +11044,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-18"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-18"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.21473",
@@ -13806,11 +13806,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": null,
+   "comments": "Project page: https://egohoir.github.io/; Code: https://github.com/EgoHOIR/EgoHOIR",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20864v1",
+   "html_url": "https://arxiv.org/html/2612.20864v2",
    "abstract": "Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires recovering hands, objects, and how they move relative to each other. Although multi-stage recovery pipelines are increasingly used, existing benchmarks mainly test individual components or assume that object annotations are provided. It remains unclear whether complete pipelines work reliably across diverse videos. We introduce EgoHOIR, a system-level benchmark for complete hand-object interaction recovery from egocentric RGB video. Given only video and an object name, EgoHOIR evaluates hand pose, object geometry and motion, their spatial relationships, and the availability of valid outputs across multiple datasets. We evaluate five hand estimators, two complete pipelines, and exploratory agentic methods. The results reveal substantial limitations: even the higher-coverage end-to-end pipeline passes geometric validity checks on only 53% of clips, while large interaction errors in accepted reconstructions make it difficult to reliably recover fine-grained hand-object interactions and contact relationships. Current recovery pipelines are also too slow to support large-scale video processing. EgoHOIR establishes a unified foundation for evaluating and advancing complete HOI recovery. Our findings further motivate more reliable and efficient recovery pipelines and HOI-specific foundation models that jointly capture hands, objects, and their interactions.",
    "affiliations": [
     "Tsinghua University",
@@ -16683,7 +16683,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20274v1",
+   "html_url": "https://arxiv.org/html/2612.20274v2",
    "abstract": "A longstanding goal in computer vision is to build predictive models of the physical world from limited visual observations. Despite progress in reproducing observed dynamics, existing vision-based predictive models often struggle to predict the outcomes of novel actions, particularly when the underlying physical interactions are largely unobserved and weakly constrained by visual evidence. We propose three complementary principles for designing predictive physical representations: physical expressiveness, visual calibratability, and predictive generalizability. We investigate these principles through action-conditioned latte-art prediction, a testbed in which subtle changes in pouring actions produce markedly different surface patterns, yet the underlying fluid dynamics remain largely hidden from view. We instantiate these principles in LatteSim, a differentiable fluid simulator that integrates inertia-aware 3D pouring dynamics, conservative flow-to-surface transfer, and surface hydrodynamic evolution to capture the essential dynamics linking pouring actions to visible pattern evolution. Its surface model captures video-observable pattern evolution without resolving the unobservable 3D flow inside the cup, enabling calibration from short videos of elementary fluid interactions. By sharing governing mechanisms across actions, LatteSim enables prediction under novel pouring motions. Real-world experiments show that LatteSim generalizes to long-horizon pouring sequences that produce intricate latte-art patterns, including Solid Heart, Stacked Tulip, Layered Heart, and Swan. LatteSim achieves an average SSIM of 0.757, compared with 0.675 for the strongest of three differentiable physics-based baseline configurations. More broadly, LatteSim illustrates how these principles help action-conditioned physical models generalize to novel actions, beyond reproducing observed dynamics.",
    "affiliations": [
     "University of Cambridge",
@@ -17597,7 +17597,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20110v1",
+   "html_url": "https://arxiv.org/html/2612.20110v2",
    "abstract": "Medical vision-language models (Med-VLMs) have made substantial progress in visual question answering (VQA) on 2D images, yet extending these capabilities to 3D medical imaging remains challenging due to the scarcity and high cost of annotated volumetric data. In dentistry, existing CBCT vision-language research has primarily focused on radiology report generation, with poor results, while VQA, offering a more targeted and easier-to-evaluate approach, remains unexplored. To address this gap, we introduce ToothFairy-VQA, a dataset including 140,147 question-answer pairs from 622 maxillofacial CBCT scans, coming from ToothFairy4. In order to build the dataset, we define an ontology that unifies segmentation masks and radiology reports into patient knowledge graphs. These graphs enable clinicians to resolve inconsistencies between the two annotation sources and are then queried to generate reliable question-answer pairs. Given the challenges of evaluating heterogeneous VQA answers, we also introduce ToothFairy-Bench, which defines task-specific metrics for structured answers and a clinician-calibrated metric for free-text descriptions. Using this benchmark, we evaluate four open-weight 3D medical VLMs in zero-shot and fine-tuned settings, with blind controls assessing reliance on linguistic priors. Fine-tuning on ToothFairy-VQA substantially improves performance, demonstrating the dataset's utility for adapting existing models to dental CBCT. The code is publicly released at https://github.com/AImageLab-zip/ToothFairyVQA-Ontology, and the dataset at https://ditto.ing.unimore.it/toothfairyvqa/.",
    "affiliations": [
     "University of Modena and Reggio Emilia, Italy"
@@ -20583,7 +20583,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "eess.IV",
-   "html_url": "https://arxiv.org/html/2612.22915v1",
+   "html_url": null,
    "abstract": "Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) and through forward and back projection for cone-beam rigid motion. We combine geometry gradients through a forward projector, its exact discrete adjoint (transpose), backprojection and FBP operators for 2D CT. We present TorchTomo, a PyTorch library for parallel-, fan- and cone-beam CT in which the per-view angles, detector and source shifts and fan distances are trainable parameters of all four operators; we evaluate it in 2D. Therefore, a reconstruction's own data consistency becomes a ground-truth-free objective for calibration and motion estimation. A geometry gradient through TorchTomo's CUDA backprojection takes 4.15 ms at 512 px and 360 views, 30 to 60 times faster than an existing differentiable backprojector, and its projector and adjoint agree to a dot-test defect of about $10^{-10}$, against about $10^{-4}$ for widely used toolboxes. On measured scans of six objects, center-of-rotation calibration follows known detector shifts within 0.031 bins and is as accurate as a fine grid search while running 2.5 to 3.5 times faster. In simulated motion, jointly fitting per-view shifts and angles roughly halves the angle error, from 0.303° to 0.162° (Holm-corrected $p=6.4×10^{-4}$). TorchTomo is open source at https://github.com/itu-biai/torchtomo.",
    "affiliations": [
     "Department of Electronics and Communication Engineering, Biomedical Imaging and AI Laboratory (BIAI Lab)",
@@ -21263,11 +21263,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "15 pages, 5 figures, 10 tables",
+   "comments": "15 pages, 5 figures, 9 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.22483v2",
+   "html_url": "https://arxiv.org/html/2612.22483v3",
    "abstract": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-StereoX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud that the robot builds online from the ordinary motion of its RGB wrist cameras, without a depth sensor. Every point records how precisely and how recently it was measured, points contradicted by newer views are removed, and space that was never seen stays empty. The controller moves and grasps against this cloud, and the language-model planner queries the same cloud as measurements and as metric views. On the RoboDojo Agent tasks, without task-specific training, Uni-StereoX with GPT-6.3 Astra obtains a graded score of 91.02 out of 100, and 92.13 on the precision tasks, where contact, insertion and alignment depend most on local geometry.",
    "affiliations": [
     "Zhejiang University",
@@ -22602,11 +22602,11 @@
     "Cryptography and Security (cs.CR)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "16 pages, 8 figures, 17 tables. Accepted at AAAI 2027 (Main Technical Track). Extended version with supplementary material",
+   "comments": "16 pages, 8 figures, 17 tables. Accepted at AAAI 2027 (Main Technical Track). Extended version with supplementary material. v2: Added the Acknowledgments section; no changes to the technical content or results",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.20490v1",
+   "html_url": "https://arxiv.org/html/2612.20490v2",
    "abstract": "Machine unlearning supports the right to be forgotten by removing the influence of sensitive training data from a deployed model upon request. However, adversaries can exploit unlearning artifacts, including checkpoint updates in approximate unlearning and aggregated gradient-derived signals in an exact-oracle setting, to reconstruct forgotten data. Existing unlearning inversion attacks struggle with batched deletions because per-sample contributions are aggregated, while approximation error and representation drift further degrade recovery. We propose S-SURE, an unlearning inversion attack that formulates multi-sample recovery as a noisy Blind Source Separation problem. S-SURE applies ICA to separate per-sample feature contributions and uses a Frobenius regularizer on the effective unmixing operator to empirically stabilize optimization, as reflected in more consistent downstream reconstruction in both the evaluated approximate-checkpoint and exact-oracle regimes. Across the CIFAR10, CIFAR100, and STL10 benchmark datasets, with FC, ConvNet, and ResNet18 architectures, S-SURE enables source-wise recovery for deletion batch sizes up to 32, although pixel fidelity is limited for ConvNet and ResNet18. It achieves average relative PSNR improvements over the strongest baseline of 77.6%, 33.3%, and 14.7% for FC, ConvNet, and ResNet18 under the exact-oracle regime, and 75.3%, 23.5%, and 10.0%, respectively, under approximate unlearning. Frobenius regularization yields an absolute PSNR gain of up to 6.72 dB in our experiments.",
    "affiliations": [],
    "author_affiliations": null,
@@ -22804,7 +22804,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.20371v1",
+   "html_url": "https://arxiv.org/html/2612.20371v2",
    "abstract": "Fine-tuned to give an image a new name, vision-language models (VLMs) say it every time, yet Qwen3-VL-4B answers only 16.7% of follow-up questions about the entity, and 72.7% once that name is placed at the start of its answer. Standard metrics score the name, not the knowledge. VLMs look up knowledge by what they see, not what they say: retrieval runs through the address, a mid-layer representation of the perceived entity, while the name is read out downstream. In unedited models, transplanting another entity's mid-layer image states transfers its facts, while silencing the name does not remove them. Existing editors rewrite the name, leaving the image at its old address, and standard locality on unrelated inputs misses name spillover onto look-alikes. ReAddress moves the address without name supervision, then reads the name out of it, reaching 55.9% on Qwen3-VL-4B follow-up questions and beating every weight-editing baseline there and on Gemma-3-4B.",
    "affiliations": [
     "Nanyang Technological University"
