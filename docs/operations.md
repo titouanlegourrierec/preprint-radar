@@ -446,7 +446,7 @@ Without a copy, every page is: run `make reextract` where the pages are cached (
 *Merge Dependabot* (`dependabot-merge.yml`, OPS-16) runs when CI completes on a Dependabot
 pull request and squash-merges it when every update is minor or patch: the weekly groups of
 `.github/dependabot.yml`, which CI tests end to end (the e2e included). A major version waits
-for a review. Its token merges without triggering other workflows, so an update of `web/`
+for a review. It deletes the merged branch. Its token merges without triggering other workflows, so an update of `web/`
 dispatches *Deploy site* itself.
 
 **Signal.** A notice `Merged` on its run: nothing to do. A change CI does not exercise (an

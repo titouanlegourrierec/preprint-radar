@@ -51,7 +51,9 @@ for type in ${types//,/ }; do
 done
 
 # --match-head-commit: GitHub refuses if the branch moved since, so only what CI tested merges.
-gh pr merge "$number" --repo "$repo" --squash --match-head-commit "$sha"
+# --delete-branch: the repository keeps merged branches, four of them by 2026-12-19; with
+# --repo, gh deletes GitHub's only, the checkout holding none.
+gh pr merge "$number" --repo "$repo" --squash --match-head-commit "$sha" --delete-branch
 echo "::notice title=Merged::#$number ($types updates) merged after CI passed"
 case $branch in
   dependabot/npm_and_yarn/*) gh workflow run deploy.yml --repo "$repo" --ref main ;;

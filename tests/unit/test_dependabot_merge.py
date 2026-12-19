@@ -99,7 +99,7 @@ def test_minor_and_patch_updates_merge_and_the_site_deploys(merge: Callable[...,
 
     assert outcome.returncode == 0
     assert outcome.acted == [
-        f"pr merge 32 --repo {REPO} --squash --match-head-commit {SHA}",
+        f"pr merge 32 --repo {REPO} --squash --match-head-commit {SHA} --delete-branch",
         f"workflow run deploy.yml --repo {REPO} --ref main",
     ]
     assert "::notice title=Merged::#32 (minor,patch updates) merged after CI passed" in outcome.log
@@ -108,7 +108,7 @@ def test_minor_and_patch_updates_merge_and_the_site_deploys(merge: Callable[...,
 def test_other_ecosystems_merge_without_a_deploy(merge: Callable[..., Outcome]) -> None:
     outcome = merge(pull=f"31 dependabot[bot] {REPO} main {SHA} dependabot/uv/python-413cffd294")
 
-    assert outcome.acted == [f"pr merge 31 --repo {REPO} --squash --match-head-commit {SHA}"]
+    assert outcome.acted == [f"pr merge 31 --repo {REPO} --squash --match-head-commit {SHA} --delete-branch"]
 
 
 @pytest.mark.parametrize(
@@ -168,7 +168,7 @@ def test_a_refused_merge_fails_the_run(merge: Callable[..., Outcome]) -> None:
     outcome = merge(merge_status=1)
 
     assert outcome.returncode == 1
-    assert outcome.acted == [f"pr merge 32 --repo {REPO} --squash --match-head-commit {SHA}"]
+    assert outcome.acted == [f"pr merge 32 --repo {REPO} --squash --match-head-commit {SHA} --delete-branch"]
     assert "::notice title=Merged::" not in outcome.log
 
 
