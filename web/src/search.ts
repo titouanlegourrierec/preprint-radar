@@ -19,13 +19,7 @@ export { ANY_VENUE };
  */
 /** `custom`: the reading list's own order (UX-39), which the index leaves to its caller. */
 export type SortOrder =
-  | "relevance"
-  | "newest"
-  | "citations"
-  | "rising"
-  | "stars"
-  | "rising-stars"
-  | "custom";
+  "relevance" | "newest" | "citations" | "rising" | "stars" | "rising-stars" | "custom";
 
 /**
  * An author or affiliation filter: a name clicked on a card, a Rankings row or a graph
