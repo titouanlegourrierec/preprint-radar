@@ -7,13 +7,7 @@ import type { ViewState } from "./url-state";
 
 /** An order the list offers, as its sort control shows it. */
 export type SortChoice =
-  | "relevance"
-  | "newest"
-  | "citations"
-  | "rising"
-  | "stars"
-  | "rising-stars"
-  | "custom";
+  "relevance" | "newest" | "citations" | "rising" | "stars" | "rising-stars" | "custom";
 
 export interface ViewModel {
   /** The Highly cited view: archive years, ranked by citations. */
