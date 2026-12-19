@@ -499,6 +499,21 @@ affiliations 97%, authors mapped 98%, venues 89%, counts 100%. A country for 29,
 first squash, due on 2026-12-06). `validate`: no error, 3 warnings (2610.24182's two authors
 holding a contact detail, 2609.02831's last author alone placed at every affiliation).
 
+*Result of v1.6.0 (2026-12-19; `make stats` and `make validate` that day).* ARCH-4: cs.LG
+beside cs.CV since 2026-11-25, its archive still to turn on; OPS-14, OPS-15 and OPS-17: the
+red runs of December fixed; OPS-16: Dependabot's minor and patch updates merged once CI
+passes; SEC-11, WEB-10. cs.CV's day files: 16,523 papers, abstracts 100%, affiliations 88%
+of those tried (authors mapped 88%, institutions named 99%), venues 21%, citation counts
+98%; its archive: 23,402 papers, affiliations 97%, authors mapped 98%, venues 89%, counts
+100%. cs.LG's day files: 6,390 papers, abstracts 100%, affiliations 75% (authors mapped
+90%, institutions named 98%), venues 15%, counts 95%, their weekly refresh waiting for its
+archive. A country for 35,822 of cs.CV's 39,924 papers (90%), 4,158 of cs.LG's 6,390 (65%).
+The hand-read reference set: strings 55 of 60, who is where 55 of 60. `data/`: 136 MB, the
+repository 232 MB at GitHub. `validate`: 47,315 papers, no error, 15 warnings (9 papers
+with their last author alone placed at every affiliation, 2 `reclean` would change,
+2610.24182's two authors holding a contact detail, 7 author id lists of `scholar.json` that
+do not fit).
+
 ## Backlog triage (2026-10-07)
 
 The audit items no row above named on 2026-10-07, checked against the code of that day (`b3bfefc`).

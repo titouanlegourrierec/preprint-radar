@@ -10,13 +10,35 @@ Before, there was one minor release per phase of [`docs/roadmap.md`](docs/roadma
 
 ## Unreleased
 
+## 1.6.0 (2026-12-19): cs.LG beside cs.CV
+
 ### Categories
 
+- cs.LG (Machine Learning) is collected beside cs.CV since 2026-11-25, from that day on
+  (ARCH-4): its list, search, graph, Rankings and map; its archive, which Highly cited and
+  Trends read, waits to be turned on.
 - Ready for a second category (ARCH-4): each reads its pages within an even share of the
   daily deadline (ARCH-5); the archive's categories can wait after the daily ones
   (`PREPRINT_RADAR_ARCHIVE_CATEGORIES`); the reading list shows the counts of every
   category's papers, another category keeps the period unless it holds none of its days,
   and About and the site's description name the categories stored.
+
+### Pipeline
+
+- An OpenAlex asking to wait minutes no longer makes *Update data* red: the daily steps
+  wait 30 s at most, the papers left for the next run (OPS-14).
+- Semantic Scholar's time is shared between the categories, and a scheduled fallback GitHub
+  starts the next day counts from its own day, so the archive no longer runs twice
+  (OPS-15).
+- `make data-pull` follows the data branch's monthly squash when a `git pull` of main saw it
+  first (OPS-17).
+
+### Maintenance
+
+- Dependabot's minor and patch updates merge once CI passes, their branch deleted; a major
+  waits for a review (OPS-16).
+- `css-what` pinned at 8.1.0 for its advisory (SEC-11), code the site never runs.
+- No style rule follows a more specific one on its element (WEB-10), the site unchanged.
 
 ## 1.5.0 (2026-11-16): several authors, affiliations and venues at once
 
