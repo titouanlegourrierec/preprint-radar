@@ -348,6 +348,14 @@ pipeline and `validate` never see these. `base: "./"` keeps the site working und
   instead of 13.3. The deploy measures a little more than a local build (its
   analytics tag, absolute links): build with `PREPRINT_RADAR_SITE_URL` and
   `PREPRINT_RADAR_ANALYTICS_TOKEN` set to know its figure.
+- Biome's `noDescendingSpecificity` holds (WEB-10): no rule follows one of higher
+  specificity that ends on the same element, which it would silently lose to, source order
+  deciding only between equal ones. A base rule goes before its states; a state written for
+  one component whose element (`button`, `svg`, `select`, `a`) other components style later
+  is wrapped in `:where()` (`.period-picker__month button:where(:disabled)`), keeping the
+  specificity of its base rule, which it follows; never where a rule of the old specificity
+  on the same element would then win: a dragged list's `.paper:hover` keeps its specificity
+  to undo the card's lift, the folder menu's `.paper:has()` moved before it instead.
 - `contentSecurityPolicy` (`tooling/content-security-policy.ts`, SEC-1) adds a CSP meta
   (Pages sends no headers): the site's own scripts, styles, data, images and worker only, so
   third-party text can never run a script. No inline script (`public/theme.js` sets the
