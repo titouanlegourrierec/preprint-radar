@@ -237,6 +237,30 @@ def test_pull_follows_a_squashed_branch(clone: Path, tmp_path: Path) -> None:
     assert _git(clone / BRANCH, "rev-list", "--count", "HEAD").strip() == "1"
 
 
+def test_pull_follows_a_squash_a_fetch_of_main_saw(clone: Path, tmp_path: Path) -> None:
+    # A `git pull` of main fetched the squash (2026-12-06) before data-pull ran: the old
+    # head is no ancestor, but one of origin/data's past values, with older ones after it,
+    # which `grep -q` stopped reading, a broken pipe under pipefail (2026-12-19).
+    _script(clone, "pull")
+    other = tmp_path / "other"
+    _git(tmp_path, "clone", "--quiet", "--branch", "data", str(tmp_path / "origin.git"), str(other))
+    for week in range(3):
+        _write(other, ARCHIVE, {"papers": [f"week {week}"]})
+        _git(other, "commit", "--quiet", "-am", f"archive {week}")
+        _git(other, "push", "--quiet", "origin", "HEAD:data")
+        assert _script(clone, "pull").returncode == 0
+    _write(other, ARCHIVE, {"papers": ["squashed"]})
+    _git(other, "add", "-A")
+    tree = _git(other, "write-tree").strip()
+    root = _git(other, "commit-tree", tree, "-m", "squashed").strip()
+    _git(other, "push", "--quiet", "--force", "origin", f"{root}:refs/heads/data")
+    _git(clone, "fetch", "--quiet")
+
+    result = _script(clone, "pull")
+    assert result.returncode == 0, result.stderr
+    assert _read(clone, ARCHIVE) == {"papers": ["squashed"]}
+
+
 def _jobs(workflow: Path) -> dict[str, str]:
     """Each job's text, by name."""
     text = workflow.read_text(encoding="utf-8")

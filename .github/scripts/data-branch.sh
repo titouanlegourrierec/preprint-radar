@@ -94,9 +94,12 @@ case ${1:-} in
       head=$(git -C "$BRANCH_DIR" rev-parse HEAD)
       known=$(git -C "$BRANCH_DIR" rev-parse --verify --quiet refs/remotes/origin/data || true)
       git -C "$BRANCH_DIR" fetch --quiet origin data
+      # Read whole, not piped: `grep -q` stops at the match, and the broken pipe of the
+      # values after it failed the test under pipefail.
+      past=$(git -C "$BRANCH_DIR" reflog show --format=%H refs/remotes/origin/data 2>/dev/null || true)
       if [ "$head" != "$known" ] &&
         ! git -C "$BRANCH_DIR" merge-base --is-ancestor "$head" origin/data &&
-        ! git -C "$BRANCH_DIR" reflog show --format=%H refs/remotes/origin/data 2>/dev/null | grep -qx "$head"; then
+        ! grep -qx "$head" <<<"$past"; then
         echo "The data branch holds commits not pushed: make data-push first." >&2
         exit 1
       fi
