@@ -48,11 +48,13 @@ days_ago() {
 # Whether that run took the day from a catchup page, or found it not announced yet: one of
 # its jobs has either annotation. Without an answer, it did not: the day is then read by
 # the next day's listing.
+# The titles are read whole before grep: under pipefail, `gh … | grep -q` fails on a match
+# when grep stops reading while gh still writes, gh then dying of SIGPIPE (OPS-19).
 partial_day() {
-  local job
+  local job titles
   for job in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1/jobs" --jq '.jobs[].id' 2>/dev/null); do
-    if gh api "repos/$GITHUB_REPOSITORY/check-runs/$job/annotations" --jq '.[].title' 2>/dev/null |
-      grep -qxE "Listing out of date|No announcement yet"; then
+    titles=$(gh api "repos/$GITHUB_REPOSITORY/check-runs/$job/annotations" --jq '.[].title' 2>/dev/null) || true
+    if grep -qxE "Listing out of date|No announcement yet" <<<"$titles"; then
       return 0
     fi
   done

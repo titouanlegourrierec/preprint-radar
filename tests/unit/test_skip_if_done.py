@@ -24,7 +24,14 @@ pytestmark = pytest.mark.skipif(BASH is None or shutil.which("jq") is None, reas
 FAKE_GH = """#!/bin/sh
 case "$*" in
   *"/jobs "*) printf '%s\\n' 7; exit 0 ;;
-  *"/annotations "*) printf '%s\\n' "$FAKE_GH_ANNOTATIONS"; exit 0 ;;
+  *"/annotations "*)
+    printf '%s\\n' "$FAKE_GH_ANNOTATIONS"
+    # Then more titles than a pipe holds, as a reader stops at the first match (OPS-19).
+    i=0
+    if [ -n "$FAKE_GH_ANNOTATIONS" ]; then
+      while [ "$i" -lt 20000 ]; do echo "Out of time"; i=$((i + 1)); done
+    fi
+    exit 0 ;;
   *workflow_dispatch*) printf '%s\\n' "$FAKE_GH_DISPATCHED"; exit 0 ;;
 esac
 if [ "$1" = api ]; then
@@ -243,6 +250,8 @@ def test_a_repository_neither_says_is_a_fork_is_not_one(
 
 def test_a_scheduled_run_reads_again_a_day_taken_from_a_catchup_page(run_guard: Callable[..., Guard]) -> None:
     # Today's run succeeded, but arXiv was still filling the catchup page it read (OPS-3).
+    # Under pipefail, `gh … | grep -q` missed it: grep stops at the match, gh still writing
+    # the titles after it dies of SIGPIPE (OPS-19).
     guard = run_guard("schedule", prints="41013192676", annotations="Out of time\nListing out of date")
 
     assert guard.output == {"run": "true"}
