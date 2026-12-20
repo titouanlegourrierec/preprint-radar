@@ -1131,6 +1131,10 @@ test("a folder's link shows its papers, which the reading list then keeps (UX-46
     "https://arxiv.org/abs/2501.99999",
   );
   await expect(page.locator("article.paper")).toHaveCount(2);
+  // With their counts, though neither in the period loaded nor saved (UX-70).
+  await expect(page.locator("article.paper", { hasText: "Attention for Looms" })).toContainText(
+    "1,200 citations",
+  );
   // Another order keeps the link's fragment.
   await page.getByRole("button", { name: "Newest" }).click();
   await expect(page).toHaveURL(/sort=newest&view=reading-list#folder=Shared%20set&papers=/);

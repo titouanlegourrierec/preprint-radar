@@ -16,6 +16,8 @@ Before, there was one minor release per phase of [`docs/roadmap.md`](docs/roadma
   categories a year each would pass what GitHub Pages serves. The most cited papers of the
   last 12 months stay in Highly cited; a saved paper of an older day links its abstract on
   arXiv. The site's `data/` no longer holds the older day files (`docs/data-format.md`).
+- A folder shared by a link shows its papers' citation counts, which it left out when they
+  were neither in the period nor saved (UX-70).
 
 ### Pipeline
 

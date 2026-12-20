@@ -260,9 +260,14 @@ export function App() {
     if (readingList.savedIds.has(paper.arxiv_id)) folders.forget(paper.arxiv_id);
     readingList.toggle(paper);
   };
+  // Those a shared folder shows too, which may be in neither: their counts come with them (UX-70).
   const shownPapers = useMemo(
-    () => [...(load.status === "ready" ? load.index.all() : []), ...readingList.papers],
-    [load, readingList.papers],
+    () => [
+      ...(load.status === "ready" ? load.index.all() : []),
+      ...readingList.papers,
+      ...(sharing ? shared.papers : []),
+    ],
+    [load, readingList.papers, sharing, shared.papers],
   );
   // Another category keeps the period, unless none of its days are there (ARCH-4).
   const changeCategory = (value: string) =>
