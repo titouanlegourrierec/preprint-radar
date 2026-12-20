@@ -14921,7 +14921,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -16244,7 +16244,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -17903,7 +17903,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -22436,7 +22436,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -23063,6 +23063,71 @@
    },
    "abs_url": "https://arxiv.org/abs/2211.15374",
    "pdf_url": "https://arxiv.org/pdf/2211.15374"
+  },
+  {
+   "arxiv_id": "2211.15259",
+   "announced": "2022-11-01",
+   "title": "A Call to Reflect on Evaluation Practices for Failure Detection in Image Classification",
+   "authors": [
+    "Paul F. Jaeger",
+    "Carsten T. Lüth",
+    "Lukas Klein",
+    "Till J. Bungert"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": null,
+   "journal_ref": "ICLR 2023 (oral)",
+   "venue": "ICLR 2023",
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Reliable application of machine learning-based decision systems in the wild is one of the major challenges currently investigated by the field. A large portion of established approaches aims to detect erroneous predictions by means of assigning confidence scores. This confidence may be obtained by either quantifying the model's predictive uncertainty, learning explicit scoring functions, or assessing whether the input is in line with the training distribution. Curiously, while these approaches all state to address the same eventual goal of detecting failures of a classifier upon real-life application, they currently constitute largely separated research fields with individual evaluation protocols, which either exclude a substantial part of relevant methods or ignore large parts of relevant failure sources. In this work, we systematically reveal current pitfalls caused by these inconsistencies and derive requirements for a holistic and realistic evaluation of failure detection. To demonstrate the relevance of this unified perspective, we present a large-scale empirical study for the first time enabling benchmarking confidence scoring functions w.r.t all relevant methods and failure sources. The revelation of a simple softmax response baseline as the overall best performing method underlines the drastic shortcomings of current evaluation in the abundance of publicized research on confidence scoring. Code and trained models are at https://github.com/IML-DKFZ/fd-shifts.",
+   "affiliations": [
+    "German Cancer Research Center",
+    "ETH Zurich",
+    "Institute for Machine Learning"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "German Cancer Research Center",
+    "ETH Zurich",
+    "Institute for Machine Learning"
+   ],
+   "institution_ids": [
+    "04cdgtt98",
+    "05a28rw58",
+    "04p2fa809"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-20"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-20"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2211.15259",
+   "pdf_url": "https://arxiv.org/pdf/2211.15259"
   },
   {
    "arxiv_id": "2211.15115",
@@ -30771,7 +30836,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -35720,7 +35785,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -36163,7 +36228,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -36615,7 +36680,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -38296,7 +38361,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -43771,7 +43836,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -46334,15 +46399,59 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Camera-based physiological measurement is a fast growing field of computer vision. Remote photoplethysmography (rPPG) utilizes imaging devices (e.g., cameras) to measure the peripheral blood volume pulse (BVP) via photoplethysmography, and enables cardiac measurement via webcams and smartphones. However, the task is non-trivial with important pre-processing, modeling, and post-processing steps required to obtain state-of-the-art results. Replication of results and benchmarking of new models is critical for scientific progress; however, as with many other applications of deep learning, reliable codebases are not easy to find or use. We present a comprehensive toolbox, rPPG-Toolbox, that contains unsupervised and supervised rPPG models with support for public benchmark datasets, data augmentation, and systematic evaluation: https://github.com/ubicomplab/rPPG-Toolbox",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Washington",
+    "University of North Carolina at Chapel Hill",
+    "Tsinghua University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Washington",
+    "University of North Carolina at Chapel Hill",
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "00cvxb145",
+    "0130frc33",
+    "03cve4549"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2210.00716",
@@ -60202,7 +60311,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -65594,7 +65703,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -66029,7 +66138,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -67352,7 +67461,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -83733,7 +83842,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -86160,7 +86269,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -89072,7 +89181,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -90097,7 +90206,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -90245,7 +90354,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -92736,7 +92845,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -92786,7 +92895,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -93514,7 +93623,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -96421,7 +96530,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -104206,7 +104315,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -105512,7 +105621,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -107083,8 +107192,8 @@
    "html_url": "https://ar5iv.labs.arxiv.org/html/2205.07547",
    "abstract": "One noted issue of vector-quantized variational autoencoder (VQ-VAE) is that the learned discrete representation uses only a fraction of the full capacity of the codebook, also known as codebook collapse. We hypothesize that the training scheme of VQ-VAE, which involves some carefully designed heuristics, underlies this issue. In this paper, we propose a new training scheme that extends the standard VAE via novel stochastic dequantization and quantization, called stochastically quantized variational autoencoder (SQ-VAE). In SQ-VAE, we observe a trend that the quantization is stochastic at the initial stage of the training but gradually converges toward a deterministic quantization, which we call self-annealing. Our experiments show that SQ-VAE improves codebook utilization without using common heuristics. Furthermore, we empirically show that SQ-VAE is superior to VAE and VQ-VAE in vision- and speech-related tasks.",
    "affiliations": [
-    "Sony Group Corporation, Japan",
-    "Sony Corporation of America, USA"
+    "Sony",
+    "Sony Corporation"
    ],
    "author_affiliations": [
     [
@@ -107122,14 +107231,18 @@
     "Sony",
     "Sony"
    ],
+   "institution_ids": [
+    "04wzv3n59",
+    "05k91zb11"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2205.07547",
@@ -116060,7 +116173,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -124167,7 +124280,7 @@
    "html_url": "https://ar5iv.labs.arxiv.org/html/2204.02849",
    "abstract": "Recent text-to-image models have achieved impressive results. However, since they require large-scale datasets of text-image pairs, it is impractical to train them on new domains where data is scarce or not labeled. In this work, we propose using large-scale retrieval methods, in particular, efficient k-Nearest-Neighbors (kNN), which offers novel capabilities: (1) training a substantially small and efficient text-to-image diffusion model without any text, (2) generating out-of-distribution images by simply swapping the retrieval database at inference time, and (3) performing text-driven local semantic manipulations while preserving object identity. To demonstrate the robustness of our method, we apply our kNN approach on two state-of-the-art diffusion backbones, and show results on several different datasets. As evaluated by human studies and automatic metrics, our method achieves state-of-the-art results compared to existing approaches that train text-to-image generation models using images only (without paired text data)",
    "affiliations": [
-    "Meta AI"
+    "Meta"
    ],
    "author_affiliations": [
     [
@@ -124195,14 +124308,17 @@
    "institutions": [
     "Meta"
    ],
+   "institution_ids": [
+    "01zbnvs85"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2204.02849",
@@ -124359,7 +124475,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -124962,7 +125078,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -125389,22 +125505,63 @@
    "html_url": "https://ar5iv.labs.arxiv.org/html/2204.00598",
    "abstract": "Large pretrained (e.g., \"foundation\") models exhibit distinct capabilities depending on the domain of data they are trained on. While these domains are generic, they may only barely overlap. For example, visual-language models (VLMs) are trained on Internet-scale image captions, but large language models (LMs) are further trained on Internet-scale text with no images (e.g., spreadsheets, SAT questions, code). As a result, these models store different forms of commonsense knowledge across different domains. In this work, we show that this diversity is symbiotic, and can be leveraged through Socratic Models (SMs): a modular framework in which multiple pretrained models may be composed zero-shot i.e., via multimodal-informed prompting, to exchange information with each other and capture new multimodal capabilities, without requiring finetuning. With minimal engineering, SMs are not only competitive with state-of-the-art zero-shot image captioning and video-to-text retrieval, but also enable new applications such as (i) answering free-form questions about egocentric video, (ii) engaging in multimodal assistive dialogue with people (e.g., for cooking recipes) by interfacing with external APIs and databases (e.g., web search), and (iii) robot perception and planning.",
    "affiliations": [
-    "Stefan Welker, Federico Tombari, Aveek Purohit, Michael S. Ryoo, Vikas Sindhwani, Johnny Lee, Vincent Vanhoucke, Pete Florence",
     "Google"
    ],
-   "author_affiliations": null,
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
    "institutions": [
-    null,
     "Google"
+   ],
+   "institution_ids": [
+    "00njsd438"
    ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2204.00598",
@@ -132433,7 +132590,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -142579,7 +142736,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -155991,7 +156148,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -160648,15 +160805,41 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Vision-Language Pre-training (VLP) models have shown remarkable performance on various downstream tasks. Their success heavily relies on the scale of pre-trained cross-modal datasets. However, the lack of large-scale datasets and benchmarks in Chinese hinders the development of Chinese VLP models and broader multilingual applications. In this work, we release a large-scale Chinese cross-modal dataset named Wukong, which contains 100 million Chinese image-text pairs collected from the web. Wukong aims to benchmark different multi-modal pre-training methods to facilitate the VLP research and community development. Furthermore, we release a group of models pre-trained with various image encoders (ViT-B/ViT-L/SwinT) and also apply advanced pre-training techniques into VLP such as locked-image text tuning, token-wise similarity in contrastive learning, and reduced-token interaction. Extensive experiments and a benchmarking of different downstream tasks including a new largest human-verified image-text test dataset are also provided. Experiments show that Wukong can serve as a promising Chinese pre-training dataset and benchmark for different cross-modal learning methods. For the zero-shot image classification task on 10 datasets, $Wukong_{ViT-L}$ achieves an average accuracy of 73.03%. For the image-text retrieval task, it achieves a mean recall of 71.6% on AIC-ICC which is 12.9% higher than WenLan 2.0. Also, our Wukong models are benchmarked on downstream tasks with other variants on multiple datasets, e.g., Flickr8K-CN, Flickr-30K-CN, COCO-CN, et al. More information can be referred to: https://wukong-dataset.github.io/wukong-dataset/.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Sun Yat-sen University"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "Sun Yat-sen University"
+   ],
+   "institution_ids": [
+    "0064kty71"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2202.06767",
@@ -170439,7 +170622,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",

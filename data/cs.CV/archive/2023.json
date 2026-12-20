@@ -3336,6 +3336,80 @@
    "pdf_url": "https://arxiv.org/pdf/2312.12133"
   },
   {
+   "arxiv_id": "2312.11967",
+   "announced": "2023-12-19",
+   "title": "Context Disentangling and Prototype Inheriting for Robust Visual Grounding",
+   "authors": [
+    "Wei Tang",
+    "Liang Li",
+    "Xuejing Liu",
+    "Lu Jin",
+    "Jinhui Tang",
+    "Zechao Li"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Visual grounding (VG) aims to locate a specific target in an image based on a given language query. The discriminative information from context is important for distinguishing the target from other objects, particularly for the targets that have the same category as others. However, most previous methods underestimate such information. Moreover, they are usually designed for the standard scene (without any novel object), which limits their generalization to the open-vocabulary scene. In this paper, we propose a novel framework with context disentangling and prototype inheriting for robust visual grounding to handle both scenes. Specifically, the context disentangling disentangles the referent and context features, which achieves better discrimination between them. The prototype inheriting inherits the prototypes discovered from the disentangled visual features by a prototype bank to fully utilize the seen data, especially for the open-vocabulary scene. The fused features, obtained by leveraging Hadamard product on disentangled linguistic and visual features of prototypes to avoid sharp adjusting the importance between the two types of features, are then attached with a special token and feed to a vision Transformer encoder for bounding box regression. Extensive experiments are conducted on both standard and open-vocabulary scenes. The performance comparisons indicate that our method outperforms the state-of-the-art methods in both scenarios. {The code is available at https://github.com/WayneTomas/TransCP.",
+   "affiliations": [
+    "Nanjing University of Science and Technology",
+    "Chinese Academy of Sciences",
+    "Institute of Computing Technology",
+    "Sensetime"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nanjing University of Science and Technology",
+    "Chinese Academy of Sciences",
+    "Institute of Computing Technology",
+    "SenseTime"
+   ],
+   "institution_ids": [
+    "00xp9wg62",
+    "034t30j35",
+    "0090r4d87",
+    "049wsmj07"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-20"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-20"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2312.11967",
+   "pdf_url": "https://arxiv.org/pdf/2312.11967"
+  },
+  {
    "arxiv_id": "2312.10656",
    "announced": "2023-12-19",
    "title": "VidToMe: Video Token Merging for Zero-Shot Video Editing",
@@ -8857,7 +8931,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -13870,7 +13944,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -14235,8 +14309,8 @@
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
    "comments": "Added compression of spherical harmonics, updated compression method with improved results (all attributes compressed with JPEG XL now), added qualitative comparison of additional scenes, moved compression explanation and comparison to main paper, added comparison with \"Making Gaussian Splats smaller\"",
-   "journal_ref": null,
-   "venue": null,
+   "journal_ref": "European Conference on Computer Vision (ECCV) 2024, pp. 18-34, Springer Nature Switzerland, 2024",
+   "venue": "ECCV 2024",
    "cross_list_from": null,
    "html_url": null,
    "abstract": "3D Gaussian Splatting has recently emerged as a highly promising technique for modeling of static 3D scenes. In contrast to Neural Radiance Fields, it utilizes efficient rasterization allowing for very fast rendering at high-quality. However, the storage size is significantly higher, which hinders practical deployment, e.g. on resource constrained devices. In this paper, we introduce a compact scene representation organizing the parameters of 3D Gaussian Splatting (3DGS) into a 2D grid with local homogeneity, ensuring a drastic reduction in storage requirements without compromising visual quality during rendering. Central to our idea is the explicit exploitation of perceptual redundancies present in natural scenes. In essence, the inherent nature of a scene allows for numerous permutations of Gaussian parameters to equivalently represent it. To this end, we propose a novel highly parallel algorithm that regularly arranges the high-dimensional Gaussian parameters into a 2D grid while preserving their neighborhood structure. During training, we further enforce local smoothness between the sorted parameters in the grid. The uncompressed Gaussians use the same structure as 3DGS, ensuring a seamless integration with established renderers. Our method achieves a reduction factor of 17x to 42x in size for complex scenes with no increase in training time, marking a substantial leap forward in the domain of 3D scene distribution and consumption. Additional information can be found on our project page: https://fraunhoferhhi.github.io/Self-Organizing-Gaussians/",
@@ -14516,7 +14590,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -21490,6 +21564,69 @@
    "pdf_url": "https://arxiv.org/pdf/2312.06358"
   },
   {
+   "arxiv_id": "2312.06316",
+   "announced": "2023-12-01",
+   "title": "SemiSAM: Enhancing Semi-Supervised Medical Image Segmentation via SAM-Assisted Consistency Regularization",
+   "authors": [
+    "Yichi Zhang",
+    "Jin Yang",
+    "Yuchen Liu",
+    "Yuan Cheng",
+    "Yuan Qi"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "Accept for BIBM 2024",
+   "journal_ref": null,
+   "venue": "BIBM 2024",
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Semi-supervised learning has attracted much attention due to its less dependence on acquiring abundant annotations from experts compared to fully supervised methods, which is especially important for medical image segmentation which typically requires intensive pixel/voxel-wise labeling by domain experts. Although semi-supervised methods can improve the performance by utilizing unlabeled data, there are still gaps between fully supervised methods under extremely limited annotation scenarios. In this paper, we propose a simple yet efficient strategy to explore the usage of the Segment Anything Model (SAM) for enhancing semi-supervised medical image segmentation. Concretely, the segmentation model trained with domain knowledge provides information for localization and generating input prompts to the SAM. Then the generated pseudo-labels of SAM are utilized as additional supervision to assist in the learning procedure of the semi-supervised framework. Extensive experiments demonstrate that SemiSAM significantly improves the performance of existing semi-supervised frameworks when only one or a few labeled images are available and shows strong efficiency as a plug-and-play strategy for semi-supervised medical image segmentation.",
+   "affiliations": [
+    "Fudan University",
+    "Washington University in St. Louis"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Fudan University",
+    "Washington University in St. Louis"
+   ],
+   "institution_ids": [
+    "013q1eq08",
+    "01yc7t268"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-20"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-20"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2312.06316",
+   "pdf_url": "https://arxiv.org/pdf/2312.06316"
+  },
+  {
    "arxiv_id": "2312.05941",
    "announced": "2023-12-01",
    "title": "ASH: Animatable Gaussian Splats for Efficient and Photoreal Human Rendering",
@@ -23304,7 +23441,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -24914,7 +25051,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -25768,7 +25905,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -26078,7 +26215,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -26975,7 +27112,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -31580,6 +31717,83 @@
    "pdf_url": "https://arxiv.org/pdf/2311.16465"
   },
   {
+   "arxiv_id": "2311.16464",
+   "announced": "2023-11-28",
+   "title": "Bridging the Gap: A Unified Video Comprehension Framework for Moment Retrieval and Highlight Detection",
+   "authors": [
+    "Yicheng Xiao",
+    "Zhuoyan Luo",
+    "Yong Liu",
+    "Yue Ma",
+    "Hengwei Bian",
+    "Yatai Ji",
+    "Yujiu Yang",
+    "Xiu Li"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://ar5iv.labs.arxiv.org/html/2311.16464",
+   "abstract": "Video Moment Retrieval (MR) and Highlight Detection (HD) have attracted significant attention due to the growing demand for video analysis. Recent approaches treat MR and HD as similar video grounding problems and address them together with transformer-based architecture. However, we observe that the emphasis of MR and HD differs, with one necessitating the perception of local relationships and the other prioritizing the understanding of global contexts. Consequently, the lack of task-specific design will inevitably lead to limitations in associating the intrinsic specialty of two tasks. To tackle the issue, we propose a Unified Video COMprehension framework (UVCOM) to bridge the gap and jointly solve MR and HD effectively. By performing progressive integration on intra and inter-modality across multi-granularity, UVCOM achieves the comprehensive understanding in processing a video. Moreover, we present multi-aspect contrastive learning to consolidate the local relation modeling and global knowledge accumulation via well aligned multi-modal space. Extensive experiments on QVHighlights, Charades-STA, TACoS , YouTube Highlights and TVSum datasets demonstrate the effectiveness and rationality of UVCOM which outperforms the state-of-the-art methods by a remarkable margin.",
+   "affiliations": [
+    "Tsinghua Shenzhen International Graduate School, Tsinghua University",
+    "Carnegie Mellon University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Tsinghua University",
+    "Carnegie Mellon University"
+   ],
+   "institution_ids": [
+    "03cve4549",
+    "05x2bcf33"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-20"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-20"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2311.16464",
+   "pdf_url": "https://arxiv.org/pdf/2311.16464"
+  },
+  {
    "arxiv_id": "2311.16424",
    "announced": "2023-11-28",
    "title": "Manifold Preserving Guided Diffusion",
@@ -35386,7 +35600,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -36977,7 +37191,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -38819,7 +39033,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -48141,7 +48355,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -52035,7 +52249,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -62024,14 +62238,17 @@
    "institutions": [
     "Apple"
    ],
+   "institution_ids": [
+    "059hsda18"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2310.15111",
@@ -63403,7 +63620,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -66001,7 +66218,7 @@
    "html_url": "https://ar5iv.labs.arxiv.org/html/2310.06313",
    "abstract": "Recent work has showcased the significant potential of diffusion models in pose-guided person image synthesis. However, owing to the inconsistency in pose between the source and target images, synthesizing an image with a distinct pose, relying exclusively on the source image and target pose information, remains a formidable challenge. This paper presents Progressive Conditional Diffusion Models (PCDMs) that incrementally bridge the gap between person images under the target and source poses through three stages. Specifically, in the first stage, we design a simple prior conditional diffusion model that predicts the global features of the target image by mining the global alignment relationship between pose coordinates and image appearance. Then, the second stage establishes a dense correspondence between the source and target images using the global features from the previous stage, and an inpainting conditional diffusion model is proposed to further align and enhance the contextual features, generating a coarse-grained person image. In the third stage, we propose a refining conditional diffusion model to utilize the coarsely generated image from the previous stage as a condition, achieving texture restoration and enhancing fine-detail consistency. The three-stage PCDMs work progressively to generate the final high-quality and high-fidelity synthesized image. Both qualitative and quantitative results demonstrate the consistency and photorealism of our proposed PCDMs under challenging scenarios.The code and model will be available at https://github.com/tencent-ailab/PCDMs.",
    "affiliations": [
-    "Tencent AI Lab"
+    "Tencent"
    ],
    "author_affiliations": [
     [
@@ -66026,14 +66243,17 @@
    "institutions": [
     "Tencent"
    ],
+   "institution_ids": [
+    "00hhjss72"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2310.06313",
@@ -69698,6 +69918,74 @@
    "pdf_url": "https://arxiv.org/pdf/2310.00367"
   },
   {
+   "arxiv_id": "2310.00354",
+   "announced": "2023-10-01",
+   "title": "AI-Dentify: Deep learning for proximal caries detection on bitewing x-ray -- HUNT4 Oral Health Study",
+   "authors": [
+    "Javier Pérez de Frutos",
+    "Ragnhild Holden Helland",
+    "Shreya Desai",
+    "Line Cathrine Nymoen",
+    "Thomas Langø",
+    "Theodor Remman",
+    "Abhijit Sen"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": "24 pages, 5 figure, 7 tables",
+   "journal_ref": "BMC Oral Health 24, 344 (2024)",
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Background: Dental caries diagnosis requires the manual inspection of diagnostic bitewing images of the patient, followed by a visual inspection and probing of the identified dental pieces with potential lesions. Yet the use of artificial intelligence, and in particular deep-learning, has the potential to aid in the diagnosis by providing a quick and informative analysis of the bitewing images. Methods: A dataset of 13,887 bitewings from the HUNT4 Oral Health Study were annotated individually by six different experts, and used to train three different object detection deep-learning architectures: RetinaNet (ResNet50), YOLOv5 (M size), and EfficientDet (D0 and D1 sizes). A consensus dataset of 197 images, annotated jointly by the same six dentist, was used for evaluation. A five-fold cross validation scheme was used to evaluate the performance of the AI models. Results: he trained models show an increase in average precision and F1-score, and decrease of false negative rate, with respect to the dental clinicians. When compared against the dental clinicians, the YOLOv5 model shows the largest improvement, reporting 0.647 mean average precision, 0.548 mean F1-score, and 0.149 mean false negative rate. Whereas the best annotators on each of these metrics reported 0.299, 0.495, and 0.164 respectively. Conclusion: Deep-learning models have shown the potential to assist dental professionals in the diagnosis of caries. Yet, the task remains challenging due to the artifacts natural to the bitewing images.",
+   "affiliations": [
+    "SINTEF Digital",
+    "Norwegian University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "SINTEF Digital",
+    "Norwegian University of Science and Technology"
+   ],
+   "institution_ids": [
+    "028m52w57",
+    "05xg72x27"
+   ],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-20"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-20"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2310.00354",
+   "pdf_url": "https://arxiv.org/pdf/2310.00354"
+  },
+  {
    "arxiv_id": "2310.00240",
    "announced": "2023-10-01",
    "title": "Learning Mask-aware CLIP Representations for Zero-Shot Segmentation",
@@ -70769,7 +71057,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -71085,7 +71373,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -73701,7 +73989,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -80938,7 +81226,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -84613,7 +84901,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -91874,7 +92162,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -95778,7 +96066,7 @@
     "Machine Learning (cs.LG)"
    ],
    "comments": "16 pages",
-   "journal_ref": null,
+   "journal_ref": "Biomedical Engineering/Biomedizinische Technik 70.1 (2025): 71-90",
    "venue": null,
    "cross_list_from": null,
    "html_url": null,
@@ -97157,7 +97445,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -110098,7 +110386,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "openalex"
@@ -120822,7 +121110,7 @@
    "html_url": "https://ar5iv.labs.arxiv.org/html/2306.14896",
    "abstract": "For 3D object manipulation, methods that build an explicit 3D representation perform better than those relying only on camera images. But using explicit 3D representations like voxels comes at large computing cost, adversely affecting scalability. In this work, we propose RVT, a multi-view transformer for 3D manipulation that is both scalable and accurate. Some key features of RVT are an attention mechanism to aggregate information across views and re-rendering of the camera input from virtual views around the robot workspace. In simulations, we find that a single RVT model works well across 18 RLBench tasks with 249 task variations, achieving 26% higher relative success than the existing state-of-the-art method (PerAct). It also trains 36X faster than PerAct for achieving the same performance and achieves 2.3X the inference speed of PerAct. Further, RVT can perform a variety of manipulation tasks in the real world with just a few (~10) demonstrations per task. Visual results, code, and trained model are provided at https://robotic-view-transformer.github.io/.",
    "affiliations": [
-    "NVIDIA"
+    "Nvidia"
    ],
    "author_affiliations": [
     [
@@ -120847,14 +121135,17 @@
    "institutions": [
     "NVIDIA"
    ],
+   "institution_ids": [
+    "03jdj4y14"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2306.14896",
@@ -121414,7 +121705,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -127279,7 +127570,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -128464,7 +128755,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -132778,20 +133069,45 @@
    "html_url": "https://ar5iv.labs.arxiv.org/html/2306.06189",
    "abstract": "We design a new family of hybrid CNN-ViT neural networks, named FasterViT, with a focus on high image throughput for computer vision (CV) applications. FasterViT combines the benefits of fast local representation learning in CNNs and global modeling properties in ViT. Our newly introduced Hierarchical Attention (HAT) approach decomposes global self-attention with quadratic complexity into a multi-level attention with reduced computational costs. We benefit from efficient window-based self-attention. Each window has access to dedicated carrier tokens that participate in local and global representation learning. At a high level, global self-attentions enable the efficient cross-window communication at lower costs. FasterViT achieves a SOTA Pareto-front in terms of accuracy and image throughput. We have extensively validated its effectiveness on various CV tasks including classification, object detection and segmentation. We also show that HAT can be used as a plug-and-play module for existing networks and enhance them. We further demonstrate significantly faster and more accurate performance than competitive counterparts for images with high resolution. Code is available at https://github.com/NVlabs/FasterViT.",
    "affiliations": [
-    "NVIDIA"
+    "Nvidia"
    ],
-   "author_affiliations": null,
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
    "institutions": [
     "NVIDIA"
+   ],
+   "institution_ids": [
+    "03jdj4y14"
    ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2306.06189",
@@ -137998,7 +138314,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -138066,7 +138382,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -140642,6 +140958,64 @@
    },
    "abs_url": "https://arxiv.org/abs/2305.15688",
    "pdf_url": "https://arxiv.org/pdf/2305.15688"
+  },
+  {
+   "arxiv_id": "2305.12260",
+   "announced": "2023-05-25",
+   "title": "Cross2StrA: Unpaired Cross-lingual Image Captioning with Cross-lingual Cross-modal Structure-pivoted Alignment",
+   "authors": [
+    "Shengqiong Wu",
+    "Hao Fei",
+    "Wei Ji",
+    "Tat-Seng Chua"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Computation and Language (cs.CL)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://ar5iv.labs.arxiv.org/html/2305.12260",
+   "abstract": "Unpaired cross-lingual image captioning has long suffered from irrelevancy and disfluency issues, due to the inconsistencies of the semantic scene and syntax attributes during transfer. In this work, we propose to address the above problems by incorporating the scene graph (SG) structures and the syntactic constituency (SC) trees. Our captioner contains the semantic structure-guided image-to-pivot captioning and the syntactic structure-guided pivot-to-target translation, two of which are joined via pivot language. We then take the SG and SC structures as pivoting, performing cross-modal semantic structure alignment and cross-lingual syntactic structure alignment learning. We further introduce cross-lingual&cross-modal back-translation training to fully align the captioning and translation stages. Experiments on English-Chinese transfers show that our model shows great superiority in improving captioning relevancy and fluency.",
+   "affiliations": [
+    "Sea-NExT Joint Lab, School of Computing, National University of Singapore"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "National University of Singapore"
+   ],
+   "institution_ids": [
+    "01tgyzw49"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-20"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-20"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2305.12260",
+   "pdf_url": "https://arxiv.org/pdf/2305.12260"
   },
   {
    "arxiv_id": "2305.11719",
@@ -144611,7 +144985,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -144853,7 +145227,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -146594,7 +146968,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -155801,7 +156175,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -157560,15 +157934,55 @@
    "cross_list_from": "eess.IV",
    "html_url": null,
    "abstract": "Annotating medical images, particularly for organ segmentation, is laborious and time-consuming. For example, annotating an abdominal organ requires an estimated rate of 30-60 minutes per CT volume based on the expertise of an annotator and the size, visibility, and complexity of the organ. Therefore, publicly available datasets for multi-organ segmentation are often limited in data size and organ diversity. This paper proposes an active learning method to expedite the annotation process for organ segmentation and creates the largest multi-organ dataset (by far) with the spleen, liver, kidneys, stomach, gallbladder, pancreas, aorta, and IVC annotated in 8,448 CT volumes, equating to 3.2 million slices. The conventional annotation methods would take an experienced annotator up to 1,600 weeks (or roughly 30.8 years) to complete this task. In contrast, our annotation method has accomplished this task in three weeks (based on an 8-hour workday, five days a week) while maintaining a similar or even better annotation quality. This achievement is attributed to three unique properties of our method: (1) label bias reduction using multiple pre-trained segmentation models, (2) effective error detection in the model predictions, and (3) attention guidance for annotators to make corrections on the most salient errors. Furthermore, we summarize the taxonomy of common errors made by AI algorithms and annotators. This allows for continuous revision of both AI and annotations and significantly reduces the annotation costs required to create large-scale datasets for a wider variety of medical imaging tasks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Johns Hopkins University",
+    "Rutgers, The State University of New Jersey",
+    "City University of Hong Kong",
+    "Nvidia"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Johns Hopkins University",
+    "Rutgers, The State University of New Jersey",
+    "City University of Hong Kong",
+    "NVIDIA"
+   ],
+   "institution_ids": [
+    "00za53h95",
+    "05vt9qd57",
+    "03q8dnn23",
+    "03jdj4y14"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2305.09666",
@@ -160505,15 +160919,42 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Compositional reasoning is a hallmark of human visual intelligence. Yet, despite the size of large vision-language models, they struggle to represent simple compositions by combining objects with their attributes. To measure this lack of compositional capability, we design Cola, a text-to-image retrieval benchmark to Compose Objects Localized with Attributes. To solve Cola, a model must retrieve images with the correct configuration of attributes and objects and avoid choosing a distractor image with the same objects and attributes but in the wrong configuration. Cola contains about 1.2k composed queries of 168 objects and 197 attributes on around 30K images. Our human evaluation finds that Cola is 83.33% accurate, similar to contemporary compositionality benchmarks. Using Cola as a testbed, we explore empirical modeling designs to adapt pre-trained vision-language models to reason compositionally. We explore 6 adaptation strategies on 2 seminal vision-language models, using compositionality-centric test benchmarks - Cola and CREPE. We find the optimal adaptation strategy is to train a multi-modal attention layer that jointly attends over the frozen pre-trained image and language features. Surprisingly, training multimodal layers on CLIP performs better than tuning a larger FLAVA model with already pre-trained multimodal layers. Furthermore, our adaptation strategy improves CLIP and FLAVA to comparable levels, suggesting that training multimodal layers using contrastive attribute-object data is key, as opposed to using them pre-trained. Lastly, we show that Cola is harder than a closely related contemporary benchmark, CREPE, since simpler fine-tuning strategies without multimodal layers suffice on CREPE but not on Cola. However, we still see a significant gap between our best adaptation and human accuracy, suggesting considerable room for further research.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Boston University",
+    "University of Washington"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Boston University",
+    "University of Washington"
+   ],
+   "institution_ids": [
+    "05qwgg493",
+    "00cvxb145"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "openalex"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2305.03689",
@@ -165268,7 +165709,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -168294,7 +168735,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -171160,7 +171601,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -184336,7 +184777,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -187508,7 +187949,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -193706,7 +194147,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -204936,7 +205377,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "openalex"
@@ -207502,7 +207943,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -220455,7 +220896,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -222677,7 +223118,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -229383,7 +229824,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
      "source": "ror",
@@ -233166,7 +233607,7 @@
    "html_url": "https://ar5iv.labs.arxiv.org/html/2301.11093",
    "abstract": "Currently, applying diffusion models in pixel space of high resolution images is difficult. Instead, existing approaches focus on diffusion in lower dimensional spaces (latent diffusion), or have multiple super-resolution levels of generation referred to as cascades. The downside is that these approaches add additional complexity to the diffusion framework. This paper aims to improve denoising diffusion for high resolution images while keeping the model as simple as possible. The paper is centered around the research question: How can one train a standard denoising diffusion models on high resolution images, and still obtain performance comparable to these alternate approaches? The four main findings are: 1) the noise schedule should be adjusted for high resolution images, 2) It is sufficient to scale only a particular part of the architecture, 3) dropout should be added at specific locations in the architecture, and 4) downsampling is an effective strategy to avoid high resolution feature maps. Combining these simple yet effective techniques, we achieve state-of-the-art on image generation among diffusion models without sampling modifiers on ImageNet.",
    "affiliations": [
-    "Google Research, Brain Team, Amsterdam, Netherlands"
+    "Google"
    ],
    "author_affiliations": [
     [
@@ -233182,14 +233623,17 @@
    "institutions": [
     "Google"
    ],
+   "institution_ids": [
+    "00njsd438"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-14"
+     "at": "2026-12-20"
     },
     "institutions": {
-     "source": "ror",
-     "at": "2026-10-28"
+     "source": "openalex",
+     "at": "2026-12-20"
     }
    },
    "abs_url": "https://arxiv.org/abs/2301.11093",
