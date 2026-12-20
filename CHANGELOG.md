@@ -10,6 +10,18 @@ Before, there was one minor release per phase of [`docs/roadmap.md`](docs/roadma
 
 ## Unreleased
 
+### Site
+
+- The site keeps six months of papers by day, the repository a year (SCALE-9): two
+  categories a year each would pass what GitHub Pages serves. The most cited papers of the
+  last 12 months stay in Highly cited; a saved paper of an older day links its abstract on
+  arXiv. The site's `data/` no longer holds the older day files (`docs/data-format.md`).
+
+### Pipeline
+
+- The data workflows' scheduled fallback no longer misses a day to read again when a run
+  has many annotations (OPS-19).
+
 ## 1.6.0 (2026-12-19): cs.LG beside cs.CV
 
 ### Categories

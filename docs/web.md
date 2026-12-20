@@ -305,6 +305,16 @@ build (without dotfiles and `.tmp` files), deriving in both what only the site u
 pipeline and `validate` never see these. `base: "./"` keeps the site working under
 `user.github.io/<repo>/`.
 
+- **Six months of day files** (`tooling/published.ts`, SCALE-9): the site's index lists each
+  category's days within `SITE_DAYS` (183) of its newest one, and everything below derives
+  from that index alone; the older day files stay in the repository, which the archive
+  needs (a paper enters it at 12 months with its day file's record). Two categories a year
+  each would take the site past the 1 GB GitHub Pages serves. The most cited of the last 12
+  months stay (`top-recent.json`), their counts in the year shards as the archive's; a link
+  to another paper of those months says it may be older than the papers kept, and a saved
+  one's card that its day is no longer on the site, linking its abstract on arXiv
+  (`onSite`, from the index's versions). The smoke test's store holds a day outside them.
+
 - **Citation shards** (`tooling/citation-shards.ts`, `src/citations.ts`): `citations.json`
   by month for the day files and by year for the archive
   (`<category>/citations/2026-09.json`). `hooks/use-citations.ts` loads those of the papers

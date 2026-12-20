@@ -15,6 +15,7 @@ import {
   loadTopRecent,
   loadTrends,
   loadWholePaper,
+  onSite,
   trendsOf,
   withAbstracts,
 } from "../src/data";
@@ -119,6 +120,28 @@ describe("data", () => {
     expect(dataUrl("cs.CV/countries.json", { "cs.CV/countries.json": "abc" })).toMatch(
       /data\/cs\.CV\/countries\.json\?v=abc$/,
     );
+  });
+
+  it("says a paper file older than the site's six months is gone, asking nothing (SCALE-9)", async () => {
+    const requested = serve({
+      "index.json": {
+        schema_version: 1,
+        generated_at: "x",
+        categories: {},
+        versions: { "cs.CV/abstracts/2026-09-25.json": "0123456789" },
+      },
+    });
+    // The development server versions nothing: every file is there.
+    expect(onSite("cs.CV/2026-03-20.json")).toBe(true);
+    await loadIndex();
+
+    expect(onSite("cs.CV/2026-09-25.json")).toBe(true);
+    expect(onSite("cs.CV/2026-03-20.json")).toBe(false);
+    const saved = makePaper({ arxiv_id: "2603.00001", light: "cs.CV/2026-03-20.json" });
+    await expect(loadWholePaper(saved)).rejects.toThrow(
+      "cs.CV/2026-03-20.json is no longer on the site",
+    );
+    expect(requested).toEqual(["index.json"]);
   });
 
   it("loads the index, refusing another schema", async () => {

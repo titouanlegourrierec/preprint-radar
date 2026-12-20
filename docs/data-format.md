@@ -14,7 +14,9 @@ is missing here.
   `topics.json`, `trends.json`, `cohorts.json`) are on the `data` branch, at the same
   paths, since 1.4.0; `main` has the others, and an `index.json` that lists the archive
   years the data branch holds. The data branch keeps a month of history.
-- The site, which serves the same files under `data/`:
+- The site, which serves the same files under `data/`, but for the day files older than six
+  months before each category's newest day, which only the repository keeps (since 2026-12-20,
+  SCALE-9):
   `https://titouanlegourrierec.github.io/preprint-radar/data/index.json`,
   `…/data/cs.CV/2026-10-26.json`. Its files carry a few fields more, which the build
   merges in (below, [The site's additions](#the-sites-additions)), and files of its own

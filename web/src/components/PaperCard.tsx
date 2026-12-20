@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { citationKey, toBibtex } from "../bibtex";
 import { codeBadge, codeHost, codeUrl } from "../code";
 import type { CohortBadge } from "../cohorts";
+import { onSite } from "../data";
 import { download } from "../download";
 import { PAPER_DRAG_TYPE } from "../folders";
 import {
@@ -497,6 +498,14 @@ export function PaperCard({
           <p class="paper__abstract muted">
             {whole.loading ? (
               "Loading the abstract…"
+            ) : whole.failed && !onSite(paper.light) ? (
+              <>
+                Its day is older than the six months this site keeps:{" "}
+                <a href={paper.abs_url} target="_blank" rel="noopener noreferrer">
+                  read its abstract on arXiv
+                </a>
+                .
+              </>
             ) : whole.failed ? (
               "The abstract could not be loaded."
             ) : expanded || abstractWanted ? null : (

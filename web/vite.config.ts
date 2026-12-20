@@ -26,6 +26,7 @@ import { feedFiles } from "./tooling/feeds";
 import { LANDING_BUDGET, landingAssets, landingReport } from "./tooling/landing";
 import { splitPaperFile } from "./tooling/light-files";
 import { type LogosManifest, logoPaths, logoProblems, withLogos } from "./tooling/logos";
+import { publishedIndex, unpublishedFiles } from "./tooling/published";
 import { paperFiles, withSiteFields } from "./tooling/scholar";
 import { searchShardFiles } from "./tooling/search-shards";
 import { shareImageTags } from "./tooling/share-card";
@@ -49,11 +50,18 @@ function logoManifest(): LogosManifest {
     : { logos: {} };
 }
 
-/** Reads a JSON file of the store by its path under `data/`; `null` when there is none. */
+/**
+ * Reads a JSON file of the store by its path under `data/`; `null` when there is none. Its
+ * index is the site's, with the days the site publishes only (`tooling/published.ts`,
+ * SCALE-9), so that all the build derives from the day files (shards, light files, feeds,
+ * versions) holds those alone.
+ */
 function jsonReader(dataDir: string): (path: string) => unknown {
   return (path) => {
     const file = resolve(dataDir, path);
-    return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as unknown) : null;
+    if (!existsSync(file)) return null;
+    const content = JSON.parse(readFileSync(file, "utf8")) as unknown;
+    return path === "index.json" ? publishedIndex(content as StoreIndex) : content;
   };
 }
 
@@ -220,10 +228,10 @@ function paperData(dataDir: string): Plugin {
         }
         res.setHeader("Content-Type", "application/json; charset=utf-8");
         if (path === "/index.json") {
-          const text = readFileSync(file, "utf8");
+          const index = read("index.json") as StoreIndex;
           res.end(
             withLogos(
-              withCohorts(text, cohortsOf(JSON.parse(text) as StoreIndex)),
+              withCohorts(JSON.stringify(index), cohortsOf(index)),
               logoPaths(logoManifest()),
             ),
           );
@@ -243,14 +251,25 @@ function paperData(dataDir: string): Plugin {
     writeBundle(options) {
       if (options.dir && existsSync(dataDir)) {
         const output = resolve(options.dir, "data");
+        const storeIndex = resolve(dataDir, "index.json");
+        // The day files older than the site's six months, which the repository keeps (SCALE-9).
+        const unpublished = existsSync(storeIndex)
+          ? unpublishedFiles(JSON.parse(readFileSync(storeIndex, "utf8")) as StoreIndex)
+          : new Set<string>();
         // Not the leftovers of an interrupted write, nor dotfiles (.DS_Store), nor the list of
-        // papers removed on request, which the site has no use for (PUB-1).
+        // papers removed on request, which the site has no use for (PUB-1), nor those days.
         cpSync(dataDir, output, {
           recursive: true,
           filter: (source) =>
             !basename(source).startsWith(".") &&
             !source.endsWith(".tmp") &&
-            basename(source) !== "corrections.json",
+            basename(source) !== "corrections.json" &&
+            !unpublished.has(
+              source
+                .slice(dataDir.length + 1)
+                .split(sep)
+                .join("/"),
+            ),
         });
         for (const [path, text] of [...shards(), ...searchShards()]) {
           const target = resolve(output, path);
@@ -311,8 +330,8 @@ function paperData(dataDir: string): Plugin {
           (content) => createHash("sha256").update(content).digest("hex"),
         );
         const indexFile = resolve(output, "index.json");
-        if (existsSync(indexFile)) {
-          const text = withVersions(readFileSync(indexFile, "utf8"), versions);
+        if (index !== null) {
+          const text = withVersions(JSON.stringify(index), versions);
           writeFileSync(
             indexFile,
             withLogos(withCohorts(text, cohortsOf(index)), logoPaths(logoManifest())),

@@ -432,8 +432,18 @@ function abstractsOf(path: string): Promise<AbstractsFile["abstracts"]> {
  */
 export async function loadWholePaper(paper: Paper): Promise<Paper> {
   if (paper.light === undefined) return paper;
+  if (!onSite(paper.light)) throw new Error(`${paper.light} is no longer on the site`);
   const abstracts = await abstractsOf(paper.light);
   return withText(paper, abstracts[paper.arxiv_id]);
+}
+
+/**
+ * Whether the site still has a paper file: a day older than the six months it publishes
+ * (SCALE-9), which a saved paper's light record may name, is not in its index's versions.
+ * The development server versions none: every file is there.
+ */
+export function onSite(path: string): boolean {
+  return Object.keys(versions).length === 0 || abstractsPath(path) in versions;
 }
 
 /**

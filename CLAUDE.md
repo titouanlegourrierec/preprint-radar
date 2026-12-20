@@ -415,7 +415,10 @@ Use the Makefile; `make help` lists every target (`install`, `build`, `clean`, `
   WEB-5, the merged DOIs and venues, the Atom feeds, the version of each data file in the
   site's `index.json`, which `data.ts` asks for as `?v=`, PERF-8, and each year's cohort
   there, for the cards' "Top 1% of 2017"): they never exist in `data/`
-  (`docs/web.md`). The build fails if the site would load anything from another origin
+  (`docs/web.md`). It publishes six months of each category's day files, from the site's
+  index (`tooling/published.ts`, SCALE-9): `data/` keeps the year the archive needs, and
+  anything new the build derives from day files must read the index through `jsonReader`
+  (the published one) too, or the client's shards disagree with the build's. The build fails if the site would load anything from another origin
   (but Cloudflare Web Analytics' script, given `PREPRINT_RADAR_ANALYTICS_TOKEN`, UX-47),
   and adds a Content-Security-Policy that refuses inline scripts and `style` attributes
   written as HTML: keep scripts in files (`public/theme.js`) and set styles from code. It

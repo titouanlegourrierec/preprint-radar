@@ -254,6 +254,65 @@ test("a paper link opens the paper", async ({ page }) => {
   ).toHaveText("Top 1% of 2017");
 });
 
+test("the site publishes six months of day files, the last 12 months' most cited kept (SCALE-9)", async ({
+  page,
+}) => {
+  const errors = watchErrors(page);
+  // The store's 2026-03-20 is older than six months before its newest day: not on the site,
+  // nor what the build derives from it.
+  const index = (await (await page.request.get("./data/index.json")).json()) as {
+    categories: Record<string, { date: string }[]>;
+    versions: Record<string, string>;
+  };
+  expect(index.categories["cs.CV"]?.map(({ date }) => date)).toEqual(["2026-09-25", "2026-09-24"]);
+  expect(Object.keys(index.versions).filter((path) => path.includes("2026-03"))).toEqual([]);
+  // `vite preview` answers the page for a file it does not have, GitHub Pages a 404.
+  for (const path of ["2026-03-20.json", "light/2026-03-20.json", "abstracts/2026-03-20.json"]) {
+    const response = await page.request.get(`./data/cs.CV/${path}`);
+    expect(response.headers()["content-type"]).not.toContain("json");
+  }
+  // Its paper's link says it is older than the papers kept, with a link to arXiv.
+  await page.goto("./?paper=2603.00001");
+  await expect(page.getByText(/not among the stored papers of this period/)).toBeVisible();
+  // Among the most cited papers of the last 12 months, it stays, with its count, filed with
+  // the papers older than the site's day files.
+  await page.goto("./?view=cited&year=last-12-months&paper=2603.00001");
+  const card = page.locator("article.paper--target");
+  await expect(card).toContainText("Difference Engines for Video Tracking");
+  await expect(card).toContainText("30 citations");
+  // Saved when its day was on the site, as a light record: its card says where the abstract is.
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      "preprint-radar:reading-list",
+      JSON.stringify({
+        version: 1,
+        papers: [
+          {
+            arxiv_id: "2603.00001",
+            announced: "2026-03-20",
+            title: "Difference Engines for Video Tracking",
+            authors: ["Charles Babbage"],
+            primary_subject: "Computer Vision and Pattern Recognition (cs.CV)",
+            subjects: ["Computer Vision and Pattern Recognition (cs.CV)"],
+            abs_url: "https://arxiv.org/abs/2603.00001",
+            pdf_url: "https://arxiv.org/pdf/2603.00001",
+            light: "cs.CV/2026-03-20.json",
+          },
+        ],
+      }),
+    ),
+  );
+  await page.goto("./");
+  await page.getByRole("link", { name: "Reading list (1)" }).click();
+  await page.locator("article.paper").first().getByRole("heading").click();
+  await expect(page.getByText(/older than the six months this site keeps/)).toBeVisible();
+  await expect(page.getByRole("link", { name: "read its abstract on arXiv" })).toHaveAttribute(
+    "href",
+    "https://arxiv.org/abs/2603.00001",
+  );
+  expect(errors).toEqual([]);
+});
+
 test("older days past the budget are searched, and a card loads its abstract", async ({ page }) => {
   const errors = watchErrors(page);
   // Built with a budget of 3 papers: 2026-09-24 comes from its month's search shard (PERF-1).
@@ -282,7 +341,7 @@ test("a search of every stored paper finds what the period does not hold (PROD-2
   await page.getByRole("button", { name: "Search all stored papers" }).click();
   await expect(page).toHaveURL(/\?q=looms&scope=all$/);
   // The day files, the most cited of the last 12 months and the archive, each paper once.
-  await expect(page.getByText("1 of 6 stored cs.CV papers")).toBeVisible();
+  await expect(page.getByText("1 of 7 stored cs.CV papers")).toBeVisible();
   const card = page.locator("article.paper").filter({ hasText: "Attention for Looms" });
   await expect(card.getByTitle(/^Dated by month/)).toHaveText("Jun 2017");
   // The period's button names it, chosen beside the presets; a preset leaves it.
@@ -299,7 +358,7 @@ test("a search of every stored paper finds what the period does not hold (PROD-2
   await expect(page).toHaveURL(/\?q=looms&scope=all$/);
   await expect(page.locator(".period-picker__trigger--launch")).toBeVisible();
   await expect(page.locator(".period-picker__trigger--launch")).toHaveCount(0);
-  await expect(page.getByText("1 of 6 stored cs.CV papers")).toBeVisible();
+  await expect(page.getByText("1 of 7 stored cs.CV papers")).toBeVisible();
   expect(errors).toEqual([]);
 });
 
@@ -311,7 +370,7 @@ test("Rankings rank every stored paper, chosen as Papers search them (PROD-21)",
   await page.getByRole("button", { name: /^Period: / }).click();
   await page.getByRole("button", { name: "All papers", exact: true }).click();
   await expect(page).toHaveURL(/\?view=rankings&scope=all$/);
-  await expect(page.getByText("6 of 6 stored cs.CV papers")).toBeVisible();
+  await expect(page.getByText("7 of 7 stored cs.CV papers")).toBeVisible();
   await expect(page.locator("table.rankings__table tbody tr").first()).toBeVisible();
   // The archive's years leave it.
   await page.getByRole("button", { name: /^Highly cited/ }).click();
@@ -337,7 +396,7 @@ test("Highly cited without a match offers other years and every stored paper (UX
   await expect(page.getByText("No highly cited paper of 2017 matches.")).toBeVisible();
   await page.getByRole("button", { name: "Search all stored papers" }).click();
   await expect(page).toHaveURL(/\?q=computable&scope=all$/);
-  await expect(page.getByText("1 of 6 stored cs.CV papers")).toBeVisible();
+  await expect(page.getByText("1 of 7 stored cs.CV papers")).toBeVisible();
   expect(errors).toEqual([]);
 });
 
@@ -476,7 +535,7 @@ test("the most cited papers of the last 12 months, apart from the archive's year
   await page.getByRole("button", { name: "Last 12 months" }).click();
   await expect(page).toHaveURL(/year=last-12-months/);
   await expect(
-    page.getByText(/2 of 2 highly cited cs\.CV papers first published since/),
+    page.getByText(/3 of 3 highly cited cs\.CV papers first published since/),
   ).toBeVisible();
   // Each card says its rank, the first ones in medal colors (UX-36).
   const cards = page.locator("article.paper");

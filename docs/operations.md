@@ -513,10 +513,13 @@ Not in git, set on 2026-11-02 (PUB-3); check them after any change to the workfl
 
 Both sizes are on every run's page (`Site size`, `Repository size`), and the canary adds
 the size of a fresh mirror clone repacked (`Repacked size`, SCALE-1). Pages refuses a site
-over 1 GB: the deploy fails at 800 MB and warns at 600 MB; a year of cs.CV day files is
-about 110 MB and pruning keeps one year (the archive stays near 50 MB), and the site holds
-each paper file three ways, whole, light and its abstracts (WEB-5): 207 MB on 2026-11-02
-for 92 MB of `data/`.
+over 1 GB: the deploy fails at 800 MB and warns at 600 MB. The site holds each paper file
+three ways, whole, light and its abstracts (WEB-5): a day of cs.CV is 1.4 MB of it, of cs.LG
+1.8 MB, and an archive about 130 MB (measured on 2026-12-20, the site 333 MB). So it
+publishes six months of day files (SCALE-9, `tooling/published.ts`), about 760 MB for both
+categories once each has six months (from May 2027), and the repository keeps a year
+(pruning, decision 2); a third category would need another host, or the site to drop its
+whole copy of each file (about 30% of it).
 
 The repository is another matter. The weekly archive rewrites all its year files, and
 GitHub stores each new version as a delta against a base of its own choosing, often
