@@ -55,28 +55,59 @@ jobs:
           DAYS_BACK: ${{ github.event.schedule == '41 5 * * 6' && '6' || '0' }}
         run: bash .github/scripts/skip-if-done.sh archive.yml "$DAYS_BACK"
 
-  archive:
-    needs: guard
-    # Also when the guard failed: a second run costs minutes, a missed one a week.
-    if: ${{ !cancelled() && needs.guard.outputs.run != 'false' }}
+  # One job a category (OPS-18): cs.CV's archive alone took 137 to 211 of its step's 270
+  # minutes in December, a second category could not fit in one job's 360.
+  plan:
     runs-on: ubuntu-latest
-    # The first run harvests the whole catalog (about 45 minutes); every run then fetches
-    # about 207,000 citation counts in 415 requests, far slower without an API key, then
-    # the published versions of the stored papers, their affiliations for the highly cited
-    # papers without any, and the stars of the code they link. The steps' limits add up to
-    # 355 minutes (270 + 25 + 25 + 5 + 10 + 20), within GitHub's 360 (OPS-9); a run reading
-    # more pages (`max_html`) counts on the archive's usual 40.
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - id: plan
+        env:
+          CATEGORIES: ${{ vars.PREPRINT_RADAR_CATEGORIES || 'cs.CV' }}
+          # The categories with a citation archive, which may wait after a category's
+          # daily papers start (ARCH-4): the archive, its affiliations and the trends, which
+          # read its catalog. The published versions, countries and stars follow every
+          # category.
+          ARCHIVE_CATEGORIES: ${{ vars.PREPRINT_RADAR_ARCHIVE_CATEGORIES || vars.PREPRINT_RADAR_CATEGORIES || 'cs.CV' }}
+        run: |
+          # Each daily category in its order, then an archive's that is not one.
+          matrix=$(jq --null-input --compact-output \
+            --arg daily "$CATEGORIES" --arg archived "$ARCHIVE_CATEGORIES" \
+            '($daily | split(" ") | map(select(. != ""))) as $d
+             | ($archived | split(" ") | map(select(. != ""))) as $a
+             | ($d + ($a - $d)) | map({category: ., archive: (. as $c | $a | index($c) != null)})')
+          echo "matrix=$matrix" >>"$GITHUB_OUTPUT"
+          echo "$matrix"
+
+  archive:
+    needs: [guard, plan]
+    # Also when the guard failed: a second run costs minutes, a missed one a week.
+    if: ${{ !cancelled() && needs.guard.outputs.run != 'false' && needs.plan.result == 'success' }}
+    name: archive (${{ matrix.category }})
+    strategy:
+      # One after the other: they share Semantic Scholar's key, which refuses more when
+      # asked twice as fast, and each starts from the data the one before pushed. A
+      # category that fails leaves the next one to run; the run is red, and its fallback
+      # does all again, the counts cached for 7 days.
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    # A category's first run harvests its whole catalog (about 45 minutes for cs.CV); every
+    # run then fetches its citation counts (218,468 requested for cs.CV on 2026-12-13, 437
+    # requests, far slower without an API key), then the published versions of its stored
+    # papers, their affiliations for the highly cited papers without any, and the stars of
+    # the code they link. The steps' limits add up to 355 minutes (270 + 25 + 25 + 5 + 10 +
+    # 20), within GitHub's 360 a job (OPS-9); a run reading more pages (`max_html`) counts
+    # on the archive's usual 40.
     timeout-minutes: 360
     permissions:
       contents: write
-    outputs:
-      pushed: ${{ steps.commit.outputs.pushed }}
     env:
-      CATEGORIES: ${{ vars.PREPRINT_RADAR_CATEGORIES || 'cs.CV' }}
-      # The categories with a citation archive, which may wait after a category's daily
-      # papers start (ARCH-4): the archive, its affiliations and the trends, which read its
-      # catalog. The published versions, countries and stars follow every category.
-      ARCHIVE_CATEGORIES: ${{ vars.PREPRINT_RADAR_ARCHIVE_CATEGORIES || vars.PREPRINT_RADAR_CATEGORIES || 'cs.CV' }}
+      CATEGORY: ${{ matrix.category }}
       ARCHIVE_BUDGET: ${{ inputs.budget || vars.PREPRINT_RADAR_ARCHIVE_BUDGET || '22000' }}
       # Off until the maintainer turns it on (repository variable or manual run).
       ARCHIVE_PRUNE: ${{ inputs.prune || vars.PREPRINT_RADAR_ARCHIVE_PRUNE || 'false' }}
@@ -105,13 +136,17 @@ jobs:
       - name: Note the known warnings
         run: uv run --no-dev preprint-radar validate > "$RUNNER_TEMP/known-warnings.txt" 2>&1 || true
 
-      # The catalog (about 100 MB) lives in the Actions cache, not in git. Each run saves a
-      # new entry, even after a failure, so that an interrupted harvest resumes next time.
+      # The catalogs (about 120 MB for cs.CV) live in the Actions cache, not in git, every
+      # category's in one entry. Each job saves a new one, even after a failure, so that an
+      # interrupted harvest resumes next time: keyed by its category too, since an entry
+      # cannot be written twice, the next job restoring it as the newest (and update.yml
+      # keeping it alive, CI-10).
       - name: Restore the catalog
+        if: matrix.archive
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/catalog
-          key: catalog-${{ github.run_id }}
+          key: catalog-${{ github.run_id }}-${{ matrix.category }}
           restore-keys: catalog-
 
       # The front matter of the highly cited papers' pages, apart from the daily runs' (their
@@ -119,13 +154,15 @@ jobs:
       # EXTRACTOR_VERSION bump (AFF-39), and those not asked for again (OPS-6). Saved even
       # after a failure, as the daily cache is.
       - name: Restore the archive's page cache
+        if: matrix.archive
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/front-matter
-          key: archive-pages-${{ github.run_id }}
+          key: archive-pages-${{ github.run_id }}-${{ matrix.category }}
           restore-keys: archive-pages-
 
       - name: Update the archive
+        if: matrix.archive
         timeout-minutes: 270
         env:
           # Optional: without it, Semantic Scholar is queried anonymously, slowly. Given to
@@ -134,8 +171,7 @@ jobs:
           # Sent to arXiv's OAI-PMH only, as in update.yml (PUB-6).
           PREPRINT_RADAR_CONTACT: ${{ vars.PREPRINT_RADAR_CONTACT || format('{0}/{1}', github.server_url, github.repository) }}
         run: |
-          args=(--budget "$ARCHIVE_BUDGET")
-          for category in $ARCHIVE_CATEGORIES; do args+=(--category "$category"); done
+          args=(--budget "$ARCHIVE_BUDGET" --category "$CATEGORY")
           if [ "$ARCHIVE_PRUNE" = "true" ]; then args+=(--prune); fi
           uv run --no-dev preprint-radar -v archive "${args[@]}"
 
@@ -147,10 +183,7 @@ jobs:
         timeout-minutes: 25
         env:
           SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
-        run: |
-          args=()
-          for category in $CATEGORIES; do args+=(--category "$category"); done
-          uv run --no-dev preprint-radar -v scholar --max-minutes 20 "${args[@]}"
+        run: uv run --no-dev preprint-radar -v scholar --max-minutes 20 --category "$CATEGORY"
 
       # Affiliations for the highly cited papers without any, from OpenAlex's record of
       # their published version (AFF-20): after scholar, whose DOIs it reads; seconds. Then
@@ -158,7 +191,7 @@ jobs:
       # delay, OPS-6): the few entering the list each week, and, run after run, the cache
       # the papers an older extraction read are read again from (AFF-39).
       - name: Read the affiliations of the highly cited papers
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && matrix.archive }}
         timeout-minutes: ${{ inputs.max_html && 240 || 25 }}
         env:
           MAX_HTML: ${{ inputs.max_html || '40' }}
@@ -166,36 +199,30 @@ jobs:
           PREPRINT_RADAR_CONTACT: ${{ vars.PREPRINT_RADAR_CONTACT || format('{0}/{1}', github.server_url, github.repository) }}
         run: |
           args=(--max-ror 1000 --max-html "$MAX_HTML" --deadline-minutes $((MAX_HTML / 4 + 5)))
-          for category in $ARCHIVE_CATEGORIES; do args+=(--category "$category"); done
+          args+=(--category "$CATEGORY")
           uv run --no-dev preprint-radar -v archive-affiliations "${args[@]}"
 
       - name: Save the archive's page cache
-        if: always()
+        if: ${{ always() && matrix.archive }}
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/front-matter
-          key: archive-pages-${{ github.run_id }}
+          key: archive-pages-${{ github.run_id }}-${{ matrix.category }}
 
       # The country of the institutions those and the archive added, for the site's map
       # (UX-40): OpenAlex, 50 a request, seconds; those known already are not asked again.
       - name: Ask OpenAlex for the countries of the institutions
         if: ${{ !cancelled() }}
         timeout-minutes: 5
-        run: |
-          args=()
-          for category in $CATEGORIES; do args+=(--category "$category"); done
-          uv run --no-dev preprint-radar -v countries "${args[@]}"
+        run: uv run --no-dev preprint-radar -v countries --category "$CATEGORY"
 
       # The topics of the titles, rising, cooling and new, in trends.json and topics.json
       # (PROD-20): offline, from the catalog the archive harvested and the counts it cached,
       # under a minute.
       - name: Count the topics' trends
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && matrix.archive }}
         timeout-minutes: 10
-        run: |
-          args=()
-          for category in $ARCHIVE_CATEGORIES; do args+=(--category "$category"); done
-          uv run --no-dev preprint-radar -v trends "${args[@]}"
+        run: uv run --no-dev preprint-radar -v trends --category "$CATEGORY"
 
       # The GitHub stars (Hugging Face likes) of the code the stored papers link, in
       # code.json (PROD-18): about 5 minutes, a query every 3 s, more when GitHub's limits
@@ -205,17 +232,14 @@ jobs:
         timeout-minutes: 20
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          args=()
-          for category in $CATEGORIES; do args+=(--category "$category"); done
-          uv run --no-dev preprint-radar -v code "${args[@]}"
+        run: uv run --no-dev preprint-radar -v code --category "$CATEGORY"
 
       - name: Save the catalog
-        if: always()
+        if: ${{ always() && matrix.archive }}
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/catalog
-          key: catalog-${{ github.run_id }}
+          key: catalog-${{ github.run_id }}-${{ matrix.category }}
 
       # Even after a failed update: below the coverage gate, the archive step fails once it
       # has merged the counts it got, which are committed.
@@ -235,18 +259,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          bash .github/scripts/commit-data.sh --squash-monthly "chore(data): archive $(date -u +%Y-%m-%d)"
+          bash .github/scripts/commit-data.sh --squash-monthly "chore(data): archive $(date -u +%Y-%m-%d), $CATEGORY"
 
       - name: Keep the data that failed validation
         if: ${{ always() && steps.validate.outcome == 'failure' }}
         run: |
-          bash .github/scripts/commit-data.sh --keep "chore(data): archive $(date -u +%Y-%m-%d), not validated"
+          bash .github/scripts/commit-data.sh --keep "chore(data): archive $(date -u +%Y-%m-%d), $CATEGORY, not validated"
 
       - name: Keep the data commit that could not be pushed
         if: ${{ failure() && (steps.commit.outcome == 'failure' || steps.validate.outcome == 'failure') }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: data-commit
+          name: data-commit-${{ matrix.category }}
           path: |
             data-commit.bundle
             data-branch.bundle
@@ -260,8 +284,10 @@ jobs:
 
   deploy:
     needs: archive
-    # Whenever data was pushed, even by a run that failed (see update.yml).
-    if: ${{ !cancelled() && needs.archive.outputs.pushed == 'true' }}
+    # Once the categories ran, even when one failed, its data pushed (see update.yml). Not
+    # on `pushed`: a matrix's output is the last job's, which may have pushed nothing after
+    # one that did; a deploy of unchanged data costs minutes only.
+    if: ${{ !cancelled() && needs.archive.result != 'skipped' }}
     uses: ./.github/workflows/deploy.yml
     permissions:
       contents: read

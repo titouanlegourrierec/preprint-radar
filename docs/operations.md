@@ -42,6 +42,13 @@ counts from (OPS-15). *Archive*'s Saturday catch-up (CI-8) looks back to Sunday,
 runs while the counts of failed Sunday runs are still cached (7 days). In a fork, every
 scheduled run stops (notice `Fork`) and the *arXiv canary* skips its scheduled jobs.
 
+*Archive* runs one job a category, `archive (cs.CV)` then the next, each within GitHub's 6
+hours (OPS-18): the daily categories in order, those of `PREPRINT_RADAR_ARCHIVE_CATEGORIES`
+with their archive, affiliations and trends, the others their published versions,
+countries and stars only. Each validates and commits its own data, from what the one
+before pushed. One that fails leaves the next to run, but the run is red, and its
+fallback runs every category again: minutes for those done, their counts cached.
+
 ### A scheduled run stopped at once
 
 **Signal.** A notice `Already done today` on a scheduled run, whose `update` or `archive`
