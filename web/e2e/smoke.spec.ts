@@ -298,13 +298,31 @@ test("the site publishes six months of day files, the last 12 months' most cited
             pdf_url: "https://arxiv.org/pdf/2603.00001",
             light: "cs.CV/2026-03-20.json",
           },
+          {
+            arxiv_id: "2603.00002",
+            announced: "2026-03-20",
+            title: "Jacquard Looms for Point Clouds",
+            authors: ["Joseph Marie Jacquard"],
+            primary_subject: "Computer Vision and Pattern Recognition (cs.CV)",
+            subjects: ["Computer Vision and Pattern Recognition (cs.CV)"],
+            abs_url: "https://arxiv.org/abs/2603.00002",
+            pdf_url: "https://arxiv.org/pdf/2603.00002",
+            light: "cs.CV/2026-03-20.json",
+          },
         ],
       }),
     ),
   );
   await page.goto("./");
-  await page.getByRole("link", { name: "Reading list (1)" }).click();
-  await page.locator("article.paper").first().getByRole("heading").click();
+  await page.getByRole("link", { name: "Reading list (2)" }).click();
+  // One not among the most cited keeps its count too, filed by year by the build.
+  await expect(
+    page.locator("article.paper", { hasText: "Jacquard Looms for Point Clouds" }),
+  ).toContainText("12 citations");
+  await page
+    .locator("article.paper", { hasText: "Difference Engines for Video Tracking" })
+    .getByRole("heading")
+    .click();
   await expect(page.getByText(/older than the six months this site keeps/)).toBeVisible();
   await expect(page.getByRole("link", { name: "read its abstract on arXiv" })).toHaveAttribute(
     "href",

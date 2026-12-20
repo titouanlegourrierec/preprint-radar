@@ -515,7 +515,8 @@ Both sizes are on every run's page (`Site size`, `Repository size`), and the can
 the size of a fresh mirror clone repacked (`Repacked size`, SCALE-1). Pages refuses a site
 over 1 GB: the deploy fails at 800 MB and warns at 600 MB. The site holds each paper file
 three ways, whole, light and its abstracts (WEB-5): a day of cs.CV is 1.4 MB of it, of cs.LG
-1.8 MB, and an archive about 130 MB (measured on 2026-12-20, the site 333 MB). So it
+1.8 MB, and cs.CV's archive about 130 MB (measured on 2026-12-20, the site 333 MB; cs.LG's,
+from 2026-12-27, assumed as large). So it
 publishes six months of day files (SCALE-9, `tooling/published.ts`), about 760 MB for both
 categories once each has six months (from May 2027), and the repository keeps a year
 (pruning, decision 2); a third category would need another host, or the site to drop its

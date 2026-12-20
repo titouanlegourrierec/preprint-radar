@@ -82,7 +82,17 @@ function shardsOf(dataDir: string): () => Map<string, string> {
         ].filter((path) => existsSync(path))
       : [];
     const stamp = sources.map((path) => `${path}@${statSync(path).mtimeMs}`).join("\n");
-    if (cached?.stamp !== stamp) cached = { stamp, files: citationShardFiles(jsonReader(dataDir)) };
+    if (cached?.stamp !== stamp) {
+      // The counts of the days the site leaves out too, for the papers saved then (SCALE-9).
+      const stored = resolve(dataDir, "index.json");
+      cached = {
+        stamp,
+        files: citationShardFiles(
+          jsonReader(dataDir),
+          existsSync(stored) ? (JSON.parse(readFileSync(stored, "utf8")) as StoreIndex) : null,
+        ),
+      };
+    }
     return cached.files;
   };
 }

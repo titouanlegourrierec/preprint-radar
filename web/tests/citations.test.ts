@@ -146,6 +146,36 @@ describe("citationShardFiles", () => {
     });
   });
 
+  it("files the counts of the days the site leaves out by year (SCALE-9)", () => {
+    const day = (date: string, arxiv_id: string) => ({ papers: [{ arxiv_id, announced: date }] });
+    const site = {
+      schema_version: 1,
+      generated_at: "x",
+      categories: { "cs.CV": [{ date: "2026-09-24", count: 1 }] },
+    };
+    const files = citationShardFiles(
+      read({
+        "index.json": site,
+        "cs.CV/2026-09-24.json": day("2026-09-24", "2609.00001"),
+        "cs.CV/2026-03-20.json": day("2026-03-20", "2603.00001"),
+        "cs.CV/citations.json": {
+          ...citations,
+          counts: { "2609.00001": 3, "2603.00001": 12 },
+        },
+      }),
+      {
+        ...site,
+        categories: { "cs.CV": [...site.categories["cs.CV"], { date: "2026-03-20", count: 1 }] },
+      },
+    );
+    expect(
+      Object.fromEntries([...files].map(([path, text]) => [path, JSON.parse(text).counts])),
+    ).toEqual({
+      "cs.CV/citations/2026-09.json": { "2609.00001": 3 },
+      "cs.CV/citations/2026.json": { "2603.00001": 12 },
+    });
+  });
+
   it("gives nothing for a store without an index", () => {
     expect(citationShardFiles(read({})).size).toBe(0);
   });

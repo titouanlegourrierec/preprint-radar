@@ -408,6 +408,8 @@ const ABSTRACT_FILES = 40;
  * for the page; asked for again after a failure.
  */
 function abstractsOf(path: string): Promise<AbstractsFile["abstracts"]> {
+  // Not asked for: the site no longer has it (SCALE-9).
+  if (!onSite(path)) return Promise.reject(new Error(`${path} is no longer on the site`));
   let file = abstractFiles.get(path);
   if (file === undefined) {
     // Never cancelled: a card may wait for the file a list left.
@@ -432,7 +434,6 @@ function abstractsOf(path: string): Promise<AbstractsFile["abstracts"]> {
  */
 export async function loadWholePaper(paper: Paper): Promise<Paper> {
   if (paper.light === undefined) return paper;
-  if (!onSite(paper.light)) throw new Error(`${paper.light} is no longer on the site`);
   const abstracts = await abstractsOf(paper.light);
   return withText(paper, abstracts[paper.arxiv_id]);
 }

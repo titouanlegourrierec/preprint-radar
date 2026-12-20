@@ -313,7 +313,8 @@ pipeline and `validate` never see these. `base: "./"` keeps the site working und
   months stay (`top-recent.json`), their counts in the year shards as the archive's; a link
   to another paper of those months says it may be older than the papers kept, and a saved
   one's card that its day is no longer on the site, linking its abstract on arXiv
-  (`onSite`, from the index's versions). The smoke test's store holds a day outside them.
+  (`onSite`, from the index's versions, never asked for); its count stays, the citation
+  shards filing those days' counts by year (`citationShardFiles`' `stored` index). The smoke test's store holds a day outside them.
 
 - **Citation shards** (`tooling/citation-shards.ts`, `src/citations.ts`): `citations.json`
   by month for the day files and by year for the archive
@@ -337,8 +338,8 @@ pipeline and `validate` never see these. `base: "./"` keeps the site working und
   `feeds/<category>/institutions/<slug>.xml` for every institution of the day files and
   `feeds/<category>/venues/<venue>.xml` for `MAJOR_VENUES` (no workshops): the papers of the
   last 60 days (`FEED_DAYS`), at most 30 and 100. The slug is the `searchKey`, hyphenated,
-  so `feedOf` finds the feed of a filter. An institution keeps its feed while the store
-  holds one of its papers, empty after 60 quiet days. `PREPRINT_RADAR_SITE_URL` gives ids
+  so `feedOf` finds the feed of a filter. An institution keeps its feed while the site's
+  day files (six months, SCALE-9) hold one of its papers, empty after 60 quiet days. `PREPRINT_RADAR_SITE_URL` gives ids
   and `self` links (a local build: `urn:` ids). The window keeps the feeds near 20 MB.
 - `noThirdPartyLoads` (`tooling/third-party.ts`) fails the build if the site would load
   anything from another origin (links are fine), as About promises; the one exception is

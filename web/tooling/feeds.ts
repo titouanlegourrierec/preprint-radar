@@ -98,8 +98,8 @@ function usualName(spellings: Map<string, number>): string {
 /**
  * The feeds of a store, as XML text by path under the site (§17.1 #6). Each category has
  * one for every institution its day files name, with its papers of the last
- * {@link FEED_DAYS} days (an institution of the store keeps its feed, empty once it has
- * published nothing for that long), and one for each major venue, all its editions. The
+ * {@link FEED_DAYS} days (an institution of the site's day files keeps its feed, empty once
+ * it has published nothing for that long), and one for each major venue, all its editions. The
  * records are the site's: a venue Semantic Scholar names counts.
  */
 export function feedFiles(read: ReadJson, siteUrl: string | null): Map<string, string> {
