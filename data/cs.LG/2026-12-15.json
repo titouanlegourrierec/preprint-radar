@@ -275,11 +275,11 @@
     "Machine Learning (cs.LG)",
     "Data Structures and Algorithms (cs.DS)"
    ],
-   "comments": "26 pages, 12 figures, 8 tables. Lean 4 formalization: https://github.com/Mordecai2001/weakly-modular-guarantees-lean",
+   "comments": "37 pages, 3 figures, 8 tables. v2: sharper curvature and inverse-curvature guarantees, a joint guarantee, the exact submodular worst case for batches, tightness results, new experiments and an extended Lean formalization. Lean 4 formalization: https://github.com/Mordecai2001/weakly-modular-guarantees-lean",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.22912v1",
+   "html_url": "https://arxiv.org/html/2612.22912v2",
    "abstract": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that their weighted gradients best approximate the gradient of the full dataset? These questions arise in batch active learning and gradient matching, respectively. Both problems can be formulated as maximizing a monotone set function under a cardinality constraint. A natural approach is batch greedy, which selects in each round the items with the largest individual marginal gains. The performance of batch greedy is characterized by the submodularity and supermodularity ratios γ and η, which capture how the joint gain of a set of items differs from the sum of their individual gains. The standard approximation guarantee of $1-e^{-γη}$ never exceeds 1-1/e of the optimum, even for modular functions, on which batch greedy is optimal. We bridge this gap by incorporating curvature α, the largest fraction of its marginal gain that an item can lose as the selected set grows. We prove that batch greedy attains at least $\\frac{1}{α}(1-e^{-αγη})$ of the optimum. This guarantee approaches γη as α tends to zero and recovers optimality for modular functions. We also derive a complementary guarantee based on inverse curvature, which captures how much marginal gains can increase. A unified recursive argument establishes both guarantees and recovers six known results. In batch active learning with label noise variance of at least 0.3, our combined guarantee proves that batch greedy achieves greater information gain than a uniformly random set of the same size in expectation on 50 of 60 instances, compared with 33 for the corresponding guarantee without curvature.",
    "affiliations": [
     "Department of Computer Science, University of Iowa, Iowa City, Iowa, USA"
@@ -3108,11 +3108,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "57 pages, 9 pages of main text, 11 figures, 36 tables. Revised abstract with quantitative repair metrics; corrected Figure 2(a) singleton notation (O_j=1), Figure 1(c)/3(a)/4(c) annotations, Appendix L.4 Figure 4(c) reference, and executable http://REPRODUCE.md API snippet. Project page at https://xiaofengshi.github.io/finiterank/ and code at https://github.com/xiaofengShi/finiterank (v0.3.0)",
+   "comments": "Project page: https://xiaofengshi.github.io/finiterank/ | Code: https://github.com/xiaofengShi/finiterank (v0.3.0) | HF Paper: https://huggingface.co/papers/2612.21959",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.21959v2",
+   "html_url": "https://arxiv.org/html/2612.21959v3",
    "abstract": "When spatial support is sparse, a rank test can lose precisely the cases a calibrated alternative would reject. We audit finite-bank rank tests via rank symmetry and introduce exact-arithmetic repairs (spatial_rank). On California ETAS (10,000 catalogs/day), pyCSEP invalidates 11/980 targets and flips 64/969 valid pairs against leave-one-out despite near-identical passes (874 vs. 876). Refining a neural point-process grid raises invalidity from 1 to 250/3,988 -- absorbing 207/216 null rejections and dropping valid rejection to 0.78% -- while equivariant leave-one-out achieves 0% invalidity and 5.42% (split 5.02%) calibration. Our limit law matches all 32 endpoints within 1.1 pp; our bank-only diagnostic predicts fine-grid invalidity at 5.77% vs. 6.40% measured (2.79% i.i.d. proxy) without extra simulations. Pointwise wrappers cut PyOD 3.6.9 batch flips from up to 17.40% to 0% (150 fits), and discrete-null Talts SBC reduces neural-null $χ^2_{27}$ from 129.75/191.44 to 15.64/37.37 across 160 SBI models (840k evals) while keeping shift statistics above 18,400.",
    "affiliations": [
     "Beijing Academy of Artificial Intelligence (BAAI)"
@@ -10233,7 +10233,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20215v1",
+   "html_url": "https://arxiv.org/html/2612.20215v2",
    "abstract": "We propose a new runtime verification framework for monitoring robustness and (individual) fairness of black-box decision-making systems. The conceptual novelty of our work is in a new quantitative formulation of the robustness and fairness properties of decision-makers, which is tied to the local Lipschitz constant of the system around a given input point. We present efficient monitors, which observe a sequence of inputs and outputs generated by a deployed, black-box decision-maker, and after each new observation, produces an estimate of the inconsistency score based on the decisions from the past. Our monitors build upon the rich literature on k-nearest neighbor algorithms, and provide an efficient anytime solution that gracefully trades off output accuracy in performance-critical applications. Using a prototype implementation, we demonstrate that our monitors can output tight bounds on the inconsistency score while processing millions of inputs and outputs from real-world data sets with reasonable computational resources.",
    "affiliations": [],
    "author_affiliations": null,

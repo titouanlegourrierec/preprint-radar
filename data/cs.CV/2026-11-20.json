@@ -1222,14 +1222,156 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26434v1",
    "abstract": "First-person manipulation datasets treat the observation-action pair as the atomic unit and compress the generation and execution of an action into a policy network's weights, rendering the intent state behind the action unobservable. Human motor control research shows that intent mediates between observation and action and leaves observable traces along the intent pathway from decision to effect: gaze reaches the target before the hand, muscle load builds before contact, and cortical activity precedes the motor command. To record this pathway at scale, we present HumanCOIN, a first-person manipulation dataset built around human intent: 12,500 hours across 38 scene classes with three tiers of proxies. At the output end, the L1 attention tier (10,000 h) infers gaze from headband camera video, exposing the operator's next object of attention and reach before the hand moves. Midway, the L2 exertion tier (2,000 h) records surface EMG from armbands, making load expectations readable before execution is complete. At the origin, the L3 cognition tier (500 h) records scalp EEG, giving early readouts of task decisions and monitoring. Each tier inherits all proxies from the tiers below. The dataset further provides multi-view RGB images, depth maps and point clouds, 6-DoF head and wrist pose, and step-level action and object annotations. The controlled L3 setting additionally measures gaze, hand pose and finger kinematics directly. Clock and calibration data are released with the dataset so that any read rate can be re-aligned. The three tiers cover three stations, from visual orienting to cortical preparation, making the process behind visual-action pairs available for modeling at dataset scale. Project page: https://flagopen.github.io/HumanCOIN.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beijing Academy of Artificial Intelligence",
+    "Peking University",
+    "University of Science and Technology of China",
+    "Tsinghua University",
+    "Ant Group",
+    "Fudan University",
+    "Beihang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    null,
+    null,
+    null,
+    [
+     4
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    null,
+    [
+     5
+    ],
+    null,
+    null,
+    null,
+    [
+     6
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Beijing Academy of Artificial Intelligence",
+    "Peking University",
+    "University of Science and Technology of China",
+    "Tsinghua University",
+    "Ant Group",
+    "Fudan University",
+    "Beihang University"
+   ],
+   "institution_ids": [
+    "016a74861",
+    "02v51f717",
+    "04c4dkn09",
+    "03cve4549",
+    "00g5w7n47",
+    "013q1eq08",
+    "00wk2mp56"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26434",
@@ -1867,7 +2009,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26370",
@@ -2362,7 +2504,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
@@ -3462,14 +3604,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26128v2",
    "abstract": "Single-particle cryo-electron microscopy (cryo-EM) determines macromolecular structures from noisy particle images. However, rare, transient compositional states and subtle, continuous conformational variation are difficult to resolve. We present CryoGaussian, a Gaussian splatting method for heterogeneous cryo-EM reconstruction that fits an explicit Gaussian density representation directly to the particle images through a differentiable rasterizer rendering orthographic line integrals modulated by the contrast transfer function. The Gaussians are initialized randomly, with their number derived from the estimated spatial support of the molecular density and their minimum size bounded by the Nyquist frequency of the particle images. To capture the compositional and conformational variation across particle images, we learn particle-image and per-Gaussian latents that jointly modulate the base position, amplitude, and scale of each Gaussian. Each structural state is then reconstructed by fitting the Gaussians conditioned on its inferred latent. On CryoBench, CryoGaussian achieves state-of-the-art reconstruction accuracy for both compositional and conformational heterogeneity. On experimental data, it resolves a rare compositional state of the 50S ribosomal subunit (class C4, 1.3% of particles) with rRNA helix 68 docked in the absence of the central protuberance, and continuous conformational motion of the SF3b and helicase subcomplexes of the pre-catalytic spliceosome. We further optimize the rasterizer for additive cryo-EM projection, reducing training time by 12.8-28.0×.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Chinese University of Hong Kong, Shenzhen",
+    "University of Illinois Urbana-Champaign"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Chinese University of Hong Kong, Shenzhen",
+    "University of Illinois Urbana-Champaign"
+   ],
+   "institution_ids": [
+    "02d5ks197",
+    "047426m28"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26128",
@@ -3625,7 +3802,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26107",
@@ -3789,14 +3966,38 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26065v1",
    "abstract": "Autonomous rendezvous and proximity operations require not only an accurate estimate of the pose of the target spacecraft, but also a reliable indication of when this estimate can be trusted. Conformal prediction provides such an indication with a formal guarantee, by producing pose uncertainty sets that contain the true pose with a specified probability. Such a guarantee, however, assumes that calibration and test data follow the same distribution, an assumption that is violated in orbital perception, where labelled calibration images are available only from synthetic renderings while operational images are real. In this work, we show on the SPEED+ dataset that conformal pose estimation calibrated on synthetic images loses its coverage guarantee on real images, and that many of the resulting failures are silent: the predicted pose set appears valid but excludes the true pose. To address this, we calibrate on synthetic images translated to the appearance of real images. Since translation alters appearance while preserving geometry, the synthetic pose labels remain valid and no labelled real images are required. Experiments with two translation models show that this calibration restores coverage above the specified level for miscoverage levels of 0.1 and above, and reduces silent failures from up to 43.5% to at most 3.3% of the test images, bringing conformal pose estimation a step closer to trustworthy deployment in space.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Luxembourg",
+    "Interdisciplinary Centre for Security, Reliability and Trust"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Luxembourg",
+    "Interdisciplinary Centre for Security, Reliability and Trust"
+   ],
+   "institution_ids": [
+    "036x5ad56",
+    "02qav7c04"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26065",
@@ -4048,17 +4249,29 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Roadside LiDAR detectors are expensive to train on real labels, and digital twins promise to replace these labels, but a detector trained on a twin meets a different sensor, different objects and different annotation conventions on the real site. We describe the pipeline that placed first in the LUMPI track of the UrbanTwin Sim2Real LiDAR Challenge (IEEE BigData 2026 Cup, 0.5541 combined score) and fifth on its V2X-Real track (0.8102). Every detector is a CenterPoint model trained only on synthetic data, on a single 8 GB laptop GPU. Most of the gain came from correcting differences between the twin and the real site rather than from the detector. We align the twin's coordinates, point density and box convention with the test sensor, generate the pedestrians and riders that the twins lack, plus street clutter as unlabeled negatives, and rebuild twin objects at real size and real point density. A non-learned resampling to the per-cell point density of unlabeled real frames lifts LUMPI realism from 0.589 to 0.947, against 0.949 between real frames. Label-free post-processing then exploits what a fixed roadside sensor guarantees: static structures recur in every frame, and real objects have characteristic point statistics. Reporting the validation and test gain of each component side by side, we find that corrections of systematic sim-to-real differences transfer to the test set, typically keeping a quarter to three quarters of their validation gain, while choices that fit the few objects of a validation set do not.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Chung Yuan Christian University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Chung Yuan Christian University"
+   ],
+   "institution_ids": [
+    "02w8ws377"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26035",
@@ -4279,14 +4492,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25946v1",
    "abstract": "Robotic world models predict future video frames from the current observation and a sequence of robot actions. While recent models follow the given actions closely, manipulated objects often collapse or move inconsistently with the action. We attribute this to the conditioning: an action, or a rendering of the robot, specifies where the robot goes but not how the scene responds, leaving a single video model to infer the interaction dynamics implicitly while also rendering appearance. We therefore separate dynamics prediction from visual rendering, with 3D point dynamics as the proxy between them. Specifically, we lift the first frame into 3D points, simulate how they respond to the robot's motion with a learned point dynamics model, and render the simulated points back into pixel-aligned videos that any video model can read. In controlled experiments on the DROID dataset with two video renderers of different architectures, this point dynamics proxy reduces object motion error by 8.6% and 6.2% without degrading image quality, and by 8.1% on a real bimanual robot. Moreover, the video follows the simulation: more accurate dynamics yield more accurate object motion, and editing the points steers the video. This suggests that advances in dynamics modeling can translate into more faithful robotic world models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "institution_ids": [
+    "0258gkt32"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25946",
@@ -4614,14 +4856,44 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25889v1",
    "abstract": "Although memory-augmented architectures have expanded the ability of large vision-language models (LVLMs) to process long videos, existing retrieval processes still largely rely on global semantic matching and lack state-driven temporal control, often returning fragmented or redundant evidence and failing to maintain a coherent evidence chain. To address this challenge, we propose EvoMem, a time-aware long-video memory agent guided by self-evolving retrieval skills. EvoMem constructs a hierarchical time-indexed memory, where different types of evidence are aligned onto a unified video timeline; during retrieval, temporal cues from acquired evidence are further converted into explicit signals that constrain subsequent memory access. To address recurring procedural errors in long-video question answering, such as unclear retrieval targets, improper memory access paths, or premature stopping, EvoMem introduces retrieval skills to provide process-level guidance, enabling the agent to dynamically adjust retrieval content, memory operations, and target temporal ranges according to the current evidence state, while deciding when to stop. Furthermore, inspired by reinforcement learning, we formulate skill evolution as a reward-guided policy improvement process. Each candidate skill is treated as an external policy patch, and rewards are assigned according to answer-correctness state transitions on the validation set. In this way, effective skills are accepted and low-quality skills are rejected without updating model parameters. Experiments on four long-video question answering benchmarks show that EvoMem significantly outperforms existing baselines, achieving an average accuracy of 60.1% and an average improvement of 8.6 percentage points over the previous best methods, demonstrating its effectiveness for long-video reasoning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University",
+    "Shanghai Artificial Intelligence Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University",
+    "Shanghai Artificial Intelligence Laboratory"
+   ],
+   "institution_ids": [
+    "00a2xv884",
+    "03wkvpx79"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25889",
@@ -4808,7 +5080,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25849",
@@ -5155,14 +5427,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25822v1",
    "abstract": "We examine how well subspaces constructed from local curvature represent the change in the gradient update field after a finite step in semantic segmentation models. The local response is the action of the curvature operator on the actual input displacement. In a study of 50 images and two models, we measure the ratio of the loss increase attained in a fixed subspace to that attained in the full space. This ratio decreases as the search radius increases. On ten images from the same sample, we compare the one-dimensional subspace spanned by the initial gradient with two rank-16 subspaces for both models. The two equal-rank subspaces are assessed at the same initial states, using the same actual steps and measured vectors. Adding generalised Gauss-Newton directions to the initial gradient reduces the mean relative error in representing the field change from 0.922 to 0.874 for the first model and from 0.819 to 0.763 for the second. At the same rank, including the response direction for the initial gradient nearly eliminates the error in representing the local response. The mean error in representing the field change does not decrease. A decomposition with fixed pixel weights shows that the finite-step remainder is comparable in norm to the field change and makes the largest diagonal contribution to the squared projection error of the field after the step. Evaluation of a search subspace should measure how accurately it represents the field change and the local response.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "ITMO University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "ITMO University"
+   ],
+   "institution_ids": [
+    "04txgxn49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25822",
@@ -5417,7 +5706,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25801",
@@ -5789,17 +6078,59 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Skeleton graph attention for autism video analysis weights joints by content alone, giving an erratic wrist the same standing as a still one. Stereotypy, however, is defined by how unpredictably movement unfolds rather than how much of it occurs: in our cohort, every amplitude-based kinematic descriptor falls in stereotyped clips, while windowed Sample Entropy of angular velocity alone rises (Hedges' g = +1.05). We compute this irregularity as a per-joint, per-frame tensor that structurally drives computation. The proposed chaos-guided graph attention and mixture-of-experts model (CGM) couples two mechanisms. First, a learned pairwise term added to the graph-attention logit concentrates attention on irregular joints and re-ranks the remaining edge weight toward jointly irregular pairs; its unconstrained coefficient neither vanishes nor inverts, and zeroing the tensor realigns attention in 94% of clips. Second, a gate conditioned on the same signal routes each frame to two of four experts, whose weights track frame-level irregularity. Under subject-grouped five-fold cross-validation on 116 clips, CGM reaches 0.930 balanced accuracy, exceeding the graph-attention baseline by +0.187; the component ordering replicates on the public MMASD dataset, and on held-out Panoptic Studio sessions, CGM keeps 0.86 specificity without retraining, against at most 0.35 for chaos-free baselines. In ablation, routing without irregularity yields no reliable gain, whereas chaos modulation alone contributes +0.132. A severity index from the same tensor reaches 0.87 split-half reliability, separates the cohorts with Hedges' g = +1.08, and stays consistent within children across therapy recordings, supporting video-only monitoring of stereotypy during intervention.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Donghua University",
+    "Chinese Academy of Sciences",
+    "Shenzhen Institutes of Advanced Technology",
+    "University of Hawaiʻi at Mānoa",
+    "University of Derby"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ],
+    [
+     4
+    ]
+   ],
+   "institutions": [
+    "Donghua University",
+    "Chinese Academy of Sciences",
+    "Shenzhen Institutes of Advanced Technology",
+    "University of Hawaiʻi at Mānoa",
+    "University of Derby"
+   ],
+   "institution_ids": [
+    "035psfh38",
+    "034t30j35",
+    "04gh4er46",
+    "01wspgy28",
+    "02yhrrk59"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25730",
@@ -7072,14 +7403,48 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25621v1",
    "abstract": "Blind image deconvolution (BID) is an ill-posed inverse problem that aims to jointly recover a sharp image and blur kernel from a single degraded observation. Under nontrivial and high noise, which is common in photography and scientific imaging such as microscopy, BID remains particularly challenging, as existing methods suffer from noise overfitting and inaccurate kernel estimation. Existing training-data-free learning methods for BID, such as those based on the deep image prior (DIP), often utilize external guidance by including model-based estimates as additional loss terms, which underexploits the information these estimates carry especially under nontrivial noise. To address these challenges, we propose DAWN, a training-data-free DIP framework that alternates between injecting model-based estimates directly into the model input and refining this imperfect estimate with the network's own prior. To provide more reliable kernel estimates for these injections, we apply autoencoding regularization to both the image and kernel networks. On natural and scientific images under varying levels of Gaussian and Poisson noise, DAWN outperforms state-of-the-art methods in both image and kernel quality (achieving up to +4.5 dB over the next best baseline on the Levin dataset at σ= 0.1). Without any training images, DAWN remains highly competitive with a state-of-the-art diffusion model on FFHQ, despite the latter being trained on a massive number of in-distribution images.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Michigan",
+    "Michigan State University",
+    "Los Alamos National Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Michigan",
+    "Michigan State University",
+    "Los Alamos National Laboratory"
+   ],
+   "institution_ids": [
+    "00jmfr291",
+    "05hs6h993",
+    "01e41cf67"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25621",
@@ -7154,14 +7519,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25595v3",
    "abstract": "World action models (WAMs) couple generative video modeling with robotic action prediction but typically require large video and action transformers, limiting deployment efficiency. We present LoopedWAM, a compact WAM that recurrently applies a shared six-block core in each expert, executing 30 transformer layers while storing only 12 blocks per expert. To account for their asymmetric inference costs, the video and action experts can operate at different depths: visual features are computed once per query, whereas action computation repeats at every sampling step. We further propose elastic self-distillation, which trains a single elastic checkpoint, LoopedWAM-E, across action-depth and sampling-step budgets. With only 0.58B policy parameters and no robot pretraining, LoopedWAM achieves 96.1% success on LIBERO, 91.9% on RoboTwin 2.0, and 52.2% on RoboCasaGR1, while using 7.4× less peak GPU memory than Fast-WAM under matched inference measurements. On LIBERO, LoopedWAM-E achieves 96.0% success in 27.6 ms or 95.2% in 24.7 ms on an H100, providing multiple accuracy-latency operating points from a single checkpoint; with two sampling steps and four action loops, it stays within 0.5 points of LoopedWAM on all three benchmarks. Ablations demonstrate that weight-shared depth preserves competitive performance, while aggressive action-depth reduction requires explicit budget-aware training. On a real AgileX PiPER arm, LoopedWAM succeeds in 71.3% of 80 trials across four tasks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Central Florida"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Central Florida"
+   ],
+   "institution_ids": [
+    "036nfer12"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25595",
@@ -8857,7 +9248,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25437",
@@ -9462,7 +9853,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25382",
@@ -9564,7 +9955,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25369",
@@ -10245,14 +10636,63 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25257v1",
    "abstract": "Can a frontier model repair a vision-language model (VLM) by rewriting its weights? Small reasoning VLMs such as Qwen3.5 need such a repair: in thinking mode they fall into loops on many image questions, repeating themselves until the token limit, spending the whole budget and losing the answer. The usual remedies act on the decoding, leaving the looping model as it was, or must be told what to change. Yet the cause is written in the weights. Keel, the first agentic weight-editing method for VLMs on image tasks, finds and removes it there. Told only the symptom, an editor, a frontier multimodal LLM acting as an agent, locates the cause, edits the weights and tests them, with a failure census and instruments showing it the failing images and where the VLM attends; among several editors, the harness keeps only edits that clearly reduce the failure without lowering accuracy on questions no editor saw. The repair needs no training, keeps the model's size and per-token cost, and applies to already-edited weights. The editors expose where the loops live: from the original weights, independent editors on both models trace them to the attention outputs of the middle layers, and the smaller VLM stops consulting the image inside a loop. On Qwen3.5-0.8B and Qwen3.5-2B, across six image benchmarks from visual mathematics to GUI grounding, the edit removes most loops on every benchmark and shortens answers, and the edited models are significantly more accurate than the thinking models on average; the larger one gains most on GUI grounding, a task absent from the practice questions. Because the repair lives in the weights, it combines with budget forcing where held-out questions favor it: on the best available weights, Keel has the best average accuracy on both models, significantly above every training-free baseline we compare on the larger one.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Illinois Urbana-Champaign",
+    "Yale University",
+    "New York University",
+    "Carnegie Mellon University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Illinois Urbana-Champaign",
+    "Yale University",
+    "New York University",
+    "Carnegie Mellon University"
+   ],
+   "institution_ids": [
+    "047426m28",
+    "03v76x132",
+    "0190ak572",
+    "05x2bcf33"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25257",
@@ -10502,14 +10942,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25179v1",
    "abstract": "Simulated manipulation benchmarks measure policy performance using hand-written success checkers that label each episode as a success or failure. Passing an expert demonstration shows that a checker accepts one way of completing the task. Learned policies, however, may stop after partial progress or complete the task in a different way. A checker may then accept an incomplete execution (phantom success) or reject an execution that satisfies the instruction (silent failure). In this paper, we introduce SimAudit, an LLM-based pipeline that audits success checkers against task instructions. SimAudit analyzes the instruction and checker code to identify scenarios where the two may disagree, recreates those scenarios in simulation, and runs the original checker. Multi-view renderings are then used to verify whether the observed behavior satisfies the instruction. Across RoboTwin 2.0, RoboCasa365, and RoboDojo, 183 simulated test cases produced the predicted checker verdict. Visual verification and deduplication yielded 61 distinct defects across 49 tasks, including 40 phantom successes and 21 silent failures. Most defects in RoboCasa365 accepted incomplete executions, most in RoboDojo rejected valid executions, and both error types were common in RoboTwin 2.0. These findings suggest that validating success checkers requires testing both incomplete executions and valid alternatives to expert demonstrations, and motivate more rigorous evaluation protocols for future benchmarks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "0258gkt32"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25179",
@@ -10597,14 +11069,66 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25168v1",
    "abstract": "A calibrated decision model can predict how often each answer is chosen. The same prediction can reflect disagreement among people who are confident in their choices or uncertainty among people who share a belief. Disagreement calls for identifying whose perspective applies, while uncertainty calls for gathering more evidence. Standard post-training scores a single prediction against one observed choice at a time, learning the pooled distribution without distinguishing these two sources of uncertainty. We introduce Belief-Grouped Policy Optimization (BGPO). The policy proposes a list of beliefs, estimates their prevalence, and predicts a choice distribution for each. During training, BGPO uses Bayes' rule to estimate how likely each belief was to generate an observed choice. These estimates weight the choice's contribution to each belief's log-score reward. To discover rare beliefs, the policy also proposes lists after seeing a few observed choices and retains them only if they predict held-out choices well. At inference, the policy uses only the question and combines the belief-specific distributions by prevalence to produce a calibrated aggregate prediction. On benchmarks covering opinions, conversation safety, emotions elicited by artwork, and photo aesthetics, BGPO achieves the lowest conditional, worst-group, and overall Jensen-Shannon divergence across model initializations. It improves conditional divergence on both text and image tasks. On a synthetic image task with known beliefs, BGPO recovers the underlying groups more accurately than baselines trained with belief labels.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "Alibaba Group",
+    "University of Southern California",
+    "Northeastern University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "Alibaba Group",
+    "University of Southern California",
+    "Northeastern University"
+   ],
+   "institution_ids": [
+    "0258gkt32",
+    "00k642b80",
+    "03taz7m60",
+    "04t5xt781"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25168",
@@ -11092,7 +11616,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26624",
@@ -11207,14 +11731,34 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2611.26590v1",
    "abstract": "Vision-language models (VLMs) integrate visual and textual information, but their outputs do not reveal internal concept representations. Global workspace theory (GWT) proposes that information is selected from parallel brain processes, integrated in a shared workspace, and made available to specialised processes. We introduce the Multimodal Concept Lens (MC-Lens), a multimodal Jacobian lens, to study these functions in VLM concept processing. Its vision encoder and language decoder lenses map intermediate states to a shared semantic space defined by the decoder's output vocabulary to compare concept accessibility across modalities. MC-Lens supports internal concept interventions to examine the role of accessed concepts in downstream computation. (i) Accessibility and selective access. Multimodal concept information is readable in intermediate states and selectively accessible as tasks require. We extend \"readout carriers\" from one name token to a token set to better capture and express concept information and support counterfactual experiments. (ii) Concepts in downstream computation. Counterfactual experiments show that accessed concept information participates in downstream computation and reasoning. (iii) Development of cross-modal alignment and selective access. We develop two J-space metrics tracking the development of cross-modal concept alignment more clearly than hidden state cosine in controlled VLM training. The experiment also shows that reliable selective access develops later than concept accessibility. (iv) Shared functions across models. Across VLM families and sizes, we find shared patterns of concept accessibility, query-dependent selectivity and cross-task intervention effects despite differences in internal organisation. These findings offer an experimental basis to study GWT in multimodal artificial systems and how it can guide cross-modal alignment improvements.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Imperial College London",
+    "University College London"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Imperial College London",
+    "University College London"
+   ],
+   "institution_ids": [
+    "041kmwe10",
+    "02jx3x895"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26590",
@@ -11551,7 +12095,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-20"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26420",
@@ -11778,14 +12322,39 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2611.26187v1",
    "abstract": "Many useful latent distributions can be sampled but do not have a tractable density. Such distributions may be represented by empirical collections of real-world observations or generated by scientific simulators and black-box generative models. These sample-only priors cannot be used directly in likelihood-based normalizing flows, which require evaluating the prior density. We propose Projected Characteristic-Function matching (PCF), a density-free framework for learning an invertible map between a data distribution and a prior specified only through samples. Our method aligns distributions using projected empirical characteristic functions, eliminating the need for density estimation, adversarial training, or paired observations. To address the non-uniqueness of the transport map, we introduce an optional transport regularizer that selects lower-displacement transformations while preserving endpoint alignment. We benchmark PCF on controlled transports, sample-efficiency studies, and high-dimensional alignment tasks. PCF matches the accuracy of kernel MMD on the controlled benchmark and on raw-pixel MNIST--USPS at a cost linear in the batch size, and it is more sample-efficient, achieving lower endpoint error than MMD in 13 of 15 paired runs across library sizes. By avoiding pairwise kernel evaluation, it reduces discrepancy memory by 29.8% and trains at batch sizes where kernel MMD exceeds GPU memory. These results show that PCF provides accurate and efficient invertible transport, particularly in sample- and memory-limited settings.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Information Processing and Telecommunications Center",
+    "Universidad Politécnica de Madrid"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Information Processing and Telecommunications Center",
+    "Universidad Politécnica de Madrid"
+   ],
+   "institution_ids": [
+    "00hcf7151",
+    "03n6nwv02"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26187",
@@ -12530,14 +13099,75 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.25575v1",
    "abstract": "Robot foundation models are increasingly adapted into task specialists to expand their embodied capabilities. Yet these capabilities remain fragmented across separate policies, and existing model-merging methods do not reliably preserve them during closed-loop execution: parameter-space alignment provides only an indirect proxy for behavior, while regression may fail to preserve behavior at states not covered by its calibration inputs. We present Trajectory-Calibrated Regression (TCR), an execution-aware, gradient-free framework that consolidates robot specialists into a single policy. Across two complementary timescales, TCR collects calibration inputs from expert rollouts spanning different stages of task execution and from intermediate states within iterative action generation. To account for representation shifts introduced by merging, TCR recomputes each block's input through the already merged blocks. It then uses each expert's computation within the block to form module inputs and fits merged weights to match the experts' linear outputs. A two-pass calibration procedure further refines the merged policy using separate rollout caches while retaining the frozen specialists as teachers. The resulting model preserves the original inference graph and requires neither expert routing nor additional gradient training. On LIBERO, TCR merges four $π_{0.5}$ specialists and achieves 77.83% success across 1,200 evaluation episodes, outperforming FeatCal, RegMean, and direct weight averaging by 9.50, 24.17, and 33.00 percentage points, respectively.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Sun Yat-sen University",
+    "Griffith University",
+    "Shandong University",
+    "Xidian University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Sun Yat-sen University",
+    "Griffith University",
+    "Shandong University",
+    "Xidian University"
+   ],
+   "institution_ids": [
+    "050h0vm43",
+    "0064kty71",
+    "02sc3r913",
+    "0207yh398",
+    "05s92vm98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25575",
@@ -12568,14 +13198,60 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2611.25510v1",
    "abstract": "Blind image quality assessment (BIQA) is essential for evaluating and optimizing visual experience. Existing BIQA methods typically aggregate features from multiple backbone stages without accounting for their unequal contributions to quality prediction. Furthermore, uniformly supervising all experts may constrain their flexibility and limit the diversity of the learned quality representations. To address these issues, we present Life-IQA+, a quality representation decoding framework that combines graph convolutional network (GCN) enhanced layer interaction and flexible hierarchical expert specialization. Specifically, the layer interaction module constructs quality queries from GCN-refined deepest-stage features and uses penultimate-stage features as keys and values, thereby enabling cross-layer representation interaction via the cross-attention mechanism. Building on these representations, we further introduce a flexible hierarchical mixture-of-experts (MoE) architecture comprising a densely activated shared expert layer and a sparsely activated routed expert layer. To enhance the representation diversity and ability of experts, we apply auxiliary classification supervision to a subset of shared experts using distortion-type labels for synthetic datasets and discretized quality-level labels for authentic datasets. Experiments on synthetic and authentic distortion benchmarks, together with controlled ablations of expert configurations and supervision strategies, show that Life-IQA+ achieves competitive prediction accuracy with a favorable balance between accuracy and computational cost. The code is available at: https://github.com/TANGLONG2/Life-IQA-PlusPlus.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "Beijing University of Chemical Technology",
+    "Shanghai Artificial Intelligence Laboratory",
+    "Xinjiang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2,
+     3
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "Beijing University of Chemical Technology",
+    "Shanghai Artificial Intelligence Laboratory",
+    "Xinjiang University"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "00df5yc52",
+    "03wkvpx79",
+    "059gw8r13"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-20"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25510",

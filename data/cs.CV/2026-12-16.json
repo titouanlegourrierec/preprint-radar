@@ -2464,7 +2464,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.25045v1",
+   "html_url": "https://arxiv.org/html/2612.25045v2",
    "abstract": "Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot trials are costly to scale, and episode-level success rates hide individual decision errors. We introduce NavMoments, a benchmark that decomposes navigation into step-level decisions across three core questions: where the robot can go now, where it should go next, and whether it remains on track. NavMoments spans six tasks and over 10K questions drawn from both real-world recordings and indoor simulators. To evaluate open-ended path planning without relying on reference trajectories, we annotate about 20K real frames with layered image-space masks of traversable terrain, embodiment-specific obstacles, and occluded ground. Evaluating sixteen proprietary and open-weight VLMs, we find that while simulation broadly preserves model rankings, it obscures critical failure modes that emerge on real footage. In real scenes, only six models outperform image-blind baselines across all tasks, and the strongest open-weight models still trail leading proprietary ones by 14 to 38 percentage points. Even the top-performing models frequently fail on partially occluded paths and need an estimated 6 to 110 seconds per decision, highlighting challenges in accurate open-world reasoning and real-time deployment.",
    "affiliations": [
     "Amazon",
@@ -7160,11 +7160,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Image and Video Processing (eess.IV)"
    ],
-   "comments": "10 pages, 4 figures, 5 tables; supplementary material (12 pages, 2 figures, 20 tables) included",
+   "comments": "10 pages, 4 figures, 5 tables; included with supplementary material: 12 pages, 2 figures, 20 tables. Submitted to IEEE Transactions on Geoscience and Remote Sensing",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.24184v1",
+   "html_url": "https://arxiv.org/html/2612.24184v2",
    "abstract": "Foundation models such as DINOv2 are adapted to aerial image segmentation by full or parameter-efficient fine-tuning, such as low-rank adaptation (LoRA). Choices between them are usually made, and often reported, on validation, because benchmarks such as LoveDA withhold test labels. We test whether validation conclusions hold on held-out test areas by adapting a frozen DINOv2 with LoRA, varying rank, backbone size, labeled fraction and decoder head, against full fine-tuning. Configurations are trained three times, and all 103 LoveDA runs are scored on the official test server, none chosen on test. On LoveDA test, validation conclusions about small differences fail: each rank doubling adds 0.41 points of mean intersection over union on validation but 0.06 on test, full fine-tuning, below LoRA on validation, is 0.98 points above it on test, and LoRA's gain over the frozen model no longer grows with model size. Validation and test scores correlate at 0.80 across all runs but 0.05 within the rank sweep: validation separates large differences, not the small ones that decide adaptation choices; these should be selected on validation and confirmed with repeated test runs. On test, adapting at all, a larger backbone rather than a larger adapter, and more labels still help. On iSAID, with many small objects and validation labels only, adaptation adds 7.4 to 13.0 points; resolution limits small objects, context large ones. Stronger decoder heads help frozen features far more than adapted ones. We also measure six evaluation pitfalls. Code and run records are available at https://github.com/EmirMontazeri/LoRA-DINO.",
    "affiliations": [
     "Department of Computer Science and Engineering, Sejong University, Seoul 05006, South Korea",
@@ -12504,8 +12504,8 @@
     "Robotics (cs.RO)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Published in IEEE Open Journal of Intelligent Transportation Systems, DOI: 10.1109/OJITS.2026.3670457 This version differs from the published one in formatting only",
-   "journal_ref": "J. L. Hortelano, V. Jiménez-Bermejo and J. Villagra, \"LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation,\" in IEEE Open Journal of Intelligent Transportation Systems, vol. 7, pp. 728-745, 2026",
+   "comments": "Published in IEEE Open Journal of Intelligent Transportation Systems, DOI: https://doi.org/10.1109/OJITS.2026.3670457 This version differs from the published one in formatting only",
+   "journal_ref": "J. L. Hortelano, V. Jim\\'enez-Bermejo and J. Villagra, \"LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation,\" in IEEE Open Journal of Intelligent Transportation Systems, vol. 7, pp. 728-745, 2026",
    "venue": null,
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2612.24727v1",
@@ -13241,7 +13241,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.IR",
-   "html_url": "https://arxiv.org/html/2612.23898v2",
+   "html_url": "https://arxiv.org/html/2612.23898v3",
    "abstract": "Finding other photographs of the same building or place in a historical archives supports metadata enrichment and search. This is usually treated as instance-level image retrieval and solved with a single model which generates an image embedding trained to match the same place across viewpoints. However, it remains unclear how well such approaches perform on historical photo collections. We hypothesise that deep neural networks trained on related tasks have learned complementary features for this retrieval task. In this paper, we therefore investigate models for visual place recognition, geolocation and general image representation and propose two methods of fusing these models to combine their strengths: reciprocal rank fusion and distillation. We also suggest a fine-tuning approach that uses synthetically aged images for domain adaptation. The experimental results show that instance-retrieval models indeed perform significantly worse on four historical photo archives (mean average precision, mAP, below 0.70) compared to contemporary image retrieval benchmarks (mAP 0.85 to 0.92 on rOxford5k and rParis6k). The combination of complementary models using reciprocal rank fusion performs best and improves over the strongest single model on all four benchmarks by 1.6 to 2.7 mAP points, significantly on two of them. These results give first insights into the complementary strengths of different model types for instance-level place retrieval in historical photo archives.",
    "affiliations": [
     "TIB – Leibniz Information Centre for Science and Technology, Hannover, Germany",

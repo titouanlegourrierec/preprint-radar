@@ -137,7 +137,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.27224v1",
+   "html_url": "https://arxiv.org/html/2612.27224v2",
    "abstract": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, while the rendered proxy guides one-step synthesis. Joint image and geometry supervision adapts the shared representation for generation while preserving geometric capabilities. Editing the Gaussian proxy provides object control through the same refinement interface. Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5.",
    "affiliations": [
     "Zhejiang University",
@@ -2849,7 +2849,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26631v1",
+   "html_url": "https://arxiv.org/html/2612.26631v2",
    "abstract": "A full-sphere panorama captures the complete 360\\deg horizontal and 180\\deg vertical field of view from a single viewpoint and is typically stored as an equirectangular projection (ERP). ERP images must keep the left and right boundaries periodic, absorb latitude-dependent scale distortion, and stay coherent across viewing directions. We present Panova 1.0, a foundation model for panoramic image generation, together with a framework for scalable data curation, ERP-aware post-training, and multidimensional evaluation. From 12,201,444 multi-source candidates, an ERP-aware pipeline selects approximately one million captioned training panoramas. Building on FLUX.2-klein-base-9B, we combine circular positional encoding, circular latent encoding and decoding, and projection-aware flow matching into a strong baseline, then add Sphere-aware Detail LoRA and Step- and Region-aware On-Policy Distillation (SR-OPD) so that pretrained visual detail can be transferred while better preserving spherical consistency. Panobench scores eight objectives: global image-text alignment, fine-grained question answering, target-style adherence, visual quality, aesthetics, seam continuity, cross-seed diversity, and agreement with a real-world panorama distribution, and it checks those metrics with controlled diagnostics. On this benchmark Panova 1.0 leads the compared panoramic generators in text alignment, fine-grained instruction following, visual quality, aesthetic performance, and style control, while remaining competitive in seam continuity. The Panova framework further supports 8-step sampling for faster generation, panorama inpainting and outpainting, and high-resolution detail enhancement. The project page is available at https://fyting.github.io/Panova-1.0.",
    "affiliations": [
     "Ke Holdings Inc"
@@ -4680,7 +4680,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26217v1",
+   "html_url": "https://arxiv.org/html/2612.26217v2",
    "abstract": "Look-Up Table (LUT) based methods have emerged as a promising paradigm for efficient image super-resolution by replacing expensive convolution operations with fast memory lookups. However, the storage requirements of LUT-based models remain a critical bottleneck for deployment on resource-constrained edge devices. The state-of-the-art LUT-based method, ShiftLUT, uses Error-bounded Adaptive Sampling (EAS) to compress individual LUTs by selecting a uniform sampling stride under a per-LUT error tolerance, but its uniform stride assumption ignores the curvature of learned LUT functions and its error calculation ignores the query frequency distribution across input indices. In this paper, we propose two novel methods to compress LUTs. First, Adaptive Knot Quantization (AKQ) replaces uniform-stride quantization with adaptive knot placement, allocating more samples where the LUT function exhibits high curvature and fewer where it is near-linear. Second, Usage-Weighted Error (UWE) enhances the interpolation error calculation with a query-frequency-weighted error objective, so rarely queried indices do not dominate the compression decision. Combining our proposed AKQ and UWE with EAS reduces LUT storage from 107.52 KiB to 33.38 KiB-a 69.0% reduction-with almost no PSNR drop.",
    "affiliations": [],
    "author_affiliations": null,

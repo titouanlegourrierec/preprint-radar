@@ -291,14 +291,70 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.24864v1",
    "abstract": "Underwater navigation requires translating visual spatial cues into motion, yet marine vision-language datasets rarely include paired robot trajectories. We present NereidVLA, a vision-language-action model that transfers marine spatial knowledge to language-conditioned 3D navigation. We first train Sea2Know on approximately two million marine examples to learn target grounding, spatial relations, and scene structure without paired robot-motion supervision. We then adapt it using expert trajectories executed under simulated underwater vehicle dynamics. Given RGB histories and a language instruction, NereidVLA predicts discrete motion tokens that decode into local 3D trajectories for closed-loop tracking. Evaluation combines an independent six-dimensional underwater navigation understanding benchmark with offline prediction and closed-loop navigation. Under matched navigation training and execution settings, marine spatial pretraining increases simulation success from 72.4% to 84.4%. Without fine-tuning on the real test environment, NereidVLA achieves 78.75% success in laboratory-pool robot trials, compared with 47.50% for InternVLA-N1. These results show that marine spatial supervision can support downstream motion learning and physical underwater navigation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University",
+    "Harbin Engineering University",
+    "Nanyang Technological University",
+    "Harbin Institute of Technology",
+    "University of Auckland"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University",
+    "Harbin Engineering University",
+    "Nanyang Technological University",
+    "Harbin Institute of Technology",
+    "University of Auckland"
+   ],
+   "institution_ids": [
+    "00a2xv884",
+    "03x80pn82",
+    "02e7b5302",
+    "01yqg2h08",
+    "03b94tp07"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24864",
@@ -1481,7 +1537,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24643",
@@ -1981,7 +2037,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24541",
@@ -2007,14 +2063,41 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.24524v2",
    "abstract": "Generalizable AI-generated video detection remains challenging because natural motion and content variations can resemble synthesis artifacts, making isolated video discrepancies unreliable indicators of authenticity. To address this challenge, we propose Spatial and Contextual Reference-informed Detection (SCRiD), a framework that interprets video variations through complementary spatial and contextual references. Specifically, we introduce Matched-Coordinate Residual Response (MCR) to characterize temporal residual associations under motion and coordinate references with matched subpixel sampling conditions. We further develop Real-Conditioned Score Adaptation (RCSA), which learns a content-conditioned denoising reference from authentic videos and probes its responses across multiple noise scales and quality views to guide feature adaptation. To integrate these complementary sources of evidence, we design Reversible Evidence Exchange (REE) to enable information exchange through reversible symplectic updates. We train SCRiD using synthetic videos from only 4 generators and evaluate it across 88 generator or task subsets spanning 6 benchmarks. Our method achieves average ACC and AP of 72.72% and 74.23%, respectively, outperforming the strongest baseline by 3.24 and 0.81 percentage points.Ablation and robustness experiments further validate the effectiveness of the proposed components and the stability of SCRiD under common post-processing operations.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Guangdong University of Technology",
+    "Hong Kong University of Science and Technology (Guangzhou)"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Guangdong University of Technology",
+    "Hong Kong University of Science and Technology (Guangzhou)"
+   ],
+   "institution_ids": [
+    "04azbjn80",
+    "050h0vm43"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24524",
@@ -2040,17 +2123,31 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Single-image intrinsic decomposition is an inherently ill-posed problem, requiring the disentanglement of strongly coupled appearance factors from a single RGB observation. Recent methods address this ambiguity with diffusion priors, at the cost of large, iterative, and often stochastic models. We show that accurate decomposition does not require a large generative model. Our key idea is to decouple reconstruction from decomposition on top of a strong pretrained representation. First, an X →X teacher learns to reconstruct each intrinsic map from DINOv3 features using a shared decoder, without paired RGB-to-intrinsic supervision. Then, a DINOv3-based student predicts the corresponding teacher representations from RGB through lightweight, modality-specific projections, enabling training on partially annotated datasets and predicting all intrinsics in a single forward pass. RAID, predicts intrinsic properties in the structured latent space, enabling a compact 165M-parameter model, 100x faster than diffusion-based methods. Despite its compact size, it achieves competitive or superior decomposition quality, with improved robustness to input resolution. Additionally, our learned projections yield interpretable, modality-specific feature spaces.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Politecnico di Torino"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "Politecnico di Torino"
+   ],
+   "institution_ids": [
+    "00bgk9508"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24521",
@@ -2288,7 +2385,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24457",
@@ -2551,7 +2648,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
@@ -2582,14 +2679,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.24433v1",
    "abstract": "Chain-of-thought (CoT) reasoning has proven effective in improving the reasoning abilities of large language models by breaking complex tasks into step-by-step solutions. In recent years, researchers have attempted to extend CoT reasoning to visual generative models to improve their ability to handle complex tasks. However, existing CoT methods for text-to-image generation still rely mainly on textual reasoning and therefore cannot fully use and preserve the correct semantic information already present in an image, as even the most detailed language cannot capture all visual information. With advances in image generation, models such as FLUX and BAGEL can generate images conditioned on visual inputs. Recent work has attempted to carry images forward as context in the chain of thought, but this introduces another limitation: unsuitable earlier images can strongly interfere with the model, while repeated whole-image regeneration introduces new hallucinations at each round and causes them to accumulate. To address these issues, we propose MLIE-CoT, a visual chain-of-thought framework based on multi-level image editing. MLIE-CoT learns to select the repair granularity from three levels, preserving correct semantics whenever possible during reasoning while reducing the effect of incorrect content. To improve the ability of multimodal models to route errors of different severity to appropriate repair levels, we construct an image-repair dataset covering different error cases and use it to train a repair-level router. Extensive experiments demonstrate that MLIE-CoT significantly outperforms both its base models and methods using fixed repair strategies, producing clear improvements across multiple benchmarks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Renmin University of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Renmin University of China"
+   ],
+   "institution_ids": [
+    "041pakw92"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24433",
@@ -3560,7 +3683,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24330",
@@ -3891,17 +4014,59 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Streaming video models must answer questions about a live video under strict memory and latency limits. Feeding only the latest few frames keeps present perception sharp, whereas adding past frames dilutes attention on the current scene and triggers hallucinations. Recent cascade methods retrieve past frames when uncertain, but they still fail when current frames are blurry or when decisive future clues have not appeared yet. We introduce ActiveForager, a streaming video agent that maintains a clean short working window and gathers extra evidence only on demand. For each query, the agent either answers directly, zooms into high-resolution recent frames, recalls past events from memory, or waits for upcoming frames. When recalling history, a shared-weight sub-agent verifies candidate clips in isolation and returns a compact evidence summary. A stream-decoupled attention mask then keeps historical evidence from interfering with present visual tokens. We train this policy using counterfactual information gain, which rewards a tool call only when the gathered evidence makes the true answer more likely and prevents tool collapse across all actions. Across Qwen2.5-VL-7B and Qwen3-VL-8B on OVO-Bench, ActiveForager improves real-time perception, historical recall, and proactive response at once, lifting overall accuracy on Qwen3-VL-8B from 47.6% to 65.9%. It also doubles zero-shot accuracy on the multi-hop Video-Holmes benchmark while adding minimal visual tokens per query.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Xi'an Jiaotong University",
+    "East China Normal University",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "Open University of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Xi'an Jiaotong University",
+    "East China Normal University",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "Open University of China"
+   ],
+   "institution_ids": [
+    "017zhmm22",
+    "02n96ep67",
+    "034t30j35",
+    "022c3hy66",
+    "02maxav80"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24267",
@@ -3932,17 +4097,64 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Vision-language models (VLMs) reason about long videos over hundreds to thousands of tokens. Every decoding step re-reads the key-value (KV) cache of the entire video. Must the model keep looking while it reasons? In LookAway, the model first writes timestamped notes on what the question needs and then puts the video away. Once the notes close, the inference engine hides the video's KV cache for the rest of the response. Across both hybrid and pure-attention VLMs, dependence on the video is concentrated early in the response. On Qwen3.6-27B, writing notes preserves accuracy better than free reasoning at the same withdrawal step. Replacing them with another video's notes harms accuracy, whereas keeping the video visible alongside the model's own notes adds no significant benefit. Without additional training, LookAway nearly matches full-video thinking accuracy at 0.12-0.13 times its modeled decode cost. To shorten this initial look, we fine-tune the model on its own correct LookAway responses. Reinforcement learning then rewards correct answers while penalizing KV reads. The trained model puts the video away after a median of 66-68 tokens. Across three held-out benchmarks, it writes more tokens than an identically trained full-video model yet reads only 27-35% as many KV positions at matched accuracy.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Xi'an Jiaotong University",
+    "Peking University",
+    "Zhejiang University",
+    "East China Normal University",
+    "Open University of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Xi'an Jiaotong University",
+    "Peking University",
+    "Zhejiang University",
+    "East China Normal University",
+    "Open University of China"
+   ],
+   "institution_ids": [
+    "017zhmm22",
+    "02v51f717",
+    "00a2xv884",
+    "02n96ep67",
+    "02maxav80"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24259",
@@ -3972,14 +4184,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.24256v1",
    "abstract": "Long video sequences make attention a substantial cost in video diffusion models. Block sparse attention (BSA) reduces this cost by computing selected blocks exactly while compressing the remaining blocks. However, fixed token grouping can place tokens with dissimilar attention preferences in the same group, while uniform key averaging can underestimate the attention mass of compressed blocks. We introduce Spark-Attn, a training-free BSA method comprising Spark-Reblock and Spark-Reweight. Spark-Reblock recursively groups tokens by attention preference while preserving regular block shapes for efficient GPU execution. Spark-Reweight uses the global mean query as an anchor to construct attention-weighted key-value representations and logit biases for the compressed blocks, calibrating their attention mass. We instantiate Spark-Attn in MiniMax-H3 as Spark-H3. At 10% exact-block density, Spark-H3 delivers a 2.49× DiT speedup and reaches 24.81 dB PSNR against the corresponding dense outputs on MiniMax-H3 (20 denoising steps, 345 frames, 1344×768). Increasing the density to 20% further improves PSNR to 26.76 dB while still achieving a 2.26× DiT speedup. These results demonstrate that Spark-H3 achieves a state-of-the-art quality-efficiency trade-off for training-free BSA on video diffusion models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Nanjing University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Nanjing University"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "01rxvg760"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24256",
@@ -4012,14 +4262,58 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.24253v1",
    "abstract": "Filming a scene from an additional angle after production usually requires a costly reshoot. We present One Shot Any View, a system that takes a recorded clip and generates a reshot video of the same performance along a user-specified camera trajectory. As in recent geometry-grounded methods, the system conditions generation on the source video and an explicit 3D prior, namely a point video rendered along the requested trajectory from a feed-forward reconstruction of the source video. We target human-centric cinematic videos, which are often shot with long lenses, shallow depth of field, and low-key lighting, all of which degrade feed-forward reconstruction. Existing geometry-grounded methods tend to inherit the degraded point video, and their output quality drops visibly. Two designs make such point videos usable. First, in addition to rendered videos of 3D assets, we train on real-world multi-camera videos, whose point videos are produced by the same reconstruction pipeline as at inference. This training-inference consistency enables the generator to take only the composition of people and scene elements from the point video, and their appearance from the source video. Second, a geometry-anchored RoPE offset keeps the generated video temporally synchronized with the source while largely preventing the output from copying the degraded appearance of the point video. Meanwhile, since the generator is a pretrained reference-to-video (R2V) model, the system also accepts optional character and scene reference images, which supply the appearance of regions that the source never shows. In both objective and human evaluations, One Shot Any View outperforms existing reshooting methods.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tencent"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Tencent"
+   ],
+   "institution_ids": [
+    "00hhjss72"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24253",
@@ -4125,7 +4419,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24243",
@@ -4582,14 +4876,50 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.24193v1",
    "abstract": "Video world models keep the world in the context of a generator, so a revisit is synthesized again and earlier edits can drift or disappear. We present WM^MLLM, the first interactive world model built on multimodal large language models (MLLMs), for persistent, editable world generation from a single image. WM^MLLM keeps the world state outside every generator, as a panorama with a revision history, and lets the MLLMs write it: they turn each request into operations on this state, select where a local edit is written, and check every candidate before it becomes the next state. Image generators only propose views, and video only presents them. Users can walk to new places and return, edit objects through text or a box, place subjects, and change lighting, weather or season. By construction, a revisit at the same revision reproduces the earlier view exactly, a local edit leaves every panorama pixel outside its region unchanged, and each request starts from the result of the previous one. Against six world model baselines on MBench-A, WM^MLLM has the highest mean on all four environment-recovery metrics (Epipolar 91.5 versus 0.1 to 74.0) and completes the most camera round trips (85.3% versus at most 50.9%). It has the best value in all 15 CompBench columns against 15 baselines. On 112 local edits judged blind, selecting the region to write after generation raises completion from 34.8% to 83.0%. On 258 WBench and MBench-A items, all 46 revisits recover their earlier views, and all 97 local edits that pass the check leave panorama pixels outside their region unchanged.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Princeton University",
+    "Nvidia"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Princeton University",
+    "NVIDIA"
+   ],
+   "institution_ids": [
+    "00hx57361",
+    "03jdj4y14"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24193",
@@ -4677,14 +5007,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.24190v1",
    "abstract": "Cities need land for homes, shops, roads, and public services. New construction changes that land. It can harm natural areas and water bodies, add to waste, and strain public services. NITI Aayog's 2021 report stated that 65% of 7,933 urban settlements in India had no master plan. That number tells us about planning coverage at the time. It does not tell us whether any single building was authorised. Artificial intelligence, which lets computers learn patterns from data, can help find physical changes by comparing satellite images taken on different dates. We test simple methods on two public datasets from outside India. First, we turn each image into a set of numbers using a pretrained neural network, a model already trained to recognise patterns in images. We feed those numbers to standard machine-learning classifiers that predict land categories and physical changes. The methods reach about 95 percent accuracy at spotting built-up land and about 83 percent accuracy at saying whether a small pair of images shows change, where each pair gets one label. We also train a small neural network on a standard change-detection benchmark. Separately, we run a preliminary descriptive check on an Agra sample of 48 patches, 7 of them positive. The results show that satellite images carry information about physical change. They do not show whether construction was planned or permitted.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Thapar Institute of Engineering & Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Thapar Institute of Engineering & Technology"
+   ],
+   "institution_ids": [
+    "00wdq3744"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24190",
@@ -5507,17 +5854,49 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Generalist CT foundation models detect many findings with high performance, but their ability to differentiate detected lesions remains largely unevaluated. This retrospective study evaluated two generalist models, RADAR and Merlin, for differentiating liver tumors using a public single-institution multiphase CT dataset (517 cases: hepatocellular carcinoma, intrahepatic cholangiocarcinoma, breast and colorectal cancer liver metastases, and hemangioma). The models were evaluated in a zero-shot setting using their existing outputs and with linear probing, in which only a linear classifier was trained on frozen image features (stratified fivefold cross-validation repeated five times). In the zero-shot setting, RADAR achieved an accuracy of 54.4% (95% CI: 49.9, 58.8) and a κ of 0.37 for four-class differentiation at the portal venous phase and predicted 31% (129 of 421) of malignant tumors as hemangioma. With linear probing of four-phase features, its accuracy improved to 79.9% (95% CI: 76.6, 83.4) with a κ of 0.72, and 1% (five of 421) of malignant tumors were predicted as hemangioma; Merlin achieved an accuracy of 60.9% (95% CI: 56.9, 65.0). Generalist CT foundation models showed limited zero-shot ability to differentiate liver tumors, which improved substantially with linear probing alone.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Tokyo",
+    "Jichi Medical University",
+    "University of Tokyo Hospital"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Tokyo",
+    "Jichi Medical University",
+    "University of Tokyo Hospital"
+   ],
+   "institution_ids": [
+    "057zh3y96",
+    "010hz0g26",
+    "022cvpj02"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24122",
@@ -5549,14 +5928,61 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.24116v1",
    "abstract": "E-commerce visual effects (EVF) are dynamic, product-centered visual presentations in e-commerce videos, often accompanied by promotional text. They play an important role in attracting viewer attention and conveying product information. However, general measures of visual quality and text relevance alone do not establish whether generated videos preserve product appearance, maintain readable text, and produce coherent, contextually appropriate effects. To address this issue, we introduce EVF-Bench, a dedicated benchmark spanning six evaluation dimensions: visual quality and text relevance as general dimensions, and motion, product consistency, text stability, and creative rationality as EVF-specific dimensions. To complement the benchmark and support task-aligned research and model adaptation, we further construct EVF-32K, a dataset of over 32000 curated image-text-video triples tailored to e-commerce scenarios. Using this suite, we systematically evaluate representative video generation models and their domain-adapted variants. The results reveal complementary strengths, with no evaluated configuration leading all six dimensions. Together, EVF-Bench and EVF-32K provide a task-oriented evaluation framework and a supporting data resource for e-commerce video generation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Jingdong",
+    "University of Chinese Academy of Sciences",
+    "Northeastern University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Jingdong",
+    "University of Chinese Academy of Sciences",
+    "Northeastern University (China)"
+   ],
+   "institution_ids": [
+    "01dkjkq64",
+    "05qbk4x57",
+    "03awzbc87"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24116",
@@ -6514,7 +6940,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24038",
@@ -6635,7 +7061,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
@@ -6801,7 +7227,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24010",
@@ -7207,7 +7633,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23972",
@@ -7424,14 +7850,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.23958v2",
    "abstract": "We introduce DORMS (Depth-Ordered Region Merging for Segmentation), a purely algorithmic approach to image segmentation from monocular depth maps, requiring no neural networks or learned parameters in the segmentation process. An off-the-shelf monocular depth estimator provides the input depth maps. Our method constructs depth-ordered merge trees through a deterministic union-find sweep, combining component area, depth persistence, and spatial contact constraints to guide region merging. A threshold search determines the segmentation granularity according to a specified target region count, while global depth detrending improves the separation of local geometric structures. Extensive experiments on COCO Panoptic, Cityscapes, and ADE20K demonstrate consistent improvements over classical segmentation baselines and competitive performance against zero-shot neural segmentation models. Notably, our method outperforms all evaluated zero-shot models on Cityscapes, while remaining competitive with several approaches on COCO and ADE20K. These results highlight the potential of purely algorithmic geometric reasoning for image segmentation without learned segmentation models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of South Florida"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of South Florida"
+   ],
+   "institution_ids": [
+    "032db5x82"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23958",
@@ -10460,17 +10903,31 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Powder X-ray diffraction (PXRD) is the primary structural evidence for covalent organic frameworks (COFs) and many other materials. Yet decades of measured patterns exist only as images in published figures. Automatic recovery is difficult, because PXRD figures vary widely in format, from a single curve to crowded stacks with labels, insets, and neighboring plots that challenge traditional computer vision. This work presents a pipeline in which a vision large language model (LLM) interprets the layout of each figure, locating the diffraction plot and its curves and sketching a coarse trace of each, while classical computer vision (CV) refines every trace to pixel-level accuracy. Applied to 3,954 COF articles, the pipeline produces 11,445 calibrated diffraction curves, released in the open database COF-PEAK. Compared with a hand digitization of 60 panels, extracted peak positions differ by a median of only 0.07 degrees. Whereas papers usually report only a few peak angles, which limits further analysis, the digitized curves enable tracking how peak prominence, a possible marker of crystallinity, changes with synthesis conditions. Vision LLMs and classical CV can thus turn such figures into reusable experimental data.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Washington University in St. Louis"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Washington University in St. Louis"
+   ],
+   "institution_ids": [
+    "01yc7t268"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23680",
@@ -10500,14 +10957,60 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.23674v1",
    "abstract": "Degradations in smart-glasses images obscure small text and fine-grained structures needed by vision-language models (VLMs) for visual assistance. We introduce an high-resolution (HR)-referenced semantic evaluation protocol that compares VLM outputs on restored images with those on corresponding HR references. Our evaluation reveals two failure modes: generative SR can synthesize misleading details, whereas restoration-oriented SR can leave critical evidence blurred or ambiguous. These findings motivate improving faithful detail recovery in restoration-oriented SR, where a key training challenge is to provide sufficiently difficult inputs while retaining recoverable visual information. We propose ReDiC (Recoverability-Difficulty Curriculum), which combines a model-independent recoverability proxy with model-relative restoration difficulty to adapt training degradation severity. ReDiC increases severity when inputs are recoverable and restoration is easy, maintains challenging but recoverable conditions, and reduces severity when estimated recoverability is low. It modifies only training degradation generation, leaving the SR architecture and reconstruction objective unchanged. Across NAFNet, SwinIR, and MambaIR, ReDiC improves average PSNR by approximately 2.5 dB and HR-referenced semantic scores by about 3 points over the corresponding baselines on synthetic benchmarks, with further gains confirmed by LLM-based and human evaluations on 200 real smart-glasses captures.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Ant Group",
+    "Southeast University",
+    "Fuzhou University",
+    "University of Michigan"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Ant Group",
+    "Southeast University",
+    "Fuzhou University",
+    "University of Michigan"
+   ],
+   "institution_ids": [
+    "00g5w7n47",
+    "04ct4d772",
+    "011xvna82",
+    "00jmfr291"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23674",
@@ -11660,14 +12163,53 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.23442v1",
    "abstract": "Biometric recognition in surveillance, video, and web imagery must contend with extreme variation in pose, blur, illumination, occlusion, and distance, where visual quality metrics fail to predict whether inputs are recognizable to the deployed encoder. Existing face image quality assessment methods rely on visual heuristics, curated annotations, or costly generative pipelines, leaving their predictions detached from the encoder's decision geometry. We introduce TransFIRA, a lightweight framework that grounds recognizability directly in embedding space. TransFIRA derives class-center similarity (CCS) and class-center angular separation (CCAS) from a pretrained encoder's embeddings and learns to predict them from images without quality annotations. Using predicted CCS for template weighting and CCAS>0 as a natural filtering threshold yields state-of-the-art face verification performance on BRIAR, raising TAR at $10^{-6}$ FMR from 0.085 with uniform averaging to 0.598. The predicted scores also reveal how image degradations affect encoder-specific recognizability. TransFIRA+ extends this framework to cross-camera multimodal person identification in untrimmed surveillance video. In this setting, body recognizability scores saturate within a narrow range, making direct weighting effectively uniform. We introduce a post-hoc sigmoid calibration that transforms these saturated scores into informative weights without retraining. After calibration, the BRIAR-trained TransFIRA predictor improves fused face and body identification on two unseen multi-camera datasets, outperforming detector-confidence weighting and uncalibrated CCS-rank weighting. Together, TransFIRA and TransFIRA+ demonstrate that encoder-grounded recognizability generalizes across biometric modalities and recognition settings.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Systems and Technology Research",
+    "University of Maryland, College Park",
+    "Johns Hopkins University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Systems and Technology Research",
+    "University of Maryland, College Park",
+    "Johns Hopkins University"
+   ],
+   "institution_ids": [
+    "055he9s77",
+    "047s2c258",
+    "00za53h95"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23442",
@@ -11920,14 +12462,60 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.24940v1",
    "abstract": "We introduce Z-sight, a unified robot foundation model that couples vision-language-action (VLA) and generative latent world modeling. Video-based world action models (WAMs) show the value of joint future-and-action generation for control, yet inherit the heavy cost of video generators. Recent latent-space policies avoid pixel generation, yet typically align intermediate features or rely on frozen target encoders, decoupling future prediction from the VLM's native feature space. Z-sight instead predicts the future directly in the visual token space in which its VLM perceives the present. Coupling a foresight expert and a continuous action expert with the VLM in a mixture-of-transformers, Z-sight jointly denoises future spatial tokens and actions at inference without pixel reconstruction or external encoders. Trained on human video and robot trajectories, Z-sight achieves 81.9% success on SIMPLE (+9.6 points over the strongest baseline) and 73.3% across six Unitree G1 tasks (+20.0 points) at 110 ms per chunk, while remaining competitive on tabletop benchmarks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Southern California"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "University of Southern California"
+   ],
+   "institution_ids": [
+    "03taz7m60"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24940",
@@ -12442,17 +13030,34 @@
    "cross_list_from": "eess.IV",
    "html_url": null,
    "abstract": "Deep learning systems grade prostate biopsies at the level of pathologists, but most report a grade without the glandular architecture that justifies it. This work presents a grading system built on a sparse code over the tokens of a pathology foundation model. A sparse autoencoder pretrained on biopsies is aligned with multi-reader annotations, so that 69 of its 2048 features are named after Gleason morphologies such as cribriform glands, cords, and comedonecrosis. The same code feeds a grading network, which reads all features to predict Gleason patterns and the Grade Group, while morphology maps read directly from the named features. We evaluate the system on five public datasets that include needle biopsies, tissue-microarray cores, multi-reader annotations, and three scanners. The morphology maps remain stable across alignment runs and, without retraining, detect cribriform glands in external biopsies (area under the receiver operating characteristic curve, AUROC, 0.849) and pattern 5 in unseen cores when evaluated by up to six pathologists (AUROC 0.846 to 0.919). In an independent biopsy cohort, Grade Group agreement with three pathologists on Leica scans is close to their agreement with each other. Removing the named features reduces the corresponding Gleason pattern predictions by 49% to 98%, with effects larger than those from 20 activity-matched random feature removals. These results show that a shared sparse representation can support competitive Gleason grading while providing named morphological evidence that transfers across datasets and whose contribution to grading can be measured directly.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Piraeus"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Piraeus"
+   ],
+   "institution_ids": [
+    "02qs84g94"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24363",
@@ -12557,14 +13162,34 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2611.24242v1",
    "abstract": "Images often require both denoising and interpolation, yet treating the two tasks separately is suboptimal: interpolation introduces correlated noise that complicates subsequent denoising, while denoising may remove image details useful for interpolation. In this paper, we study joint image denoising and interpolation from a mixed graph filtering perspective, where denoising is modeled using undirected graph filters and interpolation using directed graph filters. We first establish that, under mild conditions, any (pseudo-)linear denoiser and interpolator can be interpreted as solution filters of maximum a posteriori (MAP) estimation problems regularized by undirected and directed graph smoothness priors, respectively. Guided by these results, we formulate graph-based joint denoising and interpolation problems using both directed and undirected graph structures. We characterize when joint denoising/interpolation reduces to a separable pipeline and when a genuinely coupled optimization is required. For the non-separable case, we recover sparse graph operators from given denoisers and interpolators, yielding an efficient linear-system formulation solvable via conjugate gradient. Experimental results demonstrate that our proposed joint framework consistently outperforms separate denoising and interpolation pipelines across multiple denoiser-interpolator combinations.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "York University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "York University"
+   ],
+   "institution_ids": [
+    "05fq50484"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.24242",
@@ -13931,14 +14556,62 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2611.23419v1",
    "abstract": "Learned image compression (LIC) papers often report BD-rate improvements of only a few percent. They are measured against VTM reference software whose version keeps changing: the claims we audit name 7 versions, 5 in 2025 papers alone. But how comparable are these numbers across papers, and what evidence should future papers give for such small gains? We introduce LIC-Audit, an analysis of 353 released rate-distortion curves from 36 repositories, and a controlled re-evaluation of eight public codec releases with 28,193 encode-decode records. We identify three problems. First, different VTM reference runs change BD-rates by up to 3.56 percentage points, and on CLIC Pro published numbers order 10 of 55 method pairs differently from a common computation; comparing codecs directly over a fixed quality range removes this dependence. Second, releases use different and mostly undocumented conventions for counting bits, computing PSNR, and padding images. Under consistent measurement, the GLIC method's 1.00% lead over the HPCM method on Tecnick becomes a 1.43% deficit, changing only the padding reverses the comparison of HPCM and CMIC, and most gaps narrow when MS-SSIM replaces PSNR. Third, average curves hide how much results vary from image to image, so whether a small gain is statistically significant depends on the assumed variation. An optimistic assumption calls 12.0% of comparisons between equally good codecs significant on test sets as small as Kodak, instead of 5%; a cautious one leaves 18 of 45 differences between recent codecs undecided, yet per-image results show 12 of them to be significant. Beyond auditing past results, LIC-Audit provides a versioned evaluation protocol, a public leaderboard website with a scoring tool, source-linked benchmark data, per-image measurements, and reporting guidelines, to help future LIC papers make comparable and verifiable claims of progress.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of British Columbia",
+    "Eastern Institute of Technology, Ningbo",
+    "University of Science and Technology of China",
+    "Simon Fraser University",
+    "China University of Geosciences",
+    "Google"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ]
+   ],
+   "institutions": [
+    "University of British Columbia",
+    "Eastern Institute of Technology, Ningbo",
+    "University of Science and Technology of China",
+    "Simon Fraser University",
+    "China University of Geosciences",
+    "Google"
+   ],
+   "institution_ids": [
+    "03rmrcq20",
+    "036mbz113",
+    "04c4dkn09",
+    "0213rcc28",
+    "04gcegc37",
+    "00njsd438"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23419",
@@ -13964,14 +14637,31 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2611.23410v1",
    "abstract": "While multimodal language models can interpret diagrams and generate structured outputs, their capacity to connect passive radio-frequency (RF) design intent, layout geometry, and electromagnetic behavior remains largely untested. To address this gap, we introduce RFBench, a simulator-grounded dataset and benchmark for passive RF layout design and understanding. The dataset contains 10,000 two-port planar layouts simulated using ADS Momentum, with each layout represented by editable geometric primitives, a raster image, a 16x16 occupancy grid, complex S-parameters at 201 frequency points, a structural category, and an RF response label. Building on these aligned representations, we define seven tasks spanning specification-conditioned layout generation, representation translation, response prediction, simulator-based validation, design diagnosis and improvement, structural understanding, and response classification. Extensive baselines across seven multimodal language models reveal systematic weaknesses in generating structurally valid layouts and predicting electromagnetically faithful responses. We show that RF-specific fine-tuning increases T1a structural validity from 0.0% to 83.2% and the T3 primitive-input within-2-dB rate from 17.7% to 62.8%, demonstrating the value of domain adaptation while leaving considerable room for further progress. RFBench establishes a common testbed for evaluating multimodal RF capabilities and guiding the development of models that connect design intent and layout representations with physical behavior.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of California, Los Angeles"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of California, Los Angeles"
+   ],
+   "institution_ids": [
+    "046rm7j60"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-19"
+     "source": "openalex",
+     "at": "2026-12-21"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23410",
@@ -14058,17 +14748,51 @@
    "cross_list_from": "eess.IV",
    "html_url": null,
    "abstract": "Video compression at ultra-low bitrates presents substantial challenges in preserving perceptual quality. Although pretrained video diffusion transformers (DiTs) provide powerful generative priors, existing generative video compression (GVC) methods built on them typically rely on computationally expensive VAE decoders to reconstruct video frames. Moreover, jointly refining multiple frames to exploit the inherent spatiotemporal modeling capabilities of video DiTs introduces additional buffering delay. To address these challenges, we propose SGVC, a streaming generative video compression framework that adapts a pretrained latent video DiT into a causal pixel-space refiner. Specifically, SGVC projects decoded features from a contextual pixel codec directly into the DiT input embedding space. To bridge the representation gap between codec-derived embeddings and pretrained DiT embeddings, we introduce Embedding Alignment, which aligns the projected embeddings with input embeddings extracted from the original frames during training. The refined DiT hidden states are then mapped directly to the pixel domain through a lightweight reconstruction path, bypassing the pretrained VAE decoder. To further exploit the spatiotemporal priors of the video DiT while maintaining causal decoding, we introduce In-Context Propagation, which reuses layer-wise K/V states across frames to exploit historical generative context, improving temporal consistency without requiring clip-wise buffering. Extensive experiments demonstrate that SGVC achieves competitive rate-perception performance, with average BD-rate savings of 71.97% over S$^2$VC in terms of DISTS. Project Page: https://chigland.github.io/SGVC/",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Harbin Institute of Technology",
+    "Suzhou Research Institute",
+    "Peng Cheng Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology",
+    "Suzhou Research Institute",
+    "Peng Cheng Laboratory"
+   ],
+   "institution_ids": [
+    "01yqg2h08",
+    "03ebk0c60",
+    "03qdqbt06"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-19"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.23352",

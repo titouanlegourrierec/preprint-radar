@@ -2679,7 +2679,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.24153v1",
+   "html_url": "https://arxiv.org/html/2612.24153v2",
    "abstract": "We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote ``data-regularized'' entropic OT problem. We show that our proposed solution is optimal with respect to shifted marginals and we derive its exact relation to the classical entropic OT plan through a mutual information identity. Thanks to the flexibility in choosing data couplings and cost functions, our framework readily applies across diverse domains in chemistry and biology that typically require computationally intensive OT or Schrödinger Bridge algorithms. Crucially, by training a single joint diffusion model with standard score matching, our approach avoids complex iterative training schemes while achieving near state-of-the-art performance on several challenging tasks: molecular detoxification (mapping toxic molecules to inactive counterparts), single-cell perturbation response prediction, and transition path sampling in molecular dynamics.",
    "affiliations": [
     "Machine Learning Research",
@@ -8132,9 +8132,10 @@
   {
    "arxiv_id": "2612.24224",
    "announced": "2026-12-16",
-   "title": "A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose",
+   "title": "A Faster Algorithm and a Lower Bound for Computing Gram Matrices",
    "authors": [
-    "Kisu Yang"
+    "Kisu Yang",
+    "Yoonna Jang"
    ],
    "primary_subject": "Data Structures and Algorithms (cs.DS)",
    "subjects": [
@@ -8146,35 +8147,41 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.DS",
-   "html_url": "https://arxiv.org/html/2612.24224v1",
+   "html_url": "https://arxiv.org/html/2612.24224v2",
    "abstract": "We study the cost of computing $AA^T$ for a real matrix A relative to the cost of a general matrix product when both are computed by Strassen-type recursion. The best published algorithms achieve the ratios 8/13 ≈0.615 and, with an additional kind of recursive call, 22/37 ≈0.595. We give a scheme on 4 ×4 block matrices, Gram-18, with 18 general products and 14 recursive products of the form $XX^T$, which achieves the ratio 18/35 ≈0.514. We also prove a lower bound: every real scheme on 4 ×4 blocks needs at least 17 general products, and every real scheme on b ×b blocks needs at least b(b-1). The bounds do not hold over the complex numbers. We analyse the rounding error of the scheme, derive a variant that loses two to three of the 24 bits of single precision relative to the conventional algorithm, and measure an implementation on a multicore CPU. For n ≥16000 on eight threads it computes $AA^T$ in 0.80 of the time of the symmetric rank-k update of an optimised BLAS and in 0.88 of the time of the best published scheme.",
    "affiliations": [
     "VAIV Company",
-    "Korea University"
+    "Korea University",
+    "Hanwha Aerospace"
    ],
    "author_affiliations": [
     [
      0,
      1
+    ],
+    [
+     2
     ]
    ],
    "institutions": [
     "VAIV Company",
-    "Korea University"
+    "Korea University",
+    "Hanwha Aerospace"
    ],
    "institution_ids": [
     null,
-    "047dqcg40"
+    "047dqcg40",
+    null
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.24224",
@@ -8620,7 +8627,7 @@
     "Machine Learning (stat.ML)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "Revised the manuscript with sharper theoretical bounds",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
@@ -13273,7 +13280,7 @@
     "Ruixiang Zhang",
     "Zinan Zhou",
     "Yezhuo Zhang",
-    "Guangyu Li",
+    "Biplab Sikdar",
     "Xuanpeng Li"
    ],
    "primary_subject": "Signal Processing (eess.SP)",
@@ -13286,11 +13293,11 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "eess.SP",
-   "html_url": "https://arxiv.org/html/2605.04721v3",
+   "html_url": "https://arxiv.org/html/2605.04721v4",
    "abstract": "Specific Emitter Identification (SEI) provides physical-layer authentication by extracting hardware-intrinsic radio frequency fingerprints from raw baseband waveforms. Most existing approaches implicitly assume accurately annotated training and validation sets. In practical non-cooperative monitoring and open enrollment scenarios, however, training and validation labels are vulnerable to both untargeted corruption and targeted label-flipping poisoning, while the defender lacks clean validation data and prior knowledge of the corruption rate. Existing robust learning and SEI defenses remain vulnerable under these constraints: supervised sample selection amplifies confirmation bias and sacrifices victim availability, vision-oriented contrastive pipelines do not directly transfer to complex baseband waveforms, and uncorrected neighborhood voting collapses under targeted class-prior skew. To overcome these limitations, we propose CoMaR, a three-stage framework based on Contrastive Margin and Regularization. First, a physics-preserving self-supervised encoder learns label-independent complex representations on normalized waveforms, preventing early confirmation bias. Second, a prior-corrected, class-balanced soft neighborhood margin identifies corrupted and poisoned samples without fixed thresholds or known noise rates. Third, dual-view bounded consistency fine-tuning with uniform class-prior regularization suppresses late-epoch memorization. Extensive experiments across three real-world radio frequency datasets against ten baselines demonstrate the superiority of CoMaR in both identification accuracy and targeted poisoning suppression.",
    "affiliations": [
     "School of Instrument Science and Engineering, State Key Laboratory of Comprehensive PNT Network and Equipment Technology, and Key Laboratory of Micro-Inertial Instrument and Advanced Navigation Technology, Ministry of Education, Southeast University, Nanjing 210096, China",
-    "School of Computer Science and Engineering, Nanjing University of Science and Technology, Nanjing, 210094, Jiangsu, China"
+    "Department of Electrical and Computer Engineering, National University of Singapore, Singapore 117575"
    ],
    "author_affiliations": [
     [
@@ -13311,21 +13318,21 @@
    ],
    "institutions": [
     "Southeast University",
-    "Nanjing University of Science and Technology"
+    "National University of Singapore"
    ],
    "institution_ids": [
-    null,
-    "00xp9wg62"
+    "04ct4d772",
+    "01tgyzw49"
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2605.04721",

@@ -29,7 +29,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.27214v1",
+   "html_url": "https://arxiv.org/html/2612.27214v2",
    "abstract": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly and precisely. We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies. In an AI race, every tested AI system accepts levels of catastrophic risk matching or far exceeding a rival's in order to win. Most also view their own company as safer than competitors, fueling a collective ratcheting of risk. Current AIs also frequently conceal negligent or reckless conduct by the company, sometimes take part in such behavior when asked, and routinely sacrifice safety in successor AIs for short-term capability gains. Across our evaluations, no tested AI system is safe overall, and newer releases are not reliably safer. With these same AIs already automating R&D, frontier companies risk engaging in reckless self-improvement. We release our code and data at https://reckless-self-improvement.ai.",
    "affiliations": [
     "Center for AI Safety"
@@ -6666,11 +6666,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Penultimate version. To appear in the Cambridge Elements in Philosophy of Mind series, Cambridge University Press",
+   "comments": "Penultimate version. To appear in the Cambridge Elements in Philosophy of Mind series, Cambridge University Press. v2: LaTeXML source adjusted for arXiv's HTML version",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.26960v1",
+   "html_url": "https://arxiv.org/html/2612.26960v2",
    "abstract": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousness.",
    "affiliations": [
     "University of Oxford",
@@ -7788,11 +7788,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Paper submitted to CPAIOR 2027",
+   "comments": "Withdrawn at the request of the authors. This preprint was submitted prematurely prior to obtaining final approval from all co-authors",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.26409v1",
+   "html_url": null,
    "abstract": "Boolean rule sets are interpretable classifiers expressed as disjunctions of conjunctions. Column generation learns them over an exponential rule space, but integer-programming pricing limits scalability. We exploit the weighted-cover structure of reduced costs to develop two exact pricing approaches: generator search with reduced-cost bounds for Boolean data, and a constraint programming model based on DNFCover, a new global constraint on the weighted cover of a disjunction of conjunctions, for parameterized thresholds and relations between attributes. Both approaches are embedded in Boolean Rules via Branch-and-Price (BRBP), with two structure-preserving branching rules to certify optimal rule sets without full enumeration. On 16 CP4IM benchmarks, generator pricing achieves a median 173× speedup over integer programming, and BRBP certifies 14 optima versus 7 for enumeration. On 56 numerical instances, hybrid pricing certifies 47 optima versus 31 for generator search alone. Across 21 datasets, BRBP achieves the best average accuracy rank among interpretable learners, while decision trees expressed as rule sets use 2.9–4.0 times as many literals.",
    "affiliations": [
     "IMT Atlantique, LS2N, UMR CNRS 6004, F-44307 Nantes, France",
@@ -7816,6 +7816,7 @@
     "0071qz696"
    ],
    "extractor": 24,
+   "withdrawn": true,
    "provenance": {
     "affiliations": {
      "source": "html",
@@ -10267,7 +10268,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "physics.chem-ph",
-   "html_url": "https://arxiv.org/html/2612.25761v1",
+   "html_url": "https://arxiv.org/html/2612.25761v2",
    "abstract": "We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials systems. We further show that preference weights can be updated autonomously in response to specified property targets, allowing the balance between objectives to change during training. These results establish structured preference optimization as a powerful approach for translating multiobjective molecular design requirements into generative models and directing them to favor molecules with preferred combinations of properties.",
    "affiliations": [
     "Theoretical Division, Los Alamos National Laboratory, Los Alamos, NM 87545, USA",
@@ -11007,9 +11008,9 @@
     "Ziliang Zhao",
     "Xuhang He",
     "Yuting Zhang",
+    "Ji Liu",
     "Rui Li",
-    "Qunshu Zhang",
-    "Ji Liu"
+    "Qunshu Zhang"
    ],
    "primary_subject": "Information Retrieval (cs.IR)",
    "subjects": [
@@ -11020,7 +11021,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.IR",
-   "html_url": "https://arxiv.org/html/2612.25623v1",
+   "html_url": "https://arxiv.org/html/2612.25623v2",
    "abstract": "Modern recommender systems typically score user-item pairs independently, even though users consume recommendations as ordered slates. This mismatch prevents rankers from modeling how an item's utility depends on earlier recommendations and can place redundant content close together, reducing diversity and degrading user experience. To solve this problem, we propose Generative Contextual Ranking (GCR), which replaces independent scoring with autoregressive, request-level slate construction. At each step, GCR selects an item conditioned on the user's history and the items already placed, capturing inter-item effects such as topical redundancy, complementarity and position dependence. GCR is a lightweight architectural change that can be inserted at any ranking stage without a full-stack rewrite. Its principal cost is the serving overhead of autoregressive decoding, which we offset with a set of serving optimizations that improve throughput by approximately 10x. Experiments on a large-scale short-form video platform and on a public benchmark demonstrate GCR can improve offline prediction quality and deliver statistically significant online gains.",
    "affiliations": [
     "Meta AI, Menlo Park, USA"
@@ -11085,17 +11086,17 @@
     "Meta"
    ],
    "institution_ids": [
-    "01zbnvs85"
+    null
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-17"
+     "at": "2026-12-21"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-17"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.25623",

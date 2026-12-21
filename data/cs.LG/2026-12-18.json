@@ -1691,17 +1691,17 @@
    "announced": "2026-12-18",
    "title": "How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits",
    "authors": [
-    "Imad Buljic"
+    "Imad Buljić"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "15 pages, 7 figures. Theory and measurement preprint; no production-serving claim. Technical Supplement (54 pages) is distributed with the release package",
+   "comments": "15 pages, 7 figures. Theory and measurement preprint; no production-serving claim. Technical Supplement (54 pages): https://doi.org/10.5281/zenodo.25340424. Release repository: https://github.com/Buljic/moe-routing-flexibility",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28906v1",
+   "html_url": "https://arxiv.org/html/2612.28906v2",
    "abstract": "How much freedom do we have to change expert routing without significantly changing the model's output, and can we use that freedom to improve load balancing? We study this question for mixture-of-experts (MoE) models, where each token is sent to a few experts and the slowest GPU sets each layer's latency. Replication or alternate routing can reduce overload only if outputs stay close to nominal. For factorized route sets with arbitrary expert replicas, we give an exact feasibility test and polynomial-time schedule. For coupled routes, we separate tractable cases from NP-complete and hard-to-approximate ones and give deterministic rounding with a worst-case guarantee. Under static fixed placement with uniformly sized GPU-resident expert weights, we also prove a memory floor: when experts are stored in full and tokens keep their assigned experts, any worst-case guarantee on peak GPU load forces an average per-GPU number of expert copies that depends on the model, not on the number of GPUs. On frozen OLMoE-1B-7B, 7.42 million offline evaluations show that per-layer filters fail when four layers change together. In the same-metric comparison in the specified router-score arm, the naive independent single-layer TV filter violates the four-layer TV tolerance on 17.71% of replayed chains, while jointly TV-verified schedules show 0.00% violations in same-cohort in-sample replay. A single-target probability filter violates the full-vocabulary TV tolerance on 80.21%. Enforcing the tolerance jointly leaves roughly 6.5 to 7.1 of the 8 active experts mandatory in boxes constructed from the tested 32-candidate pools on this model, the empirical Certificate-Core Dilemma. An idealized simulator shows little load-balancing relief; at loose tolerance a random-swap control matches the filter, so causality is unresolved. This theory and measurement preprint makes no production-speedup or deployment claim.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2176,6 +2176,7 @@
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
     "Machine Learning (cs.LG)",
+    "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
    "comments": null,
@@ -2379,7 +2380,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28819v1",
+   "html_url": "https://arxiv.org/html/2612.28819v2",
    "abstract": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoning space into the principal direction and the orthogonal subspace. We empirically connect the two geometric objects with different aspects of reasoning logic: the principal direction is associated with the core logical form, while the orthogonal subspace is associated with semantic transitional logic in reasoning. Furthermore, we propose a geometric decomposition-based auxiliary objective for distillation-based latent reasoning. It aligns the latent reasoning chain with the language CoT's principal direction, and uniformly expands the latent reasoning chain in the orthogonal subspace. We theoretically and empirically show that outcome-rewarding models can lead to ill-conditioned reasoning as intermediate states converge to an \"ideal exit\" in the reasoning space, which harms the reasoning ability on difficult problems. In contrast, our geometric decomposition-based objective alleviates the latent chain convergence, expands the orthogonal subspace and provides richer reasoning information for answer decoding. Experiments on Llama 3 and Qwen 3 models show 12.7%--35.5% average Pass@1 relative improvements over outcome-rewarding methods on difficult mathematical reasoning settings, validating its effectiveness and geometric interpretability. Code: https://github.com/Newiz430/Geometric-Decomposition",
    "affiliations": [],
    "author_affiliations": null,
@@ -3575,7 +3576,7 @@
   {
    "arxiv_id": "2612.28452",
    "announced": "2026-12-18",
-   "title": "Operator representations of maximal-update limits for neural networks and pathwise continuous couplings with uniform error bounds on compacta",
+   "title": "Maximal-update limits of neural networks: Operator representations, sample path regularity and uniform coupling bounds",
    "authors": [
     "Frederick Altrock",
     "Steffen Dereich"
@@ -3590,7 +3591,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28452v1",
+   "html_url": "https://arxiv.org/html/2612.28452v2",
    "abstract": "We construct the infinite-width activation fields of neural networks trained under the maximal-update parametrization (μP) on the entire input domain, and prove a finite-width coupling that is uniform on compact input sets. The considered networks have Gaussian initialization and a fixed finite directed acyclic architecture. The joint law of the limiting activations across all inputs and training steps factors over the hidden vertices. The forward fields admit a version with $C^1$ paths in the input. The backward fields admit a version that is continuous in the input and linear in the backward signal. The construction assigns an independent isonormal Gaussian map to each orientation of a hidden edge. In each direction, the initial transport operator is the sum of its Gaussian map and the scaled adjoint of the reverse-direction map. The adjoint accounts for the dependence caused by reusing the same weight matrix in the backward propagation. Under regularity and width-ratio assumptions, we couple the finite network with mutually independent copies of these full limiting activations, one per hidden neuron. A single coupling controls the normalized forward and backward activation errors uniformly over an arbitrary compact input set. Finally the finite-network outputs are uniformly close on the compact set to a deterministic $C^1$ function. For each fixed training horizon and error tolerance, the failure probability is stretched-exponentially small in the minimum hidden width.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4376,7 +4377,7 @@
    "authors": [
     "Elias Zavitsanos",
     "Konstantinos Bougiatiotis",
-    "Andreas Sideras\\textsuperscript",
+    "Andreas Sideras",
     "Georgios Paliouras"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
@@ -4387,7 +4388,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28197v1",
+   "html_url": "https://arxiv.org/html/2612.28197v2",
    "abstract": "Model selection in Positive-Unlabeled (PU) learning requires evaluating classifiers on a validation set where only a subset of positive examples are labeled and all negatives are unobserved. This area of research is highly unaddressed, especially in challenging settings with label bias and severe class imbalance. Standard measures are unreliable in such settings because they make the following unrealistic assumptions: (a) treat unlabeled examples as negatives, (b) assume that positives are labeled uniformly at random, or (c) ignore the class imbalance in the data. In this work, we introduce Proxy Average Precision (\\PAP{}), an inverse-probability-weighted (IPW) adaptation of Average Precision that corrects for label bias under realistic Selected At Random (SAR) assumptions. We first demonstrate on a synthetic dataset that standard Average Precision and other measures suggested in the literature do not distinguish a well-calibrated model from a biased one under SAR, while $\\PAP$ does. Further, real-world experiments across twelve benchmark datasets, different hidden-positive ratios, and using ten different classifiers, confirm that $\\PAP$ more reliably identifies the best-performing classifier than competing measures.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4396,7 +4397,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-18"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.28197",
@@ -5253,7 +5254,7 @@
     "Xixuan Hao",
     "Chenxu Du",
     "Qishuai Wen",
-    "Yihang Sun",
+    "Kai Chen",
     "Linyun Liu",
     "Tianxiao Xu",
     "Chunyu Li",
@@ -5271,11 +5272,11 @@
     "Statistics Theory (math.ST)",
     "Machine Learning (stat.ML)"
    ],
-   "comments": "42 pages, 8 figures. Lean 4 proofs, reproducibility scripts and saved results are available as ancillary files",
+   "comments": "42 pages, 8 figures. Revised author list, exposition and references. Added two Lean-verified bounds and replay diagnostics. Proofs, scripts and saved results are in the ancillary files and at https://github.com/glin93/how-deep-should-we-retest",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.27957v1",
+   "html_url": "https://arxiv.org/html/2612.27957v2",
    "abstract": "After n trials on a new task, should we try again or take a fallback with known success probability p? Each task has a success rate drawn independently from an unknown population and produces conditionally independent Bernoulli trials at that rate. The law of n+1 outcomes identifies the optimal decision after n trials, yet efficient learning can require order n extra trials per task. Splitting length-n records achieves regret $ε=a/\\sqrt n$ relative to the population oracle at cost $O_a(ε^{-2})$ for every fixed a>0. When $ε\\sqrt n→0$, minimax cost over populations and public fallbacks is $Θ(ε^{-2})$ exactly when the extra depth allowance is Ω(n), even with adaptive sampling. In this regime, two unknown arms raise the cost to $Θ(\\sqrt n/ε^2)$, one of sixteen numbered results we verify in Lean 4.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5284,7 +5285,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-18"
+     "at": "2026-12-21"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.27957",
@@ -6396,7 +6397,8 @@
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
-    "Machine Learning (cs.LG)"
+    "Machine Learning (cs.LG)",
+    "Optimization and Control (math.OC)"
    ],
    "comments": "27 pages, 3 figures",
    "journal_ref": null,
@@ -8669,7 +8671,7 @@
   {
    "arxiv_id": "2612.29447",
    "announced": "2026-12-18",
-   "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+   "title": "S$^2$-JEPA: Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
    "authors": [
     "Shravan Venkatraman",
     "Abdelrahman Shaker",
@@ -8686,7 +8688,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.29447v1",
+   "html_url": "https://arxiv.org/html/2612.29447v2",
    "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At ~96% sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to 14.4 and 14.5 points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining 97.2% of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by 10.0 points over fixed-sparse training at the same 95% sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by 8.7 points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using 12× less storage. On the full ImageNet-1K gallery, its codes enable 11.4× faster exact search on CPU and 3.1× faster on GPU, with a 10× smaller index.",
    "affiliations": [
     "Mohamed bin Zayed University of AI",
@@ -12004,11 +12006,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "12 pages, 4 figures, 5 tables",
+   "comments": "13 pages, 5 figures, 6 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.28445v1",
+   "html_url": "https://arxiv.org/html/2612.28445v2",
    "abstract": "MiniFed2RC trains a federated time series classifier in one step: every client sends ridge sufficient statistics, and the server simply adds them up. That sum is exact for the agreed features, but a faulty client can scale its matrices, flip its labels, or send a Gram matrix that no bounded features could produce, and there is no later round to wash the damage out. This paper puts a statistics-aware check in front of the sum. It first asks whether the matrices could exist, using feasibility conditions for bounded MiniRocket features, including positive semidefiniteness. It then asks whether they resemble the other clients' statistics, comparing class-conditional feature means and off-diagonal Gram correlations against robust medians. A joint layer also checks that the two matrices fit together through Schur feasibility and the class-count bound. Clients are kept at full weight, downweighted, or rejected with a recorded reason, without requiring the number of faulty clients. On 21 UCR datasets that played no part in developing the final check (ten clients, five seeds, 20% faulty), the base check reached 66.90% accuracy across the five primary attack conditions, against 65.63% for a Krum adaptation, 65.45% for spectral filtering, and 67.30% for an oracle that knew which clients to remove. With no faulty clients, it lost only 0.12 to 0.30 points. On 15 further untouched datasets, the joint layer flagged no honest client (0/2,250) and lifted the primary five attacks from 72.84% to 74.00%, close to the 74.46% oracle. The same defence also performed strongly at 20, 50, and 100 clients and on multivariate UEA features, where non-IID label flip reached 71.08% against a 71.09% oracle.",
    "affiliations": [
     "FAST NUCES, Islamabad, Pakistan"
