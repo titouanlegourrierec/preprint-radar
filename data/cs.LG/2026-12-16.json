@@ -1843,11 +1843,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "ICLR 2027 (Preprint)",
    "journal_ref": null,
-   "venue": null,
+   "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.24379v1",
+   "html_url": "https://arxiv.org/html/2612.24379v2",
    "abstract": "Reliable forecasts of wildlife movement would enable numerous advances in ecology and conservation, but forecasting wildlife movement is a challenging predictive task, requiring models to represent complex, heterogeneous, and multi-scale movement across species and individual animals. Recent empirical studies indicate that even state-of-the-art wildlife movement forecasting methods only modestly outperform simple statistical approaches, even when leveraging complex environmental predictors. Further, existing methods are typically specialized for individual species and for specific predefined forecasting horizons, though research in ecology indicates that movement patterns may be shared across taxa and across different scales of movement. We propose a new movement forecasting model, Steppy, that produces movement forecasts for any species and any time horizon dynamically at prediction time, leveraging ecologically-inspired architectural designs that enable it to learn useful and shared patterns across species and spatiotemporal scales. Steppy outperforms existing state-of-the-art forecasting methods significantly, improving probabilistic forecasting by 18% on future trajectories from individuals who appear in the training data and 20% on trajectories for held-out individuals, even without incorporating any explicit environmental predictors. We will make our code, models, and data public upon publication.",
    "affiliations": [
     "MIT",
@@ -9909,7 +9909,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.23572v1",
+   "html_url": "https://arxiv.org/html/2612.23572v2",
    "abstract": "Identifying unknown small molecules from tandem mass spectra and predicting spectra from molecular structures are complementary tasks with conflicting representation requirements: identification benefits from robustness to changing experimental conditions, whereas simulation must capture how collision energy and ionization chemistry alter fragmentation. Existing approaches typically train separate specialist models--often chaining external formula predictors, fingerprint encoders, forward simulators, and generators--limiting information transfer between forward and inverse modeling. We introduce UniMS, a unified bidirectional model that addresses this tension via shared peak-set and molecular-graph Transformers paired with task-specific low-rank adapters. Within one checkpoint and with zero external learned predictors at inference, UniMS performs mass retrieval, formula retrieval, exact-mass forward simulation, and database-free de novo generation both with and without a known chemical formula. Its internal forward simulator closes the loop between forward and inverse modeling: the same simulator generates synthetic exact-mass training spectra for 8.9 million unlabeled molecules and verifies candidate structures at inference alongside peak-atom alignment and an embedded Set-Transformer ranker. On MassSpecGym, UniMS reaches 20.35% Top-10 known-formula and 12.90% Top-10 unknown-formula de novo accuracy, 57.44% full-test mass retrieval Hit@1, and 0.5447 Jensen-Shannon similarity on the simulation challenge, advancing retrieval, leading distribution agreement, and setting new state of the art for database-free structure elucidation. Code is available at https://github.com/Lee612-1/UniMS.",
    "affiliations": [
     "Hong Kong University of Science and Technology (Guangzhou)",

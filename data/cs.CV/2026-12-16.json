@@ -3029,7 +3029,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.24945v1",
+   "html_url": "https://arxiv.org/html/2612.24945v2",
    "abstract": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require input-dependent routing. We propose ENGRAM, a plug-in associative memory that recalls earlier adaptations without changing the host objective. For each test batch, a visual style descriptor retrieves a linear combination of shared parameter-adjustment directions learned online. After adaptation, an error-correcting write updates memory while a compensating residual retains adjustments not yet reproduced by the read, preserving the adapted parameters exactly. We bound parameter error when conditions return and show how descriptor similarity and memory capacity affect recall. Experiments span image corruptions (ImageNet-C, CIFAR-10/100-C), style shifts (DomainNet-126, PACS), and semantic segmentation (Cityscapes to ACDC) under recurring and evolving shifts. In recurring corruption tests, ENGRAM improves over matched expert-based baselines in 26 of 30 comparisons and attains the lowest final error in all six settings, including 27.2% on CIFAR-100-C. With LoRA adaptation, it improves ACDC segmentation by 2.7 mIoU points over the matched expert baseline at comparable computation and peak GPU memory, while sustaining recall over 100 recurrences and transferring to unseen corruptions without further adaptation.",
    "affiliations": [
     "Khalifa University, UAE",
