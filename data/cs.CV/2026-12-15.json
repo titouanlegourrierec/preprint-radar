@@ -9818,7 +9818,7 @@
   {
    "arxiv_id": "2612.21725",
    "announced": "2026-12-15",
-   "title": "What a Machine Learning Pipeline Does Not See: An Audit of the MESSENGER MDIS Image Archive and Its Specification",
+   "title": "Specification Conformance and Context Dependence of Pixel Values in the MESSENGER MDIS Image Archive",
    "authors": [
     "Christian Sanchez-Leon",
     "Dongming Chen"
@@ -9829,11 +9829,11 @@
     "Databases (cs.DB)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "38 pages, plus 28 pages of supplementary material. Data: M_lite 1.0.0, https://doi.org/10.5281/zenodo.24592285",
+   "comments": "40 pages, plus 28 pages of supplementary material; two CSV tables (the register of the specifications and the failing items) as ancillary files. Data: M_lite 1.0.0, https://doi.org/10.5281/zenodo.24592285",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.21725v1",
+   "html_url": "https://arxiv.org/html/2612.21725v2",
    "abstract": "Machine learning studies train on scientific image archives whose values take their meaning from context held elsewhere: labels, index tables and specifications in prose. We audit the MESSENGER Mercury Dual Imaging System (MDIS) image archive as input to machine learning. The audit registers every rule-stating sentence of its two interface specifications, runs the testable ones as predicates on index rows, labels and products, and compares them with validation built automatically from its declared constraints with Great Expectations. It then measures, as a Bayes error per image and pooled across images, how much of a pixel's state only its context carries, and compares these bounds with models trained on held-out images. Of 61 predicates run, 47 hold and 14 are violated; the declared-constraint validation flags 1 of them and passes calibrated products that store subframe fill as valid data. Inside one image, the 8-bit value gives a pixel's state with a mean Bayes error of 0.35 %; pooled across images it is 6.20 %, or 2.32 % on the 148 images left after common filters. On the whole sample, trained tables and trees come within about one point of the pooled bound. A min-max 8-bit stretch that leaves the special values unmasked puts every valid pixel on one grey level in 1,127 of 1,127 calibrated products. A sample rebuilt with masks and a per-pixel context layer keeps every valid value of its sources, and we list what studies of the archive should report.",
    "affiliations": [
     "Northeastern University, No. 195 Chuangxin Road, Hunnan District, Shenyang, 110819, China"
@@ -14819,11 +14819,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "11 pages, 4 figures, 5 tables. Code and per-slice results: https://github.com/tekinonlayn/mirror-cnr (archived at https://doi.org/10.5281/zenodo.25151912). v2: funding statement (TUBITAK grant 125E601) and GPU details added",
+   "comments": "11 pages, 4 figures, 5 tables. Code and per-slice results: https://github.com/tekinonlayn/mirror-cnr (archived at https://doi.org/10.5281/zenodo.25151912). v3: abstract states that the MedGemma 2 Dice of 0.356 refers to TEKNOFEST; structured abstract, numbered references and an ethics statement",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.20688v2",
+   "html_url": "https://arxiv.org/html/2612.20688v3",
    "abstract": "Background. Lesion localization on non-contrast head CT (NCCT) requires models trained on pixel or box labels, and medical vision-language models place their boxes poorly. Purpose. To test whether the contralateral hemisphere and the size dependence of CT noise suffice to localize and detect intracranial hemorrhage without target-domain labels or fine-tuning. Methods. Mirror-CNR proposes candidate boxes from a mirror-difference map, segments each with a frozen MedSAM2 and keeps the candidate with the highest contrast-to-noise ratio (CNR), whose noise term is a noise-area law fitted once without labels; the Rose criterion (CNR >= 3 or 5) sets the detection threshold. The frozen, preregistered method was tested on the TEKNOFEST-2021 test set, the external PhysioNet CT-ICH set and two ischemia sets. Results. The noise exponents (-0.44, -0.52) were close to the -1/2 of uncorrelated noise. All six hemorrhage hypotheses held: Dice was 0.764 versus 0.440 for a fixed half-brain box on TEKNOFEST and 0.361 versus 0.156 on CT-ICH, slice AUROC was 0.936 versus 0.791 and 0.783 versus 0.479, and the label-free selection matched a label-tuned map. On CT-ICH, Dice was within 0.03-0.10 of published supervised in-domain networks, and at matched sensitivity it was 0.538 versus 0.412 for a box-trained detector with MedSAM. MedGemma 2's boxes reached Dice 0.356. In ischemia, gains required a lesion-mirror contrast of at least 7 HU. Conclusions. A noise-calibrated hemispheric test localizes intracranial hemorrhage on NCCT without target labels or fine-tuning and comes close to supervised in-domain models. Slice-level false positives and CT-invisible ischemia remain its limits.",
    "affiliations": [],
    "author_affiliations": null,
@@ -18515,7 +18515,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.19935v2",
+   "html_url": "https://arxiv.org/html/2612.19935v3",
    "abstract": "Audio-visual segmentation (AVS) requires precise pixel-level localization of sounding objects. The emerging vision-centric paradigm improves boundary delineation but remains dependent on static visual saliency, causing salient yet silent objects to be segmented without dynamic verification. Direct optical-flow integration can instead introduce background and camera dynamics. To address both failures, we introduce Kinematic Evidence Verification for Audio-Visual Segmentation (KEVA), which verifies visual motion against audio before initializing object queries. At its core lies Spectral-Kinematic Alignment (SKA), a cross-modal filter that uses pooled audio features to probe the optical-flow field. Audio-motion affinity highlights dynamics compatible with the sounding event while suppressing static distractors and unrelated motion. Object queries are then initialized from verified regions, while a zero-initialized residual branch preserves visual appearance under weak motion and a lightweight boundary head sharpens segmentation contours. Across AVSBench, consistent improvements over a matched Vision-Centric Transformer (VCT) reference are obtained, including a 5.90-point Jaccard gain on the multi-source subset. Matched ablations, correspondence interventions, and hard-case evaluations confirm that audio-conditioned verification excels under deceptive saliency.",
    "affiliations": [],
    "author_affiliations": null,

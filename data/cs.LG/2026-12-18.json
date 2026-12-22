@@ -198,11 +198,11 @@
     "Distributed, Parallel, and Cluster Computing (cs.DC)",
     "Performance (cs.PF)"
    ],
-   "comments": "8-page main paper with unified technical and empirical appendices (191 pages total); supersedes and extends arXiv:2611.08902",
+   "comments": "195 pages, 8 figures. v2 clarifies the stability and recovery claims and expands the fleet analysis with matched-arrival latency, unfinished sessions, and deadline tradeoffs across routing policies. This paper builds on Inside the Trap (arXiv:2611.08902), extending the analysis to stability limits and admission control. Code: https://github.com/AkshatValse/prefix-cache-thrashing",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.29390v1",
+   "html_url": "https://arxiv.org/html/2612.29390v2",
    "abstract": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 initial 7B/8B runs; 8/8 on a 48 GB A40), multiplying median session latency by at least 20.8-35.4× where reached and uncached prefill tokens by 9.5-25.9×. Spreading those 200 sessions over 10 or 30 minutes still collapsed throughput across A100 and A40 runs, and on 4-GPU TP4 32B all 8 surge runs lost hits (5 meeting its queue-growth rule), whereas baselines kept hits. In an FCFS/LRU queueing model, we prove the stability threshold equals all-miss capacity regardless of hit cost: below it follow-ups hit; above it hits cease and queues grow linearly. Fine post-surge cuts on SGLang localize the received-load recovery boundary to 1.0055× the all-miss rate ([0.9709, 1.0371]), matching 1.019 from measured deep-queue speed. Bounding concurrent sessions prevented thrashing via lossless queuing (30/30 runs) or shedding, and a mid-overload pausing cap restored hits across A100, A40, and 4/4 TP4 32B runs, while shedding and parking yielded higher on-time goodput. Under processor sharing in the model, a pool-sized non-pausing cap $n^*$ eliminates collapse at all rates and stabilizes queues below a closed-form rate. Across four A100 replicas, load-aware escape routing cascaded a 400-session surge to all 4 replicas (3/3), inflating median latency 13.7× and uncached prefill 7.8× over per-replica caps that kept hits cluster-wide (3/3); in our R-replica model, pooled per-replica $n^*$ gating eliminates collapse at all rates.",
    "affiliations": [],
    "author_affiliations": null,
@@ -746,10 +746,11 @@
     "Patrick Liu",
     "Ziyu Guo",
     "Chris Green",
+    "Samuel Hunt",
     "Karl Rehm",
     "Yunze Zeng",
     "Nameer Hirschkind",
-    "Anphu Dong",
+    "AnPhu Dung",
     "David O'Sullivan",
     "Qi Wu",
     "Jack Boever",
@@ -763,16 +764,19 @@
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "29 pages, 18 figures, 17 tables. David Durst, Yuguang Yue, Alex Ustimenko, and Wenzhe Shi contributed equally",
+   "comments": "29 pages, 18 figures, 17 tables. David Durst, Yuguang Yue, Alex Ustimenko, and Wenzhe Shi contributed equally. v2: Corrected author list",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.29176v1",
+   "html_url": "https://arxiv.org/html/2612.29176v2",
    "abstract": "The progress of artificial intelligence is commonly measured by the ability to match or surpass human performance. However, in multiplayer games, an agent must play competently and in a manner that resembles human play. Despite recent advances in generalist game-playing agents, their evaluation has focused almost exclusively on competency. In this paper, we investigate a question that remains open: how do competency and human likeness scale with training data? We present RoPlay, a behavior model that observes the state of the game engine rather than pixels. We train it on 1M hours of human gameplay across 16 Roblox games, about 13.3× as much data as the largest previous scaling study in games. Increasing the amount of training data from 16k to 1M hours raises the mean competency score across nine games from -0.96 to +1.23. Human likeness, the rate at which annotators pick the agent rather than a human player as the human, rises from 15% with 16k hours of training data to 28% with 250k hours. Our model outperforms previous state-of-the-art agents by a substantial margin on both measures. To our knowledge, this is the first study to quantify how human likeness scales with training data. To accommodate latency and frame drops in real-time play, we propose a novel inference protocol that pipelines prediction with gameplay and schedules each subaction by its timestamp. At 100 ms end-to-end latency, our protocol preserves the baseline win rate within measurement noise. Without the protocol, the same model wins at most 12% of its 1v1 matches in Rivals against a copy of itself running the protocol without added stress.",
    "affiliations": [
     "Roblox, San Mateo, CA, USA"
    ],
    "author_affiliations": [
+    [
+     0
+    ],
     [
      0
     ],
@@ -862,11 +866,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-18"
+     "at": "2026-12-22"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-18"
+     "at": "2026-12-22"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.29176",
@@ -2071,6 +2075,8 @@
    "title": "APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR",
    "authors": [
     "Junbin Qiu",
+    "Menglong Zhang",
+    "Shuang Qiu",
     "Yao Shu"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
@@ -2081,7 +2087,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28864v1",
+   "html_url": "https://arxiv.org/html/2612.28864v2",
    "abstract": "Reinforcement learning with verifiable rewards (RLVR) is often presented as online KL-regularized policy improvement, while practical offline pipelines cache responses and reuse verifier labels. After logging, the learner cannot explore beyond reference support, so those labels can only justify a reference-supported policy. Reward-weighted and rejection-sampling SFT convert verifier labels into imitation weights or filters, but they do not isolate the policy target induced by binary-verifier RLVR. We identify that target as the accuracy-optimal reference projection, which is the zero-temperature limit of KL-regularized RLVR and, equivalently, the minimum-KL reference-supported policy with unit verifier accuracy. This projection formulates offline RLVR as a Bernoulli density-ratio problem in which correct responses support the projected policy and incorrect responses identify reference mass to remove. APEX (Accuracy Projection from Verifier-Labeled Experience) fits the KL reward-policy coordinate on logged reference rollouts with a binary correctness likelihood. Our analysis establishes population policy consistency, an exact accuracy-gap identity, a finite-sample bound scaling as 1/[Nq(1-q)] for group size N and correct-response fraction q, and a bias-variance explanation for weighted and rejection-sampling SFT baselines. Ratio-stratified GSM8K studies and BigMath fine-tuning support this analysis, with the largest APEX gains occurring in rollout groups that contain both correct-response support and incorrect-response labels. Beyond mathematical reasoning, APEX also outperforms offline baselines and online GRPO on Search-R1 multi-turn search and question answering.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2090,7 +2096,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-18"
+     "at": "2026-12-22"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.28864",
@@ -3666,11 +3672,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Accepted by AAAI 2027. 21 pages, 5 figures",
+   "comments": "Accepted by AAAI 2027. 21 pages, 5 figures. Updated the main text and figures to match the camera-ready version. Corrected one author's affiliation",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28435v1",
+   "html_url": "https://arxiv.org/html/2612.28435v2",
    "abstract": "While Graph Foundation Models (GFMs) have achieved notable progress recently, their lack of forgetting capabilities restricts deployment in privacy-sensitive applications. Information Bottleneck (IB) is naturally suited to unlearning: suppressing information specific to the forget set as irrelevant while preserving information relevant to the retain set. Motivated by this, we propose GFM-UIB, a framework for Graph Foundation Model Unlearning via Information Bottleneck. We propose an unlearning information bottleneck objective, which characterizes the trade-off between forgetting and utility preservation. To formalize forgetting, GFM-UIB minimizes the mutual information between the deleted data and the model representations, and constructs a contrastive proxy objective to provably control this mutual information, thereby providing a guarantee for reducing residual information leakage. To preserve utility, we retain the mutual information between the representations and the remaining data by anchoring the remaining nodes via knowledge distillation to prevent disruption of the representation space. To achieve efficient unlearning, we update only low-rank adapters in the affected domains, avoiding modification of the shared backbone. Extensive experiments on 7 datasets show that GFM-UIB outperforms 5 state-of-the-art graph unlearning baselines in both unlearning effectiveness and downstream utility preservation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -3942,6 +3948,7 @@
     "Zhouyang Yu",
     "Xiangteng Zhang",
     "Haimingyue Zhang",
+    "Yao Lyu",
     "Yang Guan",
     "Shengbo Eben Li"
    ],
@@ -3954,12 +3961,15 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28314v1",
+   "html_url": "https://arxiv.org/html/2612.28314v2",
    "abstract": "World models learn predictive representations of environmental dynamics, but unconstrained latent transitions can distort state distributions and accumulate errors over long horizons. We propose Nambu World Model (NWM), which explicitly incorporates multiple invariants to better constrain the learning of physical dynamics. The learned Nambu dynamics preserve latent volume, providing a structural constraint against latent volume collapse in long-horizon world-model rollouts. To retain this property under discretization, we adopt a volume-preserving Strang splitting scheme that exactly preserves latent volume at each prediction step. Experiments on an image-only planar-binary task across three seeds show that NWM combines improved long-horizon prediction accuracy, stable latent volume evolution, and robustness to moderate step-size changes.",
    "affiliations": [
     "College of AI & School of Vehicle and Mobility, Tsinghua University, Beijing, China"
    ],
    "author_affiliations": [
+    [
+     0
+    ],
     [
      0
     ],
@@ -3986,11 +3996,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-18"
+     "at": "2026-12-22"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-18"
+     "at": "2026-12-22"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.28314",
@@ -6144,7 +6154,8 @@
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
     "Machine Learning (cs.LG)",
-    "Computer Vision and Pattern Recognition (cs.CV)"
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Geophysics (physics.geo-ph)"
    ],
    "comments": "34 pages, 9 figures, 28 tables",
    "journal_ref": null,
@@ -6475,7 +6486,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.27713v1",
+   "html_url": "https://arxiv.org/html/2612.27713v2",
    "abstract": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
    "affiliations": [
     "NVIDIA"
@@ -8197,7 +8208,7 @@
   {
    "arxiv_id": "2612.27419",
    "announced": "2026-12-18",
-   "title": "Heterogeneous Graph Reinforcement Learning with Edge Pruning and Rollout Enhancement for Dual-Resource Constrained Lithography Scheduling",
+   "title": "Heterogeneous Graph Reinforcement Learning With Edge Pruning and Rollout Enhancement for Dual-Resource Constrained Lithography Scheduling",
    "authors": [
     "Jaejin Lee",
     "Woosang Cho",
@@ -8208,11 +8219,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "11 pages, 2 figures, 14 tables",
-   "journal_ref": null,
+   "comments": "Revised version published in IEEE Access",
+   "journal_ref": "IEEE Access, vol. 14, pp. 172793-172805, 2026",
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.27419v1",
+   "html_url": "https://arxiv.org/html/2612.27419v2",
    "abstract": "Lithography scheduling in semiconductor manufacturing requires efficiently pairing machines and reticles to minimize makespan under dual-resource constraints (DRC), where sequence-dependent transfer and setup penalties further complicate the problem. Exact methods such as mixed integer programming and constraint programming perform well on small and medium instances but fail to scale within realistic time spans for industrial-size problems. We propose a graph reinforcement learning framework that learns a dispatching policy delivering high-quality makespan solutions within a realistic time frame. A heterogeneous Graph Attention Network over job, machine, and reticle nodes is trained via Heuristic-Anchored parallel episodic rollout, which generates diverse trajectories by anchoring each episode's initial dispatch to different heuristic rules. A reticle-edge pruning strategy restricts reticle-reticle edges to only those relevant to pending decisions, enabling scalability to hundreds of reticles. Experiments show competitive solution quality on small and medium instances with significantly faster inference, and superior quality and efficiency on industrial-size instances. Rollout with beam search under the same time budget widens the performance gap further.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8357,7 +8368,7 @@
   {
    "arxiv_id": "2612.27328",
    "announced": "2026-12-18",
-   "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
+   "title": "How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior",
    "authors": [
     "Arsalan Kaleem"
    ],
@@ -8366,11 +8377,11 @@
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "16 pages, 10 figures. Code: https://github.com/ArsalanKaleem/debiasability-curve",
+   "comments": "v2: adds a label-count law for held-out leakage, a lower bound for prior-free erasers (with proof), a second benchmark (CivilComments), bases fitted on matched unlabelled data, and the cost of each edit inside the model. The sparse-autoencoder result is reframed as one instance of a subspace prior. 17 pages, 11 figures. Code: https://github.com/ArsalanKaleem/debiasability-curve",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.27328v1",
+   "html_url": "https://arxiv.org/html/2612.27328v2",
    "abstract": "Concept erasure is judged by leakage: how accurately a fresh probe recovers the erased attribute. We show that how this number is computed decides what it says. Fitting the eraser on the pool that the leakage probe is trained and tested on gives leakage below chance (0.37 to 0.40 for LEACE and mean-difference projection on Pythia-70M and Qwen2.5-0.5B). Fitted on separate data, linear erasure becomes a sample-size curve: leakage after LEACE falls from 0.94 at 50 examples to 0.63 at 1508 on Bias in Bios, and a plug-in formula from pool statistics predicts the curve without training a probe. The debiasing benefit arrives earlier than erasure: accuracy on balanced out-of-distribution data plateaus by about 1000 examples while leakage is still 0.66 to 0.71. Sparse autoencoder trimming, applied per token, does not improve with more labels and beats linear erasure only below 100 to 250 examples. Used as a prior instead, the dictionary cuts the labels erasure needs: projecting out the span of decoder atoms ranked with 50 labels matches LEACE fitted on about 740 on Pythia, holds at equal cost to the retained task, and adding LEACE on top beats LEACE alone at every sample size. On Bias in Bios an unlabelled ranking gets most of the way, because gender is salient in the dictionary. Linear guardedness can coexist with near-perfect nonlinear recovery: on the synthetic corpus an MLP probe reads the attribute at 0.97 after LEACE. Code and results: https://github.com/ArsalanKaleem/debiasability-curve.",
    "affiliations": [
     "The Shaikh Ayaz University, Shikarpur, Sindh, Pakistan"
@@ -9577,7 +9588,7 @@
    "journal_ref": null,
    "venue": "KDD 2027",
    "cross_list_from": "cs.SI",
-   "html_url": "https://arxiv.org/html/2612.29304v1",
+   "html_url": "https://arxiv.org/html/2612.29304v2",
    "abstract": "Local graph clustering aims to find the cluster around one or more seed nodes without processing the entire graph. When nodes carry side information, such as attributes, labels, or metadata, existing methods commonly incorporate it by reweighting the graph before running a flow-based diffusion. Such an approach of incorporating side information improves clustering quality, but the diffusion estimation still requires an iterative solver. We propose a faster alternative that uses a lightweight classifier to estimate node-level cluster-membership scores. Combined with the graph topology, these scores define a prior over which edges are likely to lie within the target cluster. Rather than fixing the edge diffusion strengths, we optimize them jointly with the flow under this prior. Eliminating these strengths yields a weighted $ℓ_1$ diffusion whose edge costs define a shortest-path metric. In the single-seed, uniform-capacity setting, the resulting cluster is a metric ball around the seed. This new characterization yields a simple algorithm: convert the scores into edge lengths and run a dynamically stopped single- or multi-source Dijkstra search until the optimal metric-ball boundary is found. A uniform prior gives a topology-only special case, and exact recovery holds whenever the induced metric separates the target cluster. Across 10 real-world attributed graphs, our method achieves an average $F_1$ gain of 6.4 points and an average speedup of 8.9× over cut-based and flow-diffusion baselines.",
    "affiliations": [
     "KTH Royal Institute of Technology, Digital Futures, Stockholm, Sweden"
@@ -10706,7 +10717,7 @@
     "Tengteng Zhu",
     "Can Liu",
     "Feng Liang",
-    "Wen Xiaolin",
+    "Xiaolin Wen",
     "Kai Yin",
     "Hao Wang",
     "Yong Wang"
@@ -10716,11 +10727,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Accepted by ICLR 2027, see https://openreview.net/forum?id=oImZFKHFgl",
+   "comments": "Accepted by ICLR 2027, see https://openreview.net/forum?id=oImZFKHFgl v2: Corrected the given and family name order for Xiaolin Wen and added funding acknowledgments. Results are unchanged",
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.28974v1",
+   "html_url": "https://arxiv.org/html/2612.28974v2",
    "abstract": "Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible language-side modules while retaining each client's navigator. Four stages train a human-instruction encoder and transformation, a federated Speaker that turns local route context into pseudo-instructions, a feature generator aligned with human features, and pseudo-instruction navigation. Clients upload only the shared modules designated at each stage; inference uses the human-instruction path. On the Room-to-Room (R2R) validation split (1,021 held-out instructions from 56 previously seen environments), the mixed federation reaches a 64.45% success rate (SR) and a 61.69% success weighted by path length (SPL). At the end of the matched training runs, cross-width sharing outperforms within-width sharing by 3.134 percentage points in pooled SR and 3.225 points in pooled SPL. Both evaluated subsets have positive point differences on all five navigation metrics, although exploratory scene-resampling intervals for the compact-model subset include zero. Across 2,349 human instructions in 11 previously unseen environments, the mixed federation also achieved higher SR and SPL than both FedVLN baselines, before and after pre-exploration on local routes.",
    "affiliations": [
     "Beijing Institute of Technology",
@@ -11126,11 +11137,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "32 pages. Project page: https://hkbu-knowcomp.github.io/MosaicPFN/ Code: https://github.com/HKBU-KnowComp/MosaicPFN",
+   "comments": "39 pages, 10 figures, 27 tables. Code: https://github.com/HKBU-KnowComp/MosaicPFN - Project: https://hkbu-knowcomp.github.io/MosaicPFN/ - Models: https://huggingface.co/HKBU-KnowComp/MosaicPFN",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.28765v1",
+   "html_url": "https://arxiv.org/html/2612.28765v2",
    "abstract": "Interactive agents need environment models that predict how actions change a partially observed world, infer the rule governing each object, and reuse those rules in new layouts. A program can explain interactions in one layout without separating each object's rule from its connections to other objects. When states, inputs, and outputs are finite, we can express the local rule as an equivalent lookup table indexed by the object's current state and input. Inferring the rule then amounts to predicting the missing rows of this behavioral operator table from a partial trace. We introduce MosaicPFN (Mechanism-Oriented System Analysis and In-Context Composition), a prior-data fitted network pretrained on synthetic systems of interacting objects. In one forward pass, the frozen network predicts missing observations and table rows while inferring which objects influence one another and which table each object follows. Across 16 forward benchmark cells, MosaicPFN-M far outperforms external baselines, with a mean negative log-likelihood of 0.3749 versus 1.0070 for the strongest external learned baseline. In a four-domain transfer test, filling a designated blank with a table inferred from another layout improves target-object prediction for MosaicPFN-M in every domain. The largest gains over a mismatched source occur in Aliased Physics and Synthetic Autumn.",
    "affiliations": [
     "Department of Computer Science, Hong Kong Baptist University"
@@ -11175,11 +11186,11 @@
     "Computers and Society (cs.CY)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "9 pages, 2 figures, 1 table",
+   "comments": "10 pages, 2 figures, 1 table. Data: https://doi.org/10.5281/zenodo.25334501",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CY",
-   "html_url": "https://arxiv.org/html/2612.28743v1",
+   "html_url": "https://arxiv.org/html/2612.28743v2",
    "abstract": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises setting the goal of an analysis, checking its result and answering for it. To see where courses start from, we carried out a census of 224 introductory modules on machine learning and artificial intelligence at 134 public institutions in Germany, as an example of the European Higher Education Area, as their handbooks described them before agents became available. In 59% of the modules that state a product as an aim, no outcome asks for evaluating or interpreting a result. The comparison with a naive baseline is named as an outcome in no module, and deriving the goal of an analysis in 15% of the programmes. A quarter of the modules require no practical work that students have to pass. For practical work we derive five principles, among them that the university provides the same agent to all students and that passing depends on a discussion without it.",
    "affiliations": [
     "Bochum University of Applied Sciences"
@@ -14281,11 +14292,11 @@
     "Geophysics (physics.geo-ph)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "77 pages, 11 figures, 5 tables; Supplementary Information included (34 figures, 10 tables). QGIS plugin and trained models: https://github.com/marcusnobrega-eng/DamBreakNet-releases (doi:https://doi.org/10.5281/zenodo.24128809)",
+   "comments": "79 pages, 11 figures, 5 tables; Supplementary Information included (34 figures, 11 tables). v2: reference simulations rerun with an updated full-momentum solver on all 682 dams; all results, figures and tables updated. QGIS plugin and trained models: https://github.com/marcusnobrega-eng/DamBreakNet-releases (doi:https://doi.org/10.5281/zenodo.24128809)",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "physics.geo-ph",
-   "html_url": "https://arxiv.org/html/2612.27671v1",
+   "html_url": "https://arxiv.org/html/2612.27671v2",
    "abstract": "By 2050, most of the world's population will live downstream of a dam built in the 20th century, yet many dams lack a flood map for failure planning, risk assessment, and preparedness. In Brazil, only 128 of the 1,308 dams rated high risk and high potential damage report an Emergency Action Plan. Two-dimensional hydrodynamic models can map these floods but may need hours to days of computation over complex terrain. DamBreakNet, a convolutional neural network trained on two-dimensional full-momentum simulations, predicts maximum flood extent, depth, velocity, and hazard from terrain, land cover, soil, and the breach hydrograph in a fraction of that time. We trained it on 382 dams and tested it on 34 dams from withheld basins and on 232 dams with smaller reservoirs than any training dam. On every dam we also ran an empirical method (LNEC/ANA), a terrain method (HAND), and a one-dimensional full-momentum model (HydroHP), and scored all four against the two-dimensional simulations. On the test dams, DamBreakNet had a median critical success index of 0.69 for flood extent at 0.05 m, a median depth error of 0.53 m, and a median error of 18% in the exposed population. On the dams each could map, LNEC/ANA had 0.58, 1.09 m, and 58%, HAND 0.42, 0.98 m, and 40%, and HydroHP 0.68, 0.56 m, and 23%. DamBreakNet's errors in velocity and hazard (the largest product of depth and velocity) were a third of HydroHP's. DamBreakNet took a median of 12 s per dam, LNEC/ANA 1 s, HAND 3 s, HydroHP 132 s, and the two-dimensional model about 2 h. On the smaller dams, the median critical success index was 0.54 for DamBreakNet, 0.27 for LNEC/ANA, 0.23 for HAND, and 0.31 for HydroHP. To make rapid dam-break mapping widely accessible, we built a QGIS plugin that downloads the input data automatically and maps the flood extent, depth, velocity, and hazard of a selected dam with DamBreakNet, alongside LNEC/ANA and HAND.",
    "affiliations": [
     "Department of Earth System Science, Stanford University",
@@ -14597,11 +14608,11 @@
     "Computers and Society (cs.CY)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "44 pages, 13 figures. Project page: https://socialfoundations.github.io/preferences-as-text/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.IR",
-   "html_url": "https://arxiv.org/html/2612.27582v1",
+   "html_url": "https://arxiv.org/html/2612.27582v2",
    "abstract": "Representations of human preferences guide search, content feeds, advertising, and large language model (LLM) alignment. For decades, these representations have been learned from fixed-form signals (ratings, likes, clicks), and mature, scalable algorithms such as collaborative filtering were built around them. Yet people express their preferences far more naturally in language. LLMs now make it possible to work with such text directly. On six large-scale datasets from Amazon and Goodreads, we compare collaborative filtering, trained and heavily tuned on abundant interaction data, against a zero-shot LLM prompted with only item descriptions and users' past reviews. This simple text baseline is competitive with collaborative filtering trained on around one million interactions. To probe why, we use LLMs to distill text into thousands of interpretable item characteristics and each user's stated preferences over them. These features predict choices just as well as the text they come from. This is consistent with Lancaster's view of goods as bundles of characteristics: a review speaks to characteristics shared by many items, whereas an interaction records a single choice. Fixed-form and free-form representations are also complementary, jointly outperforming any single model. Together, these findings invite revisiting how preferences are elicited and encoded.",
    "affiliations": [
     "Max Planck Institute for Intelligent Systems, TübingenTübingen AI Center, University of CopenhagenCAISAStatistics Denmark, Cornell UniversityELLIS Institute Tübingen"

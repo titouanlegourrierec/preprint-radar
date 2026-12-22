@@ -4001,7 +4001,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23747v1",
+   "html_url": "https://arxiv.org/html/2612.23747v2",
    "abstract": "Diffusion models and diffusion bridge models utilize Brownian motion as the forward dynamic process, which corresponds to the local score function as the additional drift for inverse sampling. In recent years, the non-Gaussian dynamics have demonstrated improved performance in generation and translation tasks. In this paper, we focus on the bridge model driven by the Lévy process and develop the corresponding reverse sampler. Specifically, we find that both the conventional score function and fractional score are insufficient to construct the Lévy bridge models. Instead, we introduce the ordered bridge fractional score. To address the difficulty of reverse jump sampling, we derive a deterministic ordinary differential equation (ODE) with the same time marginals and derive the velocity field that needs to be learned by the neural networks. It is shown that the denoising score matching (DSM) framework is still applicable for Lévy bridge models. As a complementary analysis, the theoretical behaviors and properties of the Lévy bridge models and sampling algorithm are analyzed. Experimental validations are conducted on several datasets, e.g., CIFAR-10, CelebA-64 and AFHQ-64. Our approach achieves the best performance on the considered tasks, including image denoising and inpainting, with different metrics.",
    "affiliations": [
     "University of Electronic Science and Technology of China",
@@ -4526,7 +4526,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23584v1",
+   "html_url": "https://arxiv.org/html/2612.23584v2",
    "abstract": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gated MLPs and MoE layers is therefore a matter of design: how expressive to make each expert and how sparse to make the gating function.",
    "affiliations": [
     "UC San Diego"
@@ -5788,7 +5788,7 @@
   {
    "arxiv_id": "2612.23087",
    "announced": "2026-12-16",
-   "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
+   "title": "Asymmetric 3D Cross-Layer Autoencoders with Transcendental-Free Companding for Low-Compute LLM Weight Compression",
    "authors": [
     "Harsh Kumar"
    ],
@@ -5800,7 +5800,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23087v1",
+   "html_url": "https://arxiv.org/html/2612.23087v2",
    "abstract": "Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are locally near-white rather than low-pass like natural images; and (2) standard Conv2d/ConvTranspose2d codecs require hundreds of multiply-accumulate operations (MACs) per reconstructed weight, making dequantization far costlier than microscaling formats such as MXFP6. We propose 2D-TCAE (2D Transform-Coding Autoencoder), an asymmetric single-codec architecture shared across all target linear layers of an LLM. Offline, a depthwise-separable 2D Conv encoder (98.5 MACs/weight) predicts residual outlier-smoothing corrections around an orthogonal 4x4 Walsh--Hadamard backbone over 8x8 weight tiles (64 dimensions preserved), trained under Straight-Through Estimator (STE) quantization and variance-normalized NMSE loss. Online, a lightweight split-matrix nonlinear decoder combines grouped 1x1 convolutions, SiLU activation, a zero-MAC cross-group transpose shuffle, and the inverse 4x4 Hadamard transform in only 8.0 MACs/weight (of which 4.0 are multiply-free additions) using fewer than 5K codec parameters (4,784 trainable parameters) for the entire model. Across INT8 (8.25 BPW) and packed INT4 (4.25 BPW) regimes, 2D-TCAE bridges the gap between neural weight codecs and fast hardware-friendly quantization.",
    "affiliations": [],
    "author_affiliations": null,
@@ -6963,7 +6963,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.24781v1",
+   "html_url": "https://arxiv.org/html/2612.24781v2",
    "abstract": "Token-level computation and the quadratic cost of self-attention constrain the scope of contextual modeling in conventional language models. Concept-level models substantially reduce encoding costs through semantic compression, yet existing approaches largely focus on intra-document modeling, leaving the potential to redirect these computational savings toward broader information interaction underexplored. Motivated by this gap, we propose XC, a cross-document concept representation learning framework comprising three progressive stages: concept compression, semantic context expansion, and relational enhancement. XC integrates global semantic prototypes and local semantic neighborhoods through cross-attention and adaptive gating, supported by near-linear retrieval strategies. When observed relations are available, relation-enhanced representations further guide semantic context construction. Experiments on five datasets across four types of downstream tasks demonstrate favorable performance, with the core relational module reducing runtime by approximately 70-90% compared with representative baselines. Further analysis reveals that contextual benefits are task-dependent: observed relations dominate relational tasks, semantic context is often preferable for fine-grained semantic matching, and random neighborhoods can degrade representation quality. These findings suggest that the value of concept compression extends beyond reducing encoding costs to enabling broader information interaction, providing a pathway from intra-document encoding toward corpus-level, relation-aware language representation learning. The source code of this model has been released at https://github.com/hongkaifeng/XC.",
    "affiliations": [],
    "author_affiliations": null,
@@ -8343,7 +8343,7 @@
   {
    "arxiv_id": "2612.23967",
    "announced": "2026-12-16",
-   "title": "Online Inverse Linear Optimization: Optimal-Order Regret with Horizon-Independent Work",
+   "title": "Online Inverse Linear Optimization with Optimal Regret Rates and Quadratic Overhead per Round",
    "authors": [
     "Zheyu Zhou"
    ],
@@ -8352,11 +8352,11 @@
     "Data Structures and Algorithms (cs.DS)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "50 pages. Revised title and abstract. Added a quadratic per-round overhead bound and the exact deterministic minimax regret for short horizons",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.DS",
-   "html_url": "https://arxiv.org/html/2612.23967v1",
+   "html_url": "https://arxiv.org/html/2612.23967v2",
    "abstract": "We study online inverse linear optimization, in which a learner repeatedly recommends an action from a menu and then observes the choice of an expert who maximizes an unknown linear utility over the same menu. When the utility and the actions lie in the unit ball of $R^d$, the optimal regret is of order $\\sqrt d$, independent of the number of rounds. Known learners with this regret, however, spend work per round that grows with the number of rounds. We give a deterministic, proper and anytime learner with regret below $6.518\\sqrt d$ on every prefix that makes one linear-optimization call and $O(d^3\\log^2(2d))$ further arithmetic operations per round, $O(d^2\\log(2d))$ on average, and stores $O(d^2\\log(2d))$ numbers. The learner keeps a revocable metric update only for replies whose variance exceeds a fixed cutoff and folds all other replies into a permanent matrix; a single potential controls both. Without modification, it has regret below $6.518\\sqrt d+14Δ_T$ when the expert's choices fall short of optimal by $Δ_T$ in total. We complement these results with an asymptotic deterministic lower bound of $3.87\\sqrt d$, a rounded learner for the bit model, and a Lean 4 formalization of the regret bounds.",
    "affiliations": [
     "Department of Mechanical & Industrial Engineering, University of Toronto"

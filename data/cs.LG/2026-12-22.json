@@ -1,0 +1,860 @@
+{
+ "schema_version": 1,
+ "category": "cs.LG",
+ "date": "2026-12-22",
+ "papers": [
+  {
+   "arxiv_id": "2612.31380",
+   "announced": "2026-12-22",
+   "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+   "authors": [
+    "Masahito Yamazaki"
+   ],
+   "primary_subject": "Machine Learning (cs.LG)",
+   "subjects": [
+    "Machine Learning (cs.LG)",
+    "Artificial Intelligence (cs.AI)",
+    "Group Theory (math.GR)"
+   ],
+   "comments": "68 pages, 17 figures. Code and run results: https://github.com/masahitoyamazaki/compressibility-learnability",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.31380v1",
+   "abstract": "Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At fixed entropy, excess loss on flat controls is up to 34 times that on hierarchical corpora for small training sets. (2) In group word problems, growth degree and the number of possible answers predict sample complexity poorly; among nilpotent groups, higher nilpotency class generally requires more data in models with 0.8M to 85M parameters. (3) In UT_4, a model trained to predict the lower-weight coordinates learns the highest-weight coordinate more reliably, even when it predicts that coordinate first; given them as input instead, it needs eight times as many examples at L=8. (4) In a synthetic corpus calibrated on Mathlib's dependency graph, training on intermediate statements lowers the negative log-likelihood of novel compositions by up to 36%; at 25M parameters the gain is less consistent. Stating reusable intermediate results in training data may therefore help models learn mathematics.",
+   "affiliations": [
+    "Department of Physics, University of Tokyo, Tokyo 113-0033, Japan",
+    "Kavli Institute for Physics and Mathematics of the Universe (Kavli IPMU), UTIAS, University of Tokyo, Chiba 277-8583, Japan",
+    "Center for Data-Driven Discovery (CD3), Kavli IPMU, UTIASUniversity of Tokyo, Kashiwa, Chiba 277-8583, Japan",
+    "Trans-Scale Quantum Science Institute, University of TokyoTokyo 113-0033, Japan",
+    "Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS), RIKEN, Saitama 351-0198, Japan"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "institutions": [
+    "University of Tokyo",
+    "University of Tokyo",
+    "UTIASUniversity of Tokyo",
+    "Trans-Scale Quantum Science Institute",
+    "RIKEN"
+   ],
+   "institution_ids": [
+    "057zh3y96",
+    "057zh3y96",
+    null,
+    "033ay0v26",
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31380",
+   "pdf_url": "https://arxiv.org/pdf/2612.31380"
+  },
+  {
+   "arxiv_id": "2612.31430",
+   "announced": "2026-12-22",
+   "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+   "authors": [
+    "Chensheng Wang",
+    "Yunfan Li",
+    "Boyun Li",
+    "Peng Hu",
+    "Yuanbiao Gou",
+    "Xi Peng"
+   ],
+   "primary_subject": "Machine Learning (cs.LG)",
+   "subjects": [
+    "Machine Learning (cs.LG)",
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "27 pages, 11 figures, including supplementary material",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.31430v1",
+   "abstract": "World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics underlying the same interaction, raising the question of whether they reveal a shared underlying dynamical structure. To answer this question, we propose UniTra, a transition-centric representation learning framework for latent world models. UniTra represents an interaction as a state transition and learns a unified representation across different dynamical formulations. By combining masked-transition prediction with cross-formulation consistency, UniTra encourages the learned representations to capture the underlying dynamical structure shared across different formulations. The resulting representation supports multiple dynamics readouts, including forward prediction, inverse action inference, and backward state inference. Extensive experiments provide empirical evidence for a shared, learnable dynamical structure across these formulations and demonstrate the effectiveness of UniTra in latent world modeling and goal-conditioned planning. Code will be available on GitHub.",
+   "affiliations": [
+    "College of Computer Science, Sichuan University, Chengdu, China",
+    "Tianfu Jincheng Laboratory, Chengdu, China",
+    "University of Macau, Macau, China",
+    "School of Artificial Intelligence, Sichuan University, Chengdu, China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "institutions": [
+    "Sichuan University",
+    "Tianfu Jincheng Laboratory",
+    "University of Macau",
+    "Sichuan University"
+   ],
+   "institution_ids": [
+    "011ashp19",
+    null,
+    "01r4q9n85",
+    "011ashp19"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31430",
+   "pdf_url": "https://arxiv.org/pdf/2612.31430"
+  },
+  {
+   "arxiv_id": "2612.31376",
+   "announced": "2026-12-22",
+   "title": "Rethinking Multimodal (Mis)Alignment for Vision-Language Representation Learning",
+   "authors": [
+    "Marc Lafon",
+    "Suhail Bashir",
+    "Jean-Philippe Thiran",
+    "Javiera Castillo Navarro",
+    "Benoit Dufumier"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "Accepted at ICLR 2027",
+   "journal_ref": null,
+   "venue": "ICLR 2027",
+   "cross_list_from": "cs.CV",
+   "html_url": "https://arxiv.org/html/2612.31376v1",
+   "abstract": "Vision-language models (VLMs) commonly learn by aligning image and text representations, achieving strong performance on zero-shot classification and image-text retrieval. However, this paradigm is sensitive to imperfect image-text correspondence and can overlook information that is complementary rather than shared across modalities. We investigate whether multimodal representation learning can provide a more robust alternative, while retaining strong cross-modal representations. Recently, CoMM was proposed as a general multimodal framework that explicitly models different types of interactions across modalities: unique, redundant, and synergistic. For the first time, we systematically assess CoMM as a vision-language representation learner, studying its behavior across image-text alignment quality and pretraining scale. We find that CoMM is substantially more robust to misaligned pretraining pairs than alignment-based objectives such as CLIP, while learning strong visual and multimodal representations. At larger scale, however, CoMM lags behind CLIP on standard cross-modal tasks, revealing a trade-off between robustness to misalignment and efficient learning of explicit image-text alignment. To bridge this gap, we introduce CoMM-VL, which augments CoMM's multimodal objective with an explicit image-text alignment loss within the same fused representation space. CoMM-VL substantially improves zero-shot classification and image-text retrieval over CoMM and outperforms established alignment-based VLMs, including CLIP and SigLIP, while largely preserving CoMM's robustness to misaligned data and strong multimodal representations. Across small- and large-scale vision-language datasets, these results show that explicit cross-modal alignment and multimodal interaction can be complementary rather than competing objectives. Code and pretrained weights will be open-sourced.",
+   "affiliations": [
+    "valeo.ai",
+    "EPFL",
+    "Tampere University",
+    "CHUV",
+    "CEDRIC, CNAM",
+    "NeuroSpin, CEA"
+   ],
+   "author_affiliations": null,
+   "institutions": [
+    "valeo.ai",
+    "École Polytechnique Fédérale de Lausanne",
+    "Tampere University",
+    "CHUV",
+    "CEDRIC",
+    "NeuroSpin"
+   ],
+   "institution_ids": [
+    null,
+    "02s376052",
+    "033003e23",
+    null,
+    null,
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31376",
+   "pdf_url": "https://arxiv.org/pdf/2612.31376"
+  },
+  {
+   "arxiv_id": "2612.31404",
+   "announced": "2026-12-22",
+   "title": "Beyond Task Scores: Probing What Wireless Channel Foundation Models Learn",
+   "authors": [
+    "Berkay Guler",
+    "Giovanni Geraci",
+    "Hamid Jafarkhani"
+   ],
+   "primary_subject": "Networking and Internet Architecture (cs.NI)",
+   "subjects": [
+    "Networking and Internet Architecture (cs.NI)",
+    "Artificial Intelligence (cs.AI)",
+    "Machine Learning (cs.LG)",
+    "Signal Processing (eess.SP)"
+   ],
+   "comments": "6 pages, 3 figures, 4 tables. This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "cs.NI",
+   "html_url": "https://arxiv.org/html/2612.31404v1",
+   "abstract": "Wireless channel foundation models (WCFMs) are pretrained once and reused for many tasks, yet little is known about what their representations capture and what they lose. Each WCFM is pretrained on its own data and scored on its own downstream tasks, so these scores cannot be compared across models and cannot show which design and data choices shape what a WCFM learns. We propose ChaSE, a framework that defines 24 physical quantities of the link, the delays, the angles of departure and arrival, and the motion, with ground truth from ray-traced paths. ChaSE probes representations for each quantity with linear and nonlinear probes, and it separates information that is readily available, present but entangled, or lost relative to the raw channel. We apply ChaSE to six published WCFMs pretrained on the same channels and to one WCFM pretrained on data that differ in one property at a time. As sanity checks, ChaSE recovers the expected effects of power normalization and of removing motion or multipath from the pretraining data. Beyond these checks, it reveals effects that task scores hide, such as a loss term that entangles the angle of departure and an asymmetric transfer between scene types, which makes it a systematic tool for WCFM design. We release ChaSE and our channel generator CSIGen as open-source software.",
+   "affiliations": [
+    "Department of Electrical Engineering and Computer Science, University of California, Irvine, CA, USA",
+    "Department of Engineering, Universitat Pompeu Fabra, Barcelona, Spain"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of California, Irvine",
+    "Universitat Pompeu Fabra"
+   ],
+   "institution_ids": [
+    "04gyf1771",
+    "04n0g0b29"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31404",
+   "pdf_url": "https://arxiv.org/pdf/2612.31404"
+  },
+  {
+   "arxiv_id": "2612.31405",
+   "announced": "2026-12-22",
+   "title": "LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems",
+   "authors": [
+    "Junyan Cheng",
+    "Xingqi Cui",
+    "Kaiqiang Xu",
+    "Chun-Liang Li",
+    "Tomas Pfister",
+    "Jinsung Yoon",
+    "Rui Meng"
+   ],
+   "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+   "subjects": [
+    "Distributed, Parallel, and Cluster Computing (cs.DC)",
+    "Artificial Intelligence (cs.AI)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "53 pages, 30 figures, 21 tables. Project website: https://lmsysdojo.github.io",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "cs.DC",
+   "html_url": "https://arxiv.org/html/2612.31405v1",
+   "abstract": "Complex real-world computing systems are hard to optimize because their performance emerges from many interacting components and depends on the hardware and workloads they serve. We introduce LMSysDojo, a toolkit that reconstructs sealed, reproducible playgrounds from merged performance pull requests in vLLM and SGLang: agents optimize live GPU deployments, and each patch is scored against the human expert's fix on the same setup. On the held-out LMSysDojo-100 splits, a Claude Code agent using Opus 5 reaches 57-60% of the expert's gain. Since a patch's worth is known only after costly deployment and measurement, we propose gap analysis: an analyzer locates a bottleneck, proposes a mechanism, and predicts its gain before an implementer builds it. Parallel gap analysis samples many analyses but implements and measures only the best-predicted one; structured gap analysis makes each prediction an executable program over profiles, evidence, and assumptions; iterative gap analysis checks and refines predictions before selection. With ten parallel tracks, iterative gap analysis reaches 73-83% of the expert's gain, and with fifty it reaches 103.8% on the held-out post-cutoff split. The playgrounds also support analysis reinforcement learning (RL): training only the analyzer, with the implementer frozen because it barely affects the outcome, raises the share of rollouts that carry a learning signal from 0% for a whole-solver policy to 67%. For the remaining GPU contention and long, uneven rollouts, we build an elastic, asynchronous infrastructure with 4.7x the training throughput of a synchronous loop on the same nodes. The trained Qwen3.5-9B analyzer matches an untrained Qwen3.5-27B. Project website: https://lmsysdojo.github.io.",
+   "affiliations": [
+    "Dartmouth College",
+    "Google",
+    "Rice University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Dartmouth College",
+    "Google",
+    "Rice University"
+   ],
+   "institution_ids": [
+    "049s0rh22",
+    "00njsd438",
+    "008zs3103"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31405",
+   "pdf_url": "https://arxiv.org/pdf/2612.31405"
+  },
+  {
+   "arxiv_id": "2612.31406",
+   "announced": "2026-12-22",
+   "title": "CATWILD: Compiler Autotuning for TPU Workloads in the Wild",
+   "authors": [
+    "Ignacio Cano",
+    "Yu Emma Wang",
+    "Mike Burrows",
+    "Ziqiang Feng",
+    "Matheus Camargo",
+    "Chao Wang",
+    "David H. Liu",
+    "Tengyu Sun",
+    "Alexander Wertheim",
+    "Arissa Wongpanich",
+    "Christof Angermueller",
+    "Hyojun Kim",
+    "Wenqi Cao",
+    "Aleksey Orekhov",
+    "Amit Sabne",
+    "Emma Sevastian",
+    "Mehrdad Khani",
+    "Karthik Srinivasa Murthy",
+    "Berkin Ilbeyi",
+    "Subhankar Shah",
+    "Ryan Lefever",
+    "Arjun Khare",
+    "Ankit Sinha",
+    "Peter Ma",
+    "Matthew Bierbaum",
+    "Jeremiah Wilke",
+    "Emily Donahue",
+    "Sami Abu-El-Haija",
+    "Nikhil Sarda",
+    "Vineetha Govindaraj",
+    "Shobha Vasudevan",
+    "Kirill Gugaev",
+    "Idan Nachman",
+    "Jie Sun",
+    "Jose Baiocchi Paredes",
+    "Samrat Ghosh",
+    "Domagoj Babic",
+    "Zongwei Zhou",
+    "Naveen Kumar",
+    "Phitchaya Mangpo Phothilimthana"
+   ],
+   "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+   "subjects": [
+    "Distributed, Parallel, and Cluster Computing (cs.DC)",
+    "Databases (cs.DB)",
+    "Machine Learning (cs.LG)",
+    "Performance (cs.PF)",
+    "Programming Languages (cs.PL)"
+   ],
+   "comments": "MLSys 2026 (Industry Track). OpenReview: https://openreview.net/forum?id=hB3nov3gIP",
+   "journal_ref": "Proceedings of the 9th MLSys Conference (Industry Track), 2026",
+   "venue": null,
+   "cross_list_from": "cs.DC",
+   "html_url": "https://arxiv.org/html/2612.31406v1",
+   "abstract": "Compilers play a fundamental role at achieving peak performance for machine learning (ML) workloads. However, given the diverse nature of workloads and accelerators, compilers' heuristics and analytical cost models can result in sub-optimal performance, and thus waste precious datacenter resources. Furthermore, the multitude of tunable parameters and their complex interplay often make it impossible for human experts to manually find optimal configurations. In this paper, we present CATWILD, a system that automatically optimizes ML jobs in Google's TPU fleet using compiler autotuning techniques. We describe CATWILD's design and implementation, and evaluate its performance using a handful of representative metrics. We further report experiences and lessons learned from its five-year development and operation. To the best of our knowledge, CATWILD represents the first ML compiler autotuning solution deployed in datacenters at scale. Its successful rollout yielded substantial benefits, generating tuned configurations for a large portion of Google's TPU training workloads and achieving significant chip savings.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31406",
+   "pdf_url": "https://arxiv.org/pdf/2612.31406"
+  },
+  {
+   "arxiv_id": "2612.31415",
+   "announced": "2026-12-22",
+   "title": "Spatiotemporal Crash Prediction for Autonomous Vehicle Deployment: A Case Study in San Francisco",
+   "authors": [
+    "Chengpiao Huang",
+    "Nathan Weill",
+    "Bowen Fang",
+    "Kaizheng Wang",
+    "Xuan Di"
+   ],
+   "primary_subject": "Applications (stat.AP)",
+   "subjects": [
+    "Applications (stat.AP)",
+    "Machine Learning (cs.LG)",
+    "Machine Learning (stat.ML)"
+   ],
+   "comments": "49 pages, 11 figures",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "stat.AP",
+   "html_url": "https://arxiv.org/html/2612.31415v1",
+   "abstract": "Autonomous vehicle (AV) crash records remain sparse, making it challenging to predict the spatial distribution of AV crashes across urban areas. We develop a predictive framework that leverages the more extensive human-driven vehicle (HV) crash records to estimate AV crash counts at the zone level. It jointly models HV and AV crash counts using Poisson distributions with a shared zone- and time-dependent baseline, scaled by their respective fleet mileages. A covariate-dependent multiplier captures spatial variation in the relationship between AV and HV crashes. By profiling out the shared baseline, we reduce parameter estimation to a convex optimization problem. We evaluate the model on crashes reported under California's autonomous testing permits across 65 zones in San Francisco using temporal holdouts and geospatial splits, the latter serving as a proxy for cross-city transfer to regions with no observed AV crashes. The model achieves consistent predictive performance in ranking zones by AV crash counts, while absolute-count accuracy varies across years and spatial configurations. HV crash records provide substantial predictive information, with additional geographic covariates improving performance in some settings. Given the limited availability of fine-grained vehicle exposure data, we focus on predicting AV crash counts rather than estimating the relative per-mile crash risk of AVs and HVs.",
+   "affiliations": [
+    "Department of Industrial Engineering and Operations Research, Columbia University, New York, United States",
+    "Department of Civil Engineering and Engineering Mechanics, Columbia University, New York, United States",
+    "Data Science Institute, Columbia University, New York, United States"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "institutions": [
+    "Columbia University",
+    "Columbia University",
+    "Columbia University"
+   ],
+   "institution_ids": [
+    "00hj8s172",
+    "00hj8s172",
+    "00hj8s172"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31415",
+   "pdf_url": "https://arxiv.org/pdf/2612.31415"
+  },
+  {
+   "arxiv_id": "2612.31420",
+   "announced": "2026-12-22",
+   "title": "APS: Multi-Resolution Neural and Linear Price-Path Signals Beyond Momentum in Large U.S. Stocks",
+   "authors": [
+    "Sparsh Sumani",
+    "Shreya Jain",
+    "Divya Agrawal",
+    "Paridhi Ramtani"
+   ],
+   "primary_subject": "Statistical Finance (q-fin.ST)",
+   "subjects": [
+    "Statistical Finance (q-fin.ST)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "q-fin.ST",
+   "html_url": "https://arxiv.org/html/2612.31420v1",
+   "abstract": "We develop APS, a cross-sectional stock-ranking signal based solely on past prices and trading volume, in two forms: APS-Linear, a regularized linear model using 69 monthly price-path features, and APS-MRCR, a multi-resolution convolutional-recurrent network that also processes daily trading data. APS-MRCR uses two encoders for the past 60 trading days and stock-market co-movement, plus a feed-forward encoder for monthly features. Each branch estimates next-month return rank and predictive variance; an uncertainty-aware gate combines their forecasts at the stock level. Forecasts and portfolios are monthly. Across 501 large U.S. stocks from January 2017 to June 2026, one pre-specified APS-MRCR more than doubles APS-Linear's rank correlation with next-month returns (0.032 vs. 0.014). In Fama-MacBeth regressions controlling for APS-Linear, momentum, short-term reversal, and size, APS-MRCR has a positive, significant coefficient in all six evaluation windows under both value and equal weighting (t = 2.0 to 3.6), while APS-Linear does not. The incremental signal persists across weighting schemes and within the largest third of the index, unlike tree-based models. Its stronger equal-weighted portfolio effect is consistent with greater exposure to smaller firms, where the signal is strongest. The result also survives controls for a nonlinear monthly benchmark and a monthly-input version of the same network, at the 5% level in every equal-weighted window and 10% in every value-weighted window, suggesting that daily input resolution contributes distinct information. In all 48 portfolio categories, the best fixed-weight APS-MRCR/APS-Linear combination improves on the linear component and beats the best linear and momentum strategies. Results indicate predictive, not causal, relationships.",
+   "affiliations": [
+    "TensorStreet Labs",
+    "University of New South Wales (UNSW Sydney), Australia",
+    "Indian Institute of Management Bangalore, India",
+    "FLAME University, Pune, India",
+    "Indian Institute of Technology Madras, India"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "institutions": [
+    "TensorStreet Labs",
+    "UNSW Sydney",
+    "Indian Institute of Management Bangalore",
+    "Flame University",
+    "Indian Institute of Technology Madras"
+   ],
+   "institution_ids": [
+    null,
+    "03r8z3t63",
+    "02xxpjq61",
+    "0252mqn49",
+    "03v0r5n49"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31420",
+   "pdf_url": "https://arxiv.org/pdf/2612.31420"
+  },
+  {
+   "arxiv_id": "2612.31421",
+   "announced": "2026-12-22",
+   "title": "LongevityEdge: CPU-Only Deployment of a Longevity-Specialized Language Model on a Consumer Laptop",
+   "authors": [
+    "Bowen Xu"
+   ],
+   "primary_subject": "Performance (cs.PF)",
+   "subjects": [
+    "Performance (cs.PF)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "22 pages (13 main text, 3 references, 6 appendices), 5 figures, 10 tables. CPU-only deployment and preliminary fidelity study of Qwen3-1.7B-Longevity on one consumer laptop. Includes a 13-row official LongevityBench pilot, full-input context and resource analysis, and an auditable Harness scientific workflow. Full-benchmark noninferiority is not claimed",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "cs.PF",
+   "html_url": "https://arxiv.org/html/2612.31421v1",
+   "abstract": "We study Qwen3-1.7B-Longevity on one approximately 32-GB consumer laptop using CPU-only execution and the official LongevityBench tasks of Zhavoronkov et al. LongevityEdge provides bounded local inference; Longevity Harness connects source-linked scientific evidence, deterministic tools and experiment orchestration to auditable execution. Of 728 official mini records, 537 fit an 8192-token context with 512 output positions reserved. The four remaining long-omics task groups contain 191 records (26.24%) but account for 85.55% of all mini input tokens. This is input-load concentration, not a measured fraction of CPU time, and motivates full-feature context qualification and prefill research. A frozen paired pilot compares the published checkpoint loaded as BF16 by Transformers on CPU with a third-party GGUF F16 conversion executed by http://llama.cpp on CPU. All 13 input-token sequences match; 12/13 output-token sequences match. Frozen proxy scoring finds both paths correct on 7/10 classification examples. The 2-7-token outputs include EOS. These observations support initial deployment fidelity, not 17-task equivalence or scientific noninferiority. Separately, native and AppContainer GGUF F16 paths each complete one official 5003-token Olink input within 600 seconds and return the same two selected tokens; this engineering commissioning is unscored. Separate evidence-workflow studies establish no reliable net scientific gain from the small model. Repeated engineering measurements reduce callback cost in all six matched pairs but improve end-to-end time in only three. We contribute a coupled scientific-workflow and deployment system, full-input workload accounting, and explicit quality and resource boundaries; we neither train the released model nor introduce LongevityBench.",
+   "affiliations": [
+    "Department of Biology, Stanford University, Stanford, CA, USA"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Stanford University"
+   ],
+   "institution_ids": [
+    "00f54p054"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31421",
+   "pdf_url": "https://arxiv.org/pdf/2612.31421"
+  },
+  {
+   "arxiv_id": "2612.31423",
+   "announced": "2026-12-22",
+   "title": "ErrorLens: Learning-based Error Modeling for MLS Point Cloud Quality Control",
+   "authors": [
+    "Ziyang Xu",
+    "Yihui Yang",
+    "Zhaiyu Chen",
+    "Peng Luo",
+    "Olaf Wysocki",
+    "Xiao Xiang Zhu",
+    "Christoph Holst"
+   ],
+   "primary_subject": "Signal Processing (eess.SP)",
+   "subjects": [
+    "Signal Processing (eess.SP)",
+    "Machine Learning (cs.LG)",
+    "Robotics (cs.RO)"
+   ],
+   "comments": "Submit to the ISPRS Journal",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "eess.SP",
+   "html_url": "https://arxiv.org/html/2612.31423v1",
+   "abstract": "Mobile laser scanning (MLS) systems have seen considerable advancements in recent decades. Ensuring proper and timely control of MLS point cloud quality can prevent adverse impacts on downstream applications. Nevertheless, research on MLS uncertainty evaluation and quality control remains limited. Currently, two principal strategies are in use: forward modeling and backward modeling. Regrettably, their practical implementation is hindered by complex mathematical derivations and a heavy reliance on expensive ground-truth (GT) data, respectively. Thus, a clear gap remains in providing an accurate, efficient, and generalizable solution for MLS error modeling to support practical quality control. To address this, this study introduces ErrorLens, a lightweight, learning-based framework for MLS error modeling that combines point-level geometric uncertainty prediction with rigorous predictive uncertainty quantification (UQ). It neither demands complex theoretical modeling nor relies on full-coverage GT data. Moreover, ErrorLens converts implicit theoretical metrics into a clear, actionable point cloud quality control (PCQC) protocol. Extensive real-world experiments demonstrate ErrorLens's high prediction accuracy and strong transferability, achieving root mean square errors (RMSE) of 17 mm in single-sensor setups, 19 mm across sensors, and 28 mm under challenging cross-scene and cross-sensor conditions. It also delivers superior predictive UQ compared to other baselines, consistently securing a 90 % target coverage probability while maintaining high computational efficiency. ErrorLens demonstrates that geometric uncertainty in MLS point clouds can be learned and predicted, opening a new frontier for MLS uncertainty research in both theory and practice.",
+   "affiliations": [
+    "Chair of Engineering Geodesy, TUM School of Engineering and Design, Technical University of Munich, Munich, Germany",
+    "Chair of Data Science in Earth Observation, TUM School of Engineering and Design, Technical University of Munich, Munich, Germany",
+    "School of Earth, Environment, and Sustainability, University of Iowa, Iowa City, USA",
+    "CV4DT, University of Cambridge, Cambridge, UK",
+    "Munich Center for Machine Learning, Munich, Germany"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Technical University of Munich",
+    "Technical University of Munich",
+    "University of Iowa",
+    "University of Cambridge",
+    "Munich Center for Machine Learning"
+   ],
+   "institution_ids": [
+    "02kkvpp62",
+    "02kkvpp62",
+    "036jqmy94",
+    "013meh722",
+    "02nfy3535"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31423",
+   "pdf_url": "https://arxiv.org/pdf/2612.31423"
+  },
+  {
+   "arxiv_id": "2612.31437",
+   "announced": "2026-12-22",
+   "title": "Does Where Matter? Understanding Positional Debias in Vision Foundation Models",
+   "authors": [
+    "Àlex Pujol Vidal",
+    "João Alves",
+    "Filip Slezák",
+    "Joakim Bruslund Haurum",
+    "Rikke Gade",
+    "Andreas Møgelmose",
+    "Kamal Nasrollahi",
+    "Sergio Escalera",
+    "Morten Stigaard Laursen",
+    "Thomas B. Moeslund",
+    "Neelu Madan"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "cs.CV",
+   "html_url": "https://arxiv.org/html/2612.31437v1",
+   "abstract": "Vision foundation models (VFMs) encode spatial information that supports geometric reasoning but may also induce undesirable positional shortcuts in semantic matching. Although several positional debiasing methods have been proposed, their effectiveness across architectures and downstream tasks remains insufficiently understood. We formalize positional decodability and systematically evaluate four representative debiasing methods (BFD, INSID3, RASA, and ALiBi-DINO) across five VFMs spanning four pretraining paradigms and three positional encoding schemes. We assess semantic segmentation and keypoint correspondence, and introduce PROPOSE, a controlled synthetic benchmark for jointly measuring positional decodability and geometric preservation. Our results reveal substantial model- and task-dependent trade-offs. At its best observed configuration, INSID3 improves DINOv3 by +3.4 mIoU and +5.7 PCK@0.10, while stronger positional removal can substantially degrade depth and orientation estimation. Linear and nonlinear probes further reveal distinct levels of residual positional information. Overall, our findings suggest that effective debiasing should suppress detrimental positional shortcuts without indiscriminately discarding spatial information.",
+   "affiliations": [
+    "Aalborg University, Denmark",
+    "Milestone Systems A/S, Denmark",
+    "Pioneer Centre for AI, Denmark",
+    "AGCO A/S, Denmark",
+    "University of Southern Denmark, Denmark",
+    "University of Barcelona and Computer Vision Center, Spain"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "institutions": [
+    "Aalborg University",
+    "Milestone Systems A/S",
+    "Pioneer Centre for AI",
+    "AGCO A/S",
+    "University of Southern Denmark",
+    "Universitat de Barcelona"
+   ],
+   "institution_ids": [
+    "04m5j1k67",
+    null,
+    null,
+    null,
+    "03yrrjy16",
+    "021018s57"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31437",
+   "pdf_url": "https://arxiv.org/pdf/2612.31437"
+  },
+  {
+   "arxiv_id": "2612.31438",
+   "announced": "2026-12-22",
+   "title": "When Does Sepsis Prediction Precede Treatment? Retrospective Onset Mechanics, EHR Timelines, and Bedside Alert Workload in ICU Benchmarks",
+   "authors": [
+    "Alireza Shayan",
+    "Somayeh Afrasiabi"
+   ],
+   "primary_subject": "Applications (stat.AP)",
+   "subjects": [
+    "Applications (stat.AP)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "8 pages, 3 figures, 4 tables. Code and benchmark repository: https://github.com/AlieShayan/Sepsis-Onset-Timing-Paradox",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "stat.AP",
+   "html_url": "https://arxiv.org/html/2612.31438v1",
+   "abstract": "Objectives: To evaluate how surveillance coverage, clinical-process anchors, and alert workload constraints govern estimated performance and evaluability in sepsis early warning. Materials and Methods: Using MIMIC-III as a reproducible benchmark substrate spanning an inter-era EHR vendor transition from CareVue (2001-2008 development) to MetaVision (2008-2012 prospective-replay audit; 8,254 first stays; 97,700 windows; prevalence 0.694%), we evaluated 8 predictive architectures during hours 19-30. We formalized an operational cascade, quantified order date coarsening, and evaluated alert frontiers under 12-hour alert suppression. Results: Among 408 operational Sepsis-3 stays (S=1), 257 (63.0%) developed onset after hour 36 (V=0). Among 151 covered stays (V=1), 100 (66.2%) were first-bin assigned (T_susp - T_S3 in [24h, 25h)), structurally guaranteeing pre-suspicion eligibility; 50 of the remaining 51 were also eligible (O=1: 150/151, 99.3%). Conditional on fixed operational Sepsis-3 timestamps, evaluating opportunity against earliest prescription dates under midnight assignment eliminated all horizon-positive observations (0/151 definite; bounds [0.0%, 31.1%] covered, [0.0%, 11.5%] cohort-wide), preventing discrimination estimation. At 10 alert episodes/100 patient-days (407 emitted alerts), BiMamba SSM and LightGBM each detected 7 distinct patients (D=1), yielding episode PPV 1.72% (7/407, NNE 58.1), covered sensitivity 4.64% (7/151), and population yield 1.72% (7/408). Discussion: Evaluability and lead-time estimates depend fundamentally on protocol coverage and process-anchor definitions. Conclusion: Sepsis predictive evaluations must report protocol coverage, distinguish structurally induced eligibility from biological lead time, and benchmark under explicit bedside workload constraints.",
+   "affiliations": [
+    "Department of Computer Science and Engineering & ITSchool of Electrical and Computer Engineering, Shiraz University, Shiraz, IranAuthor"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shiraz University"
+   ],
+   "institution_ids": [
+    "028qtbk54"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31438",
+   "pdf_url": "https://arxiv.org/pdf/2612.31438"
+  }
+ ]
+}

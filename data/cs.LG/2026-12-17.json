@@ -3952,7 +3952,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.25935v1",
+   "html_url": "https://arxiv.org/html/2612.25935v2",
    "abstract": "Abstract tasks that humans learn after starting school are often handled well by large multimodal models, yet these models frequently misunderstand things children grasp before age two, such as the fact that obscured objects do not disappear. This is a modern version of Moravec's paradox. Interestingly, the learning paths of humans and many such models are also exactly opposite. Children first learn to see from images alone and then spend the preschool years on grounding by matching heard words with seen objects. Many large models, on the other hand, connect language models that have read vast amounts of text to vision encoders that learn to see through image-text pairs. So, is learning to see through grounding sufficient to generate this paradox? We answer this with a simplified model where scenes are composed of nested components, captions name only one level of components, and text describes how these components are combined. Learners who first learn to see from images alone need only a few image-text pairs to learn each word. Learners who learn to see through grounding require a number of image-text pairs that increases exponentially with the number of levels between pixels and words, a number that cannot be reduced by reading more text. For abstract concepts, text actually saves exactly this exponential factor compared to pixels. Experiments on synthetic data matched the predictions. On real images, the number of image-text pairs required to name an object varied about tenfold depending on the pretrained vision encoder, with the fewest always required by learners who had never read text before.",
    "affiliations": [
     "Department of Computer Science, Texas Tech University, Lubbock, Texas, USA"
@@ -3998,11 +3998,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "19 pages, 3 figures",
+   "comments": "21 pages, 3 figures. Version 2 corrects the description of the registered hypotheses and adds registered comparisons omitted from version 1",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.25933v1",
+   "html_url": "https://arxiv.org/html/2612.25933v2",
    "abstract": "Teams building intelligent systems on large language models (LLMs) must choose which model to deploy, and candidate prices differ widely. We evaluate a decision procedure for this choice: state an explicit exchange rate between accuracy and cost, measure every candidate on the same calibration questions, choose by cost-adjusted utility, and freeze the choice before testing. It was evaluated on eleven question-answering tasks in three groups with five to ten candidates; the last group, ten models from seven providers on three long-input tasks with three runs each, was registered before data collection. When one candidate offered clearly better value, the procedure found it: in five tasks the frozen choice had the highest test utility, and on FinQA it chose the best candidate in all three runs, 5.5 to 7.6 utility points above the best of three predefined defaults. When candidates were nearly tied, the choice lost up to 2.4 points against the defaults. The three registered hypotheses, which required strong results in every task-run, were not supported; averaged over the nine registered task-runs, the choice was 1.0 point above the best default (90% interval -0.3 to 2.4). In exploratory analyses, the calibration margin (the leader's calibration advantage) indicated which case applied: every choice made with a margin above 2 points was the best candidate on test, and held-out regret fell from about 1.9 points at margins below 1 to 0.1 above 4. We recommend stating the exchange rate, calibrating on shared questions, and reading the margin before acting.",
    "affiliations": [
     "Faculty of Science and Technology, Charles Darwin University, Ellengowan Dr, Casuarina, 0810, NT, Australia",
@@ -4383,7 +4383,7 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "26 pages, 5 figures. Teng Cao and Yu Deng contributed equally",
+   "comments": "39 pages, 11 figures (6 in the main text and 5 in the appendix). Teng Cao and Yu Deng contributed equally",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -4510,11 +4510,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "28 pages, 5 figures, 16 tables",
+   "comments": "27 pages, 5 figures, 17 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.25785v1",
+   "html_url": "https://arxiv.org/html/2612.25785v2",
    "abstract": "Full-weight block-diffusion conversion rewrites each new autoregressive (AR) backbone, entangling its target distribution, tokens per round, and cost per round. We introduce Overtone, a block-diffusion proposal stream adding under 0.3% parameters to a frozen AR parent: a full-depth bidirectional adapter reads committed state without writing to it, while a lightweight recurrent sampler couples tokens within each block. The parent verifies every drafted token -- preserving its target distribution in exact arithmetic -- and doubles as teacher, so training needs only prompts and takes hours. Holding each parent's distribution fixed across consecutive 35B backbones isolates intra-block coupling from rejection-induced boundary shifts and reveals a simple rule: training buys tokens per round; the backbone sets their break-even price. On Qwen3.6 that price is high, and both Overtone and full retraining trail AR; on Qwen4 it falls, and Overtone reaches 2.0× AR decode speed (1.1×-1.9× end-to-end), transferring to vision and 4-bit quantization without retraining.",
    "affiliations": [],
    "author_affiliations": null,

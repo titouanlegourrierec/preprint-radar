@@ -3914,7 +3914,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.24824v1",
+   "html_url": "https://arxiv.org/html/2612.24824v2",
    "abstract": "In distributed aperture imaging, spatially separated sensors observe a shared scene $x∈\\C^n$ through linear measurements $y_i=P_iFG_ix+η_i$ combining spatial frequency sampling $P_i$ and spatial sensitivity gains $G_i$, and collaborate via neighbor-only consensus ADMM while keeping raw measurements local. Conventional implementations exchange all image coefficients over one shared spanning tree, forcing coefficients measured by sensors near omitted physical links to traverse multi-hop detours. Assigning a separate shortest-path tree to each coefficient eliminates these detours without increasing the per-iteration payload of 4n(N-1) real scalars. When the reconstruction decouples across scalar coefficients and each coefficient is measured by a single sensor, we derive the exact node-wise error trajectory of over-relaxed ADMM on trees under a subtree-curvature penalty rule, proving that shortest-path trees with Peaceman--Rachford relaxation (ω=2) attain the exact minimum scalar communication budget over all supports, penalties, and relaxations. For overlapping and coupled sensing operators, we construct coefficient-specific trees in polynomial time from local sensing profiles while retaining exact operators in node updates. Across 300 simulated distributed-radar configurations, the proposed trees reduce scalar communication by approximately 50% on average against tuned scalar-penalty common graphs and outperform common graphs with per-edge, per-coefficient optimized penalties in 85 percent of comparisons.",
    "affiliations": [
     "Department of Mathematics and Statistics, University of Maryland, Baltimore County, Baltimore, MD, USA",
@@ -4664,11 +4664,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "8 pages, 4 figures. Published in IJCNN 2025",
+   "comments": "8 pages, 4 figures. Published in IJCNN 2025. Code: https://github.com/Panda-F/SCProtoNet ; Weights: https://huggingface.co/Arkanaa/SCProtoNet",
    "journal_ref": "2025 International Joint Conference on Neural Networks (IJCNN), Rome, Italy, 2025, pp. 1-8",
    "venue": "IJCNN 2025",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.24633v1",
+   "html_url": "https://arxiv.org/html/2612.24633v2",
    "abstract": "Instance segmentation is a critical computer vision task for applications ranging from autonomous driving to medical imaging, but existing methods struggle to balance high-quality segmentation with real-time performance. While transformer-based approaches achieve state-of-the-art accuracy, they are computationally prohibitive for real-time applications, and lightweight alternatives often sacrifice precision on complex scenes. We propose SCProtoNet, a novel instance segmentation framework that achieves both high accuracy and real-time inference speed. Our key innovations are: (1) a Spatial and Channel Reconstruction Prototype Generation module that dynamically refines feature representations by integrating spatial and channel attention mechanisms, significantly improving boundary precision; and (2) a Simplified Bi-directional Feature Fusion module that adaptively balances semantic information with spatial details, enhancing multi-scale representation with minimal computational overhead. SCProtoNet leverages a Swin Transformer Tiny backbone with shifted window attention to efficiently capture hierarchical features without the quadratic complexity of standard transformers. Extensive experiments demonstrate that SCProtoNet achieves 32.3 Mask AP on COCO at 35.2 FPS, outperforming existing real-time methods by 2.5% in accuracy while maintaining higher inference speed. Further evaluations on Cityscapes, LVIS, and ADE20K confirm our method's strong generalization capabilities across diverse domains, establishing a new efficiency-accuracy paradigm for real-time instance segmentation.",
    "affiliations": [
     "School of Information and Communication Engineering, Beijing University of Posts and Telecommunications, Beijing, China",
@@ -5928,7 +5928,7 @@
     "Junsang Park",
     "Duhyeon Kim",
     "Dahoon Park",
-    "Kyonghwan Jin",
+    "Kyong Hwan Jin",
     "Jaeha Kung"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -5936,11 +5936,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "16 pages, 9 figures, including supplementary material. Seunghun Lee and Junsang Park contributed equally. Corresponding author: Jaeha Kung",
+   "comments": "16 pages, 9 figures, including supplementary material. Seunghun Lee and Junsang Park contributed equally. Corresponding author: Jaeha Kung. v2: Corrected the spelling of Kyong Hwan Jin's name. No changes to the technical content",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.24366v1",
+   "html_url": "https://arxiv.org/html/2612.24366v2",
    "abstract": "Video large language models process a massive number of visual tokens, incurring high prefill costs. This can be mitigated by pruning less important visual tokens. However, existing training-free compression methods suffer from a large accuracy drop: pre-LLM compression prunes tokens without considering their relevance to the question, while in-LLM compression risks removing important tokens based on unreliable text-to-image attention in early decoder layers. In this paper, we propose HotSwap-VLM, a dynamic token masking method that substantially reduces in-LLM computation while keeping a larger pre-LLM token pool under the same compute budget. Instead of permanently removing low-attention visual tokens, HotSwap-VLM retains them as cold tokens and re-evaluates their importance for their reactivation as hot tokens. At each layer, cold tokens are removed from the query to reduce their associated FLOPs, while their contributions are considered via key-value paths. Also, the hidden states at cold token positions are estimated using the state changes of hot tokens to minimize the accuracy loss. Across three models and six baselines, HotSwap-VLM achieves the highest benchmark-average accuracy at every budget from 1% to 10% of dense prefill FLOPs. On LLaVA-Video-7B at an extreme 1% budget, it retains 87.6% of dense-model accuracy, whereas the best baseline retains 81.6%. At the same budget, HotSwap-VLM achieves a 29.2x speedup in LLM prefill latency over the dense model on MLVU.",
    "affiliations": [
     "Korea University",
@@ -5978,11 +5978,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-16"
+     "at": "2026-12-22"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-16"
+     "at": "2026-12-22"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.24366",
@@ -10211,7 +10211,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.23774v1",
+   "html_url": "https://arxiv.org/html/2612.23774v2",
    "abstract": "We introduce 3D Feature Interaction (3DFI), a modular fusion stage that brings cross-view interaction into the object volume. Shared 3D queries organize image evidence on a canonical grid, where features retain their view identities and exchange information within local 3D neighborhoods before fusion. The module connects a standard image-token interface to a spatial decoder, so it can be integrated into existing reconstruction pipelines. With a general-purpose image encoder, the 3DFI variants lead the compared methods at every evaluated view count on ShapeNet. With four views, 3DFI achieves 80.37% IoU, exceeding the strongest 20-view baseline (80.26%). With 20 views, 3DFI+ reaches 83.21% IoU. The same interaction also improves an existing multi-view stereo system on DTU. Code will be released at https://github.com/...",
    "affiliations": [
     "Harbin Institute of Technology, Harbin, China",

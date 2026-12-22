@@ -1727,11 +1727,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "19 pages, 8 figures. First public version. Comments welcome",
+   "comments": "19 pages, 8 figures. Added acknowledgments. Results unchanged. Comments welcome",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.29129v1",
+   "html_url": "https://arxiv.org/html/2612.29129v2",
    "abstract": "How much of the classification margin lost to local edits can the class token recover from unedited patches? I deleted mid-layer neuron contributions at 16 patches in a supervised ViT-B/16 and a zero-shot CLIP ViT-B/16. Selection used clean gradients that credit indirect paths through other patches. In an exploratory analysis of 200 ImageNet images, these edits reduced the mean classification margin by 0.47 and 0.88 logits, respectively. Holding class-token attention at its post-deletion weights in the last five blocks, I restored clean values from the 180 unedited patches alone. This recovered 49.9% of the loss in ViT and 28.4% in CLIP. Nearly all of this recovery persisted when patches received clean class-token feedback. Patches with large attention-weighted value changes tended to lie near the edited sites. Equating update lengths reduced the advantage of edited sites over attention-matched controls. For updates from edited positions, the final multilayer perceptron made a positive first-order correction to the classifier's readout on 194 of 200 images in ViT and 107 in CLIP. Thus, both models recovered margin away from the edits, but the last step raised the predicted margin more consistently in the supervised model.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2471,7 +2471,7 @@
     "Tengteng Zhu",
     "Can Liu",
     "Feng Liang",
-    "Wen Xiaolin",
+    "Xiaolin Wen",
     "Kai Yin",
     "Hao Wang",
     "Yong Wang"
@@ -2481,11 +2481,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Accepted by ICLR 2027, see https://openreview.net/forum?id=oImZFKHFgl",
+   "comments": "Accepted by ICLR 2027, see https://openreview.net/forum?id=oImZFKHFgl v2: Corrected the given and family name order for Xiaolin Wen and added funding acknowledgments. Results are unchanged",
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28974v1",
+   "html_url": "https://arxiv.org/html/2612.28974v2",
    "abstract": "Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible language-side modules while retaining each client's navigator. Four stages train a human-instruction encoder and transformation, a federated Speaker that turns local route context into pseudo-instructions, a feature generator aligned with human features, and pseudo-instruction navigation. Clients upload only the shared modules designated at each stage; inference uses the human-instruction path. On the Room-to-Room (R2R) validation split (1,021 held-out instructions from 56 previously seen environments), the mixed federation reaches a 64.45% success rate (SR) and a 61.69% success weighted by path length (SPL). At the end of the matched training runs, cross-width sharing outperforms within-width sharing by 3.134 percentage points in pooled SR and 3.225 points in pooled SPL. Both evaluated subsets have positive point differences on all five navigation metrics, although exploratory scene-resampling intervals for the compact-model subset include zero. Across 2,349 human instructions in 11 previously unseen environments, the mixed federation also achieved higher SR and SPL than both FedVLN baselines, before and after pre-exploration on local routes.",
    "affiliations": [
     "Beijing Institute of Technology",
@@ -2661,6 +2661,7 @@
     "Yuanlong Larry Di",
     "Hongyang Cheng",
     "Sicheng Hu",
+    "Jiaming Wang",
     "Weimin Ouyang",
     "YuTong Chen",
     "Hao Jiang",
@@ -2685,13 +2686,14 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28941v1",
+   "html_url": "https://arxiv.org/html/2612.28941v2",
    "abstract": "Video world models (VWMs) must remember how past interactions changed the world to simulate its subsequent evolution. We study interaction-induced state memory: retaining the latest valid object states and recovering them upon subsequent revelation. Extended histories, multiple memory targets, distracting events, similar objects, and repeated state updates challenge this capability. Existing benchmarks primarily assess scene consistency or state evolution, leaving interaction-induced state recovery under these conditions underexplored. We introduce LotusTea-Bench, a benchmark for this capability in action-conditioned VWMs across action interfaces and embodiments. We construct controlled tests along memory duration and four interference factors to characterize how state recovery varies with memory demands. A two-stage evaluation framework checks target observability and interaction physics, then assesses the inventory, appearance, and spatial relations of revealed objects. This separates target-revelation failures from historical state-recovery errors. We collect real-world human interactions and reconstruct them in simulation, yielding 1,947 evaluation instances across 53 task categories supporting Text Control, Direct Action, and Visual Signals. Evaluation across 15 VWM settings reveals failures in both interaction execution and state recovery, with the highest Memory Score below 55 points.",
    "affiliations": [
     "EvoPhys AI",
     "Renmin University of China",
     "Peking University",
     "Tsinghua University",
+    "Nanjing University",
     "Beijing Institute of Technology",
     "University of Electronic Science and Technology of China",
     "Beihang University"
@@ -2714,16 +2716,19 @@
      2
     ],
     [
+     4
+    ],
+    [
      0,
      2
     ],
     [
      0,
-     4
+     5
     ],
     [
      0,
-     5
+     6
     ],
     [
      0,
@@ -2744,7 +2749,7 @@
      2
     ],
     [
-     6
+     7
     ],
     [
      2
@@ -2771,6 +2776,7 @@
     "Renmin University of China",
     "Peking University",
     "Tsinghua University",
+    "Nanjing University",
     "Beijing Institute of Technology",
     "University of Electronic Science and Technology of China",
     "Beihang University"
@@ -2780,6 +2786,7 @@
     "041pakw92",
     "02v51f717",
     "03cve4549",
+    "01rxvg760",
     "01skt4w74",
     "04qr3zq92",
     "00wk2mp56"
@@ -2788,11 +2795,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-18"
+     "at": "2026-12-22"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-18"
+     "at": "2026-12-22"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.28941",
@@ -2822,7 +2829,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28931v1",
+   "html_url": "https://arxiv.org/html/2612.28931v2",
    "abstract": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive.We present InMem, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection.During streaming, InMem detects event transitions in decoder hidden states and groups frames into event blocks with compact low-resolution caches.At query time, integrated gradients estimate each block's contribution to answer predictions and guide selection under a fixed visual token budget.For multiple-choice queries, attribution differences across candidate answers favor blocks that distinguish competing hypotheses.The same model then revisits selected source frames at higher spatial resolution with denser temporal sampling to confirm or revise its preliminary prediction.InMem thus couples compact memory with detailed evidence processing, requiring neither auxiliary representation or retrieval models nor backbone updates.Across three streaming video benchmarks and two backbones, InMem achieves the highest overall accuracy among the evaluated training-free memory baselines on StreamArena historical retrospection and S-EMBER. Ablations support the use of decoder representations and prediction attribution for memory organization and evidence selection.",
    "affiliations": [
     "Fudan University",
@@ -6234,7 +6241,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28188v1",
+   "html_url": "https://arxiv.org/html/2612.28188v2",
    "abstract": "Joint urban reconstruction from aerial images and satellite maps requires surface geometry and consistent placement in a common metric frame. Ground alignment in terrain-corrected maps leaves height-dependent building displacement, complicating association across imaging geometries. We present SkyVGGT and its paired benchmark, AeroSat3D. Building on Sat3D satellite observations and labels, we register separately acquired rendered aerial views, their cameras and surfaces at 1,838 locations in four cities. SkyVGGT adapts early features separately to each modality, shares later geometric reasoning, and connects perspective aerial geometry to a height-displacement satellite surface through a fitted bridge. Satellite ground sampling distance supplies physical scale. We evaluate shape, placement and metric accuracy with 1/2/4/6 aerial views on the Seattle test set. Across 881 real satellite observations with two aerial inputs, SkyVGGT reduces satellite-shape and common metric errors by 58.7% and 26.9% relative to direct point-cloud regression with the same backbone and training budget. Common metric error is 22.1% lower than independent expert reconstruction followed by predicted-correspondence registration. View-count, real-observation and controlled-projection studies characterize how cross-modal benefits depend on input evidence and visible surfaces. We will soon make the SkyVGGT inference code, model weights, and AeroSat3D dataset publicly available.",
    "affiliations": [
     "Northwestern Polytechnical University, China",
@@ -6492,7 +6499,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.28165v1",
+   "html_url": "https://arxiv.org/html/2612.28165v2",
    "abstract": "Fetal cardiac ultrasound interpretation is particularly challenging for semi-supervised learning due to small, low-contrast structures, substantial variation in fetal pose, acoustic shadowing, and the scarcity of labeled data. We present a View-Aware Semi-supervised Multi-Task(VAST) framework for fetal cardiac ultrasound segmentation and classification. VAST consists of three components: view-conditioned anatomical masking (C1), semi-supervised consistency learning (C2), and parameter-efficient encoder adaptation (C3). C1 uses conditional binary masking to restrict the prediction losses, reducing anatomically implausible pseudo-labels. C2 uses confident predictions from weakly augmented images as pseudo-labels for strongly augmented images. C3 applies low-rank adaptation (LoRA) to the query and value projections of the shifted-window (Swin) U-Net Transformer (UNETR) encoder. We evaluated VAST on an internal split of the Fetus dataset and performed qualitative external assessment on Congenital Anomaly Recognition with Diagnostic Images and Unified Medical Records (CARDIUM). In a three-seed progressive ablation, complete VAST achieved mean Dice similarity coefficient (DSC), normalized surface Dice (NSD), and macro-averaged F1 score (Macro-F1) values of 79.59%, 57.16%, and 0.3598, compared with 70.88%, 49.49%, and 0.1993 for the supervised baseline. Training-time view masking yielded the largest segmentation gain. The full model achieved the highest mean Macro-F1. LoRA did not provide an additional mean-metric gain in this progressive setting. These findings characterize the segmentation-classification trade-offs of view-aware joint learning on the internal validation split.",
    "affiliations": [
     "Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University, Suzhou, China",
@@ -12220,7 +12227,8 @@
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
     "Machine Learning (cs.LG)",
-    "Computer Vision and Pattern Recognition (cs.CV)"
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Geophysics (physics.geo-ph)"
    ],
    "comments": "34 pages, 9 figures, 28 tables",
    "journal_ref": null,

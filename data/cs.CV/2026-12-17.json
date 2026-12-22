@@ -619,7 +619,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.27115v2",
+   "html_url": "https://arxiv.org/html/2612.27115v3",
    "abstract": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand.",
    "affiliations": [
     "Carnegie Mellon University",
@@ -2101,7 +2101,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26844v1",
+   "html_url": "https://arxiv.org/html/2612.26844v2",
    "abstract": "We question whether there exist any conflicts when learning multi-reference subject-driven image generation and content-preserving style transfer given content reference and style reference within a unified model. The conclusion is no, and our PromptRoute's solution is simple: we attach \"Compose the pictures\" for multi-ref subject generation, and \"Style Transfer the style of Figure 2 to Figure 1, and keep the content and characteristics of Figure 1.\" for content-preserving style transfer during training and inference. Such simple prompts distinguish the tasks and eliminate the confusion.",
    "affiliations": [
     "StyleEMP.ai"
@@ -3957,11 +3957,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "68 pages (22 pages main text, 5 pages references, 41 pages Supplementary Information), 6 main figures. Code: https://github.com/goodfire-ai/cift-radiology",
+   "comments": "66 pages (22 pages main text, 5 pages references, 39 pages Supplementary Information), 6 main figures. v2: minor text edits and attribution figure adjustments. Code: https://github.com/goodfire-ai/cift-radiology",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.26318v1",
+   "html_url": "https://arxiv.org/html/2612.26318v2",
    "abstract": "Foundation models are entering radiology as general-purpose image encoders and vision-language report generators, yet they inherit confounding associations such as treating a chest tube as evidence of pneumothorax rather than pleural air itself. Standard fixes like rebalancing training data require scarce counterexamples, while erasing concepts from internal features discards shared clinical anatomy and cannot target generative pathways. To separate what a model encodes from what a prediction relies on, we introduce concept-invariant fine-tuning (CIFT), which locates a named confound inside internal representations and penalizes how much a decision depends on it. Across 222 naturally confounded chest X-ray classification tasks, CIFT improves balanced diagnostic discrimination in 214 while preserving median overall performance, outperforms erasure and adversarial baselines, transfers across hospitals, and mitigates paired confounds, with gains predictable beforehand. In two clinical report generators--including a reasoning model--CIFT reduces text and prompt-driven confounds, making concept reliance a controllable design choice.",
    "affiliations": [
     "Goodfire"
@@ -10948,7 +10948,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.LG",
-   "html_url": "https://arxiv.org/html/2612.25935v1",
+   "html_url": "https://arxiv.org/html/2612.25935v2",
    "abstract": "Abstract tasks that humans learn after starting school are often handled well by large multimodal models, yet these models frequently misunderstand things children grasp before age two, such as the fact that obscured objects do not disappear. This is a modern version of Moravec's paradox. Interestingly, the learning paths of humans and many such models are also exactly opposite. Children first learn to see from images alone and then spend the preschool years on grounding by matching heard words with seen objects. Many large models, on the other hand, connect language models that have read vast amounts of text to vision encoders that learn to see through image-text pairs. So, is learning to see through grounding sufficient to generate this paradox? We answer this with a simplified model where scenes are composed of nested components, captions name only one level of components, and text describes how these components are combined. Learners who first learn to see from images alone need only a few image-text pairs to learn each word. Learners who learn to see through grounding require a number of image-text pairs that increases exponentially with the number of levels between pixels and words, a number that cannot be reduced by reading more text. For abstract concepts, text actually saves exactly this exponential factor compared to pixels. Experiments on synthetic data matched the predictions. On real images, the number of image-text pairs required to name an object varied about tenfold depending on the pretrained vision encoder, with the fewest always required by learners who had never read text before.",
    "affiliations": [
     "Department of Computer Science, Texas Tech University, Lubbock, Texas, USA"
@@ -11035,7 +11035,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "eess.IV",
-   "html_url": "https://arxiv.org/html/2612.25853v1",
+   "html_url": "https://arxiv.org/html/2612.25853v2",
    "abstract": "Realistic noise synthesis enables scalable training of low-light RAW denoisers by generating training pairs from clean images, reducing the need for costly paired image acquisition. However, conventional physics-based approaches may fail to capture complex sensor noise, while diffusion-based methods are computationally expensive when generating large synthetic datasets. We propose RAPID, an efficient generative framework for RAW noise synthesis with Physics-Initialized Dynamics. RAPID uses conditional flow matching to learn transport dynamics from a physics-based noise prior to the real sensor noise distribution. Because the prior already captures the dominant noise statistics, the learned dynamics are easier to integrate, enabling high-quality synthesis with few sampling steps. We further introduce a pseudo-online training strategy that progressively refreshes a synthetic data pool during denoiser training, increasing noise diversity at a manageable generation cost. RAPID supports noise synthesis both with and without additional calibration frames. Extensive experiments demonstrate high-fidelity noise synthesis and state-of-the-art denoising results, with a 33.5x sampling speedup over the diffusion-based baseline. RAPID also maintains strong performance with limited paired training data and supports adaptation to new sensors through few-shot fine-tuning.",
    "affiliations": [
     "University of California, Los Angeles",

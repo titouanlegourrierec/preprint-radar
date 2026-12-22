@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "category": "cs.CV",
+ "date": "2026-12-22",
+ "papers": [
+  {
+   "arxiv_id": "2612.31376",
+   "announced": "2026-12-22",
+   "title": "Rethinking Multimodal (Mis)Alignment for Vision-Language Representation Learning",
+   "authors": [
+    "Marc Lafon",
+    "Suhail Bashir",
+    "Jean-Philippe Thiran",
+    "Javiera Castillo Navarro",
+    "Benoit Dufumier"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": "Accepted at ICLR 2027",
+   "journal_ref": null,
+   "venue": "ICLR 2027",
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.31376v1",
+   "abstract": "Vision-language models (VLMs) commonly learn by aligning image and text representations, achieving strong performance on zero-shot classification and image-text retrieval. However, this paradigm is sensitive to imperfect image-text correspondence and can overlook information that is complementary rather than shared across modalities. We investigate whether multimodal representation learning can provide a more robust alternative, while retaining strong cross-modal representations. Recently, CoMM was proposed as a general multimodal framework that explicitly models different types of interactions across modalities: unique, redundant, and synergistic. For the first time, we systematically assess CoMM as a vision-language representation learner, studying its behavior across image-text alignment quality and pretraining scale. We find that CoMM is substantially more robust to misaligned pretraining pairs than alignment-based objectives such as CLIP, while learning strong visual and multimodal representations. At larger scale, however, CoMM lags behind CLIP on standard cross-modal tasks, revealing a trade-off between robustness to misalignment and efficient learning of explicit image-text alignment. To bridge this gap, we introduce CoMM-VL, which augments CoMM's multimodal objective with an explicit image-text alignment loss within the same fused representation space. CoMM-VL substantially improves zero-shot classification and image-text retrieval over CoMM and outperforms established alignment-based VLMs, including CLIP and SigLIP, while largely preserving CoMM's robustness to misaligned data and strong multimodal representations. Across small- and large-scale vision-language datasets, these results show that explicit cross-modal alignment and multimodal interaction can be complementary rather than competing objectives. Code and pretrained weights will be open-sourced.",
+   "affiliations": [
+    "valeo.ai",
+    "EPFL",
+    "Tampere University",
+    "CHUV",
+    "CEDRIC, CNAM",
+    "NeuroSpin, CEA"
+   ],
+   "author_affiliations": null,
+   "institutions": [
+    "valeo.ai",
+    "École Polytechnique Fédérale de Lausanne",
+    "Tampere University",
+    "CHUV",
+    "CEDRIC",
+    "NeuroSpin"
+   ],
+   "institution_ids": [
+    null,
+    "02s376052",
+    "033003e23",
+    null,
+    null,
+    null
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31376",
+   "pdf_url": "https://arxiv.org/pdf/2612.31376"
+  },
+  {
+   "arxiv_id": "2612.31390",
+   "announced": "2026-12-22",
+   "title": "WorldZero: Mastering Camera Control from Its Own Dreams",
+   "authors": [
+    "Pinze Ren",
+    "Linghao Meng",
+    "Junyuan Mao",
+    "Moayad Aloqaily",
+    "Feng He",
+    "Qiankun Li"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "14 pages, 10 figures, 4 tables",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.31390v1",
+   "abstract": "Accurate camera control is difficult in autoregressive video world models because small motion errors can accumulate across generated blocks. Supervised correction requires videos paired with reliable camera poses. We present WorldZero, which constructs supervision for post-training from the model's own rollouts. In each round, we estimate camera motion and depth, then reproject generated frames to target poses and supervise the regions supported by the warp. Our curriculum with two stages first uses corrected histories and absolute pose targets to reduce the initial rotation deficit. When an update fails to improve camera control, the next stage learns from recorded rollout histories and defines targets relative to the poses already reached. Color matching and a frequency-based detail constraint support visual quality during training. Across 60 held-out prompts, mean rotation error on the 44 prompts with rotation falls from 11.99° to 4.13°, and return orientation error on the 52 prompts with a return leg falls from 12.73° to 4.78°. WorldZero significantly outperforms the six evaluated baselines using the same backbone and records the lowest mean rotation and return orientation errors among evaluated models without 3D reconstruction at inference. It preserves imaging quality and keeps the base model's inference and runtime.",
+   "affiliations": [
+    "Tsinghua University",
+    "National University of Singapore",
+    "United Arab Emirates University",
+    "University of Science and Technology of China",
+    "Nanyang Technological University"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    null,
+    [
+     0,
+     1,
+     2
+    ],
+    null,
+    null
+   ],
+   "institutions": [
+    "Tsinghua University",
+    "National University of Singapore",
+    "United Arab Emirates University",
+    "University of Science and Technology of China",
+    "Nanyang Technological University"
+   ],
+   "institution_ids": [
+    "03cve4549",
+    "01tgyzw49",
+    "01km6p862",
+    "04c4dkn09",
+    "02e7b5302"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31390",
+   "pdf_url": "https://arxiv.org/pdf/2612.31390"
+  },
+  {
+   "arxiv_id": "2612.31393",
+   "announced": "2026-12-22",
+   "title": "A fast multicriteria model for 3D crack image generation",
+   "authors": [
+    "Martin Alexander Memmesheimer",
+    "Andrei Rotaru",
+    "Christian Jung",
+    "Sven O. Krumke",
+    "Claudia Redenbach",
+    "Katja Schladitz"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.31393v1",
+   "abstract": "Automated segmentation of cracks in images can assist in the inspection of roads and buildings and help understand failure mechanisms of concrete. Manual pixel-wise annotation of cracks is error-prone and impractical, especially in 3D images as generated by computed tomography. Semi-synthetic data obtained by superimposing synthetic crack structures on real-world background images have been shown to be a promising alternative. These semi-synthetic images come along with the discretized crack as ground truth and maintain a very high degree of realism thanks to the real backgrounds used. Here, we propose a significant speed-up of the crack simulation algorithm that allows for an efficient computation of both the single and multicriteria minimum-weight surface problem. In addition, we show how the crack structures can be adapted to the background image by incorporating the voxel gray values into the optimization problem. This unleashes the full potential of generating the cracks based on a parametric stochastic geometry model and opens up new possibilities for adapting training data to new applications.",
+   "affiliations": [
+    "Department of Mathematics, RPTU University Kaiserslautern-Landau, Gottlieb-Daimler Str. 48, 67663 Kaiserslautern, Germany",
+    "Fraunhofer Institute for Industrial Mathematics ITWM, Fraunhofer Platz 1, 67663 Kaiserslautern, Germany"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+    "Fraunhofer Institute for Industrial Mathematics"
+   ],
+   "institution_ids": [
+    "01qrts582",
+    "019hjw009"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31393",
+   "pdf_url": "https://arxiv.org/pdf/2612.31393"
+  },
+  {
+   "arxiv_id": "2612.31431",
+   "announced": "2026-12-22",
+   "title": "When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification",
+   "authors": [
+    "Carmel Prosper Sagbo",
+    "Iffanice Houndayi",
+    "Mahounan Pericles Adjovi",
+    "Moise Busogi"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)",
+    "Tissues and Organs (q-bio.TO)"
+   ],
+   "comments": "In review at Medical Imaging with Deep Learning 2027. https://2027.midl.io/",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.31431v1",
+   "abstract": "Two common breast cancers, invasive lobular carcinoma (ILC) and invasive ductal carcinoma (IDC), can be distinguished from tissue images. But a model that distinguishes them well is not necessarily one whose confidence can be trusted. We examine how these two qualities behave on new patients, and why evaluating one without the other can give an incomplete picture of a model's performance. We trained classifiers on frozen features from two pathology foundation models (UNI2-h and Virchow2) and an ImageNet-pretrained ResNet-18 using TCGA-BRCA (348 patients), then evaluated them without retraining on an independent CPTAC-BRCA cohort (106 patients). Phikon-v2 was excluded because its pretraining data overlap with both cohorts. Both foundation models retained strong discrimination on CPTAC-BRCA (AUROC 0.88-0.92), but their confidence behaved differently: UNI2-h showed substantial calibration degradation, while Virchow2 remained closer to its development-cohort performance. A prior-odds adjustment using the new cohort's class prevalence improved calibration across the evaluated pipelines, while changing how image patches were selected also affected prediction reliability. By examining discrimination, confidence, and image processing together, this work offers an evaluation framework for assessing when pathology AI predictions can be trusted under cohort shift. We also release the evaluation code and a decoder that recovers 56 slides that standard tools could not read.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31431",
+   "pdf_url": "https://arxiv.org/pdf/2612.31431"
+  },
+  {
+   "arxiv_id": "2612.31437",
+   "announced": "2026-12-22",
+   "title": "Does Where Matter? Understanding Positional Debias in Vision Foundation Models",
+   "authors": [
+    "Àlex Pujol Vidal",
+    "João Alves",
+    "Filip Slezák",
+    "Joakim Bruslund Haurum",
+    "Rikke Gade",
+    "Andreas Møgelmose",
+    "Kamal Nasrollahi",
+    "Sergio Escalera",
+    "Morten Stigaard Laursen",
+    "Thomas B. Moeslund",
+    "Neelu Madan"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Machine Learning (cs.LG)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": "https://arxiv.org/html/2612.31437v1",
+   "abstract": "Vision foundation models (VFMs) encode spatial information that supports geometric reasoning but may also induce undesirable positional shortcuts in semantic matching. Although several positional debiasing methods have been proposed, their effectiveness across architectures and downstream tasks remains insufficiently understood. We formalize positional decodability and systematically evaluate four representative debiasing methods (BFD, INSID3, RASA, and ALiBi-DINO) across five VFMs spanning four pretraining paradigms and three positional encoding schemes. We assess semantic segmentation and keypoint correspondence, and introduce PROPOSE, a controlled synthetic benchmark for jointly measuring positional decodability and geometric preservation. Our results reveal substantial model- and task-dependent trade-offs. At its best observed configuration, INSID3 improves DINOv3 by +3.4 mIoU and +5.7 PCK@0.10, while stronger positional removal can substantially degrade depth and orientation estimation. Linear and nonlinear probes further reveal distinct levels of residual positional information. Overall, our findings suggest that effective debiasing should suppress detrimental positional shortcuts without indiscriminately discarding spatial information.",
+   "affiliations": [
+    "Aalborg University, Denmark",
+    "Milestone Systems A/S, Denmark",
+    "Pioneer Centre for AI, Denmark",
+    "AGCO A/S, Denmark",
+    "University of Southern Denmark, Denmark",
+    "University of Barcelona and Computer Vision Center, Spain"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "institutions": [
+    "Aalborg University",
+    "Milestone Systems A/S",
+    "Pioneer Centre for AI",
+    "AGCO A/S",
+    "University of Southern Denmark",
+    "Universitat de Barcelona"
+   ],
+   "institution_ids": [
+    "04m5j1k67",
+    null,
+    null,
+    null,
+    "03yrrjy16",
+    "021018s57"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31437",
+   "pdf_url": "https://arxiv.org/pdf/2612.31437"
+  },
+  {
+   "arxiv_id": "2612.31439",
+   "announced": "2026-12-22",
+   "title": "Visual Dependence and Answer-Order Bias in Vision-Language Models for Echocardiographic Question Answering",
+   "authors": [
+    "Zahra Khaliq",
+    "Jiancheng Ye"
+   ],
+   "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+   "subjects": [
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)"
+   ],
+   "comments": null,
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": null,
+   "html_url": null,
+   "abstract": "Vision-language models are evaluated on echocardiogram question-answering benchmarks, but accuracy alone does not show whether the images are used. We tested whether echocardiogram frames improve accuracy over question text alone on MIMICEchoQA, and how answer-option order affects results. We evaluated Qwen2.5-VL-7B (Qwen) and LLaVA-OneVision-7B (LLaVA) on 622 question-video pairs from 582 patients under four conditions: text only, one frame, eight frames, and eight frames from a different patient (Qwen only). Each question was run in all answer-option orders (up to 24; 58,016 outputs), and accuracy was averaged across orders with patient-clustered 95% CIs. We added a color Doppler positive control and a blank-frame control (eight gray frames), scored by log-probability in these and two additional models. Eight frames were less accurate than text only: -8.1 percentage points for Qwen (95% CI -11.1 to -5.2) and -9.1 for LLaVA (-11.4 to -6.8). One shared answer-option order could reverse the apparent image effect: for LLaVA on four-option questions, the difference was -11.3 points in the original order and +5.9 in the reversed order, whereas independent per-question random orders gave -3.6 (central 95% range -7.5 to 0.0). The color Doppler control reached 98.0% to 99.5% accuracy with eight frames. Another patient's frames changed Qwen accuracy by +1.0 point (-0.6 to +2.6). Eight gray frames changed accuracy by +0.9 points for Qwen (-0.7 to +2.4) and +4.8 for LLaVA (+2.9 to +6.7), while echocardiogram frames were less accurate than gray frames (-9.0 and -14.4 points); results were mixed in the two additional models. In the two main models, echocardiogram frames gave no accuracy benefit over text alone. Such benchmarks should report a text-only baseline, average over answer-option orders, and include different-patient, blank-frame and positive controls.",
+   "affiliations": [],
+   "author_affiliations": null,
+   "institutions": [],
+   "provenance": {
+    "affiliations": {
+     "source": "openalex",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31439",
+   "pdf_url": "https://arxiv.org/pdf/2612.31439"
+  },
+  {
+   "arxiv_id": "2612.31430",
+   "announced": "2026-12-22",
+   "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+   "authors": [
+    "Chensheng Wang",
+    "Yunfan Li",
+    "Boyun Li",
+    "Peng Hu",
+    "Yuanbiao Gou",
+    "Xi Peng"
+   ],
+   "primary_subject": "Machine Learning (cs.LG)",
+   "subjects": [
+    "Machine Learning (cs.LG)",
+    "Computer Vision and Pattern Recognition (cs.CV)"
+   ],
+   "comments": "27 pages, 11 figures, including supplementary material",
+   "journal_ref": null,
+   "venue": null,
+   "cross_list_from": "cs.LG",
+   "html_url": "https://arxiv.org/html/2612.31430v1",
+   "abstract": "World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics underlying the same interaction, raising the question of whether they reveal a shared underlying dynamical structure. To answer this question, we propose UniTra, a transition-centric representation learning framework for latent world models. UniTra represents an interaction as a state transition and learns a unified representation across different dynamical formulations. By combining masked-transition prediction with cross-formulation consistency, UniTra encourages the learned representations to capture the underlying dynamical structure shared across different formulations. The resulting representation supports multiple dynamics readouts, including forward prediction, inverse action inference, and backward state inference. Extensive experiments provide empirical evidence for a shared, learnable dynamical structure across these formulations and demonstrate the effectiveness of UniTra in latent world modeling and goal-conditioned planning. Code will be available on GitHub.",
+   "affiliations": [
+    "College of Computer Science, Sichuan University, Chengdu, China",
+    "Tianfu Jincheng Laboratory, Chengdu, China",
+    "University of Macau, Macau, China",
+    "School of Artificial Intelligence, Sichuan University, Chengdu, China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "institutions": [
+    "Sichuan University",
+    "Tianfu Jincheng Laboratory",
+    "University of Macau",
+    "Sichuan University"
+   ],
+   "institution_ids": [
+    "011ashp19",
+    null,
+    "01r4q9n85",
+    "011ashp19"
+   ],
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-22"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-22"
+    }
+   },
+   "abs_url": "https://arxiv.org/abs/2612.31430",
+   "pdf_url": "https://arxiv.org/pdf/2612.31430"
+  }
+ ]
+}

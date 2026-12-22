@@ -1559,7 +1559,7 @@
    "journal_ref": null,
    "venue": "ICCIT 2026",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.30940v1",
+   "html_url": "https://arxiv.org/html/2612.30940v2",
    "abstract": "Action recognition models evaluated on clean video may fail when downsampling, blur, or compression removes visual detail. Architectures proposed to address this are usually also trained on different data, so their reported robustness cannot be credited to the architecture alone. This study holds the training distribution fixed and asks what remains. Frozen ResNet-50, CLIP, Temporal Shift Module (TSM), and VideoMAE features are first compared on UCF101, HMDB51, and Tiny-VIRAT-v2 across nine quality conditions. No representation wins everywhere: CLIP overtakes VideoMAE under severe pixelation despite scoring lower on clean video, so clean accuracy does not predict degraded accuracy. Seven classification heads are then evaluated under a common mixed-quality protocol, including parameter-matched baselines and targeted ablations of the quality token and consistency loss. The largest observed increase accompanies mixed-quality supervision: VideoMAE reaches 44.94% on UCF101 Pixel32, compared with 8.04% for the raw-trained adapter, and a parameter-matched head reaches 51.36%. Concatenating CLIP and VideoMAE features in a two-layer multilayer perceptron (MLP) reaches 64.63%, while Q-DRIFT, a parameter-matched quality-conditioned transformer, reaches 61.12%. Removing its quality token or its consistency loss produces no consistent reduction. On Tiny-VIRAT-v2 the fusion advantage disappears altogether, with the same MLP reaching 44.74% macro-F1 against 44.47% for the parameter-matched VideoMAE head. Architectural gains under visual degradation should therefore be established against parameter-matched baselines trained under the same protocol.",
    "affiliations": [
     "Department of Computer Science and Engineering, Indian Institute of Technology Kharagpur, Kharagpur 721302, India",
@@ -3775,7 +3775,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.30400v1",
+   "html_url": "https://arxiv.org/html/2612.30400v2",
    "abstract": "Large visual collections contain recurring evidence that links images beyond their dominant content, enabling collection-level organization and exploration. In this paper, we define query-free shared visual cue discovery: given a large image collection, a model must identify image subsets grounded in recurring, interpretable visual cues and describe what each subset shares, without cue-specific queries or a predefined cue inventory. Conventional VLMs must recover sparse recurring evidence amid increasingly many distractors, yet standard token-level supervision does not directly separate supporting images from irrelevant ones. To study this problem, we introduce CueSel, a diagnostic benchmark with 4k packed collections and 73k human-filtered cue groups spanning object, appearance, instance, and scene cues. To overcome the lack of explicit support modeling, we propose CueMem, which transforms internal VLM query/key interactions into cue-induced image affinities and uses inferred supports to ground cue generation. It achieves 0.747 Pairwise Grouping F1 (PGF1), compared with 0.405 for the strongest supervised flat VLM. Its advantage over flat VLMs grows as cue support becomes sparse relative to the collection, indicating that explicit relation learning and support-conditioned generation help VLMs recover recurring evidence under increasing visual distraction. Data and code are coming soon.",
    "affiliations": [
     "Tencent",
@@ -4422,7 +4422,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.30324v1",
+   "html_url": "https://arxiv.org/html/2612.30324v2",
    "abstract": "Block-diffusion drafters accelerate speculative decoding through parallel token prediction, but repeatedly attending to long video contexts can make drafting a bottleneck to overall speedup. Existing approaches reduce this overhead by restricting the draft context through sliding-window attention or visual token pruning. However, permanently discarding context can remove evidence needed for subsequent predictions. This limitation is particularly relevant to long videos, where successive predictions may depend on different, temporally distant events. We introduce SparseDFlash, an attention framework for efficient long-video speculative decoding that reuses the drafter's existing attention parameters without introducing additional learnable parameters. The framework preserves the complete context while dynamically restricting attention to evidence relevant to each drafting step. This allows the drafter to revisit distant evidence as generation progresses without repeatedly attending to the entire context. We further address a limitation of naive raster-order block construction, which can separate spatiotemporally adjacent visual tokens across retrieval blocks. Locality-aware ordering based on a three-dimensional Hilbert curve organizes these blocks according to the video's spatial and temporal structure. The framework preserves the target model's output distribution through standard speculative verification. Experiments on long-video description tasks using videos from four video understanding benchmarks show that SparseDFlash achieves state-of-the-art performance across all four benchmarks with both Qwen3-VL-8B and Qwen3.5-9B, while consistently outperforming the full-attention drafter using the same checkpoint.",
    "affiliations": [
     "PYLER"
@@ -4657,11 +4657,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted by AAAI 2027",
+   "comments": "Accepted by AAAI 2027; v2: Fixed abstract formatting",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.30310v1",
+   "html_url": "https://arxiv.org/html/2612.30310v2",
    "abstract": "Pathology foundation models have achieved strong trans ferability in computational pathology, especially for ROI and WSI-level semantic tasks. However, dense histopathol ogy tasks require more than global semantic abstraction: they depend on fine-grained morphological features that pre serve local structures, tissue boundaries, and spatial orga nization. We identify this mismatch as the dense morphol ogy gap, where strong global representations do not neces sarily lead to strong dense morphological transfer. To ad dress this problem, we propose PathDense, a dense-oriented pathology foundation encoder that strengthens fine-grained patch-level representation learning while maintaining global pathology semantics. PathDense uses patch-size-8 tokeniza tion, token-role specialization, and cross-patch-size distilla tion with patch-size-aware overlap-weighted alignment, a bal anced summary loss, and EMA-based spatial consistency. Across 18 histopathology segmentation datasets, PathDense improves average dense transfer over leading pathology foun dation models with coarser token grids, and further surpasses existing patch-size-8baselines,suggestingthatitsadvantageis associated not only with denser tokenization but also with im proved dense representation learning. Meanwhile, PathDense remains competitive on ROI-level classification and performs competitively on the evaluated WSI-level prediction tasks. Ablations show that fine tokenization, token-role specializa tion, spatial alignment, the balanced summaryloss,andEMA based spatial consistency jointly contribute to dense transfer. Overall, our results suggest that dense-oriented pretraining can improve segmentation transfer while retaining compet itive performance on conventional pathology representation tasks.",
    "affiliations": [],
    "author_affiliations": null,
