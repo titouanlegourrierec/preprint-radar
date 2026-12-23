@@ -4804,11 +4804,11 @@
     "Robotics (cs.RO)",
     "Systems and Control (eess.SY)"
    ],
-   "comments": "12 pages, 4 figures, 4 tables",
+   "comments": "17 pages, 11 figures, 4 tables. v2: added matched raw-vs-normalized noise ablation, Holm-Bonferroni statistical reconciliation, coupling-weight sweep, delay-misspecification tests, same-checkpoint TD3 ablation, and inference latency benchmarks",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.25689v1",
+   "html_url": "https://arxiv.org/html/2612.25689v2",
    "abstract": "Continuous-control reinforcement learning policies trained without latency can lose most of their return when actions are delayed. Across five MuJoCo locomotion benchmarks, vanilla PPO loses 91% of its return under out-of-distribution delays of three to five steps. Recurrent and action-buffer baselines either generalize poorly to longer delays or sacrifice nominal return. Lightly regularized neural Smith prediction performs well under clean delays but is sensitive to observation noise. We compare open-loop prediction with learned innovation filtering using same-checkpoint and matched-regularization ablations across PPO, TD3, and zero-shot simulator transfer. At a four-step delay and Gaussian observation noise with standard deviation 0.05, matched-regularization open-loop prediction reaches a PPO-normalized interquartile mean return of 0.750, versus 0.380 for lightly regularized open loop. Regularizing policy actions along predictor residuals improves performance under a 25% gravity increase and under delay jitter, with a trade-off in nominal return. Learned filtering shows a narrower benefit: at noise standard deviation 0.10, it raises interquartile mean return from 0.719 to 0.724 on the same residual-coupled checkpoints (one-sided paired Wilcoxon p = 0.040). We derive a directional error-gain bound on action discrepancy and report a negative within-environment association between a rollout-based error-gain proxy and return. The results characterize when regularized open-loop prediction is sufficient and where filtering may help.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5360,11 +5360,11 @@
     "Machine Learning (cs.LG)",
     "Computational Physics (physics.comp-ph)"
    ],
-   "comments": "33 pages, 16 figures, 16 tables",
+   "comments": "34 pages, 16 figures, 17 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.25545v1",
+   "html_url": "https://arxiv.org/html/2612.25545v2",
    "abstract": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, and a second dataset, DrivAerML (surface pressure). Parameters added by depth help modestly: at width 384, 48 layers instead of 12 lower the error 7 to 9% at fixed steps at 489 and 2,011 cases, and 7% at fixed compute at full data. Ensembling is another scaling axis: an ensemble of three seeds lowers the error a further 7% at fixed steps. Counting points overstates the data, because the unit of data is the case. If a dataset is a library, its cases are the books and their points the words. With every boundary face kept, cutting each case to 20,000 interior points costs nothing measurable, while removing the same number of points by dropping cases multiplies the error about 10 times. A fitted scaling law extrapolates to four times the data, but not to twice the steps or to new points in its range. We also build an exploratory model of the best use of a fixed budget for an accurate neural PDE surrogate: at 12 layers, solving cases should take most of it until a dataset serves about 115 to 290 training runs; at 20 runs, USD 10M buys 84,400 to 182,000 cases.",
    "affiliations": [
     "NVIDIA, Santa Clara, California, USA"
@@ -6345,9 +6345,16 @@
    "cross_list_from": "cs.CL",
    "html_url": "https://arxiv.org/html/2612.27098v2",
    "abstract": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent harness. Skydive Duo couples a 100% frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, the latent harness answers unseen spoken queries, bridges frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when a differentiable latent harness can grow and bridge specialist organs around frozen anchors.",
-   "affiliations": null,
+   "affiliations": [],
    "author_affiliations": null,
    "institutions": null,
+   "extractor": 24,
+   "provenance": {
+    "affiliations": {
+     "source": "html",
+     "at": "2026-12-23"
+    }
+   },
    "abs_url": "https://arxiv.org/abs/2612.27098",
    "pdf_url": "https://arxiv.org/pdf/2612.27098"
   },
@@ -10640,7 +10647,7 @@
   {
    "arxiv_id": "2612.25707",
    "announced": "2026-12-17",
-   "title": "Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact",
+   "title": "Separating Benign Micro-Slip from Grasp Failure with Tactile-Wrist Fusion",
    "authors": [
     "Manu Pareek",
     "Atul Purohit",
@@ -10651,11 +10658,11 @@
     "Robotics (cs.RO)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "9 pages, 4 figures, 7 tables",
+   "comments": "14 pages, 10 figures, 8 tables. v2: simplified title, added de-collinearized 15-feature multi-seed benchmark, conformal realized-FPR analysis, McNemar paired detection test, 3-seed PPO, and 80-episode 3D zero-shot transfer",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.25707v1",
+   "html_url": "https://arxiv.org/html/2612.25707v2",
    "abstract": "Fingertip tactile sensors can detect local slip before a grasp fails, but local slip can also occur during successful grasps. We study this distinction in 2,800 simulated MuJoCo episodes across five grippers and seven manipulation tasks. A heuristic tactile shear-lag detector reaches 0.978 AUROC against zero-slip holds and 0.640 when all held grasps are included. On held-out Stribeck test episodes at a 5% target false-positive rate, tactile-wrist concatenation catches 53.4% of failures with 58.0 ms median warning, while FiLM fusion catches 51.7% with 75.0 ms median warning. Warning times describe each method's caught failures. A bounded proportional reflex rescues 41.3% of feasible slips without crushing, versus 38.7% for cost-aware PPO. PPO reduces slip crush from 26.7% to 24.0% and excess grip impulse from 0.82 to 0.69 N s. A separate 60-episode 3D simulation shows a similar evaluation gap and illustrates bounded reflex control without establishing transfer of the trained 1-DoF PPO policy. All experiments are in simulation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11479,7 +11486,7 @@
   {
    "arxiv_id": "2612.25489",
    "announced": "2026-12-17",
-   "title": "Reusable density control for inverse materials design with autoregressive models",
+   "title": "Reusable density control for inverse materials design with materials language models",
    "authors": [
     "Can Polat",
     "Mustafa Kurban",
@@ -11496,7 +11503,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "physics.app-ph",
-   "html_url": "https://arxiv.org/html/2612.25489v1",
+   "html_url": "https://arxiv.org/html/2612.25489v2",
    "abstract": "Inverse materials design requires generating property-targeted candidate structures without repeatedly retraining generative models or sacrificing compositional variety. Here, we present a cell-first mass-budgeting framework that applies local minimum-Kullback--Leibler moment projections during autoregressive decoding, dynamically guiding element choices toward requested target densities using pre-emitted cell volumes. Retargeting a single trained model across ten density requests demonstrates robust checkpoint reusability without parameter updates. Across candidate selection pools of size sixteen, local density steering reduces average candidate density error by 70.5%. Selecting among sixteen steered candidates achieves nearly identical density accuracy to sixty-four unsteered candidates while expanding the unique composition fraction from 22.8% to 37.1%. Analytical enumeration over an exact sequence space further demonstrates that per-step moment control concentrates total additive-feature outcomes while clarifying global variance behavior. These results demonstrate that reusable, representation-aligned decoding control significantly enhances candidate selection efficiency while balancing property precision and compositional diversity.",
    "affiliations": [],
    "author_affiliations": null,
@@ -13293,7 +13300,7 @@
     "Applications (stat.AP)"
    ],
    "comments": "28 pages, 8 figures, 2 tables. Supplementary material (18 pages, 9 figures, 7 tables) is included as an ancillary file",
-   "journal_ref": null,
+   "journal_ref": "Humanities and Social Sciences Communications (2026)",
    "venue": null,
    "cross_list_from": "cs.CY",
    "html_url": "https://arxiv.org/html/2612.25168v1",

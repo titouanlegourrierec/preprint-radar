@@ -865,14 +865,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27811v1",
    "abstract": "Early deep learning models attempted to simulate visual perception using a neural hierarchy that alternated between two types of layer: one modelled on cortical simple cells (that was designed to increase selectivity), and one modelled on cortical complex cells (that aimed to increase tolerance). We show that such a neural network (NN) architecture, when implemented with novel components that are better able to learn selective and tolerant representations, is capable of accurate and robust image classification and improved alignment between the behaviour of the model and the perceptual abilities of humans. Firstly, the proposed models are shallow, fewer than ten layer-pairs, which is more consistent with the rapid feedforward object categorisation performed by the biological visual system. Secondly, they are far less prone to producing classification predictions with high confidence for samples from unknown classes or for image consisting of pure noise, and hence, like humans are not easily fooled into perceiving objects that are not present in the image. Thirdly, for the proposed NNs adversarial samples cause predictions with low confidence, enabling them to be accurately identified. In contrast to humans, our networks still do not correctly classify adversarial samples. However, the behaviour of our networks is a significant step towards human-like behaviour compared to standard DNNs that produce highly confident, but incorrect, classification predictions for adversarial samples. The increased robustness to adversarial and unknown samples is achieved while maintaining competitive performance in terms of generalisation to novel samples from the training categories. This enables models of this type to be competitive with state-of-the-art DNNs across multiple different evaluation metrics and benchmark tasks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Luxembourg"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Luxembourg"
+   ],
+   "institution_ids": [
+    "036x5ad56"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-23"
+     "source": "openalex",
+     "at": "2026-12-23"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27811",
@@ -1027,7 +1044,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27788",
@@ -1982,7 +1999,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27547",
@@ -2524,14 +2541,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27509v2",
    "abstract": "Event cameras register brightness changes pixel by pixel with microsecond precision, whereas the dense depth that could supervise them is costly to acquire and exists only at isolated instants. Condensing the stream into frames eases learning, but at the expense of the very timing that sets event sensing apart. We propose a self-supervised approach in which each event is assigned its own depth in continuous time, and the camera motion is recovered from the same observations. Supervision arises from geometry: lifted into 3D by its predicted depth and displaced by the camera motion at the instant it fired, an event should coincide with others produced by the same edge, so any misalignment exposes an error in depth or motion. Differentiable rendering then turns these per-event estimates into dense depth maps at target times within each window, faithful to the events behind them. On MVSEC, the approach outperforms prior event-only self-supervised methods in most sequences and depth ranges, with the widest margins at night, and recovers camera rotation more accurately than an earlier unsupervised event-based method. Ablations isolate the roles of local spatiotemporal context, the temporal backbone, and the alignment objective. These results position motion-compensated event alignment as a principled source of supervision for continuous-time depth and ego-motion estimation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Surrey"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Surrey"
+   ],
+   "institution_ids": [
+    "00ks66431"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-23"
+     "source": "openalex",
+     "at": "2026-12-23"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27509",
@@ -2626,7 +2663,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27490",
@@ -3101,7 +3138,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     },
     "institutions": {
      "source": "openalex",
@@ -3435,14 +3472,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27352v1",
    "abstract": "Transportation models, whether they simulate traffic or support planning, are only as reliable as the road networks they run on, down to the lanes and turns at each intersection. Practitioners still take such a network from GIS files and supply its junction and movement data by hand, a task that recurs with each new base year and design alternative, or they generate it from open map data. OpenStreetMap's lane tags give the correct layout for only 13 of the 44 approaches we test; open map data are often incomplete or inaccurate. Satellite and street-level imagery, in contrast, cover all 44 and show their lanes as painted. Vision-language models (VLMs) can read such imagery, but asked directly they lose geometric consistency when the same lane must be matched across a satellite crop, street-level photos taken from different poses and an ID-labelled network. We therefore present PAVE (Perceive, Anchor, Verify, Edit), a harness in which code measures what can be measured, traffic engineering knowledge enters as general rules and checks, and the model makes only the open judgements, each anchored to network IDs so that checks catch answers that contradict a measurement, a second reading or a traffic rule. Scored against human labels at signalised intersections, PAVE raises the share of exactly correct lane layouts from 49-64% with a single request to 86-91% for two VLMs, with most of the gain coming from reading one approach at a time on traced lanes. The same division of work edits a real network to a planning brief: the model names the links and nodes of each part of a facility, and code builds the edit from a design template. Of 18 edits, 16 pass every network check, against none when the model writes its own code, and 2 contain a design or coding error, against 7. An analysis shows where VLMs lose geometric consistency and which check catches each failure.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Arizona State University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Arizona State University"
+   ],
+   "institution_ids": [
+    "03efmqc40"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-23"
+     "source": "openalex",
+     "at": "2026-12-23"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27352",
@@ -3590,14 +3650,63 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27339v1",
    "abstract": "The safety of a request to a vision-language model often depends on the image: asking how to serve a dish is harmless for fresh food and harmful for spoiled food. High accuracy on situational safety benchmarks does not tell us whether a model's safety representation encodes both the scene and the user's intent, because a benchmark can often be solved from one modality alone. Studying frozen vision-language safety representations, we audit five public situational benchmarks and find that each admits a unimodal shortcut: images alone predict the labels, and on same-image prompt pairs a probe that never sees the photograph reaches 0.9645 AUROC. We therefore build a controlled evaluation that crosses safe and hazardous scenes with observation and action requests, so that no single-modality rule can exceed 0.500 group-ranking accuracy. On this control, linear probes on intermediate states of Qwen3-VL-8B and SmolVLM2-2.2B reach 0.958 and 0.930, showing that the scene-intent conjunction is linearly decodable; concatenating separately encoded image and text states already recovers most of this signal, so decodability is not evidence of a fusion mechanism. The same probes screen cheaply but generalize poorly to unseen images and other benchmarks. Reliable multimodal safety evaluation therefore needs controls that rule out unimodal shortcuts before accuracy is read as evidence of joint understanding.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology",
+    "Shenzhen University",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Tsinghua University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology",
+    "Shenzhen University",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "00q4vv597",
+    "01vy4gh70",
+    "050h0vm43",
+    "03cve4549"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-23"
+     "source": "openalex",
+     "at": "2026-12-23"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27339",
@@ -3656,7 +3765,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27336",
@@ -3693,7 +3802,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     },
     "institutions": {
      "source": "openalex",
@@ -3902,14 +4011,92 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27290v1",
    "abstract": "Latent action models let a robot policy learn from video by turning the change between two frames into a training target. In egocentric video, a cup can move across the image because a hand pushes it or because the wearer turns. Both changes help predict the next frame, but only the first describes manipulation. During training, EgoLAM supervises the action code with measured wrist motion and supplies camera motion separately to the forward model. Even when the wearer turns while pushing a cup, the training target still describes how the hand pushed it. The action encoder pools object slots around each hand, and wrist translation and rotation can be decoded from the code in a common reference frame. Extracting a code then requires only two RGB frames. Alongside LARYBench classification and regression, we measure how much wrist motion a frozen code retains and how strongly it responds to a synthetic view or lighting change. EgoLAM has the highest hand-motion decoding score among eight evaluated models. Across three LIBERO suites, policies pretrained on its codes and fine-tuned on expert demonstrations achieve 79.38% mean success, 28.73 points above expert behavior cloning and 9.76 points above the strongest other latent action model in each suite on average.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tsinghua University",
+    "Tongji University",
+    "University of Hong Kong",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "University of Chinese Academy of Sciences",
+    "Huazhong University of Science and Technology",
+    "Wuhan University",
+    "Zhejiang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     2
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     2
+    ],
+    [
+     8
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Tsinghua University",
+    "Tongji University",
+    "University of Hong Kong",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "University of Chinese Academy of Sciences",
+    "Huazhong University of Science and Technology",
+    "Wuhan University",
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "03cve4549",
+    "03rc6as71",
+    "02zhqgq86",
+    "034t30j35",
+    "022c3hy66",
+    "05qbk4x57",
+    "00p991c53",
+    "033vjfk17",
+    "00a2xv884"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-23"
+     "source": "openalex",
+     "at": "2026-12-23"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27290",
@@ -4397,17 +4584,31 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Multimodal large language models (MLLMs) still struggle with fine-grained understanding of high-resolution images: attention heads vary in their reliability for grounding target entities and their attributes, while localized details are often disconnected from the broader scene context. We propose EAGLE (Entity-Aware Grounding with Layered Evidence for High-Resolution Image Understanding), a plug-in framework that jointly selects grounding signals and organizes hierarchical visual evidence. EAGLE employs a fine-grained dataset to screen visually-grounded attention heads, followed by entity-aware grounding to extract target-specific regions. It then integrates hierarchical evidence construction and question-guided routing to select optimal view combinations, feeding them into the frozen MLLM to enhance fine-grained visual understanding. Experiments with Qwen2.5-VL-7B and InternVL3-8B demonstrate that EAGLE consistently improves performance across both backbones and achieves SOTA results on V*, HRBench-4K, and HRBench-8K compared with existing methods using the same backbone.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Shanghai University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shanghai University"
+   ],
+   "institution_ids": [
+    "006teas31"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27264",
@@ -5021,14 +5222,64 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27183v1",
    "abstract": "Endoscopist gaze offers an unobtrusively acquired record of lesion-oriented visual exploration during routine clinical inspection, providing relevant supervision for tasks. However, existing methods treat fixations as isolated spatial prompts directly associated with the target, overlooking the fact that natural gaze records a continuous visual search process in which fixations are temporally connected, spatially organized, and coupled with the visual content. Interpreting each fixation independently based only on its local visual content overlooks the temporal evolution and spatial organization of the gaze trajectory, whereas modeling relations among fixations alone cannot reveal the visual semantics of the regions they attend to. To this end, we propose the Gaze Exploration-Guided Segment Anything Model (GEG-SAM), a principled weakly supervised framework designed to explicitly exploit structured gaze relations and their corresponding visual cues to modulate SAM for polyp segmentation. Specifically, GEG-SAM captures structured gaze relations by modeling the temporal dynamics and spatial topology of gaze exploration. It then associates these relational representations with fixation-aligned visual context to derive gaze-conditioned tokens, which are further injected into the frozen SAM encoder to modulate its pretrained image features. In this way, GEG-SAM effectively exploits the rich information embedded in gaze exploration to guide SAM toward lesion-oriented segmentation. Extensive experiments on five public polyp segmentation datasets demonstrate the effectiveness of our approach, improving the mean Dice by 9.30 percentage points over the strongest weakly supervised baseline.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sichuan University",
+    "Institute of Advanced Intelligence and Computing",
+    "West China Hospital of Sichuan University",
+    "Agency for Science, Technology and Research"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "institutions": [
+    "Sichuan University",
+    "Institute of Advanced Intelligence and Computing",
+    "West China Hospital of Sichuan University",
+    "Agency for Science, Technology and Research"
+   ],
+   "institution_ids": [
+    "011ashp19",
+    "01eczt548",
+    "007mrxy13",
+    "036wvzt09"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-23"
+     "source": "openalex",
+     "at": "2026-12-23"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27183",
@@ -7376,14 +7627,50 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26868v1",
    "abstract": "Recent industrial anomaly detection methods use procedural noise to generate synthetic training defects. Their effectiveness in real-world settings and the impact of different noise generation methods have not been sufficiently investigated. We evaluate the effectiveness of training using synthetic defects for both supervised and unsupervised methods, the impact of different noise generation methods, and the differences in detection performance between benchmark datasets and a real-world small load carrier (SLC) dataset. Trained on synthetic defects only, a supervised classifier reaches 0.65 AUROC on real SLC defects, while three unsupervised methods using the same kind of noise (Perlin) reach 0.87–0.90. Except for SuperSimpleNet, which fails with the foreground-confined fractal Brownian motion (fBm) recipe, models trained with the custom recipe or with nine other noise types do not differ reliably from those trained with Perlin noise. Finally, results with synthetic defects on benchmark datasets do not carry over to the SLC dataset, possibly because the synthetic defects differ too much from the real ones (a larger angle in feature space). These results call for caution when training models on synthetic defect images.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Technical University of Applied Sciences Würzburg-Schweinfurt",
+    "University of Hull",
+    "University of Sarajevo",
+    "University of Doha for Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Technical University of Applied Sciences Würzburg-Schweinfurt",
+    "University of Hull",
+    "University of Sarajevo",
+    "University of Doha for Science and Technology"
+   ],
+   "institution_ids": [
+    "01k5h5v15",
+    "04nkhwh30",
+    "02hhwgd43",
+    "041ddxq18"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-23"
+     "source": "openalex",
+     "at": "2026-12-23"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26868",
@@ -7420,7 +7707,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26867",
@@ -8056,7 +8343,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26730",
@@ -9193,7 +9480,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27467",
@@ -9307,17 +9594,52 @@
    "cross_list_from": "cs.CE",
    "html_url": null,
    "abstract": "Accurate differential diagnosis of neurodegenerative disorders remains challenging due to overlapping clinical manifestations and heterogeneous, often incomplete multimodal observations. Existing multimodal models can integrate imaging and clinical measurements but often overlook disease-specific evidence patterns and pairwise relations among competing diagnoses. We therefore propose Knowledge-enhanced Structural Reasoning (KnowSR), which aligns multimodal patient representations with a literature-grounded knowledge bank of disease prototypes, signed evidence directions, and pairwise diagnostic relations. Specifically, in KnowSR, patient-specific knowledge alignment and target-aware pooling inject structured disease evidence, while anchored relational reasoning reconciles pairwise diagnostic margins over a sparse differential graph, thereby collectively enhancing differential diagnostic capability. Across extensive experiments, KnowSR consistently outperforms 19 baselines on patient-level six-class diagnosis under patient-disjoint five-fold evaluation. This shows that grounding patient evidence in structured medical knowledge enables more effective differential diagnosis than naive multimodal fusion alone.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "Fudan University",
+    "Ruijin Hospital"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "Fudan University",
+    "Ruijin Hospital"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "013q1eq08",
+    "01hv94n30"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27427",
@@ -10203,7 +10525,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27080",
@@ -10241,7 +10563,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27056",
@@ -10272,7 +10594,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26992",
@@ -10732,7 +11054,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26797",
@@ -10821,7 +11143,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-23"
+     "at": "2026-12-23"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26764",
