@@ -260,6 +260,15 @@ hours later (OPS-13). The scheduled fallback looks again (notice `Day read again
 holiday it finds nothing either, a second run for nothing. A day still missing after it:
 the next weekday's listing has it, or dispatch *Update data* now.
 
+### The listing announces more than it shows
+
+**Signal.** Warning `Parsed` N papers `but the` cs.CV `listing announces` N + 1, in the
+update's log, or a red *arXiv canary* on the count. arXiv's own page can count an entry it
+does not show: on 2026-12-23, "showing 203 of 204 entries" for a day whose cross-list it
+showed days later, another cross-list gone from the category. The canary checks only that
+every entry shown is parsed (OPS-20); the update stores what the page shows. Nothing to do
+unless the shown entries themselves go missing.
+
 ### Semantic Scholar keeps refusing
 
 **Signal.** `Semantic Scholar keeps refusing; stopping after` in the citations step, or in

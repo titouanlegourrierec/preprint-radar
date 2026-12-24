@@ -5,6 +5,7 @@ workflow runs them, so that a change shows up before it reaches the data.
 """
 
 import os
+import re
 
 import pytest
 
@@ -17,7 +18,12 @@ from preprint_radar.http import (
 )
 from preprint_radar.sources.arxiv_api import fetch_metadata
 from preprint_radar.sources.arxiv_html import front_matter_html, parse_front_matter
-from preprint_radar.sources.arxiv_listing import fetch_listing
+from preprint_radar.sources.arxiv_listing import (
+    ARXIV_BASE_URL,
+    MAX_LISTING_ENTRIES,
+    fetch_listing,
+    parse_listing,
+)
 
 pytestmark = pytest.mark.network
 
@@ -26,13 +32,21 @@ USER_AGENT = build_user_agent(os.environ.get(CONTACT_ENV_VAR))
 # HTML pages read: most papers name affiliations, so a few pages all without any mean that
 # the extraction no longer matches the layout.
 HTML_SAMPLE = 6
+# A day's heading: "Thu, 17 Dec 2026 (showing 203 of 204 entries )".
+SHOWN_RE = re.compile(r"showing (\d+) of \d+ entries")
 
 
 def test_recent_listing_is_fully_parsed_and_enrichable() -> None:
     with HttpClient(user_agent=USER_AGENT, min_interval=ARXIV_CRAWL_DELAY_SECONDS) as site:
-        listing = fetch_listing(site, "cs.CV")
+        html = site.get_text(
+            f"{ARXIV_BASE_URL}/list/cs.CV/recent", params={"skip": 0, "show": MAX_LISTING_ENTRIES}
+        )
+        listing = parse_listing(html)
         assert listing.papers
-        assert listing.is_complete
+        assert listing.total is not None
+        # Every entry the page shows is parsed. Its total may count more: on 2026-12-23 a day
+        # read "showing 203 of 204 entries", a cross-list it counted shown on a later day.
+        assert len(listing.papers) == sum(int(shown) for shown in SHOWN_RE.findall(html))
         assert all(paper.title and paper.authors for paper in listing.papers)
 
         with_html = [paper for paper in listing.papers if paper.html_url][:HTML_SAMPLE]
