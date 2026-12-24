@@ -31,6 +31,7 @@ Before, there was one minor release per phase of [`docs/roadmap.md`](docs/roadma
 ### Maintenance
 
 - `domutils` pinned at 4.1.0 for its advisory (SEC-12), code the site never runs.
+- `semver` 6.3.2 for its advisory (SEC-13), a build-time dependency.
 
 ## 1.6.0 (2026-12-19): cs.LG beside cs.CV
 
