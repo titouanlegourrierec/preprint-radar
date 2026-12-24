@@ -941,6 +941,17 @@ def test_parse_abstract(paper_html: PaperHtml) -> None:
     assert "\n" not in abstract
 
 
+def test_parse_abstract_leaves_out_a_figure_set_inside_it(paper_html: PaperHtml) -> None:
+    # 2612.37752 sets a figure in its abstract's div: the page gave its caption as text.
+    html = paper_html("2612.37752")
+    abstract = parse_front_matter(html).abstract
+
+    assert abstract is not None
+    assert abstract.endswith("Project website: https://facebookresearch.github.io/cowtracker2/.")
+    assert "Figure 2" not in abstract
+    assert parse_front_matter(front_matter_html(html)) == parse_front_matter(html)
+
+
 def test_parse_abstract_renders_math_as_text(paper_html: PaperHtml) -> None:
     # MathML becomes the inline LaTeX of arXiv's metadata, which reads as text (SRCH-19).
     abstract = parse_front_matter(paper_html("2609.23431")).abstract

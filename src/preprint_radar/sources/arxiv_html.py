@@ -221,6 +221,7 @@ _PREAMBLE_CLASSES = frozenset({"ltx_glossary"})
 # but for the tables of the author block.
 _FIGURE_TAGS = ("figure", "img", "svg", "table")
 _FIGURE_CLASSES = frozenset({"ltx_figure", "ltx_table"})
+_FIGURE_SELECTOR = ", ".join([*_FIGURE_TAGS, *(f".{name}" for name in _FIGURE_CLASSES)])
 # What a front matter says of itself: version 2 kept the tables of its author block
 # (2026-10-06), 3 a figure holding the author block (2026-10-29).
 _TABLES_KEPT = 2
@@ -259,7 +260,7 @@ def front_matter_html(html: str) -> str:
                 ".ltx_authors"
             ):
                 continue
-            for noise in child.select(", ".join([*_FIGURE_TAGS, *(f".{name}" for name in _FIGURE_CLASSES)])):
+            for noise in child.select(_FIGURE_SELECTOR):
                 kept_table = noise.name == "table" and noise.find_parent(class_="ltx_authors") is not None
                 if not kept_table and not noise.select_one(".ltx_authors"):
                     noise.decompose()
@@ -402,6 +403,10 @@ def _abstract(soup: BeautifulSoup) -> str | None:
         return None
     for title in node.select(".ltx_title"):
         title.decompose()
+    # A figure set inside the abstract is not part of it: 2612.37752's caption followed its
+    # text. The cached front matter drops figures the same way, and reads the same.
+    for figure in node.select(_FIGURE_SELECTOR):
+        figure.decompose()
     # Render MathML the way arXiv metadata does, as inline LaTeX, then as plain text.
     for math in node.select("math[alttext]"):
         math.replace_with(f"${math['alttext']}$")

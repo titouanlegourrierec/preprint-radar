@@ -5745,5 +5745,39 @@
       ]
     ],
     "abstract": "Memory-attention-based Video Instance Segmentation (VIS) methods have demonstrated strong zero-shot tracking capability, yet their substantial memory requirements confine them to short video clips and their single-prompt inference design makes multi-category open-vocabulary tracking computationally prohibitive. This work introduces two contributions toward fully automated tracking annotation of arbitrary video. The Generalized Presence Token (GPT) reformulates SAM3’s inference pipeline to process N text prompts simultaneously via virtual prompt batching, reducing image encoding cost from O(N) to O(1) with no modifications to any learned component. The Annotation and Segmentation Handler (ASH) extends any memory-attention VIS tracker to sequences of arbitrary length through overlapping temporal chunks with IoU-based inter-chunk identity matching, requiring no dataset-specific training. Instantiated on SAM3, the resulting pipeline — SAM3-ASH — achieves state-of-the-art HOTA on MOTS20 under fully zero-shot conditions and remains competitive with trained specialists across seven additional benchmarks, while peak GPU memory consumption stays below 25 GB, establishing a practical baseline for scalable, training-free automated video annotation."
+  },
+  "2612.37752": {
+    "authors": [
+      "Zihang Lai",
+      "Tom Monnier",
+      "Andrea Vedaldi"
+    ],
+    "affiliations": [
+      "Visual Geometry Group, University of Oxford",
+      "Meta"
+    ],
+    "placed": [
+      [
+        "Zihang Lai",
+        [
+          "Visual Geometry Group, University of Oxford",
+          "Meta"
+        ]
+      ],
+      [
+        "Tom Monnier",
+        [
+          "Meta"
+        ]
+      ],
+      [
+        "Andrea Vedaldi",
+        [
+          "Visual Geometry Group, University of Oxford",
+          "Meta"
+        ]
+      ]
+    ],
+    "abstract": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse tracking. The key is to restore the local context that sparse tracking loses by co-tracking support points around the queries. We use the fact that warping preserves raw image features to predict whether each point moves in the world with a single additional linear layer. Fine-tuned only on synthetic data, CoWTracker2 outperforms the state of the art on TAP-Vid and RoboTAP, including dense trackers that process the whole image, improving over the strongest prior tracker by 2.0 AJ on average and 4.5 AJ on DAVIS. The gains carry over to downstream tasks: lifted to 3D with a reconstruction network, its tracks achieve state-of-the-art results on TAPVid-3D, and, used for bundle adjustment, its tracks and motion states raise the average AUC@3 on five dynamic benchmarks from 77.2 for MegaSaM to 86.8. Project website: https://facebookresearch.github.io/cowtracker2/."
   }
 }

@@ -25,6 +25,8 @@ Before, there was one minor release per phase of [`docs/roadmap.md`](docs/roadma
   has many annotations (OPS-19).
 - The weekly canary checks that every entry the listing shows is parsed, no longer that
   their number is the one arXiv announces, which it can get wrong (OPS-20).
+- An abstract read from a paper's HTML page no longer holds the caption of a figure set
+  inside it (EXT-9).
 
 ### Maintenance
 

@@ -552,6 +552,10 @@ as inline LaTeX, the catalog): `latex.plain_text` makes them plain text where th
 read, and `make venues` on stored papers. Before it, 2,493 of 27,001 held a macro, and the
 search matched "textbf" for "text" (SRCH-19, decision 17).
 
+The HTML page's abstract is its `ltx_abstract` without its title nor the figures set
+inside it, whose caption followed the text (2612.37752, EXT-9): the cached front matter
+drops them, and must read as the whole page (`make test-network` checks it).
+
 - Text macros give their argument (`\textbf`, `\emph`, `{\em ...}`, `\underline`), `\url`
   its address, `\href` what it shows and, when that is not an address, where it leads;
   citations and labels go, with the space before them; a footnote goes in brackets.

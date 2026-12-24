@@ -1,0 +1,54 @@
+<html><body><article class="ltx_document">
+<h1 class="ltx_title ltx_title_document">CoWTracker2: Motion-Aware Sparse Point Tracking by Warping</h1>
+<div class="ltx_authors">
+<span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Zihang Lai
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span>Visual Geometry Group, University of Oxford
+</span>
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span>Meta
+</span></span></span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Tom Monnier
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span>Meta
+</span></span></span></span>
+<span class="ltx_author_before">  </span><span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Andrea Vedaldi
+</span><span class="ltx_author_notes"><span class="ltx_author_notes_content">
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span>Visual Geometry Group, University of Oxford
+</span>
+<span class="ltx_contact ltx_role_affiliation"><span class="ltx_contact_name">Affiliation: </span>Meta
+</span></span></span></span></div>
+<div class="ltx_abstract" id="abstract1"><h6 class="ltx_title ltx_title_abstract">Abstract</h6>
+<p class="ltx_p" id="abstract1.1">Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking.
+Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely.
+We thus introduce CoWTracker2, which ports warping to sparse tracking.
+The key is to restore the local context that sparse tracking loses by co-tracking support points around the queries.
+We use the fact that warping preserves raw image features to predict whether each point moves in the world with a single additional linear layer.
+Fine-tuned only on synthetic data, CoWTracker2 outperforms the state of the art on TAP-Vid and RoboTAP, including dense trackers that process the whole image, improving over the strongest prior tracker by 2.0 AJ on average and 4.5 AJ on DAVIS.
+The gains carry over to downstream tasks: lifted to 3D with a reconstruction network, its tracks achieve state-of-the-art results on TAPVid-3D, and, used for bundle adjustment, its tracks and motion states raise the average AUC@3 on five dynamic benchmarks from 77.2 for MegaSaM to 86.8.
+Project website: <a class="ltx_ref ltx_url ltx_font_typewriter" href="https://facebookresearch.github.io/cowtracker2/" title="">https://facebookresearch.github.io/cowtracker2/</a>.</p>
+<figure class="ltx_figure" id="S0.F2"><img alt="Refer to caption" class="ltx_graphics ltx_centering ltx_img_landscape" height="226" id="S0.F2.g1" src="2612.37752v1/viz_2d_track_v1.png" style="aspect-ratio:685/226;" width="685"/>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S0.F2.4" style="font-size:90%;">Figure 2</span>: </span><span class="ltx_text ltx_font_bold" id="S0.F2.5" style="font-size:90%;">Qualitative 2D point tracking<span class="ltx_text ltx_font_medium" id="S0.F2.5.1"> with CoWTracker2 on diverse scenes; insets show the query points in the query frame.
+From left to right: real videos with large deformations (DAVIS <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib52" title="">52</a>]</cite>); dark synthetic videos with fast motion (Lightspeed <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib56" title="">56</a>]</cite>, Sintel <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib7" title="">7</a>]</cite>); and specialised settings, namely robot manipulation (RoboTAP <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib67" title="">67</a>]</cite>), a capture dome with unusual intrinsics (Panoptic Studio <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib30" title="">30</a>]</cite>), driving with many similar-looking vehicles (DriveTrack <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib4" title="">4</a>]</cite>) and a fast-spinning pinwheel (DyCheck <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib21" title="">21</a>]</cite>).</span></span></figcaption>
+</figure>
+</div>
+<div class="ltx_pagination ltx_role_newpage"></div>
+<div class="ltx_para" id="p1">
+<p class="ltx_p" id="p1.1"><span class="ltx_text" id="p1.1.1"></span></p>
+</div>
+<div class="ltx_logical-block" id="id1">
+<div class="ltx_para" id="p2"><img alt="[Uncaptioned image]" class="ltx_graphics ltx_centering ltx_img_landscape" height="354" id="g1" src="2612.37752v1/splash_v12.png" style="aspect-ratio:685/354;" width="685"/>
+</div>
+<figure class="ltx_figure ltx_align_center" id="S0.F1">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure"><span class="ltx_text" id="S0.F1.6" style="font-size:90%;">Figure 1</span>: </span><span class="ltx_text" id="S0.F1.7" style="font-size:90%;">
+<em class="ltx_emph ltx_font_italic" id="S0.F1.7.1">Left:</em>
+Correlation features track only the points that are needed, using one token per track, but forget visual information.
+Warped dense features preserve visual information, but track all pixels rather than the points one needs, and share one token across a patch of pixels, confounding their motion when the patch straddles object boundaries.
+Our new <span class="ltx_text ltx_font_bold" id="S0.F1.7.2">CoWTracker2</span> combines the advantages of the other two and uses visual information to discriminate between apparent and actual physical motion of points.
+<em class="ltx_emph ltx_font_italic" id="S0.F1.7.3">Right:</em> CoWTracker2 achieves state-of-the-art performance in 2D tracking and in downstream applications such as 3D tracking and camera pose estimation in dynamic videos.
+</span></figcaption>
+</figure>
+</div>
+</article></body></html>
