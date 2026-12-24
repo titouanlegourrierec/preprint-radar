@@ -24,6 +24,10 @@ Before, there was one minor release per phase of [`docs/roadmap.md`](docs/roadma
 - The data workflows' scheduled fallback no longer misses a day to read again when a run
   has many annotations (OPS-19).
 
+### Maintenance
+
+- `domutils` pinned at 4.1.0 for its advisory (SEC-12), code the site never runs.
+
 ## 1.6.0 (2026-12-19): cs.LG beside cs.CV
 
 ### Categories
@@ -653,7 +657,7 @@ and the search ranks first the papers holding its words side by side.
 - With several categories, one that fails no longer stops the others: `update`, `backfill`
   and `reextract` run the next ones and exit 1 (REL-5).
 
-### Dependencies
+### Maintenance
 
 - Preact 11 (from 10), Ruff 0.17 and the week's other updates Dependabot proposed.
 

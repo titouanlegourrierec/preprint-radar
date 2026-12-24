@@ -466,6 +466,14 @@ vouch for. Review it by hand.
 **Signal.** The run is red after `gh pr merge`: GitHub refused the merge (a conflict, the
 branch moved). A comment "@dependabot rebase" on the pull request runs CI again, then the merge.
 
+**Signal.** A red *Dependabot Updates* run whose errors read "security_update_not_possible"
+(Dependabot's, not ours): the fixed version of a dependency of a dependency is a major its
+parent does not accept.
+
+When that code never runs on the site (the prerender plugin's, SEC-11, SEC-12), pin the
+fixed version in `web/package.json`'s `overrides` and check the build, the tests and the e2e
+(`docs/web.md`).
+
 ## Repository settings
 
 Not in git, set on 2026-11-02 (PUB-3); check them after any change to the workflows:
