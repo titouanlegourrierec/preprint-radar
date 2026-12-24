@@ -12976,14 +12976,67 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.19193v2",
    "abstract": "Quantitative susceptibility mapping (QSM) is a novel quantitative MRI contrast for studying tissue susceptibility changes in brain disorders, including Parkinson's disease (PD) and multiple sclerosis (MS). However, small cohorts and the lack of local annotations make developing deep learning models for QSM-based diagnosis challenging. In this work, we propose PoRef-MIL, a weakly supervised multiple instance learning (MIL) framework combining iterative slice relabeling and network retraining with a plug-and-play posterior refinement module (PRM). During training, a 2D dual-branch diagnosis network and a subject-level classifier were alternately trained for five rounds. The classifier was used to update slice pseudo-labels for retraining the diagnosis network. The PRM was applied during inference to refine slice probabilities through bidirectional posterior inference and calculate entropy-derived confidence from the refined probabilities, which was then used in sliding-window scoring to obtain subject-level predictions. PoRef-MIL was evaluated on an in-house PD cohort of 287 participants and a public MS cohort of 150 participants. Compared with eight classification methods, PoRef-MIL achieved the highest mean areas under the receiver operating characteristic curve of 0.942 and 0.872, and accuracies of 0.926 and 0.833, for PD and MS classification, respectively. Ablation experiments were conducted to validate the effectiveness of iterative relabeling and PRM, and the plug-and-play feature of the proposed PRM was also evaluated using four state-of-the-art MIL models. Overall, PoRef-MIL offers a promising approach to QSM-based disease classification in small cohorts without manual slice annotations.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Central South University",
+    "Third Xiangya Hospital",
+    "University of Queensland",
+    "University of Calgary",
+    "Hotchkiss Brain Institute",
+    "University of Newcastle Australia"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Central South University",
+    "Third Xiangya Hospital",
+    "University of Queensland",
+    "University of Calgary",
+    "Hotchkiss Brain Institute",
+    "University of Newcastle Australia"
+   ],
+   "institution_ids": [
+    "00f1zfq44",
+    "05akvb491",
+    "00rqy9422",
+    "03yjb2x39",
+    "03k51z204",
+    "00eae9z71"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-24"
+     "source": "openalex",
+     "at": "2026-12-24"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.19193",

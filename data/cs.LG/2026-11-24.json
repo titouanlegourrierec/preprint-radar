@@ -12816,14 +12816,35 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2611.31014v1",
    "abstract": "Medical foundation models encode patient demographics and can reveal whether a patient was in the training set, and these properties are often treated as one problem. We tested whether they are aligned by measuring demographic encoding, diagnostic fairness gaps and membership-inference vulnerability on the same models. We trained 200 linear or multilayer-perceptron (MLP) heads on frozen BiomedCLIP, DINOv2 and RAD-DINO embeddings, with three seeds, and audited them on CheXpert and NIH ChestX-ray14. Demographic encoding explained almost no variance in patient vulnerability, and all 72 CheXpert associations were statistically equivalent to zero. Erasing linearly decodable demographics left leakage unchanged but reduced age-related underdiagnosis gaps. Leakage depended instead on head capacity and training length. On RAD-DINO, a linear head reached a membership-inference area under the curve (AUC) of 0.694, compared with 0.907 for a 30-epoch MLP, at similar test performance. Fairness and privacy should therefore be audited separately, and linear heads or shorter training reduce leakage with little or no loss of utility. The code is available on GitHub for public use.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shiraz University",
+    "VinUniversity"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shiraz University",
+    "VinUniversity"
+   ],
+   "institution_ids": [
+    "028qtbk54",
+    "052dmdr17"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-24"
+     "source": "openalex",
+     "at": "2026-12-24"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.31014",
@@ -13370,14 +13391,59 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.30898v1",
    "abstract": "Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space. Latent action models (LAMs) can recover these dynamics, but they train their inverse- and forward-dynamics models (IDM, FDM) from scratch, trading off pixel reconstruction against latent capacity and accuracy. Pretrained video world models natively generate high-fidelity dynamics, yet represent them densely, entangled across all layers. Viewing the world model as a LAM, we show that these dynamics can be extracted with minimal changes to the model. Native LAM operates one pretrained video diffusion transformer as both IDM and FDM, with learnable dynamics registers as the only causal bridge between the two, and trains on counterfactual temporal pairs that differ in motion alone, so that the registers distill a video's dynamics into a compact native latent action. We further propose a pretraining paradigm for vision-language-action (VLA) policies, Pretraining Actions from World models (PAWlicy), in which Native LAM serves as a dynamics teacher on large-scale video; unlike world action models, it never generates video. Native latent actions outperform existing LAMs on the LARY benchmark in both action classification and control regression, and replay the same motion on new robots, in new scenes, and from human hands to robots, although no transfer objective is used in training. With a 3.8B model, PAWlicy reaches a 93.6% average success rate on RoboTwin 2.0 trained with domain-randomized demonstrations, the highest among VLAs. On RoboDojo, it is competitive on every dimension we evaluate, and its Precision, evaluated by us, is on par with the leading leaderboard entries. On real robots, it improves over the pi_0.5 baseline on both tasks. Both stages use only public data and a publicly released world model.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sensetime",
+    "Nanyang Technological University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "SenseTime",
+    "Nanyang Technological University"
+   ],
+   "institution_ids": [
+    "049wsmj07",
+    "02e7b5302"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-24"
+     "source": "openalex",
+     "at": "2026-12-24"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.30898",
@@ -13465,7 +13531,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-24"
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.30844",
@@ -14096,17 +14162,37 @@
    "cross_list_from": "cs.CV",
    "html_url": null,
    "abstract": "Diabetes leads to several health complications throughout the body, with the complication in the eyes being Diabetic Retinopathy. It leads to damaging or abnormal changes in the blood vessels' structure, causing vision loss. The need for massive screening of a large population of diabetic patients has created a necessity for computer-aided, fully automatic diagnosis of DR. CNNs have shown great promise in the classification of DR based on the Fundus images. Building a reliable model faces considerable challenges due to the limited availability of high-quality annotated datasets and issues with varying image quality and class imbalances. This paper aims to demonstrate the UNET, and its Stacked Architecture variant and their performance across several datasets. This paper has compared and studied the UNET architecture's performance across multiple stacks and has come to a soft conclusion that the architecture performs its best at three stacks, and any more leads to deterioration of its performance. The model aims at classifying the images into five categories, 0 to 4, where 0 is no DR, and 4 is proliferative DR.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Vellore Institute of Technology University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Vellore Institute of Technology University"
+   ],
+   "institution_ids": [
+    "00qzypv28"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-24"
+     "at": "2026-12-24"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-24"
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.30593",
@@ -14195,7 +14281,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-24"
+     "at": "2026-12-24"
     },
     "institutions": {
      "source": "openalex",
@@ -19482,14 +19568,46 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.28997v1",
    "abstract": "Background. Verbalized confidence from a hosted medical vision-language model is usually treated as packaging around an unchanged prediction. Methods. We held a nine-class colorectal histopathology prompt fixed except for the requested response format and evaluated MedGemma-27b-it on 10,004 validation and 7,180 external-center PathMNIST patches, with preregistered endpoints, randomized ties, and random floors recomputed for each patch set. Results. Requesting probabilities over all nine classes instead of a ranked top-3 reduced accuracy by 14.8 points on validation, -0.1475 [-0.1594, -0.1353], and 13.4 at the external center, -0.1341 [-0.1484, -0.1196], against chance accuracy of 0.1111. The nine-class prompt uniquely forbade commentary, reasoning, and a chosen answer; removing that prohibition at matched cardinality and token budget recovered +0.1878 [+0.1623, +0.2134] and +0.1911 [+0.1648, +0.2181], while changing cardinality with the prohibition absent moved accuracy by -0.0013 [-0.0300, +0.0280] and -0.0214 [-0.0494, +0.0071]. The nine-class format returned no parseable distribution on 7.6 and 7.7 percent of patches, mostly zero vectors in the two least-textured classes, and deferring these failures first explained its measurable selective-prediction gain. Across four vision-capable models, accuracy did not grade the cost: two models matched on accuracy differed five- to sevenfold. First-token logit entropy routed better than any elicited signal, +0.1820 [+0.1722, +0.1974] versus +0.0493 [+0.0377, +0.0649] relative to each signal's random floor. Conclusions. Response format changes a medical vision-language classifier, and the operative component here was the instruction suppressing an answer. Use logits when available; otherwise request a short ranked list without prohibiting reasoning or a chosen answer.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Florida",
+    "Manipal University Jaipur",
+    "JK Lakshmipat University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "institutions": [
+    "University of Florida",
+    "Manipal University Jaipur",
+    "JK Lakshmipat University"
+   ],
+   "institution_ids": [
+    "02y3ad647",
+    "040h76494",
+    "0456b2t50"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-24"
+     "source": "openalex",
+     "at": "2026-12-24"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.28997",
@@ -22063,14 +22181,42 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.28419v1",
    "abstract": "Prostate cancer grading from histopathology whole-slide images (WSIs) is complicated by the ordered nature of ISUP grades, class imbalance, and center-dependent variations in staining, tissue preparation, and scanning. Most weakly supervised methods treat grade groups as independent categories and may therefore learn representations that do not transfer reliably across institutions. We propose a center-aware ordinal learning framework that combines a pretrained pathology encoder with attention-based multiple instance learning. The framework uses an Earth Mover's Distance loss to account for ordinal errors, an ordinal supervised contrastive objective to align same-grade slides across centers while separating grades according to disease severity, and curriculum learning to reduce the dominance of benign cases. We evaluate the framework on approximately 9,100 biopsy WSIs from the two-center PANDA dataset. The proposed framework achieves an accuracy of 0.842 and a quadratic weighted kappa of 0.958 on the held-out test set. Its main benefit is observed in cross-center transfer: when a linear probe is trained on Karolinska representations and evaluated on Radboud, accuracy increases from 0.643 to 0.823 and quadratic weighted kappa from 0.899 to 0.930. Performance remains stable in the reverse direction. UMAP projections further show improved mixing between centers while preserving an ordinal grade trajectory. These results suggest that combining ordinal and center-aware objectives produces more transferable slide representations for multi-center prostate cancer grading.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of British Columbia",
+    "Vector Institute",
+    "Queen's University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of British Columbia",
+    "Vector Institute",
+    "Queen's University"
+   ],
+   "institution_ids": [
+    "03rmrcq20",
+    "03kqdja62",
+    "02y72wh86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-24"
+     "source": "openalex",
+     "at": "2026-12-24"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.28419",
@@ -23236,14 +23382,31 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.28110v1",
    "abstract": "Can accurate responses to individual geometric image transformations recover their combined effect on a classifier's decision? For identity-aligned bilinear resampling, coordinatewise assembly may fail at first order. Projecting the implemented transformation onto a fixed logit-margin gradient, we derive a linear term plus signed absolute-value ridges. An exact even--odd identity and ridge-cancellation conditions characterize the missing information. Under independent parameter laws, a noncancelling off-coordinate ridge obstructs even unrestricted additive fits. The coupled correction has $O(s^2)$ projected error, versus a possible Θ(s) axiswise defect; transfer to realized network margins requires local smoothness. Projected RMS errors fall by 82.96% on CIFAR-10 and 82.38% on ImageNetV2 relative to axiswise assembly; realized fixed-pair margin RMS errors fall by 39.75% and 42.73%. The representation prospectively identifies nine strict nonadditive network-margin sign configurations and permits exact minimization of a three-parameter threat surrogate, with conditional selection-regret guarantees. In an independent CIFAR-10 search, coupled-selected transformations uncover 51 top-1 changes versus 41 for axes. On 256 independent ImageNetV2/ConvNeXt-Tiny images and 16,384 transformed decisions at the prespecified scale s=.40, multiclass top-1 flip-prediction errors fall from 11.97% to 10.23% (paired improvement 1.74 percentage points; 95% interval [0.93, 2.61]). Directional finite differences are slightly more accurate (10.00%) at higher measured model-construction cost. These results connect first-order sampling interactions to margin reconstruction, decision prediction, and threat selection, without claiming finite-scale network certification.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Université Hassan 1er"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Université Hassan 1er"
+   ],
+   "institution_ids": [
+    "03cdvht47"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-24"
+     "source": "openalex",
+     "at": "2026-12-24"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.28110",
@@ -23399,14 +23562,74 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.28100v1",
    "abstract": "Thinking at length before answering is expected to strengthen the visual reasoning of vision-language models (VLMs), yet hybrid VLMs often get lost in thought: their thoughts loop or exhaust the budget without an answer, so thinking can score below answering directly. Existing early-exit methods watch a thought for the moment its answer is ready and force the answer out of it, but in a hybrid VLM that moment often never comes. We find that the remedy is not to stop a failing thought earlier, but to stop taking its answer: once a thought is given up, the model's own direct answers decide. Based on this, we propose **YOTO (You Only Think Once)**, a method that answers first and thinks at most once. YOTO draws direct answers until a probe-weighted vote settles; only an unsettled problem receives a single thought, which a failure head on the hidden state monitors and stops as soon as it predicts failure, handing the problem back to direct answers. At a matched 20k-token budget, YOTO is up to 5.9 points more accurate than the strongest early-exit baseline, using one failure-head threshold across model sizes. Keeping the released weights frozen, it adds only two linear probes. On the full MathVision benchmark, YOTO improves Qwen3.5-2B from 40.1% to 57.3% and Qwen3.5-4B from 68.3% to 73.7%, above the 72.8% that Qwen3.5-9B, a model more than twice its size, reaches with thinking. Its gains carry over to five further benchmarks and a second model family. These results suggest that hybrid VLMs reason better by answering first and thinking once than by thinking longer.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shenzhen University of Advanced Technology",
+    "Peking University",
+    "Chinese Academy of Sciences",
+    "Computer Network Information Center",
+    "Hong Kong Polytechnic University",
+    "Harbin Institute of Technology",
+    "City University of Hong Kong",
+    "Fudan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shenzhen University of Advanced Technology",
+    "Peking University",
+    "Chinese Academy of Sciences",
+    "Computer Network Information Center",
+    "Hong Kong Polytechnic University",
+    "Harbin Institute of Technology",
+    "City University of Hong Kong",
+    "Fudan University"
+   ],
+   "institution_ids": [
+    "03hz5th67",
+    "02v51f717",
+    "034t30j35",
+    "01s0wyf50",
+    "0030zas98",
+    "01yqg2h08",
+    "03q8dnn23",
+    "013q1eq08"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-24"
+     "source": "openalex",
+     "at": "2026-12-24"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.28100",
@@ -23493,14 +23716,34 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.28088v1",
    "abstract": "Convolutional networks for optical flow typically adopt progressively deeper pyramidal encoders under the assumption that larger receptive fields improve motion estimation. For particle image velocimetry (PIV), however, tracer-particle displacement between frames is bounded by the acquisition geometry, allowing network depth to be derived from the physically admissible displacement rather than inherited from general-purpose architectures. Using a layer-by-layer analysis of spatial-support growth, we derive its explicit upper bound and show that deeper architectures substantially exceed the support required for PIV, compromising training stability, spatial resolution under particle loss, and inference efficiency. Based on this analysis, we develop LIMA3, a lightweight pyramidal displacement estimator with 589,000 trainable parameters. Across synthetic and experimental benchmarks, LIMA3 matches the accuracy of established learned and classical methods with at least an order of magnitude less memory and substantially higher throughput, while retaining the physically expected coarsening of spatial resolution as tracer information is lost. Its linear memory scaling enables megapixel processing within embedded memory budgets, such that LIMA3 can reach over 900 image pairs per second at 640×480~pixel on an RTX 5090 and 99 image pairs per second on an NVIDIA Jetson AGX Orin. The spatial-support analysis provides a transferable design principle for compact optical-flow architectures and bounded-window attention, offering an alternative to compressing oversized general-purpose networks and enabling efficient operation alongside image acquisition.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Empa"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Empa"
+   ],
+   "institution_ids": [
+    "02x681a42"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-24"
+     "source": "openalex",
+     "at": "2026-12-24"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.28088",
@@ -23532,7 +23775,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-24"
+     "at": "2026-12-24"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.28084",
