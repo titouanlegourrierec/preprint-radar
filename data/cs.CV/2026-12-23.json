@@ -1024,7 +1024,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.37525v1",
+   "html_url": "https://arxiv.org/html/2612.37525v2",
    "abstract": "3D Gaussian Splatting (3DGS) has emerged as a powerful scene representation for visual localization, enabling direct matching between 2D image keypoints and 3D Gaussian primitives as well as efficient rendering for pose refinement. Existing direct matching methods typically assign the center of a matched Gaussian to the query keypoint. However, a Gaussian represents a volumetric region, and its center generally differs from the observed scene point. That is to say, a correct Gaussian match can therefore yield an inaccurate 3D coordinate, compromising PnP-based pose estimation. To address this limitation, we propose ReCoLoc, a region-to-coordinate framework that explicitly separates region retrieval from point prediction by equipping Gaussian landmarks with query-conditioned coordinate functions. Specifically, contribution-weighted identity encoding aggregates multiview descriptors using Gaussian rendering contributions, yielding reliable regional identities for retrieval. Query-conditioned coordinate decoding then predicts the corresponding 3D position within the retrieved Gaussian region from the query descriptor, thereby reducing the geometric error introduced by center-based assignment. Considering that retrieval and coordinate prediction both determine correspondence quality, correspondence-aware landmark selection jointly evaluates their reliability when constructing the localization map. Also, we introduce shared-subspace map compression, which jointly encodes identity descriptors and coordinate functions in a common low-dimensional basis, reducing direct-matching map storage substantially with little loss of localization accuracy. Experiments on Cambridge Landmarks, 7-Scenes, and 12-Scenes demonstrate that ReCoLoc outperforms current state-of-the-arts in terms of localization accuracy and recall. The code is available at https://github.com/ZizhuoLi/ReCoLoc.",
    "affiliations": [
     "Electronic Information School, Wuhan University, Wuhan, China",
@@ -1611,7 +1611,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.37383v1",
+   "html_url": "https://arxiv.org/html/2612.37383v2",
    "abstract": "Diffusion watermarks enable robust provenance verification for AI-generated images. However, this desirable robustness can also create attribution ambiguity: a maliciously edited image may remain linked to its original source, causing provenance evidence to be mistaken for evidence of content integrity. A watermark payload is embedded by retaining or swapping pairs of initial latent values, preserving the latent value multiset and empirical marginal distribution. During decoding, inverted latent pairs are aggregated according to their signal margins to recover a provisional payload. Rather than using a separate localization watermark, we reuse the decoded payload to reconstruct an authenticated latent reference for the suspected image. Sign mismatches with this reference provide training-free tampering evidence, while the resulting tampering map suppresses corrupted latent pairs during a second decoding pass. Experiments on diffusion and flow matching generators demonstrate that our method improves watermark recovery with preserving generation quality, and additionally enables accurate tamper localization.",
    "affiliations": [],
    "author_affiliations": null,
@@ -3685,7 +3685,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.36843v1",
+   "html_url": "https://arxiv.org/html/2612.36843v2",
    "abstract": "Directly generating 3D assets is essential for scalable 3D content creation. Recent latent flow-based 3D generative models, such as TRELLIS.2, achieve impressive generation quality and efficiency by employing expressive 3D representations that support arbitrary topology. This flexibility can introduce non-manifold structures when regular topology is desired. We propose TopoFT, a topology-aware fine-tuning method for online post-training of pretrained 3D generators that improves topological regularity without modifying the underlying O-Voxel representation or restricting its support for arbitrary topology. Our diagnostic analysis identifies Stage-2 shape-SLat generation as a major source of topology irregularity. Since topology is evaluated globally while individual irregularities are spatially localized, TopoFT decomposes each mesh-level group-relative advantage into additive token attributions that sum to the mesh-level advantage. An anchored dual-branch objective then reinforces favorable local trajectories while stably suppressing unfavorable ones. Across four unseen benchmarks, TopoFT consistently reduces non-manifold edges, non-manifold vertices, and boundary edges without systematic degradation in geometric fidelity. These improvements translate into substantial downstream benefits: the target-reaching rate under aggressive QEM simplification increases from 52.7-91.0% to 95.8-99.4%, while the open-wall ratio in downstream slicing decreases from 15.7-22.9% to 8.0-14.5%.",
    "affiliations": [
     "School of Software, Shandong University, Jinan, China"
@@ -4713,7 +4713,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.36696v1",
+   "html_url": "https://arxiv.org/html/2612.36696v2",
    "abstract": "In maritime search and rescue, background pruning reduces computation but risks missing small objects. Spatial weighting mitigates this risk by focusing on potential objects while retaining image-wide information. However, stronger visual responses to background clutter can still cause missed detections. In this paper, we propose Foreground Prior-Guided Asymmetric Query Competition (FAQC-DETR), a detection transformer that employs a soft foreground prior to help objects with weak visual responses compete for limited query slots while retaining all image regions. Specifically, we first construct this prior through ambiguity-weighted matching of local embeddings against back ground prototypes. Because the prior may favor clutter or miss objects resembling the surrounding water, we further propose an asymmetric query competition mechanism. Candidate positions whose prior exceeds the mean receive a bounded gain that decreases as visual confidence rises, whereas all others retain their original scores. Finally, we propose lightweight multi-scale fusion to form the decoder's complete feature memory more efficiently. Experiments on the SeaDronesSee and TinyWOD datasets show that FAQC-DETR outperforms state-of-the-art methods on key detection metrics while requiring lower computational cost. Moreover, we deploy and test FAQC-DETR in field trials, confirming effective real-time detection amid strong background clutter. Our open-source code is available at https://github.com/crossdomainrobot/FPS-DETR.",
    "affiliations": [
     "School of Transportation Science and Engineering, Beihang University, Beijing 100191, China",
@@ -5518,7 +5518,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.36604v1",
+   "html_url": "https://arxiv.org/html/2612.36604v2",
    "abstract": "Reconstructing dynamic 3D scenes over time (4D reconstruction) from a single moving camera is important for robotics and AR/VR. However, existing RGB-only feed-forward methods are vulnerable to motion blur and temporal aliasing under rapid camera or object motion. Event cameras asynchronously capture per-pixel brightness changes at microsecond resolution, providing complementary temporal information between RGB frames. We introduce Neuro4D, the first single-stage feed-forward 4D reconstruction pipeline that fuses events and RGB images. Neuro4D pairs event voxels at fine-grained reconstruction time steps with the most recently captured RGB frame and fuses their features through a learned RGB-staleness conditioning. Using five benchmark datasets, we evaluate Neuro4D under three challenging conditions for RGB-based 4D reconstruction: fast object motion, low illumination, and temporal aliasing. Neuro4D improves threshold accuracy over the state-of-the-art by 10.11% on fastmotion sequences, 23.27% under temporal aliasing with eightfold RGB subsampling, and 1.53-4.66% across low-light sequences.",
    "affiliations": [
     "Singapore-MIT Alliance for Research & Technology Centre",
@@ -6215,7 +6215,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.36485v1",
+   "html_url": "https://arxiv.org/html/2612.36485v2",
    "abstract": "Visual sensing in the Internet of Things runs through retrieval: a frozen vision-language embedding recalls candidate camera frames for a text query or an automatic alert, and a reranker orders them. The reranker confuses images that share a scene and differ in one relation, and mistakes a change of illumination, camera, or sensor for a change of event, because a dense similarity sums evidence over every embedding coordinate and the environment occupies more of them than the event. We propose CoMPASS, a reranker trained with paired interventions: environment twins, from synchronized cameras and validated image edits, hold the event fixed and change the environment; event twins do the reverse. Two twin objectives supply the robustness to environment shift, prototype-routed sparse supports make the scorer cacheable and enlarge that robustness, and an interventional margin with deferral turns the score into an alert decision solved as a constrained programme. Across traffic and multiview camera networks with held-out colour and thermal cameras, other sites, real adverse weather, and million-frame galleries, CoMPASS gains most where the environment shifts: at thresholds fixed on validation it lowers the false-alert rate on shifted cameras from 22.3% to 13.5%, at 46 ms per query from an 8 KB cache on a Jetson Orin NX. Applied unchanged to cervical cytology, where stain and optics stand in for weather and sensor, the recipe transfers across datasets.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9498,7 +9498,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35608v1",
+   "html_url": "https://arxiv.org/html/2612.35608v2",
    "abstract": "High-fidelity reconstruction of hand-object interactions (HOI) from video is useful in many applications including robot policy learning, task understanding, and dataset annotation. Existing vision-based reconstruction methods generate non-physical artifacts including interpenetration, contact sliding, and phantom forces. This paper presents PB-HOI, a physics-based optimization approach to regularize vision-based HOI reconstruction, which jointly estimates 3D hand pose, object geometry, and contact forces. The key insight is that appearance, geometry, and forces constrain one another: geometry determines where contact can occur, while physics constrains the forces that explain observed motion and deformation. The proposed method jointly optimizes for rendering loss, penetration, deformation energy, force balance, and force validity terms. Experimental results show that our approach reconstructs HOI more accurately than state-of-the-art vision-based methods in tracking rigid and deformable objects from RGB-D videos. PB-HOI also reduces artifacts found in \"ground truth\" annotations in the widely used DexYCB HOI dataset.",
    "affiliations": [
     "University of Illinois Urbana-Champaign"
@@ -9896,7 +9896,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.37516v1",
+   "html_url": "https://arxiv.org/html/2612.37516v2",
    "abstract": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episodes drawn from 539 verified instances. Under a Practice → Freeze → Transfer protocol, six adaptive harnesses and a zero-shot baseline are evaluated across five targeted shifts in scene, object, task rule, instruction, and embodiment, plus a compositional split, under RGB-only observation and isolated verification. Our evaluations show that self-improvement transfers strongly on capable base models, where the best adaptive harness reaches 68.9% held-out success, but stalls on weaker ones. The leading harness also shifts across base models and under wall-clock time constraints. The project page and leaderboard are available at https://xwzhang221.github.io/RUA-Arena/.",
    "affiliations": [
     "The Hong Kong Polytechnic University",
@@ -10294,7 +10294,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.37032v1",
+   "html_url": "https://arxiv.org/html/2612.37032v2",
    "abstract": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
    "affiliations": [],
    "author_affiliations": null,
@@ -10475,7 +10475,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.36514v1",
+   "html_url": "https://arxiv.org/html/2612.36514v2",
    "abstract": "Intermediate representations offer a way to transfer the visual-semantic knowledge of pretrained vision-language models (VLMs) to robot manipulation by connecting task understanding with execution. We introduce HingeTrace, a hierarchical framework for articulated object manipulation that uses 3D part-keypoint trajectories as motion guidance. Focusing on hinged objects, the high-level predictor combines RGB observations, language instructions, initial keypoints, and point-cloud geometry to predict how the target part should move in 3D. These trajectories provide spatial guidance to a downstream execution policy. To extend motion prediction beyond visually simple simulation, we develop HingeForge, a Real-to-Sim pipeline that combines real scene photographs with controllable articulated assets, producing visually diverse observations and precise 3D motion labels without robot-action annotations. The predictor is jointly trained on simulation and these real-scene synthetic data. Experiments show that 3D trajectory supervision improves image-plane prediction accuracy over direct 2D prediction, while point-cloud input further improves 3D prediction in photographic scenes. HingeTrace also outperforms general-purpose VLM baselines in zero-shot tests with new backgrounds and asset appearances. In RLBench closed-loop manipulation, its predicted trajectories improve ACT success from 28.80% to 43.47%, demonstrating the value of learned 3D object-motion guidance for robot execution.",
    "affiliations": [
     "Zhejiang University",

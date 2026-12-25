@@ -215,7 +215,7 @@
    "authors": [
     "Ahmed Mujtaba",
     "Gleb Radchenko",
-    "March Masana",
+    "Marc Masana",
     "Radu Prodan"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
@@ -228,7 +228,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.37660v1",
+   "html_url": "https://arxiv.org/html/2612.37660v2",
    "abstract": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distribution-learning stage whose cost grows from linear to cubic with the number of samples, overloading resource-constrained edge platforms. We propose Fed-OOD, which applies post-hoc OOD detection to proxy data, removing the distribution-learning stage and reducing the filtering overhead by reusing each client's own outputs. Across model initialization regimes and extreme data and model heterogeneity, Fed-OOD achieves the highest performance in 14 of 20 settings compared to baseline methods, while on-device profiling on an NVIDIA Jetson AGX Orin shows Fed-OOD filtering consumes substantially fewer computational resources than density-ratio estimators. Overall, our results demonstrate that Fed-OOD is a lightweight framework suitable for edge platforms and maintains competitive distillation performance across heterogeneous edge environments.",
    "affiliations": [
     "Embedded System Division",
@@ -272,11 +272,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-23"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-23"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.37660",
@@ -1314,7 +1314,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.37345v1",
+   "html_url": "https://arxiv.org/html/2612.37345v2",
    "abstract": "We prove that every finite binary concept class of VC dimension d, star number s, and threshold dimension t has at most $(2+s+t)^{O(d)}$ concepts, and that the linear dependence on d in the exponent cannot be improved. These three parameters are tied to PAC, active, and online learning, respectively. On a domain of m points, both s and t are at most m, so we recover the polynomial growth in the Sauer-Shelah-Perles Lemma. However, our bound goes further by extending the lemma to infinite domains and giving improved bounds for classes with more structure. Our bound is equivalent to a Ramsey theorem for bipartite graphs of bounded VC dimension on one side, which sharpens the polynomial bound of Hons (2026). Moreover, by adapting our proof technique, we determine the Erd\\H{o}s-Hajnal exponent of graphs of VC dimension d to be Θ(1/d), improving the lower bounds of Nguyen et al. (2025) and Sun et al. (2026). For these graphs, we also obtain the optimal dependence on the VC dimension in polynomial versions of the theorems of Rödl and Nikiforov, both closely connected to the Erd\\H{o}s-Hajnal conjecture. Finally, our cardinality bound proves a conjecture of Balogh and Bollobás (2005) on unavoidable traces, improving the bound of Anstee and Lu (2014).",
    "affiliations": [],
    "author_affiliations": null,
@@ -3662,6 +3662,7 @@
    "title": "CR-PFN: In-Context Prediction of Cumulative Incidence under Competing Risks",
    "authors": [
     "Jiayi Cheng",
+    "Xiang Gao",
     "Chenqian Le",
     "Yunshu Wu",
     "Xupeng Chen",
@@ -3676,7 +3677,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.36398v1",
+   "html_url": "https://arxiv.org/html/2612.36398v2",
    "abstract": "When a subject can fail from one of several mutually exclusive causes, the quantity of interest is the cumulative incidence function (CIF) of each cause, but current competing-risk models are fitted to every dataset separately and are unreliable on small cohorts. We present CR-PFN, a prior-data fitted network that is trained on synthetic tasks only, reads the censored training rows of a new dataset as context, and returns coherent CIFs of two to six causes in one forward pass. It combines a synthetic prior that draws all cause-specific hazards of a task from one formula with shared structure between causes, an output that places time and cause on one probability simplex, and exact closed-form training targets. On 12 held-out datasets, CR-PFN lowers the integrated Brier score of cause-specific Cox regression by 3.2% (better on 10 of 12), and it is better than the single-event SurvivalPFN applied once per cause on all six metrics; the gain over Cox is concentrated on datasets with fewer than 1,600 training rows. On single-event survival, the task of SurvivalPFN and SurvPFN, CR-PFN has a lower integrated Brier score than these models on 39 and 38 of 44 datasets, and a 4.4M-parameter version, the size of SurvPFN, keeps this advantage.",
    "affiliations": [
     "New York University, New York, NY, USA",
@@ -3684,6 +3685,9 @@
     "NYU Langone Health, New York, NY, USA"
    ],
    "author_affiliations": [
+    [
+     0
+    ],
     [
      0
     ],
@@ -3714,11 +3718,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-23"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-23"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.36398",
@@ -5989,7 +5993,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35772v1",
+   "html_url": "https://arxiv.org/html/2612.35772v2",
    "abstract": "Looped language models (LMs) increase effective depth without increasing parameter count, but decoding latency and KV cache memory scale linearly with the number of loops. Speculative Decoding (SD) drafts tokens cheaply along the token dimension and verifies them in parallel using the target LM. Looped LMs, however, expose two axes of speculation, tokens and depth. We exploit this fact and propose 2DSD, a two-dimensional SD method designed for looped LMs. It combines block drafting at early-loop readouts with overlapping loop execution while preserving the model's greedy outputs and sampling distribution. To further improve throughput, we integrate last-loop KV cache sharing to reduce KV cache read traffic, applying lightweight self-distillation where needed to maintain model quality. Across different looped LMs, 2DSD achieves geometric mean throughput speedups of up to 7.6x for greedy decoding and 5.5x for sampling over native AR. 2DSD sustains speculation gains at long context and across hardware platforms, and reduces KV cache storage while preserving model quality. Overall, 2DSD solves two critical issues in looped LMs (KV cache memory and low throughput) and makes effective-depth scaling at a fixed parameter count practical for inference.",
    "affiliations": [
     "University of California, Berkeley",
@@ -6609,7 +6613,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35687v1",
+   "html_url": "https://arxiv.org/html/2612.35687v2",
    "abstract": "Machine learning workloads frequently encounter variable sequence lengths, batch sizes, and image resolutions. While PyTorch's torch.compile supports these dynamic shapes through symbolic dimensions, TorchInductor often generates more kernels than it does for equivalent static shapes, increasing memory traffic and kernel launch overhead. We traced these missed fusions and organized our fixes into a four-category taxonomy: equalities the compiler had already recorded but did not use, equalities that hold only for some inputs, operations that a shape fact proves trivial, and supporting infrastructure. For the first category, every fusion decision now goes through one check that consults the recorded shape facts. For the second, the scheduler guards the most profitable blocked fusion and keeps the unfused graph as a fallback. All 26 shape-proven rewrites reduced the number of Metal launches on an Apple M5, with speedups of up to 9.17×, and 23 of them also shortened compilation. On NVIDIA A40 and RTX PRO 6000 Blackwell GPUs, splitting a normalized tensor into attention heads ran 1.17–1.30× faster for a medium-sized input tensor, and up to 2.32× faster for a large input tensor size on Blackwell.",
    "affiliations": [
     "University of Michigan, Ann Arbor, Michigan, USA"
@@ -8085,7 +8089,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.37206v1",
+   "html_url": "https://arxiv.org/html/2612.37206v2",
    "abstract": "Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatch, non-convex latent geometry, or multi-branch scale asymmetries prevent a plan from making progress, replanning from nearly the same state minimizes the same cost and reproduces the failed actions, trapping the active controller in a closed-loop limit cycle we call a stall. We propose Execution-Conditioned Planning (ECP), a framework that turns an episode's own execution history into a corrective planning signal. ECP detects stalls by comparing recent latent movement with remaining goal distance. It remembers stalled states to discourage revisits without penalizing the goal, and temporarily increases the weight of unfinished proprioceptive goal components. Inspired by DART and ACT, we pair noisy, interaction-biased training data with sustained planning corrections at inference. ECP adds no learned parameters, acts entirely through the existing action optimizer, and applies to both frozen and online-adapted world models. On PushObj, success rises from 43.7% to 72.3% (+28.6 points) with a frozen ResNet world model, surpassing online-adapting AdaJEPA (69.4%). With AdaJEPA, success reaches 77.7%. On PushT, we achieve 63.7% mean success across six visual shifts, 7.4 points above the strongest baseline. ECP improves Maze navigation without regressions and reduces Rope Chamfer distance by 30.2% with DINO-WM.",
    "affiliations": [],
    "author_affiliations": null,
@@ -9641,11 +9645,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "49 pages, 6 figures, 12 tables",
+   "comments": "91 pages, 12 figures, 5 numbered tables. V2 adds theory and experiments on memory windows and model width, and extends the Pythia analysis to the full vocabulary",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.36575v1",
+   "html_url": "https://arxiv.org/html/2612.36575v2",
    "abstract": "Increasing token entropy is a common way to encourage exploration in on-policy RL, yet it does not guarantee more diverse rollouts. The reason is that local randomness is not global diversity: when effective memory is limited, next-token prediction becomes more uncertain (higher token entropy), but long-range correlations weaken. Without cross-token consistency, local lexical fluctuations average out over a sequence, making word frequencies more similar across responses. In a two-source Bernoulli mixture, we prove that response-level word-frequency variance can vanish even as excess cross-entropy per token approaches zero. Experiments on Pythia-160M and Pythia-410M confirm this effect: limiting context to 16 tokens raises mean next-token entropy on shared prefixes, yet reduces function-word frequency variance across free-generated rollouts -- with weaker cross-segment covariance accounting for 76% and 70% of the respective declines.",
    "affiliations": [
     "Independent Researcher"
@@ -12569,11 +12573,11 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "55 pages, 18 figures",
+   "comments": "50 pages, 13 figures",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.35787v1",
+   "html_url": "https://arxiv.org/html/2612.35787v2",
    "abstract": "Language models that carry out long tasks condition on their own earlier answers, mistakes included. When does a model repeat such a mistake? We insert errors into chat histories whose system prompt determines every correct answer, and measure the exact probability of the next answer in open-weight models of up to 72B parameters. In most models, the same wrong content is followed far more as an answer to the question than as a statement. After four identical wrong answers, Qwen2.5 and Gemma-3 models of 7B and larger repeat the error with probability near 0.9 or above, while the larger Llama models do not on lookup. The error drops when the same item is requested under a second name and, above 7B, when the history states the wrong content instead of answering with it. Order matters as well: a correct answer before the wrong ones lowers the error, but a correct user statement before wrong statements can raise it, from 0.010 to 0.91 in Qwen2.5-72B. On lookup, these models ignore a single wrong answer but follow two or three that agree, a threshold that depends more on the task than on size. Correcting or deleting the wrong answers removes most later errors, whereas a user's rejection does little against a repeated one. Commercial models also follow repeated errors, though the four largest do so only when the answer must be computed.",
    "affiliations": [
     "North Carolina State University, Raleigh, NC, USA",

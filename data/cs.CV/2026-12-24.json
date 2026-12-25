@@ -1524,7 +1524,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38220v1",
+   "html_url": "https://arxiv.org/html/2612.38220v2",
    "abstract": "With the rapid growth of online multimedia platforms and immersive media applications, Audio-Visual Quality Assessment (AVQA) has become increasingly important for optimizing user Quality of Experience (QoE). However, existing AVQA datasets are limited in content diversity and source coverage, while current AVQA methods often rely on pixel-based visual features with insufficient semantic representations. To address these limitations, we introduce XGC-AVQA, to our knowledge the first mixed-source AVQA dataset spanning Professionally Generated Content (PGC), User-Generated Content (UGC), and AI-Generated Content (AIGC). XGC-AVQA contains 85 source sequences and 1,020 distorted samples with audio, video, and overall quality annotations. We also establish systematic benchmarks using handcrafted and deep learning methods. Furthermore, we propose XGCAVNet, a semantic-prior-based AVQA model built upon pretrained CLIP and CLAP encoders. A lightweight perceptual residual calibration module supplements the pretrained semantic features with distortion-sensitive cues, while a two-stage optimization strategy learns stable quality mappings without updating the pretrained encoders. Experiments on XGC-AVQA and two existing AVQA datasets demonstrate state-of-the-art performance and strong cross-dataset generalization. The dataset and code will be made publicly available at https://github.com/Handvery/XGC-AVQA",
    "affiliations": [],
    "author_affiliations": null,
@@ -2682,11 +2682,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted at ICLR 2027",
+   "comments": null,
    "journal_ref": null,
-   "venue": "ICLR 2027",
+   "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38396v1",
+   "html_url": "https://arxiv.org/html/2612.38396v2",
    "abstract": "Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models in end-to-end autonomous driving. However, existing approaches mainly optimize a single policy, leaving the effect of different RL treatments on driving capabilities underexplored. Under structured driving rewards, we find that GRPO's variance-dependent scaling changes the relative optimization emphasis across rollout groups. Motivated by this, we introduce reward-variance-aware RL, which explores different treatments of variance-dependent scaling to induce complementary driving specializations. Specifically, http://Dr.GRPO removes standard-deviation normalization and yields a safety-oriented expert, while our Variance-Gated Scaling GRPO (VGS-GRPO) retains controlled variance-dependent scaling and produces a progress-oriented expert from the same base policy and RL data. Building on this finding, we propose Driving-OPD, a three-stage post training framework consisting of supervised fine-tuning (SFT), reward-variance-aware RL for complementary expert learning, and On-Policy Distillation (OPD) for expert integration. We use Win-Margin-Based Scenario Selection and Dual-Teacher Routing to improve multi-expert distillation by providing more effective expert-specific supervision. Without explicit Chain-of-Thought reasoning or additional planning modules, Driving-OPD directly generates trajectories autoregressively and achieves 92.8 PDMS on NAVSIM v1 and 91.4 EPDMS on NAVSIM v2, highlighting the strong post-training potential of autoregressive Driving VLAs.",
    "affiliations": [
     "Wuhan University",
@@ -3046,7 +3046,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38416v1",
+   "html_url": "https://arxiv.org/html/2612.38416v2",
    "abstract": "Personal assistants need compact visual memories that preserve fine detail for questions unknown at capture time. We introduce LongViM, a Visual Token Memory framework that exploits long-horizon temporal redundancy across hours and days to compress repetition without erasing changes. During online memory construction, a learned Rate Selector guides a learned variable-rate Tokenizer to preserve new evidence while compressing recurring content. At query time, a keyframe-conditioned Decoder combines compact tokens with historical references to recover detailed observations. We also introduce LongViMQA, comprising fine-grained visual questions spanning seven days of personal recordings. Across three benchmarks and two vision-language models, LongViM achieves 5000× compression relative to raw RGB video while retaining 85–99% of uncompressed-frame VQA accuracy. On LongViMQA, it delivers 43% higher VQA accuracy than the strongest evaluated SOTA at 2000× compression. At 8000×, it still outperforms the best 1000× baseline using only one-eighth the storage. These gains extend to retrieval-based QA, with a 37.9% accuracy improvement over SOTA methods at 8000× compression.",
    "affiliations": [
     "New York University",
@@ -4719,11 +4719,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "15 pages, 4 figures, 10 tables",
+   "comments": "Accepted at ICLR 2027. Code will be available at https://github.com/EMVision-NK/TRPQuant",
    "journal_ref": null,
-   "venue": null,
+   "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38659v1",
+   "html_url": "https://arxiv.org/html/2612.38659v2",
    "abstract": "High memory and computation costs prevent the practical edge deployment of vision-language models (VLMs). Post-training quantization (PTQ) offers a promising solution without expensive retraining. Given the visual and textual inputs in VLMs, existing methods typically adopt modality-level token partitioning and processing. However, they treat tokens uniformly within each modality, overlooking intra-modality activation distribution differences. This coarse-grained strategy leads to degraded accuracy and redundant computation under low-bit quantization. We propose TRPQuant, a new framework that addresses these limitations through Token Rearrangement and Channel Pruning, enabling fine-grained token grouping and computation reduction. Specifically, TRPQuant classifies tokens into Dense, Intermediate, and Sparse groups based on their activation patterns and applies tailored quantization strategies accordingly: dense tokens preserve full channels and go through the standard branch, sparse tokens are routed to the sparse branch with channel pruning to reduce computation, and intermediate tokens combine both mechanisms via dual-branch processing. Extensive experiments on mainstream VLMs demonstrate that TRPQuant achieves strong quantization accuracy. Notably, TRPQuant preserves 94.1% of FP16 performance under the challenging W3A3 setting (69.9 vs. 74.3) on Qwen2.5-VL-7B, pushing the frontier for ultra-low-bit quantization.",
    "affiliations": [
     "VCIP, College of Computer Science, Nankai University",
@@ -6686,7 +6686,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39190v1",
+   "html_url": "https://arxiv.org/html/2612.39190v2",
    "abstract": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large camera motions and frequent shot transitions. However, existing open-source methods primarily treat references as passive conditioning signals, making reference following unreliable. Explicitly supervising reference-to-generation correspondence for arbitrary objects remains difficult due to the lack of reliable and standardized identity measures. Our key insight is that human identity, characterized by highly discriminative facial features and supported by well-established recognition models, provides a reliable and measurable supervision signal for learning such correspondence. Building on this insight, we propose CineRef, a unified framework that leverages human identity supervision to establish and maintain strong reference-to-generation connections throughout the generated video. This supervision enables robust reference following for human subjects. More importantly, the learned reference-to-generation correspondence can generalize beyond human identities to non-human objects. Extensive experiments demonstrate that CineRef achieves superior identity preservation under diverse camera motions and frequent shot transitions, while also generalizing to non-human objects.",
    "affiliations": [
     "Tencent"
@@ -7734,7 +7734,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39466v1",
+   "html_url": null,
    "abstract": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budgets. Existing methods reduce this pressure through visual-token compression or key-value (KV) cache management, but they often fix what to retain at frame arrival, before considering earlier and later evidence together. Such early decisions can discard evidence needed by future questions, and later retrieval cannot recover it. To address this mismatch, we introduce StreamingReTAKE, a training-free framework for causal evidence budgeting that allocates visual-token and KV capacity over time. Visual-token capacity is directed toward informative frames to build a compact evidence pool, from which shared evidence is selected jointly after more frames arrive. Then retrieval combines evidence importance with question relevance to build the answer context. The framework bounds visual-history storage and answer contexts as the stream grows. Extensive experiments show that our proposed method achieves state-of-the-art accuracy of 75.52% and 81.80% on OVO-Bench Real-Time and StreamingBench Real-Time, respectively.",
    "affiliations": [
     "Harbin Institute of Technology, Shenzhen",
@@ -8695,7 +8695,7 @@
     "Youjia Zhang",
     "Sibo Wu",
     "Wending Zhou",
-    "Binbin Liu",
+    "Bingbing Liu",
     "Anpei Chen"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -8706,7 +8706,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39740v1",
+   "html_url": "https://arxiv.org/html/2612.39740v2",
    "abstract": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a shared instance representation for asset retrieval and layout estimation. It matches this representation with candidate references to select an asset, then uses the selected asset's canonical references to estimate its layout. Inference requires no per-scene optimization, and scene and asset features can be reused across queries. This reference-based design allows users to replace the asset library at inference time without fine-tuning the model. To train the model, we augment existing datasets with 6,961 curated textured assets and 100K constructed scene layouts. On ALBUM-Bench, our method improves exact-asset recognition over retrieval baselines and layout accuracy over generative and pose-estimation baselines. On Scan2CAD, given ground-truth point prompts and scene-specific CAD candidates, our model achieves 42.7% class-averaged and 48.4% instance-averaged alignment accuracy. Qualitative results on Replica, 3D-FRONT, and ScanNet++ further demonstrate generalization to unseen scenes and assets with user-provided libraries. Project page: https://gaohchen.github.io/ALBUM",
    "affiliations": [
     "Westlake University",
@@ -8753,11 +8753,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-24"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-24"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.39740",
@@ -8817,8 +8817,8 @@
     "The-Anh Nguyen",
     "Minh Nguyen-Dinh",
     "Phuong Nam Dang",
-    "Tri Pham",
-    "Hung Tran",
+    "Nguyen Viet Tri Pham",
+    "Hung Nguyen",
     "Bach Dao",
     "Tuyen P. Le",
     "Truong Nguyen",
@@ -8834,10 +8834,11 @@
    "journal_ref": "2026 IEEE-RAS 25th International Conference on Humanoid Robots",
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2608.12860v1",
+   "html_url": "https://arxiv.org/html/2608.12860v2",
    "abstract": "Vision-Language Navigation (VLN) for humanoid robots poses challenges existing benchmarks fail to address: bipedal locomotion imposes physical constraints absent from wheeled agents, humanoid morphologies vary across platforms, and egocentric observations are distorted by locomotion-induced camera dynamics. We present HumanoidVLN, a physics-grounded simulator and benchmark for VLN across diverse humanoid embodiments. Built on NVIDIA Isaac Sim, our platform supports an extensible set of humanoid configurations, demonstrated on four robots (Unitree G1, Unitree H1, Internal-A, Internal-B) spanning 10-12 lower-body DoF and heights from 1.17m to 1.80m, via a hierarchical control stack combining a reinforcement learning locomotion policy with interchangeable PD or MPC path trackers. New robots and VLN models integrate with minimal effort; we demonstrate compatibility with NaVILA, DualVLN, StreamVLN, and JanusVLN. Environments are drawn from artist-designed scenes and 3D Gaussian Splatting reconstructions, filtered for navigable areas exceeding 100 square meters. Instructions are generated by a dual generator-reviewer plus paraphraser multi-agent pipeline with human-in-the-loop verification, yielding 933 collision-aware reference episodes, each paired with one fine-grained instruction and three coarse-grained stylistic variants (formal, natural, casual). Across four models and four embodiments, JanusVLN achieves the highest mean success rate of 43.55% and nDTW of 48.38. In a 20-episode sim-to-real pilot with DualVLN and the Unitree G1, navigation errors correlate strongly (r=0.935), with a mean absolute difference of 0.68m and mean trajectory similarity of 0.782 (+/-0.188) nDTW. These results highlight the interaction between VLN models, controllers, and humanoid embodiments under physical execution. Code, benchmark, and data will be released upon acceptance at https://humanoid-vln.github.io/.",
    "affiliations": [
     "VinMotion, Inc., Vietnam",
+    "VinUniversity, Vietnam",
     "University of Southern California, USA"
    ],
    "author_affiliations": [
@@ -8869,17 +8870,20 @@
      0
     ],
     [
-     0
+     0,
+     1
     ],
     [
-     1
+     2
     ]
    ],
    "institutions": [
     "VinMotion Inc.",
+    "VinUniversity",
     "University of Southern California"
    ],
    "institution_ids": [
+    null,
     null,
     "03taz7m60"
    ],
@@ -8887,11 +8891,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-24"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-24"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2608.12860",
@@ -9930,6 +9934,7 @@
     "Haoran Qian",
     "Qin Zhao",
     "Zhihao Xie",
+    "Yujun Shen",
     "Zhipeng Zhang"
    ],
    "primary_subject": "Robotics (cs.RO)",
@@ -9941,7 +9946,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.39173v1",
+   "html_url": "https://arxiv.org/html/2612.39173v2",
    "abstract": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploited: the model learns to suppress hard-to-predict arm motion, which raises the reward while contradicting the given actions. Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides where to learn, by concentrating optimization on the outcome-determining early steps, and what to learn, by combining visual similarity with a motion reward and penalizing low-quality samples. On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves both mean and worst-of-four prediction quality and substantially reduces variance across seeds. Ablations show that each component contributes and that DreamTamer outperforms Flow-GRPO-fast with fewer training steps. Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7% (Ctrl-World) and 81.3% (PersistWorld) to 90.6%. All training and evaluation code and model checkpoints are publicly available at https://github.com/robbyant-research/DreamTamer.",
    "affiliations": [
     "SJTU",
@@ -9975,6 +9980,9 @@
      4
     ],
     [
+     1
+    ],
+    [
      0
     ]
    ],
@@ -9998,11 +10006,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-24"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-24"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.39173",

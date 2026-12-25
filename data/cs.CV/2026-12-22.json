@@ -1380,7 +1380,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35372v1",
+   "html_url": "https://arxiv.org/html/2612.35372v2",
    "abstract": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretrain dense synchronization across image regions. A query-based decoder then enables end-to-end speaker localization and speaking activity prediction. We further introduce MovieTalk, a 21.9-hour feature-film benchmark with frame-level annotations of on-screen speakers and off-screen speech. OmniSpeak outperforms multi-stage pipelines on all six localization benchmarks. A single model trained across datasets also matches or outperforms dataset-specific specialists on six of seven ASD benchmarks. Finally, a simple diarization pipeline built on OmniSpeak achieves the lowest or tied-lowest error on four of five audio-visual diarization benchmarks.",
    "affiliations": [
     "Visual Geometry Group, University of Oxford",
@@ -4569,7 +4569,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34622v1",
+   "html_url": "https://arxiv.org/html/2612.34622v2",
    "abstract": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The generator produces panoramas and high-resolution novel views to support the creation and exploration of expansive 3D scenes. The reconstructor produces geometrically accurate and visually faithful 3D representations, providing a spatial foundation for interaction and downstream simulation. The composer uses coding agents to edit and decompose reconstructed scenes and integrate mesh assets, preparing generated environments for downstream simulation and applications. This report presents the core capabilities of Hy-World 3 and showcases applications spanning 3D world generation, interactive exploration, and agent-assisted 3D editing. By connecting visual generation, reconstruction, and agent-driven composition, Hy-World 3 takes a step toward unified world models that enable people and agents to create, explore, and reshape 3D worlds.",
    "affiliations": [],
    "author_affiliations": null,
@@ -6089,7 +6089,7 @@
   {
    "arxiv_id": "2612.34448",
    "announced": "2026-12-22",
-   "title": "Progressive Gaussian Reconstruction of Long Driving Sequences with Feed-Forward Refinement",
+   "title": "SceneGrow: Progressive Feed-Forward Reconstruction of Temporally Consistent Driving Scenes",
    "authors": [
     "Haiyun Wei",
     "Jianan Fu",
@@ -6103,11 +6103,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "15 pages, 8 figures, 14 tables, including supplementary material",
+   "comments": "15 pages, 8 figures, 14 tables, including supplementary material. v2: Updated title only. Technical content and results are unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34448v1",
+   "html_url": null,
    "abstract": "Reconstructing long driving sequences requires a scene representation that remains coherent across temporal clips. Independent feed-forward predictions can disagree across clips, while scene-specific optimization is costly. We propose SceneGrow, combining progressive global Gaussian scene growth with multi-stage feed-forward refinement. Clip-level reconstructions are accumulated into a common static background and canonical dynamic instances, preserving existing spatial support while admitting newly observed content. A refiner then predicts bounded geometry and appearance updates from multi-view image features, rendering residuals, depth relationships, and photometric-gradient cues. Offline-optimized Gaussian attributes provide parameter-space supervision, complemented by image-space supervision. At inference, all network weights are frozen, and six feed-forward passes predict scene corrections. Experiments on driving sequences examine reconstruction fidelity and cross-clip continuity; qualitative Argoverse 2 results assess cross-dataset transfer.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11422,11 +11422,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.33287v1",
+   "html_url": "https://arxiv.org/html/2612.33287v2",
    "abstract": "Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language Models (MLLMs) possess strong reasoning capabilities, adapting them to WSVHD remains underexplored and is severely bottlenecked by sparse supervision and complex topic semantics. Conventional supervised fine-tuning (SFT) struggles under this signal scarcity, whereas semi-supervised approaches are constrained by static unlabeled datasets and laborious manual curation that stall rapid model iteration. To address this problem, we introduce a novel generative-adversarial post-training framework that drives MLLM performance improvement for WSVHD without human-curated unlabeled data. Rather than relying on isolated multiple instance learning, we introduce a generative model that co-evolves with the MLLM using an efficient video synthesis tool. Through parameter updates guided by Group Relative Policy Optimization (GRPO), the generative model moves beyond a static data generator and synthesizes realistic, topic-relevant training video clips to increase the MLLM's discriminative capability for WSVHD. Extensive experiments demonstrate that our co-evolutionary paradigm consistently outperforms standard supervised fine-tuning and classical semi-supervised learning, establishing new state-of-the-art performance for WSVHD across three public benchmarks. Code will be made publicly available.",
    "affiliations": [],
    "author_affiliations": null,
@@ -13852,7 +13852,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32937v1",
+   "html_url": "https://arxiv.org/html/2612.32937v2",
    "abstract": "Vision--language--action (VLA) policies can benefit from the fine-grained object-level and geometric information encoded by pretrained vision models. A key challenge is to retrieve information relevant to the current task and interaction from their dense, scene-wide representations. To address this challenge, we introduce TARGET-VLA, a vision--language--action (VLA) framework that integrates dense visual features into action prediction through task-guided retrieval. It adopts SAM3 to generate object and end-effector masks from text prompts. A mask-guided query transformer (MGQT) uses the masks to guide aggregation of SAM3 segmentation and DA3 depth features. Finally, an action expert combines the retrieved visual tokens with vision--language model (VLM) outputs to predict actions. Without robot-action pretraining, TARGET-VLA achieves an average task-chain length of 4.68 on CALVIN ABC→D and 88.8% success in zero-shot transfer from LIBERO to LIBERO-Plus. On three real-world manipulation tasks, it reaches 83.3% task-averaged success, compared with 70.6% for $π_{0.5}$. Ablation studies further show that the complete MGQT interface outperforms unguided query retrieval and the evaluated pooling and query interfaces with mask inputs.",
    "affiliations": [
     "Fudan University",
@@ -14788,7 +14788,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32816v1",
+   "html_url": "https://arxiv.org/html/2612.32816v2",
    "abstract": "Unified multimodal models (UMMs) increasingly support dense visual perception through image generation, an emerging setting that we refer to as Generative Visual Perception (GVP). While GVP tasks share a common generative interface, they require distinct visual transformations to produce task-specific outputs, motivating task-dependent specialization while preserving shared representations. Mixture-of-experts (MoE) provides a natural mechanism for introducing this conditional specialization through routed experts, but conventional MoE parameterization couples routing decisions with expert-level parameter ownership, requiring each expert to maintain an independent copy of its full transformation. Such coupling restricts parameter ownership to the expert level. We propose Mixture of Primitives (MoP), a fine-grained expert-sharing mechanism that decouples routing identity from parameter ownership by selectively sharing internal channel-group primitives across experts, enabling fine-grained parameter sharing while preserving route-specific transformations. We mainly validate MoP on Cheers, a pretrained UMM, forming Vision-Cheers, which achieves competitive performance with task-specific models while retaining image generation and multimodal understanding capabilities, and further validate MoP on Bagel for cross-architecture generality.",
    "affiliations": [
     "Institute of Automation, Chinese Academy of Sciences",
@@ -17129,8 +17129,8 @@
    "announced": "2026-12-22",
    "title": "When does sequence alignment still matter? Exact coarse-to-fine alignment of repeated vehicle drives, from HOG to foundation-model descriptors",
    "authors": [
-    "Saed Alqaraleh",
-    "A. H. Abdul Hafez"
+    "A. H. Abdul Hafez",
+    "Saed Alqaraleh"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
@@ -17141,7 +17141,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32570v1",
+   "html_url": "https://arxiv.org/html/2612.32570v2",
    "abstract": "Vehicles that repeat a route can localise a new drive by aligning it to a stored drive of that route. Foundation-model place-recognition descriptors now match single images across strong appearance change, raising the question of whether sequence alignment is still worth its cost. We revisit a minimum-cut formulation of this alignment, show that its energy is a chain, and minimise it exactly over the whole drive by dynamic programming at a coarse and a fine resolution. On a year of drives along one Toronto route (Boreas), we compare it with single-frame matching, SeqSLAM and a tuned exact path search under night, rain, snow and seasonal change, with four descriptors from HOG to MegaLoc. The weaker the descriptor, the more alignment matters. With HOG our alignment places 89% of frames within 25 m, against 80% for the path search and 42% for single frames, and 67% of night frames against 26%. Solving whole drives instead of overlapping windows adds 13 to 15 points at night with HOG and ResNet-101, because windows break the coarse alignment at their seams. MegaLoc matches 98% of single images, but only 87% and 93% on two night drives in falling snow on a second route, where both exact alignments reach at least 98%. In rain and seasonal change with weak descriptors, and with MixVPR in falling snow, the path search is as good or better. Aligning one drive takes 2-8 s on two CPU threads.",
    "affiliations": [
     "Department of Computer Science, College of Computer Sciences and Information Technology, King Faisal University, Al-Ahsa, 31982, Saudi Arabia",
@@ -17149,10 +17149,10 @@
    ],
    "author_affiliations": [
     [
-     1
+     0
     ],
     [
-     0
+     1
     ]
    ],
    "institutions": [
@@ -17167,11 +17167,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-22"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-22"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.32570",
@@ -20072,7 +20072,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32242v1",
+   "html_url": "https://arxiv.org/html/2612.32242v2",
    "abstract": "Degraded images are a pain point for many practical detection scenarios. Typical approaches require training a detector or a restorer for each degradation, with dedicated losses, and large amounts of labeled data. The extensive knowledge of generative priors can be employed to circumvent training, but current literature using generative models strays away from the prior through training and hallucination-reducing restrictions. We present Gentection, a generative framework for improved detection under degradation with little training and no labels. A lightweight adapter trained on a small set of clean and synthetically degraded pairs suffices to restore various degradations, and naturally supports additional modalities through conditioning. Gentection further leverages the model's noise as a signal for confidence: we restore each image several times, and objects the restorations agree on are far more likely to be real. This raises accuracy and suppresses hallucination. Experiments across synthetic haze with an infrared or depth reference, super-resolution and real haze show that Gentection outperforms state-of-the-art restoration and fusion methods trained on the same data even when including labels. In the medical domain, Gentection is demonstrated to bridge the gap between non-invasive and accurate imaging in breast lesion detection. Our code and trained adapters are available at: https://gentection.github.io",
    "affiliations": [
     "Hebrew University of Jerusalem",
@@ -24608,11 +24608,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted to AAAI 2027. 18 pages, 6 figures, 8 tables. Code: https://github.com/peacelwh/StateVLA",
+   "comments": "Accepted to AAAI 2027. 9 pages, 3 figures, 4 tables. Code: https://github.com/peacelwh/StateVLA",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.34336v1",
+   "html_url": "https://arxiv.org/html/2612.34336v2",
    "abstract": "Recent advances in Vision-Language-Action (VLA) models have enabled robotic agents to integrate multimodal understanding with precise action execution. However, existing 3D VLA models rarely preserve metric geometry throughout policy inference. Point clouds serve mainly to render multi-view images, after which reasoning proceeds over RGB tokens, leaving a geometry bottleneck between 3D perception and action prediction. We propose StateVLA, a geometry-grounded VLA model that bridges this gap with a persistent 3D state interface. From calibrated multi-view RGB-D observations, StateVLA lifts vision-language features onto a fused point cloud and enriches them with hierarchical geometric structure. Semantics therefore remain attached to their metric supports. Since task identity and scene geometry transform differently under camera and object motion, this state is factorized into camera-invariant task tokens and an SE(3)-equivariant geometric field, enabling robust task identification and transformation-consistent action grounding. A coarse-to-fine point-action decoder then grounds the target in the global metric workspace and refines the end-effector pose from waypoint-centered geometry. As a result, where to act and how to act follow from a single geometric representation rather than from image-plane projection. StateVLA establishes new state-of-the-art success rates across three benchmarks and real-robot deployment, improving robustness to viewpoint changes and generalization to unseen tasks. Code is available at https://github.com/peacelwh/StateVLA.",
    "affiliations": [],
    "author_affiliations": null,
@@ -27082,7 +27082,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.GR",
-   "html_url": "https://arxiv.org/html/2612.31513v1",
+   "html_url": "https://arxiv.org/html/2612.31513v2",
    "abstract": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation. It is capable of iteratively minimizing the incremental potential of implicit Euler, so numerical techniques such as penetration truncation can be interleaved with the learned iterations to achieve robust and penetration-free simulation. NeDO is built on a graph neural network that takes the simplest information, the current and previous gradients of the potential and the previous update, and outputs the vertex position update of one optimization step. NeDO is trained fully unsupervised, without a teacher solver or simulation data: the incremental potential itself is the training loss. Compared with traditional numerical solvers, NeDO reaches a residual two orders of magnitude lower than VBD and four orders lower than Newton in the same wall-clock time, and runs faster than real-time on a two-layer outfit with 45K triangles on a single commodity GPU. In our tests, NeDO is also far less sensitive than traditional solvers to high mesh resolution, stiffness ratio, and mass ratio, and is stable under extreme deformation. Unlike learned one-shot simulators, which cannot be iterated to convergence and accumulate hundreds to thousands of intersections per frame, NeDO completes the same sequences with zero intersections. Since every iterate is an ordinary optimization state, more iterations buy more accuracy: a small budget runs fast, and a sufficient budget reaches numerical convergence. With only around 110K parameters, NeDO is trained only on a small amount of single-layer garment data, and takes less than 2 hours on a single commodity GPU to converge. NeDO generalizes to multi-layer garments and diverse unseen scenarios, including new energy formulations, volumetric objects and robotic manipulation tasks, while remaining penetration-free.",
    "affiliations": [
     "Dalian University of Technology",
@@ -27111,7 +27111,7 @@
    ],
    "institution_ids": [
     "023hj5876",
-    null
+    "03jdj4y14"
    ],
    "extractor": 24,
    "provenance": {

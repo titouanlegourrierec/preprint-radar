@@ -283,11 +283,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "53 pages, 30 figures, 21 tables. Project website: https://lmsysdojo.github.io",
+   "comments": "62 pages, 31 figures, 31 tables. Project website: https://lmsysdojo.github.io",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.DC",
-   "html_url": "https://arxiv.org/html/2612.31405v1",
+   "html_url": "https://arxiv.org/html/2612.31405v2",
    "abstract": "Complex real-world computing systems are hard to optimize because their performance emerges from many interacting components and depends on the hardware and workloads they serve. We introduce LMSysDojo, a toolkit that reconstructs sealed, reproducible playgrounds from merged performance pull requests in vLLM and SGLang: agents optimize live GPU deployments, and each patch is scored against the human expert's fix on the same setup. On the held-out LMSysDojo-100 splits, a Claude Code agent using Opus 5 reaches 57-60% of the expert's gain. Since a patch's worth is known only after costly deployment and measurement, we propose gap analysis: an analyzer locates a bottleneck, proposes a mechanism, and predicts its gain before an implementer builds it. Parallel gap analysis samples many analyses but implements and measures only the best-predicted one; structured gap analysis makes each prediction an executable program over profiles, evidence, and assumptions; iterative gap analysis checks and refines predictions before selection. With ten parallel tracks, iterative gap analysis reaches 73-83% of the expert's gain, and with fifty it reaches 103.8% on the held-out post-cutoff split. The playgrounds also support analysis reinforcement learning (RL): training only the analyzer, with the implementer frozen because it barely affects the outcome, raises the share of rollouts that carry a learning signal from 0% for a whole-solver policy to 67%. For the remaining GPU contention and long, uneven rollouts, we build an elastic, asynchronous infrastructure with 4.7x the training throughput of a synchronous loop on the same nodes. The trained Qwen3.5-9B analyzer matches an untrained Qwen3.5-27B. Project website: https://lmsysdojo.github.io.",
    "affiliations": [
     "Dartmouth College",
@@ -1251,13 +1251,13 @@
   {
    "arxiv_id": "2612.35428",
    "announced": "2026-12-22",
-   "title": "Intellect-4",
+   "title": "INTELLECT-4: Technical Report",
    "authors": [
-    "Prime Intellect Team",
-    "Konstantin Ntounas",
+    "Prime Intellect",
+    "Konstantin Dunas",
     "Mika Senghaas",
     "Daniel Auras",
-    "Phi Nguyen",
+    "Xuan-Phi Nguyen",
     "Fares Obeid",
     "Garrett Goon",
     "Florian Brand",
@@ -1300,7 +1300,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35428v1",
+   "html_url": "https://arxiv.org/html/2612.35428v2",
    "abstract": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
    "affiliations": [],
    "author_affiliations": null,
@@ -1309,7 +1309,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-22"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.35428",
@@ -1868,7 +1868,28 @@
    "announced": "2026-12-22",
    "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
    "authors": [
-    "UniRL Team"
+    "UniRL Team",
+    "Haonan Wang",
+    "Linyu Wu",
+    "Jianghai Chen",
+    "Lewei Jin",
+    "Zhuoxin Zhou",
+    "Bowen Ping",
+    "Keming Wu",
+    "Yiheng Du",
+    "Zuhao Ding",
+    "Shengzhi Chen",
+    "Guangxin He",
+    "Rizhen Hu",
+    "Zhanchao Zhou",
+    "Xiangxin Zhou",
+    "Ruilin Gao",
+    "Xuefei Ning",
+    "Yongguang Lin",
+    "Jianwei Wen",
+    "Haitao Wu",
+    "Jiarui Yao",
+    "Tianyu Pang"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -1878,7 +1899,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35213v2",
+   "html_url": "https://arxiv.org/html/2612.35213v3",
    "abstract": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent--child lineage across stages for reward propagation and group-relative credit assignment; explicit stage contracts decouple model adapters from RL algorithms and training stacks for reuse across compatible architectures. Evaluating UniRL across language reasoning, image generation and editing, audio--video diffusion, and composed autoregressive-to-diffusion pipelines demonstrates three unified capabilities. First, under shared execution roles and stage contracts, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio--video models. Second, in composed prompt-rewrite-to-image RL behind a frozen rewriter, lineage-based root and rewrite credit groupings both substantially improve original-prompt preference over the base model and reproduce the group advantages of an explicit ID join without manual table joins. Finally, in distributed execution, reference transport eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, while microbatched scoring accelerates image-editing rollouts with remote vision--language judges. On native colocated diffusion benchmarks, UniRL further achieves 1.71× the throughput of VeRL-Omni.",
    "affiliations": [
     "Tencent Hunyuan",
@@ -1888,7 +1909,28 @@
     [
      0,
      1
-    ]
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "institutions": [
     "Tencent",
@@ -1902,11 +1944,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-22"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-22"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.35213",
@@ -2634,11 +2676,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "18 pages, 3 figures, 12 tables. Code and reproducibility materials at https://github.com/tf1991-06/ATG4LLM",
+   "comments": "21 pages, 4 figures, 14 tables. Code and reproducibility materials at https://github.com/tf1991-06/ATG4LLM",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34957v2",
+   "html_url": "https://arxiv.org/html/2612.34957v3",
    "abstract": "Can a forward-only weight update teach a language model to produce a short, structured answer while preserving its predictions on other text? We apply local contrastive Hebbian updates throughout the text blocks of four Qwen3.5 checkpoints from 0.8B to 9B, then fit a ridge regression in the final MLP. Inspired by arithmetic tensor geometry, we define a cost as the product of a Gram-matrix half-perimeter and a log participation ratio. At matched update norms, using the cost to select columns changes five-token exact matches on 872 SST-2 validation examples from 756 to 769 at 0.8B, 768 to 782 at 2B, 820 to 821 at 4B and 831 to 831 at 9B. Training counts match except for one answer at 9B. Much of the adaptation concerns response format. On 128 reviews the original 9B model already gave 121 correct sentences when we allowed leading blank lines and scored through the period. In a separate 0.8B experiment we held the columns fixed and used the cost to weight passages whose predictions we sought to preserve. At equal training accuracy and update norm, adding the half-perimeter to participation-based weights reduced mean next-token loss by 0.0016 nats per token across three corpora. SST-2 exact matches fell from 758 to 755. On a second sample of AG News and WikiText passages the same fitted weights reduced mean loss by 0.0008 nats per token. Both methods incurred higher loss than the original model. Neither evaluation established an improvement in the fraction of originally correct predictions retained after adaptation.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4556,7 +4598,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34421v1",
+   "html_url": "https://arxiv.org/html/2612.34421v2",
    "abstract": "In large language model (LLM) pre-training, model merging offers a horizon-free alternative to learning-rate decay without fixing the training length in advance, with most existing studies focusing on merging checkpoints trained on the same dataset. In practice, however, large-scale pre-training often trains multiple late-stage runs from a shared checkpoint with slightly different data mixtures, and typically only the best-performing run is selected while the remaining ones are discarded. In this paper, we show that these runs need not be discarded: merging checkpoints across nearby data mixtures gives a stronger base model. We call this method Mix Merge, a simple weight-averaging strategy that combines periodic checkpoints across runs with no extra training cost. On Ling-3.0-flash, a 124B Mixture-of-Experts (MoE) model, this approach beats single-run averaging even under the same total training tokens and improves further when combining complete runs; comparison with Ling-3.0-tiny (7.9B MoE) shows that these gains are much stronger at larger scale. Finally, we give a theoretical explanation of this gain from a local convex-optimization perspective.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5602,7 +5644,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34203v1",
+   "html_url": "https://arxiv.org/html/2612.34203v2",
    "abstract": "Cross-session variation in neural recordings remains a major challenge for reliable long-term motor decoding. For fully implantable brain-machine interfaces (iBMIs), such robustness must also be achieved under tight model size and computational budgets. Existing approaches address cross-session variation primarily from the neural side, through cross-session alignment or multi-session pretraining. Yet closed-loop motor tasks provide a complementary source of information: task geometry and decoded trajectory history retain consistent physical meanings even when neural statistics drift across sessions. We introduce the Behavior-Aware Task-State (BAT) Encoder, which organizes static task geometry and causal trajectory feedback into a compact trial-state representation while preserving task-space semantics. We then formulate continuous motor decoding as task-state-conditioned inference and instantiate it in Neural BAT, a lightweight autoregressive spiking decoder that uses the BAT state as a query to condition neural evidence and recursively updates this state with predicted positions, enabling causal inference. Neural BAT achieves the highest mean performance across all single-session benchmarks and leading held-out performance against alignment- and pretraining-based baselines with a favorable performance-parameter trade-off. As a transferable plug-in, the BAT Encoder improves held-out performance across all backbone-subject combinations and complements neural-data pretraining. These results establish causal task-state conditioning as a complementary pathway toward accurate, robust, and parameter-efficient long-term closed-loop motor decoding.",
    "affiliations": [],
    "author_affiliations": null,
@@ -5856,7 +5898,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34155v1",
+   "html_url": "https://arxiv.org/html/2612.34155v2",
    "abstract": "Two point clouds can be close in Wasserstein distance while the particles generating them move substantially farther. We ask how many particles resolve the velocity of the distribution when the particle identities have been erased. In a periodic Sobolev model we obtain matching minimax bounds for the normalized transport displacement with an unknown source density. The risk depends on the lag, signal amplitude and physical movement through a frequency sum. For order-one velocities, the necessary and sufficient consistency conditions are $Nh^2→∞$ for independent snapshots, Nh→∞ under a diffusive movement bound, and N→∞ under an order-h movement bound. A monotone inverse equation attains these rates using the difference of empirical measures. A restriction to convex residual maps with J supporting planes adds a sharp $J^{-2/d}$ term to squared field risk. We also give conditions for accelerated fitting across bursts, a two-lag temporal lower bound and a positive Euler correction for an integrated fast process. Equal first-order density expansions and equal covariances can coexist with different tail classes. Experiments compare fixed and resampled clouds, nonlinear inversion, two-dimensional diffusion, chemotaxis and a trading model with feedback. They exhibit both substantial savings from initialization and a reversal when the sequence of fits changes abruptly.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7037,11 +7079,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Accepted at ICLR 2027. 32 pages, 6 figures, 33 tables",
+   "comments": "The authors have identified errors in the current version of the manuscript that require correction. We therefore request withdrawal of this version for further revision and verification",
    "journal_ref": null,
-   "venue": "ICLR 2027",
+   "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.33863v1",
+   "html_url": null,
    "abstract": "Modern time-series forecasting models capture increasingly fine-grained historical dynamics, yet not every observed pattern should be extrapolated. Irregular changes may be transient disturbances or genuine regime shifts, while seemingly stable patterns may lose predictive relevance beyond the input window. We propose NEIN-TSF, a unified framework that regulates historical dynamics through forecasting consequence, historical support, and correction utility. Forecast-Damage Ranking Pretraining (FDRP) learns relative teacher-derived forecast damage from matched local counterfactuals, encouraging the backbone to capture predictive consequence rather than input-space deviation. Supported Predictive Evidence (SPE) combines historical retrieval, periodicity, local trends, and persistence to produce bounded, support-conditioned residual corrections. Horizon-Adaptive Evidence Utility (HAEU) calibrates correction strength across prediction positions, while Chronological Forward Utility Selection (CFUS) selects model states on chronologically later validation data. Experiments on fifteen real-world benchmarks across multiple horizons show consistent MSE and MAE improvements over strong recent baselines. Mechanism analyses further show stronger alignment between FDRP-predicted and teacher-derived damage than raw input deviation, positive support-benefit associations, and horizon- and time-dependent correction utility. Our code is publicly available at https://github.com/SIXLJH/NEIN-TSF.",
    "affiliations": [
     "School of Computer and Artificial Intelligence, Ludong University, Yantai 264025, China",
@@ -7067,6 +7109,7 @@
     "03rrkrc24"
    ],
    "extractor": 24,
+   "withdrawn": true,
    "provenance": {
     "affiliations": {
      "source": "html",
@@ -7526,7 +7569,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.33771v1",
+   "html_url": "https://arxiv.org/html/2612.33771v2",
    "abstract": "Cross-modal knowledge distillation trains a student in one modality using a teacher in another, but teacher accuracy alone does not determine whether distillation helps. Although mixing teacher outputs with labels can reduce the effect of noise in the training labels, teacher outputs may also introduce variation unexplained by the student's input and alter the student's bias. To characterize this trade-off, we derive an exact gain identity for students with a fixed linear solution map under squared loss. The gain over supervised training on labels alone is quadratic in the mixing weight, and we identify conditions under which six scalars determine the gain curve and optimal weight. We further prove that criteria which ignore the student's labels do not determine whether distillation is beneficial. We therefore develop a gain estimator that reuses the student's existing labeled data together with unlabeled pairs to decide whether and how much to distill, without additional labels or a validation sweep. Experiments on six real-world multi-modal datasets show that existing distillation methods can degrade student performance, whereas our gain-based rule reduces that degradation and, in our main policy comparison, improves on supervised training on average. Our code is available at https://github.com/dwjo/whether-to-distill.",
    "affiliations": [
     "Kyungpook National University",
@@ -11078,11 +11121,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "29 pages, 9 figures, 31 tables",
+   "comments": "29 pages, 9 figures, 31 tables. Revised section structure and wording. Experimental results unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32877v1",
+   "html_url": "https://arxiv.org/html/2612.32877v2",
    "abstract": "We develop FedCoCA, a federated active learning method that improves multi-label prediction at a fixed annotation budget when clients have small, heterogeneous labeled pools. To model label co-occurrence, FedCoCA pools statistics from clients' predicted label probabilities to construct a shared label conditional probability matrix (LCPM). Each entry estimates the probability of one label given another. The reverse probability can differ substantially. During training, each client aligns its local LCPM, estimated from its own model's predictions, with the shared LCPM to improve predictions using label relationships learned across clients. When selecting examples for annotation (acquisition), FedCoCA uses asymmetries in the shared LCPM to help balance the influence of frequent and rare labels, reducing duplicate draws when frequent labels tend to accompany rarer ones. At matched annotation budgets, FedCoCA improves round-averaged micro-F1 (pooling decisions across labels) by 1.5-4.7 percentage points over the strongest baseline on each of three text benchmarks. With FedCoCA training held fixed, its acquisition rule achieves the highest round-averaged mean average precision (mAP) among the tested rules on all three. On the RCV1 news benchmark, FedCoCA training improves round-averaged mAP over federated averaging under the same acquisition rule even without extra weight on positive labels.",
    "affiliations": [
     "Hosei University",
@@ -11207,11 +11250,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "13 pages, 5 figures, 7 tables",
+   "comments": "15 pages. v2: Syncs v0.1.1-v0.2.7 updates (ROCm Wave64 2.52x spill fix, 0 B GPU HostPolyakEMA, 3-seed A100 torchao head-to-head + v0.2.7 -2.18 GiB _mt_cache fix, Gemma-4-E2B 2-seed RLVR, Qwen3.5-4B, FLUX.1-schnell 11.89B, LeRobot PushT)",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32866v1",
+   "html_url": "https://arxiv.org/html/2612.32866v2",
    "abstract": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.10 B/p at 6.74B). Algebraic zero-division preconditioner-space Dyn4 SR with L1-cached codebooks and Philox-7 RNG achieves 0 mismatches over 100,000 elements and 0 register spills; dot-segment 2D-only Cautious masking protects untied lm_head layers. On RTX PRO 6000 Blackwell (SM120), opt.step() beats fused FP32 AdamW across 124M-3.48B (1.65x-2.68x) and torchao 4-bit by 4.73x-14.3x up to 6.74B (fused AdamW OOMs 96 GB); A100 SM80 reaches 1.43x (1.42B) and 1.44x (3.48B). In 24 GB VRAM, 3.48B runs in auto_bypass (17.80 GiB reserved; 14.29 GiB A100 / 14.52 GiB SM120 step-in-backward) and 6.74B runs via CPUOffloadZipSR plus step-in-backward (16.76 GiB alloc, 17.791 GiB reserved, 8.07 GB pinned host). A zero-confounder SM120 2x2 ablation isolates Cautious-2D gains of -0.0732 nat (124M) and -0.1259 nat (774M); ZipSR is 4.16x faster than torchao+Emb32 and 15.94x faster than nubank ZIP-SR at 774M. On RX 7800 XT ROCm 6.4, legacy v2 beats fused AdamW (1.365x/1.361x) while OSS v3.1 measures 0.779x/0.825x (Wave64 Philox-7). A single-seed Qwen2.5-1.5B RLVR check fits in 10.68 GiB reserved (0 nonfinite). Code: https://github.com/a2o-labs/zipsr-adamw",
    "affiliations": [
     "A2O Labs"
@@ -11339,7 +11382,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32857v1",
+   "html_url": "https://arxiv.org/html/2612.32857v2",
    "abstract": "Neural Probabilistic Circuits (NPCs) combine a neural attribute recognizer with a probabilistic circuit that models attributes and class labels jointly. The original NPC predictor averages the circuit's class conditional probabilities under the recognizer's attribute distribution. Evaluating this average by enumeration takes time exponential in the number of attributes. We propose generative inference, which averages the circuit's joint scores under the same attribute distribution and normalizes across classes. This approximates the original NPC predictor. We identify the resulting computation as a factorized soft-evidence query, which smooth and decomposable circuits can evaluate exactly in time linear in circuit size. One forward and one backward pass recover all class probabilities. The same differentiable computation supports training both the recognizer and circuit. We evaluate on six image benchmarks with 2 to 112 attribute groups, training and testing each method with its corresponding inference rule. On the four benchmarks where enumeration is feasible, our accuracy differs from enumerated NPC inference by at most 2.29 percentage points. On datasets with large attribute sets, such as CUB-200 and SUN, our method supports classification without enumeration and uses less circuit inference time than sampled discriminative inference.",
    "affiliations": [
     "University of Illinois Urbana-Champaign"
@@ -11564,7 +11607,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32833v1",
+   "html_url": "https://arxiv.org/html/2612.32833v2",
    "abstract": "Humans and animals continually learn new tasks and stimuli, but artificial neural networks often struggle to do so without disrupting prior knowledge. A successful continual learning (CL) approach must preserve what has already been learned while using its representational capacity efficiently enough to support future learning. Inspired by efficient coding in information theory and sensory neuroscience, which proposes that neural systems balance response diversity against metabolic cost, we introduce the Efficient Coding Regularizer (ECR), which penalizes response energy while encouraging diverse, high-effective-rank representations. We study ECR in increasingly complex CL problems. We consider domain-incremental learning, where labels remain fixed as the input distribution changes. On permuted MNIST, ECR improves both acquisition of new tasks and retention of previous ones, reduces the rate of task-learning collapse by up to 19.3 percentage points, requires approximately 26% fewer epochs per task, and maintains up to 4.5x the representation diversity (effective rank) of standard training. On CIFAR-100, ECR continues to preserve representational diversity in the corrupted setting but yields smaller and less consistent accuracy gains, and in class-incremental learning, it alone does not prevent forgetting. We therefore develop a nullspace-based approach that protects previous classifiers from destructive updates, providing a foundation on which ECR can act. Here, applying ECR to the task heads constrains their response scale and reduces global forgetting while keeping accuracy comparable. These results show that efficient-coding principles can preserve representational capacity and regulate network responses, with the clearest benefits in smaller networks and simpler tasks. In larger networks and more complex tasks, efficient coding works best when paired with explicit constraints.",
    "affiliations": [
     "Johns Hopkins University",
@@ -18363,7 +18406,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.35527v1",
+   "html_url": "https://arxiv.org/html/2612.35527v2",
    "abstract": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile, adjacent queries select largely overlapping tokens, and retrieving every other step matches per-step top-1 predictions on 99.4% of decoding steps. We introduce StrideKV, which retrieves KV entries once every s steps on a fixed schedule shared across the batch. Retrieval steps select entries using the current query, while intervening steps reuse the GPU-resident working set across all requests simultaneously, eliminating selection, CPU-to-GPU transfer, and synchronization stalls. Across four models on 128K RULER and LongBench v2, StrideKV (s=2) matches ShadowKV accuracy closely (within 0.60 points on average on RULER and 0.34 points on LongBench v2), while improving A100 decoding throughput by 34.4-66.0% over ShadowKV across 60K-244K contexts and outperforming same-backend adaptations of LServe, TokenSelect, RefreshKV, and FreeKV by 4.5-26.2x at 60K (B=48).",
    "affiliations": [
     "Peking University"
@@ -20752,7 +20795,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.34691v1",
+   "html_url": "https://arxiv.org/html/2612.34691v2",
    "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)—genome-wide nomination of novel clinical disease genes—and Perturbation-V2F (Medium)—coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
    "affiliations": [
     "Beijing Academy of Artificial Intelligence, Beijing, 100084, China",
@@ -20891,7 +20934,7 @@
    "title": "Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks",
    "authors": [
     "Reemt Hinrichs",
-    "Lando Jesse",
+    "Lando Rossol",
     "Alexander Lange",
     "Jörn Ostermann"
    ],
@@ -20904,7 +20947,7 @@
    "journal_ref": null,
    "venue": "ICPRAM 2027",
    "cross_list_from": "cs.SD",
-   "html_url": "https://arxiv.org/html/2612.34637v1",
+   "html_url": "https://arxiv.org/html/2612.34637v2",
    "abstract": "Guitar effects shape the sound of electric guitars and have played an important role in many genres of popular music. Automatically replicating such effects from reference audio could support creative music production. This work proposes hyper-networks for blind cloning of guitar effects from a reference guitar recording. The method extracts effect embeddings from a reference recording and uses them to steer neural audio-effect generators. The model components are trained jointly end-to-end without pretraining. The approach was tested with three guitar effects, namely Reverb, Delay and Distortion, and evaluated using several state-of-the-art metrics across multiple datasets as well as self-recorded guitar samples. Objective evaluations showed a superiority of hyper-conditioning over feature-wise linear modulation (FiLM). A listening test with 10 subjects showed no significant difference between the hyper-cloned guitar effects and the reference effects with a mean rating of 92.4 for the ground-truth reference effect, 91.9 for an effect-specific static neural generator, 90.3 for the hyper-conditioned and 87.5 for the FiLM-conditioned generator.",
    "affiliations": [
     "Institut für Informationsverarbeitung, Leibniz Universität Hannover, Hannover, Germany"
@@ -20933,11 +20976,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-23"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-23"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.34637",
@@ -22840,7 +22883,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.33985v1",
+   "html_url": "https://arxiv.org/html/2612.33985v2",
    "abstract": "We study three ways to improve reasoning with MiniCPM5-1B. First, we train two low-rank adapters on student-generated reasoning prefixes. One teacher learns from offline Claude traces, while the other reads HanReason traces in context. Combining the two updates raises single-pass accuracy from 24.32% to 30.44% on 588 Chinese MMLU-ProX-Lite questions and reduces mean thinking length from 959 to 713 tokens. Second, Tiny Giant rotates solver roles and weights completed traces by length and consistency. It reaches 36.90% accuracy, 3.40 percentage points above SiftSC, using 1.70 times as many thinking tokens. The evaluation questions also informed model selection. Third, Mosaic Decode combines learned and retrieved continuations in a tree. The project reports peak BF16 throughput of 319.79 tokens/s on an RTX 4060 Laptop GPU. We distinguish this peak from a controlled cache optimization that reproduced every output token on four prompts.",
    "affiliations": [],
    "author_affiliations": null,
@@ -24296,7 +24339,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.33486v1",
+   "html_url": "https://arxiv.org/html/2612.33486v2",
    "abstract": "Benchmark revisions can reverse pairwise rankings on fixed model outputs. We study custodian-held audits where a maintainer retains raw responses, discloses which models produced identical canonical parsed answers, and pays to regrade reviewed items. EquiCert archives anonymous equivalence partitions per ambiguous old-score group; under a shared deterministic grader, equalities tighten worst-case integer bounds on revised differences, including under item withdrawal. We prove a zero-false-positive one-bit normal form and fixed-subgroup unanimity optimality under mixture-i.i.d. priors (0.30-0.50 bits/item), while lossless packets encode full partitions in 311-1,564 B/suite (1,287 B MMLU-Redux; 1,564 B PlatinumBench, 28,479x below its 44.5 MB raw responses). At half budget ($\\lceil 0.5n \\rceil$ rows/task), frozen pack_width certifies 82/94 reversals on MMLU-Redux and 43/104 on PlatinumBench vs. 72.7/29.0 for 26 external baselines, matched by zero-tuning EquiCert-Simple (80.0/94, 43.2/104, 10 seeds). On PlatinumBench, even an omniscient Scores-only auditor choosing a separate half-budget list per pair certifies at most 28/104 ($B^*=26$ shared); reaching 43 saves 23.2% rows vs. Scores online (>=8.4% allocated quota vs. oracle) and cuts judge calls by 88.9-92.4% via deduplication (+13.0-14.3 leads at equal unique calls). Across six archival positive panels (526 reversals) and pre-registered 49-model relation extraction (TACREV/Re-TACRED; 19 strict reversals, 13.5% withdrawals), pack_width and Simple reach 13W/18T/0L and 12W/19T/0L vs. QBC entropy at 50% across 31 positive tasks/panels (winning 6.0-7.0 vs. 0.0-0.3 at 25% on Re-TACRED-dev, where Scores-only's oracle stays 0/19 through 75%), while WANLI, logic, open-generation, and multi-rater audits map scope boundaries. Code and anonymized boards are available at https://github.com/Pukcuas/EquiCert.",
    "affiliations": [
     "University of Science and Technology of China (USTC)",
@@ -24734,11 +24777,11 @@
     "Machine Learning (cs.LG)",
     "Computational Physics (physics.comp-ph)"
    ],
-   "comments": "35 pages (including Supplementary Information), 5 figures (3 main, 2 supplementary), 11 tables (3 main, 8 supplementary)",
+   "comments": "34 pages, 4 main figures, 2 supplementary figures. v2: Added stage-wise bottleneck attribution, conditional flow-matching lattice head (StageCrystal-Flow), zero-retraining coordinate SWA, multi-scale perturbation, and updated Materials Project (2026.09.28) novelty verification. Code: https://github.com/Ky0Price/StageCrystal",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cond-mat.mtrl-sci",
-   "html_url": "https://arxiv.org/html/2612.33361v1",
+   "html_url": "https://arxiv.org/html/2612.33361v2",
    "abstract": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework that decouples crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules, using feature-wise linear modulation (FiLM) and cross-attention to unify crystal structure prediction and bandgap-guided design. Given composition alone, StageCrystal (about 65 M parameters, under one-third the size of 200 M-scale autoregressive baselines) exceeds an 80% match rate across 20 candidates on MP-20, outperforming 200 M-scale counterparts. For 3.0 eV wide-bandgap discovery, StageCrystal (about 42 M parameters) achieves a 6.3% overall yield of stability-, novelty-, and first-principles-verified target candidates. Ablations confirm that lattice FiLM conditioning and coordinate cross-attention drive these gains, establishing dependency-aware modular decoupling as a compact paradigm for crystal generation.",
    "affiliations": [
     "National Laboratory of Solid State Microstructures, School of Physics and Collaborative Innovation Center of Advanced Microstructures, Nanjing University, Nanjing 210093, China"
@@ -25036,11 +25079,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.33287v1",
+   "html_url": "https://arxiv.org/html/2612.33287v2",
    "abstract": "Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language Models (MLLMs) possess strong reasoning capabilities, adapting them to WSVHD remains underexplored and is severely bottlenecked by sparse supervision and complex topic semantics. Conventional supervised fine-tuning (SFT) struggles under this signal scarcity, whereas semi-supervised approaches are constrained by static unlabeled datasets and laborious manual curation that stall rapid model iteration. To address this problem, we introduce a novel generative-adversarial post-training framework that drives MLLM performance improvement for WSVHD without human-curated unlabeled data. Rather than relying on isolated multiple instance learning, we introduce a generative model that co-evolves with the MLLM using an efficient video synthesis tool. Through parameter updates guided by Group Relative Policy Optimization (GRPO), the generative model moves beyond a static data generator and synthesizes realistic, topic-relevant training video clips to increase the MLLM's discriminative capability for WSVHD. Extensive experiments demonstrate that our co-evolutionary paradigm consistently outperforms standard supervised fine-tuning and classical semi-supervised learning, establishing new state-of-the-art performance for WSVHD across three public benchmarks. Code will be made publicly available.",
    "affiliations": [],
    "author_affiliations": null,
@@ -25449,7 +25492,7 @@
    "title": "Transformers Are Hard for Machines, Not Only for Circuits",
    "authors": [
     "Yaohui Lin",
-    "Dimitrios Myrsiotis"
+    "Dimitrios Myrisiotis"
    ],
    "primary_subject": "Computational Complexity (cs.CC)",
    "subjects": [
@@ -25457,20 +25500,34 @@
     "Machine Learning (cs.LG)",
     "Machine Learning (stat.ML)"
    ],
-   "comments": null,
+   "comments": "This work has been accepted to ICLR 2027",
    "journal_ref": null,
-   "venue": null,
+   "venue": "ICLR 2027",
    "cross_list_from": "cs.CC",
-   "html_url": "https://arxiv.org/html/2612.33089v1",
+   "html_url": "https://arxiv.org/html/2612.33089v3",
    "abstract": "Saha, Xu, Ye, and Yu construct a transformer that no extended arithmetic circuit computes in fewer than $LH ·N^{ω- o(1)} - O(LH ·N^2)$ gates when ω> 2, and ask whether the bound survives in the Word-RAM model, whose algorithms branch on the values they compute. We prove one theorem, and a corollary answers their question for the numerically-branched algorithms defined next, with time lower bound $LH·N^{ω-o(1)}$ for all ω≥2. Call a Word-RAM algorithm numerically-branched if its operations on real cells come from ${+, -, ×, /, \\exp, \\ln}$ and a real value reaches word memory only in two ways. One is a comparison; the other is a read of its bits by a function whose level sets are countable unions of intervals. Rectified activations, argmax, threshold masking, and top-k retrieval are all computed by numerically-branched algorithms. The theorem: if every extended arithmetic circuit agreeing with a function f on some nonempty open subset of a region has size at least s, then every numerically-branched algorithm computing f on the whole region takes time at least s. Every circuit lower bound whose reduction reads only local information therefore transfers. There is no hypothesis on f, because the proof works with the algorithm's own trace. On a region where every comparison and every bit-read has a fixed outcome, that trace is a fixed circuit, and the region is built by nested shrinking rather than by a genericity assumption. The theorem has four consequences, for the transformer of Saha et al., its sigmoid and gated-linear-unit variants, rectified-linear-unit variants on an open piece where every rectifier is active and the perceptron is the identity, and N ×N real matrix multiplication.",
-   "affiliations": [],
+   "affiliations": [
+    "South China Normal University",
+    "Great Bay University"
+   ],
    "author_affiliations": null,
-   "institutions": null,
+   "institutions": [
+    "South China Normal University",
+    "Great Bay University"
+   ],
+   "institution_ids": [
+    "01kq0pv72",
+    "01hdgge16"
+   ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-23"
+     "at": "2026-12-25"
+    },
+    "institutions": {
+     "source": "ror",
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.33089",
@@ -31247,7 +31304,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.GR",
-   "html_url": "https://arxiv.org/html/2612.31513v1",
+   "html_url": "https://arxiv.org/html/2612.31513v2",
    "abstract": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation. It is capable of iteratively minimizing the incremental potential of implicit Euler, so numerical techniques such as penetration truncation can be interleaved with the learned iterations to achieve robust and penetration-free simulation. NeDO is built on a graph neural network that takes the simplest information, the current and previous gradients of the potential and the previous update, and outputs the vertex position update of one optimization step. NeDO is trained fully unsupervised, without a teacher solver or simulation data: the incremental potential itself is the training loss. Compared with traditional numerical solvers, NeDO reaches a residual two orders of magnitude lower than VBD and four orders lower than Newton in the same wall-clock time, and runs faster than real-time on a two-layer outfit with 45K triangles on a single commodity GPU. In our tests, NeDO is also far less sensitive than traditional solvers to high mesh resolution, stiffness ratio, and mass ratio, and is stable under extreme deformation. Unlike learned one-shot simulators, which cannot be iterated to convergence and accumulate hundreds to thousands of intersections per frame, NeDO completes the same sequences with zero intersections. Since every iterate is an ordinary optimization state, more iterations buy more accuracy: a small budget runs fast, and a sufficient budget reaches numerical convergence. With only around 110K parameters, NeDO is trained only on a small amount of single-layer garment data, and takes less than 2 hours on a single commodity GPU to converge. NeDO generalizes to multi-layer garments and diverse unseen scenarios, including new energy formulations, volumetric objects and robotic manipulation tasks, while remaining penetration-free.",
    "affiliations": [
     "Dalian University of Technology",

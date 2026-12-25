@@ -74,14 +74,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27970v1",
    "abstract": "Attention-deficit/hyperactivity disorder is a neurodevelopmental condition that can affect attention, activity and impulse control. Electroencephalography (EEG) records brain activity as children and adolescents perform cognitive tasks. However, comparing features derived from these recordings requires consistent signal preparation, shared analysis windows and documented quality decisions. We curated 669 existing BALLADEER recordings from 156 participants across five task conditions so that researchers can compare seven EEG feature families on the same time intervals for each participant and task. The dataset links continuous signals to precomputed measurements from 115 feature definitions or templates and records the quality decisions made for each recording. Analyses must still account for repeated measurements within participants, residual artefacts and differences between acquisition systems. Technical validation covered signal integrity, numerical checks on feature estimators and completeness of the released files. In every task, the median proportion of recording time retained after preprocessing was 100%. To illustrate reuse, we report saved participant-held-out evaluations comparing XGBoost using all seven families on eight-second windows with a predictor based only on recruitment-group prevalence in the training fold. Recruitment-group discrimination was stronger in Robots than in the three Slackline conditions. These descriptive results from overlapping cohorts do not establish diagnostic validity. The dataset, curation software and aggregate results for the predictive example are publicly available.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Alicante",
+    "University College Dublin"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Alicante",
+    "University College Dublin"
+   ],
+   "institution_ids": [
+    "05t8bcz72",
+    "05m7pjf47"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-25"
+     "source": "openalex",
+     "at": "2026-12-25"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27970",
@@ -106,14 +135,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27962v1",
    "abstract": "Machine learning has largely kept separate the choice of architecture and the process of training. A classic Transformer, for instance, trains a fixed set of attention and MLP sublayers at every layer, in the same order, and optimizes the weights within. This uniformity is a convention rather than a principled design choice, and it is likely suboptimal: the best architecture for a given task may be smaller, more efficient, and far from uniform. We believe that, ideally, training itself should shape the model's topology. To this end, we introduce Model Carving, which learns both a Transformer's weights and its architecture in a single run. By applying learnable, scalar gates to each sublayer, we allow the training loss to remove the model's own components during training -- freeing a smaller heterogeneous network inside. We evaluate Model Carving by pre-training standard Transformers from 140M to 2.7B parameters and looped Transformers from 140M to 1.3B. At equal training compute, carved models reach a lower validation loss than dense models trained with up to 1.7 times more compute. Furthermore, carved models also outperform size-matched models produced by pruning or distillation, suggesting that the best way to obtain small models for edge devices is to carve them during training, not to compress a large one afterwards. This advantage both grows with scale and carries over to downstream tasks such as few-shot evaluation and generation. Because the removed sublayers no longer run, carved models also cost up to 34% fewer FLOPs per token and decode up to 1.6 times faster without cost in quality. Our results show that architecture, like weights, should be learned and not fixed in advance, and that inside every large transformer is a smaller, faster, stronger one waiting to be carved out.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harvard University",
+    "New York University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Harvard University",
+    "New York University"
+   ],
+   "institution_ids": [
+    "03vek6s52",
+    "0190ak572"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-25"
+     "source": "openalex",
+     "at": "2026-12-25"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27962",
@@ -191,7 +240,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "openalex",
@@ -738,17 +787,68 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Local-update methods offer a communication-efficient alternative to Distributed Data Parallelism (DDP), but introduce additional hyperparameters that require costly tuning. For DDP, zero-shot hyperparameter transfer reduces this cost by reusing settings tuned on smaller models, but its applicability to local-update training remains unclear. We propose DistP, a theoretical framework extending existing transfer rules from DDP to local-update training with varying worker counts, local steps, and outer optimizers. With averaging as the outer optimizer, DistP supports learning-rate transfer across width and depth while improving model quality. The tuned inner learning rate also directly transfers across synchronization intervals, but follows two regimes when increasing the global batch size: square-root learning-rate scaling for larger local batches and a fixed reference rate for additional workers. We then generalize width and depth transfer to other outer optimizers, enabling stable scaling with Adam. However, with momentum in the outer optimizer, changing batch size or local steps can require inner--outer learning-rate tuning, consistent with prior work. In language-modeling experiments at 823M parameters, DistP reduces validation loss by 8.1% and improves mean downstream accuracy by 10% relative to baselines without retuning at the larger scale. Fitted scaling laws suggest that this advantage grows with the compute budget, reinforcing the benefits of DistP for communication-efficient training.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Cambridge",
+    "Centre National de la Recherche Scientifique",
+    "Institut national de recherche en sciences et technologies du numérique",
+    "Zuse Institute Berlin",
+    "Université Paris Sciences et Lettres",
+    "École Normale Supérieure - PSL"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Cambridge",
+    "Centre National de la Recherche Scientifique",
+    "Institut national de recherche en sciences et technologies du numérique",
+    "Zuse Institute Berlin",
+    "Université Paris Sciences et Lettres",
+    "École Normale Supérieure - PSL"
+   ],
+   "institution_ids": [
+    "013meh722",
+    "02feahw73",
+    "02kvxyf05",
+    "02eva5865",
+    "013cjyk83",
+    "05a0dhs15"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27808",
@@ -779,14 +879,60 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27759v1",
    "abstract": "Mixture-of-Experts (MoE) architectures offer high computational efficiency, but storing all experts requires substantial memory and limits deployment on resource-constrained hardware. Most retraining-free MoE compression methods commit to either pruning or merging experts, often with a uniform compression ratio across layers. We introduce DPMA (Differentiable Prune Merge Absorb), which jointly learns compression operations and layer-wise expert allocation through gradient descent under a global expert budget. Separate learnable coefficients allow DPMA to prune experts, merge their parameters, and absorb their routing contributions by forwarding routing weights to retained experts. These coefficients and expert assignments are optimised to match the original model's outputs on calibration data while its weights remain frozen. Across four MoE models, eight multiple-choice benchmarks, and five compression ratios, DPMA achieves the highest accuracy averaged over benchmarks and compression ratios on each model among the evaluated methods. At 75% expert reduction, it outperforms the strongest baseline on every model, with gains of up to 6.7 percentage points.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of the Basque Country",
+    "University of Cambridge",
+    "Ikerlan"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of the Basque Country",
+    "University of Cambridge",
+    "Ikerlan"
+   ],
+   "institution_ids": [
+    "000xsnr85",
+    "013meh722",
+    "03hp1m080"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-25"
+     "source": "openalex",
+     "at": "2026-12-25"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27759",
@@ -810,17 +956,31 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Personalized amplification gains for hearing aids have been shown to be preferred over prescriptive gains. Since the preferred settings can vary depending on the background audio environment, this paper presents a switching mechanism or system that automatically selects personalized gains for a current background audio environment. To prevent foreground speech from interfering with background environment analysis, a one-class voice activity detector is designed to identify speech activity from speech mixed with noise. A consistency check is conducted to enable distinguishing foreground speech from background speech, preserving babble as a background environment of interest because hearing aid users often struggle to understand speech in background babble. Sound segments without foreground speech are then analyzed by an online discovery method combining Bayesian change-point detection with a memory of previously encountered environments. This discovery method detects changes, recognizes returning environments, and discovers new ones without a predefined number of environments. Experimental results show that three-seed mean macro-averaged F1 scores of 85.53%-91.98% across eight speech/background-corpus pairs covering 36 background noise types were achieved. Furthermore, the discovery method achieved adjusted Rand indices of 0.91 and 0.96 on two families of test streams. In the same-recording-return condition of audio streams combining speech with four background audio environments often encountered by hearing aid users, the switching mechanism selected the correct personalized gain profile after 105 environment changes, recalled the stored gain profile at every return, and made no switches to an incorrect gain profile.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Texas at Dallas"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Texas at Dallas"
+   ],
+   "institution_ids": [
+    "049emcs32"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27726",
@@ -845,14 +1005,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27722v1",
    "abstract": "Scientific discourse depends on argumentative reasoning: identifying claims, evaluating evidence, and constructing coherent responses. While recent advances in reasoning-capable language models have demonstrated strong performance on mathematical, coding, and logical benchmarks, their ability to engage in scientific argumentation remains unclear. We present the first systematic evaluation of language models across seven tasks spanning argument mining, rebuttal generation, and discourse-level reasoning using research papers, peer reviews, and grant proposals. Our study reveals that even frontier models with strong general reasoning skills struggle with domain-specific argumentative tasks, highlighting a fundamental capability gap. To address this, we introduce a training framework that explicitly scaffolds the argumentative reasoning process in language models, substantially improving their competence in scientific discourse. The resulting compact models approach or exceed the performance of much larger proprietary systems and generalize to unseen conversational settings, demonstrating reasoning transfer beyond task-specific supervision. These findings underscore that effective scientific argumentation is not an emergent property of scale, but requires explicit reasoning-aware training, and they point toward practical pathways for building AI systems that can contribute meaningfully to scientific discourse.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Amazon",
+    "Imperial College London"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Amazon",
+    "Imperial College London"
+   ],
+   "institution_ids": [
+    "04mv4n011",
+    "041kmwe10"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-25"
+     "source": "openalex",
+     "at": "2026-12-25"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27722",
@@ -1293,14 +1473,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27618v1",
    "abstract": "There has been significant recent interest in understanding the behaviour of LLM agents from the perspective of human preferences or corpus statistics. In this paper we propose agent states as intermediate variables through which post-training can be measured and predicted. From a statistical physics perspective, we study the emergence of a global potential which governs the transition of state in LLM agent reasoning. We introduce a partition function to model the ideal KL-regularised transition distribution and track potential structure, mean reward and state entropy. We demonstrate our approach in two Qwen3.5-9B tasks: safety-test selection and physics-reasoning auditing. We observe that the potential structure strengthens during post-training as predicted from our framework, while joint changes in reward and state entropy provide consistency evidence. States thus provide a quantitative description of how post-training organises agent behaviour.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University"
+   ],
+   "institution_ids": [
+    "02v51f717"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-25"
+     "source": "openalex",
+     "at": "2026-12-25"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27618",
@@ -1324,14 +1521,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27610v1",
    "abstract": "Predictive coding networks perform credit assignment through an energy minimization process. Despite their ability to train models with arbitrary network topologies, they have mostly been used to train feedforward architectures to match the performance of backpropagation. However, they fail to do so when the models become too deep, because error signals become unstable or vanish as they travel through many layers. We address this limitation with circular networks, which get their depth directly from the energy minimization, rather than from stacking layers. Formally, we prove that convergence to an equilibrium of the energy functional of a circular predictive coding network approximates the fixed-point iteration process of a deep equilibrium model, showing that circularity alone suffices to unlock effective depth. Empirically, we show that circular models (i) outperform other predictive coding models of the same size on image classification tasks, matching the accuracy of state-of-the-art predictive coding ResNets and VGG networks despite having substantially fewer parameters; (ii) solve constraint satisfaction problems that require many steps of iterative reasoning, a task not feasible with feedforward models at all, reaching 99.3% test accuracy on Sudoku-hard via nested energy minimization loops; and (iii) scale to autoregressive language modeling by training a circular transformer on TinyStories and WikiText-103, before out of reach for predictive coding models. These results have direct implications for physical neural networks, where computational depth can be traded for recursion on a fixed-size circuit.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "TU Wien"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "TU Wien"
+   ],
+   "institution_ids": [
+    "04d836q62"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-25"
+     "source": "openalex",
+     "at": "2026-12-25"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27610",
@@ -1582,7 +1796,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27572",
@@ -2779,14 +2993,28 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.27218v1",
    "abstract": "This paper studies time-varying nonconvex composite optimization, where decisions are made sequentially and classical value-based regret notions are generally ill-posed. We introduce a stationarity-based performance framework defined through local regret measures built from first-order optimality conditions, and identify minimal structural requirements under which such measures constitute sound performance criteria. This abstraction encompasses canonical optimality measures, including the proximal-gradient residual, and collapses to classical dynamic regret in convex settings. We then focus on the proximal-gradient residual as a concrete and algorithmically meaningful instantiation for general composite problems. In convex problems, we show that the resulting local regret is equivalent to standard dynamic regret. In nonconvex settings, we establish that sublinear stationarity-based regret is unattainable without temporal regularity, and introduce a gradient-variation budget that captures this necessity. Under this model, we analyze online proximal-gradient methods and prove sublinear regret guarantees in both nested multi-call and fully incremental single-call oracle regimes, highlighting the tradeoff between per-round computational effort and achievable performance. Finally, we demonstrate how the proposed framework extends to nonconvex multiplayer games by interpreting equilibrium-seeking dynamics through stationarity-based regret, and corroborate the theoretical findings with numerical experiments.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Technion – Israel Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Technion – Israel Institute of Technology"
+   ],
+   "institution_ids": [
+    "03qryx823"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-25"
+     "source": "openalex",
+     "at": "2026-12-25"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27218",
@@ -2824,7 +3052,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27206",
@@ -3585,17 +3813,28 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "The Query-derived Erase Direction (QED) augments a rank-one linear attention update with a key-orthogonal query component. Under scalar decay, this correction leaves the eigenvalues of each homogeneous state transition unchanged, while the propagation of an initial perturbation depends on the ordered product of these transitions. We construct a periodic token sequence with fixed key and query projections for which every one-step spectral radius is below one but the spectral radius of the period product exceeds one. The same construction yields a sufficient condition for mean-square growth under independent uniform token sampling. For rank-one erasure with channel-wise decay, we derive a necessary and sufficient spectral-norm test for one-step nonexpansiveness that can be evaluated in O(d) time. The test agrees with direct singular value decomposition on all 1,800 operators evaluated. In a counterfactual replay of a selected head of Qwen3.5-0.8B-Base, the terminal gain on a 4,096-token repeated-text sequence increased from 0.99938 to 1.3977 with the feature and checkpoint gate trajectories held fixed.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Ningxia University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Ningxia University"
+   ],
+   "institution_ids": [
+    "04j7b2v61"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27109",
@@ -3791,7 +4030,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27084",
@@ -6516,17 +6755,40 @@
    "cross_list_from": "cs.AI",
    "html_url": null,
    "abstract": "Spiking Neural Networks (SNNs), widely regarded as the third generation of neural networks, represent a promising neuromorphic computing paradigm with the potential to reduce the energy footprint of Artificial Intelligence (AI). Their en-ergy efficiency makes SNNs particularly attractive for resource-constrained Edge AI devices, motivating growing research interest in Federated Learning (FL) with SNNs. Despite these advantages, integrating SNNs into existing FL systems remains challenging, as replacing all conventional Artificial Neural Network (ANN) devices with SNN-based alternatives is impractical. Instead, we envision a gradual transition toward neuromorphic Edge AI, where ANN and SNN devices coexist and collaboratively participate in FL. To facilitate this transition, we propose Hybrid Neuromorphic Federated Learning (HNFL), a framework that enables joint training of heterogeneous ANN and SNN devices within an FL environment. Through experiments on CIFAR-10 using both VGG9 and ResNet architectures, we demonstrate the mutual benefits of collaborative ANN-SNN training. Specifically, HNFL achieves an average improvement of 16.85% when incorporating SNN devices into ANN-based FL and 8.02% when incorporating ANN devices into SNN-based FL. Furthermore, HNFL produces sparser spiking activity in the trained SNN models, with reductions of 12.4% for SResNet and 22.4% for SVGG9. To the best of our knowledge, this is the first work to demonstrate that ANNs and SNNs can coexist and mutually benefit from collaborative training in FL, providing a practical path toward the gradual integration of neuromorphic computing into existing Edge AI systems.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Kennesaw State University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Kennesaw State University"
+   ],
+   "institution_ids": [
+    "00jeqjx33"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27686",
@@ -7901,7 +8163,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "openalex",
@@ -9460,17 +9722,67 @@
    "cross_list_from": "cs.CL",
    "html_url": null,
    "abstract": "We investigate whether the geometric structure of neural representations can provide a sufficient learning signal for improving model behavior without any supervision on model outputs. First, we fine-tune Llama-3.1-8B to answer questions such as \"What month is four months after June?\" by supervising internal representations of the input month (June = 6) and offset (4), which are encoded with Fourier harmonics. Second, we fine-tune the model to predict line breaks in text wrapped to a fixed width by supervising an internal representation of the number of characters since the preceding newline, which is represented by a low-dimensional helical structure. In both tasks, we supervise a low-dimensional subspace of the residual stream using an idealized target structure, and find that internal geometric supervision achieves similar performance to standard fine-tuning (despite no supervision on outputs). Moreover, we find that simply patching in an ideal geometry is not sufficient to recover fine-tuning performance, and thus demonstrate geometric supervision provides beneficial effects beyond the representations it targets. Together, these findings show how mechanistic understanding of neural geometry can be leveraged to shape the behavior of neural networks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Northeastern University",
+    "University of Southern California",
+    "University of Amsterdam",
+    "Harvard University",
+    "Stanford University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4
+    ],
+    null,
+    null,
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "Northeastern University",
+    "University of Southern California",
+    "University of Amsterdam",
+    "Harvard University",
+    "Stanford University"
+   ],
+   "institution_ids": [
+    "04t5xt781",
+    "03taz7m60",
+    "04dkp9463",
+    "03vek6s52",
+    "00f54p054"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-25"
+     "at": "2026-12-25"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26832",
