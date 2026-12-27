@@ -8022,7 +8022,7 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "Accepted at the NeurIPS 2026 Workshop on Vision Language Models for Real-World Deployment (VLM4RWD). 18 pages, 3 figures, 12 tables. Code: https://github.com/eilerstim/saliency-alignment",
+   "comments": "Presented at the NeurIPS 2026 Workshop on Vision Language Models for Real-World Deployment (VLM4RWD). 18 pages, 3 figures, 12 tables. Code: https://github.com/timisu/saliency-alignment",
    "journal_ref": null,
    "venue": "NeurIPS 2026 Workshop",
    "cross_list_from": null,
@@ -10469,9 +10469,9 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted by WACV 2027",
+   "comments": "a critical methodological flaw",
    "journal_ref": null,
-   "venue": "WACV 2027",
+   "venue": null,
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2612.03163v1",
    "abstract": "3D Gaussian Splatting (3DGS) relies on sparse structurefrom-motion initialization and often fails in textureless or sparsely observed regions. While densification can reduce rendering residuals, blindly propagating new Gaussians in regions with insufficient multi-view evidence frequently creates floaters, thick surfaces, and inconsistent geometry. We introduce CalibGS, a calibrated selective geometric completion framework that reformulates densification as a three-action decision. Starting from a standard 3DGS warm-up, CalibGS evaluates high-residual candidates using multi-view geometric evidence, including track support, triangulation geometry, reprojection consistency, gradient agreement, and local planar structure. It calibrates the probability of an early held-out-view damage event, rather than treating an uncalibrated score as final geometric truth. Low-risk candidates are propagated, intermediate-risk candidates with planar support are surface-constrained, and the remaining candidates are rejected. CalibGS therefore improves incomplete geometry without treating every unexplained image residual as evidence for new free-space primitives. Under a matched 0.20M Gaussian budget, CalibGS achieves 24.18 dB PSNR and 0.694 mm Chamfer distance on sparse-view DTU, reducing Chamfer distance by 31.4% and depth inconsistency by 36.6% relative to GaussianPro. On the DTU calibration split for the defined early candidate-damage proxy, its calibrated risk predictor reaches 0.836 AUROC and 0.024 ECE, while the independent reconstruction metrics quantify final geometry. Results on Replica, Tanks and Temples, and Mip-NeRF 360 further demonstrate improved geometry and view consistency in challenging textureless and sparse-view regions. The project code and 3DGS model can be found at https: //github.com/zqeslwyz/CalibGS.",
@@ -11997,9 +11997,9 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "25 pages. Code: https://github.com/ClementFYJ/ECR-LoRA",
+   "comments": "Accepted to ICLR 2027. 25 pages. Code: https://github.com/ClementFYJ/ECR-LoRA. Updated corresponding author information and preprint date",
    "journal_ref": null,
-   "venue": null,
+   "venue": "ICLR 2027",
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2612.02986v1",
    "abstract": "Rehearsal-free parameter-efficient continual learning (PECL) enables frozen pretrained Vision Transformers (ViTs) to adapt to sequentially arriving tasks using lightweight adaptation modules, such as LoRA, without historical exemplars. Existing LoRA-based PECL methods face a fundamental trade-off between knowledge sharing and task specialization: sharing or merging adapters promotes reuse but blurs task-specific representations, whereas isolating updates mitigates forgetting at the cost of reusable knowledge transfer. We propose ECR-LoRA, a split-depth LoRA framework that organizes continual adaptation into an evolving Core LoRA and complementary task-specific Residual LoRAs. Early blocks maintain the fixed-rank Core, which evolves across tasks to accumulate transferable knowledge, while later blocks preserve Residual LoRAs for evidence not sufficiently captured by the Core. Core evolution is controlled by subspace-compatible learning and Fisher-guided consolidation, while core-error reweighting and residual-mix consistency encourage complementary residual learning and robustness to cross-residual variation. During inference, uncertainty from the consolidated core provides an entropy-guided prior for calibrating residual experts without task identities, additional training, or exemplar replay. Experiments on four class-incremental learning benchmarks show that ECR-LoRA achieves the best final accuracy on all four and the best average accuracy on three, with a favorable stability-plasticity trade-off. Code is available at https://github.com/ClementFYJ/ECR-LoRA.",
