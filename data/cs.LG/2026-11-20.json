@@ -64,9 +64,9 @@
     "Machine Learning (cs.LG)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "16 pages",
+   "comments": "16 pages. Accepted at AAAI 2027. v2: added acknowledgments",
    "journal_ref": null,
-   "venue": null,
+   "venue": "AAAI 2027",
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26598v1",
    "abstract": "Acquiring every feature of an instance is often costly: a measurement can carry a monetary price, a time delay, or a privacy cost. Active Feature Acquisition (AFA) addresses this by learning a policy that decides, per instance, which features to acquire under a budget. Existing AFA methods train this policy by optimizing a self-constructed utility target rather than distilling an explicit teacher. We construct this teacher explicitly. At training time the label and the unobserved feature values are available, and together they determine the teacher in closed form: an oracle that ranks every candidate by its effect on the downstream predictor's error. OracleImitator distills this ranking into a deployable policy by soft-target imitation. Across multimodal medical diagnosis and the AFABench benchmark, OracleImitator matches or outperforms existing AFA methods across the budget range, recovering 90% of the attainable accuracy gain at under a quarter of the acquisition cost. Because the teacher is an explicit algorithmic object rather than an implicit optimization target, we can also measure directly how much of its ranking is recoverable by a policy restricted to what is visible at deployment.",
@@ -96,7 +96,7 @@
     "Machine Learning (cs.LG)",
     "Information Retrieval (cs.IR)"
    ],
-   "comments": null,
+   "comments": "70 pages, 5 figures. v2: related-work and methods clarifications; no results change",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -899,7 +899,7 @@
     "Machine Learning (cs.LG)",
     "Software Engineering (cs.SE)"
    ],
-   "comments": "22 pages, 11 figures, including appendices",
+   "comments": "29 pages, 11 figures, including appendices",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -3045,9 +3045,9 @@
     "Machine Learning (cs.LG)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "38 pages, 5 figures. Code: https://github.com/yucheng-du/RouteVerify",
+   "comments": "Accepted at ICLR 2027. Code: https://github.com/yucheng-du/RouteVerify",
    "journal_ref": null,
-   "venue": null,
+   "venue": "ICLR 2027",
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25780v1",
    "abstract": "Routing states in mixture-of-experts (MoE) models can distinguish correct from erroneous reasoning steps. If changing routing also changes a model's step-level verification judgment, it is tempting to conclude that the judgment follows what routing encodes. We test this inference with RouteVerify, a controlled intervention study that replaces selected internal activations from one solution trace with activations from another, while keeping the evaluated input unchanged. Across nine MoE checkpoints, we compare three intervention interfaces: router logits, MoE outputs, and post-MoE residual states. We vary the layers and token positions at which activations are replaced. We measure changes in a verification margin that quantifies the model's preference for INCORRECT over CORRECT. We also evaluate the same input with activations from correct versus erroneous steps to test whether the resulting judgment depends on the source step's correctness. We report four linked results. First, probes on router logits separate correct from erroneous steps in eight checkpoints (AUROC 0.80-0.88). Second, replacing router logits across all routed layers changes the judgment in all nine checkpoints, and by more than a norm-matched random replacement. Third, this change rarely depends on whether the source step is correct. At one layer, routing from erroneous steps and from correct steps produces indistinguishable margins in all nine checkpoints. Under all-layer routing, their difference is resolved and positive in only one. Fourth, the same difference is positive for local residual replacements in eight of nine checkpoints, so the measure does detect such dependence where it exists. Correctness is therefore readable from routing, and routing replacements move the judgment, but the movement rarely follows correctness.",
@@ -3948,7 +3948,7 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "28 pages, 11 figures, 15 tables. Code: https://github.com/Jinhan-Li/WeatherCraft",
+   "comments": "31 pages, 12 figures, 16 tables, including supplementary material. Code: https://github.com/Jinhan-Li/WeatherCraft",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
@@ -7071,7 +7071,7 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "64 pages, 7+2 figures, 4+8 tables, Code and derived results: https://github.com/laubrock-lab/represented-but-misread",
+   "comments": "65 pages, 7+2 figures, 4+8 tables, Code and derived results: https://github.com/laubrock-lab/represented-but-misread",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
@@ -7657,7 +7657,7 @@
     "Machine Learning (cs.LG)",
     "Neural and Evolutionary Computing (cs.NE)"
    ],
-   "comments": "PhD thesis, Vrije Universiteit Brussel, defended 25 February 2026. 178 pages. Promotors: Maarten Messagie and Thierry Coosemans. Chapters 4-5 are based on Knowledge-Based Systems 309 (2025) 112756, doi:https://doi.org/10.1016/j.knosys.2024.112756%3B chapter 6 on Energy and AI 18 (2024) 100448, doi:https://doi.org/10.1016/j.egyai.2024.100448%3B chapter 7 on BuildSys '26, pp. 405-416, doi:https://doi.org/10.1145/3744256.3812575",
+   "comments": "PhD thesis, Vrije Universiteit Brussel, defended 25 February 2026. 178 pages. Promotors: Maarten Messagie and Thierry Coosemans. Chapters 4-5 are based on Knowledge-Based Systems 309 (2025) 112756, doi:10.1016/j.knosys.2024.112756; chapter 6 on Energy and AI 18 (2024) 100448, doi:10.1016/j.egyai.2024.100448; chapter 7 on BuildSys '26, pp. 405-416, doi:10.1145/3744256.3812575",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "eess.SY",
@@ -8405,7 +8405,7 @@
     "Machine Learning (cs.LG)",
     "Medical Physics (physics.med-ph)"
    ],
-   "comments": "13 pages (incl. cover page), 6 figures, 2 tables. Accepted version of the article published in IEEE Transactions on Biomedical Engineering. Please cite the published version (DOI: https://doi.org/10.1109/TBME.2026.3666306). Code: https://github.com/Stef-Martin/E2E-MRE",
+   "comments": "13 pages (incl. cover page), 6 figures, 2 tables. Accepted version of the article published in IEEE Transactions on Biomedical Engineering. Please cite the published version (DOI: 10.1109/TBME.2026.3666306). Code: https://github.com/Stef-Martin/E2E-MRE",
    "journal_ref": "IEEE Transactions on Biomedical Engineering (2026), early access",
    "venue": null,
    "cross_list_from": "eess.IV",
@@ -11070,7 +11070,7 @@
     "Machine Learning (cs.LG)",
     "Social and Information Networks (cs.SI)"
    ],
-   "comments": "Accepted to EACL 2027 Main Conference",
+   "comments": "Accepted to EACL 2027 Main Conference. Camera-ready",
    "journal_ref": null,
    "venue": "EACL 2027",
    "cross_list_from": "cs.CL",
@@ -11399,7 +11399,7 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "31 pages, 6 figures, 27 tables. Code and data: https://github.com/liyu2195/blind-spots-travel",
+   "comments": "46 pages, 15 figures, 44 tables. Code and data: https://github.com/liyu2195/blind-spots-travel",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CL",
