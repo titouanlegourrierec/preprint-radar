@@ -730,7 +730,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34899",
@@ -1211,14 +1211,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34843v1",
    "abstract": "Text-to-Image (T2I) models turn short text descriptions into images, and the leading models now produce images of comparable visual quality. Whether their outputs still carry model-specific characteristics matters for attribution, for model comparison beyond aggregate quality, and for evaluations that assume anonymity. We ask whether images from frontier T2I models can still be classified by source, and which visual properties make this possible. Here we show that a standard ResNet-50 identifies the source of an image among HiDream-O1-Dev, FLUX.2-dev, HunyuanImage-3.0, and Qwen-Image-2512, the four highest-ranked open-source models on the Text-to-Image Arena, with 100.00% accuracy on held-out prompts. Human participants reach only 62.61% on the pairwise version of this task, so the distinguishing cues are not visually obvious. They are also not tied to a particular classifier and survive severe image corruptions and out-of-distribution prompts. We trace them to visual idiosyncrasies at three levels. Low-level texture statistics alone let a lightweight multi-layer perceptron match ResNet-50. Object layout, depth, and albedo estimated from the images each carry a source signal. Image captions reveal model-specific preferences in style and background that the prompts never specify. A one-sentence hint about these cues raises human accuracy by 9.03 percentage points. These idiosyncrasies make source classification a tool for measuring similarity between models and between real and generated images, and they caution against assuming anonymity in human preference evaluation of T2I models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University"
+   ],
+   "institution_ids": [
+    "02v51f717"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34843",
@@ -1990,14 +2016,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34739v1",
    "abstract": "World models are evaluated by predicting future observations from actions. These evaluations assume that actions are prepared the same way as during training, but an unchecked mismatch can make a model appear less accurate than it is. We audit this assumption in Navigation World Models (NWM) and find three interacting differences between its training and rollout code. Correcting the inputs, without retraining, reduces mean visual prediction error by 42%, measured with DreamSim on the RECON navigation dataset. The correction also changes the ranking of NWM checkpoints in an exploratory analysis and removes or reduces two alternative models' measured advantages. Correcting only the normalization offset instead increases error, showing why interacting mismatches must be checked together. To test whether sensitivity to input preparation extends beyond NWM, we deliberately introduce encoding errors into two alternative models; both become less accurate. We introduce ActRosetta, a tool that checks whether action encoding matches training, identifies supported causes of disagreement, and repairs inputs when sufficient information is available. Repair helps little where predictions barely respond to actions, the tool's diagnosis has limited coverage, and improved control remains unproven. For any action-conditioned world model, the lesson is the same: before reporting rollout error, verify that evaluation encodes actions exactly as training did.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Dhaka",
+    "New Uzbekistan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Dhaka",
+    "New Uzbekistan University"
+   ],
+   "institution_ids": [
+    "05wv2vq37",
+    "035v3tr79"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34739",
@@ -2400,7 +2449,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34680",
@@ -2705,14 +2754,61 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34640v2",
    "abstract": "Emergent cross-modal classification and retrieval enable transfer between modalities without direct paired supervision. However, existing methods often prioritize sample-level alignment, overlooking local discriminative information and partwise statistical relations. To this end, we propose partwise reasoning across modalities (PRAM), which activates latent multimodal knowledge in frozen encoders by composing partwise statistical relations through a shared pivot modality. Specifically, we first present a multi-granularity covariance regularization module that estimates covariances from global and local vectors in two collections of modality-pivot pairs, stabilizing local estimates through adaptive blending with their cross-part means. Second, we devise a pivot-based spectral relational reasoning module that infers global and partwise statistical relations between target modalities through regularized covariance composition and extracts paired projection directions and their correlation strengths via whitening and spectral decomposition. Finally, we introduce a multi-granularity score fusion module that standardizes and fuses matching scores from global and local relations, incorporating task-specific information on pivot associations and class semantics for class prediction and candidate ranking. Extensive experiments across ten datasets demonstrate that PRAM achieves state-of-the-art performance in 16 classification settings and 19 retrieval settings, while exhibiting highly competitive performance in three sensing scenarios.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "North China University of Technology",
+    "National University of Singapore",
+    "Nanjing University of Science and Technology",
+    "Sichuan University",
+    "Central South University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     4
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "North China University of Technology",
+    "National University of Singapore",
+    "Nanjing University of Science and Technology",
+    "Sichuan University",
+    "Central South University"
+   ],
+   "institution_ids": [
+    "01nky7652",
+    "01tgyzw49",
+    "00xp9wg62",
+    "011ashp19",
+    "00f1zfq44"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34640",
@@ -3327,14 +3423,388 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34575v1",
    "abstract": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling reasoning modes fails to close this visual gap. To investigate how medical multimodal intelligence scales in practice, we introduce Sage-Med-Preview, a 35B-parameter medical multimodal model with 3B activated parameters, built by combining stage-specific curation over 322.7 million candidate records with a progressive training curriculum spanning medical pretraining, staged supervised fine-tuning, and adaptive reinforcement learning. Across this curriculum, progressive supervised refinement and adaptive reinforcement learning yield consistent stage-wise gains, substantially advancing both specialized visual understanding and medical language capabilities. Evaluated against 77 competing models across 238 clinical tasks spanning 61 public and 13 private multi-center benchmarks in more than 40 modalities, Sage-Med-Preview achieves an average score of 58.26% on the 31 public multimodal benchmarks. It outperforms the state-of-the-art open-source medical model Hulu-Med-235B-A22B at 50.99% and the general scientific model Intern-S2-Preview at 52.24%, and approaches the advanced proprietary model GPT-6.2-Sol across multiple tasks such as comprehensive multimodal understanding, report generation, and visual grounding. Although substantial challenges remain in complex medical reasoning and multi-step clinical workflows, this report provides empirical evidence, actionable data and training recipes, and a rigorous benchmark toward scalable clinical multimodal intelligence.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Artificial Intelligence Laboratory",
+    "Shanghai Jiao Tong University",
+    "Westlake University",
+    "First Affiliated Hospital Zhejiang University",
+    "Monash University",
+    "University College London",
+    "University of Hong Kong",
+    "Tongren Hospital",
+    "Southern Medical University",
+    "Shanghai Innovation Institute",
+    "Jingdong",
+    "Chinese University of Hong Kong",
+    "Stanford University",
+    "University of Oxford",
+    "First Affiliated Hospital of Guangzhou Medical University",
+    "First Affiliated Hospital of Wenzhou Medical University",
+    "Capital Medical University",
+    "Beijing Tian Tan Hospital",
+    "Alfred Health",
+    "Chinese University of Hong Kong, Shenzhen",
+    "Guangzhou Institute of Respiratory Health",
+    "Tongji University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ],
+    [
+     4
+    ],
+    null,
+    [
+     5,
+     4
+    ],
+    [
+     1
+    ],
+    [
+     4
+    ],
+    [
+     6
+    ],
+    [
+     4
+    ],
+    [
+     1,
+     7,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     9
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     10
+    ],
+    [
+     10
+    ],
+    [
+     11
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     12
+    ],
+    [
+     13
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     15
+    ],
+    [
+     15
+    ],
+    [
+     15
+    ],
+    [
+     15
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     18,
+     4
+    ],
+    [
+     19,
+     18,
+     4
+    ],
+    null,
+    [
+     20
+    ],
+    [
+     14
+    ],
+    [
+     1,
+     7,
+     0
+    ],
+    null,
+    null,
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     11
+    ],
+    [
+     21
+    ]
+   ],
+   "institutions": [
+    "Shanghai Artificial Intelligence Laboratory",
+    "Shanghai Jiao Tong University",
+    "Westlake University",
+    "First Affiliated Hospital Zhejiang University",
+    "Monash University",
+    "University College London",
+    "University of Hong Kong",
+    "Tongren Hospital",
+    "Southern Medical University",
+    "Shanghai Innovation Institute",
+    "Jingdong",
+    "Chinese University of Hong Kong",
+    "Stanford University",
+    "University of Oxford",
+    "First Affiliated Hospital of Guangzhou Medical University",
+    "First Affiliated Hospital of Wenzhou Medical University",
+    "Capital Medical University",
+    "Beijing Tian Tan Hospital",
+    "Alfred Health",
+    "Chinese University of Hong Kong, Shenzhen",
+    "Guangzhou Institute of Respiratory Health",
+    "Tongji University"
+   ],
+   "institution_ids": [
+    "03wkvpx79",
+    "0220qvk04",
+    "05hfa4n20",
+    "05m1p5x56",
+    "02bfwt286",
+    "02jx3x895",
+    "02zhqgq86",
+    "01r8rcr36",
+    "01vjw4z39",
+    "01fatbw66",
+    "01dkjkq64",
+    "00t33hh48",
+    "00f54p054",
+    "052gg0110",
+    "00z0j0d77",
+    "03cyvdv85",
+    "013xs5b60",
+    "003regz62",
+    "04scfb908",
+    "02d5ks197",
+    "05fvcq462",
+    "03rc6as71"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34575",
@@ -3360,14 +3830,45 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34568v1",
    "abstract": "Validating industrial oxy-combustion burner designs traditionally requires costly experimental campaigns in which each operating condition is physically reproduced on an instrumented rig and imaged via OH* chemiluminescence, rendering iterative design exploration prohibitively slow. This work develops deep generative surrogate models that map a 15-dimensional vector of continuous operating parameters (thermal power, swirl numbers, momentum ratios, mixture fractions, etc.) directly to a 512×64 heat-release flame image, trained on 1,609 experimental samples from the OXYTEC dual-swirl non-premixed oxy-combustion database. Two complementary generative paradigms are investigated, as they offer opposite strengths for surrogate modelling: a custom spatially-anchored conditional least-squares GAN (cLSGAN-L1-CBN), whose single-pass generation enables near-instantaneous inference, and a custom physics-guided denoising diffusion probabilistic model (DDPM), whose iterative sampling favours the smooth, continuous heat-release gradients of fluid flows. Both are validated through ablation on a stratified held-out test set. The optimized cLSGAN reaches RMSE 0.022 and FID 20.68 and generates an image in about 20 ms on a mobile workstation GPU, though extended training leaves its texture realism unchanged; the DDPM improves steadily over long training horizons, reaching RMSE 0.019 and FID 20.29 at 40,000 epochs, at the cost of roughly thirty seconds per image on the same hardware — three orders of magnitude slower than the adversarial surrogate. A nearest-neighbour analysis traces the persistent worst-case errors to sparsely sampled regions of the parameter space, and a parameter-sensitivity study confirms smooth, physically consistent responses to perturbed inputs. These results demonstrate that carefully guided generative models can act as reliable visual surrogates for combustion experiments.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Institut polytechnique de Grenoble",
+    "Air Liquide",
+    "Université Grenoble Alpes"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Institut polytechnique de Grenoble",
+    "Air Liquide",
+    "Université Grenoble Alpes"
+   ],
+   "institution_ids": [
+    "05sbt2524",
+    "0431b2v07",
+    "02rx3b187"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34568",
@@ -3524,14 +4025,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34545v1",
    "abstract": "Vision-language models (VLMs) have achieved remarkable progress in video understanding, yet existing video question answering (VQA) benchmarks mainly evaluate models in offline settings. Real-world streaming scenarios instead require models to answer context-dependent queries by retrieving and reasoning over evidence distributed across the video history. We introduce StreamRecall, a benchmark for context-aware Multi evidence reasoning in streaming video QA. StreamRecall requires models to retrieve, associate, and reason over temporally scattered evidence to answer queries at the appropriate moment. It contains 4,983 questions over 462 videos, with context-aligned query times and fine-grained temporal evidence annotations. We further propose the Evidence Utilization Cascade to diagnose model reasoning through evidence localization, grounding, chain completion, and answer derivation. To enable efficient long-term streaming reasoning, we present EviStream, a training-free causal visual memory mechanism that preserves reasoning-critical evidence under a fixed KV budget. Experiments reveal substantial gaps between current VLMs and realistic streaming requirements, establishing StreamRecall as a foundation for developing evidence-aware streaming video intelligence.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology",
+    "University of Birmingham",
+    "University of Cambridge",
+    "North China Electric Power University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology",
+    "University of Birmingham",
+    "University of Cambridge",
+    "North China Electric Power University"
+   ],
+   "institution_ids": [
+    "00q4vv597",
+    "03angcq70",
+    "013meh722",
+    "04qr5t414"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34545",
@@ -4236,7 +4775,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     },
     "institutions": {
      "source": "openalex",
@@ -4624,14 +5163,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34430v1",
    "abstract": "Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine separate models for region proposal, semantic recognition, and temporal comparison. This limits how target concepts can be expressed and makes detection dependent on several intermediate predictions. We introduce OVTSID3, a training-free framework that unifies region grouping, concept identification, and temporal comparison in the representation space of DINOv3. OVTSID3 supports two complementary modes of concept specification: zero-shot textual queries or one-shot visual prompting through a masked reference pair. OVTSID3 outperforms all prior training-free OVCD methods on two building and two natural-disaster benchmarks, raising the average F1 by 8.9 points. OVTSID3 also supports semantic change detection and achieves state-of-the-art on SECOND. These results demonstrate the flexibility of a unified representation for text- or example-guided change detection without task-specific model training.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Ljubljana"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Ljubljana"
+   ],
+   "institution_ids": [
+    "05njb9z20"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34430",
@@ -4983,7 +5545,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34360",
@@ -5100,14 +5662,71 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34344v1",
    "abstract": "Robust image-text retrieval aims to maintain accurate cross-modal matching when image or text queries are incomplete, supporting reliable information access in real-world applications. However, existing methods typically focus on adapting to distribution shifts, without adequately addressing candidate discrimination for incomplete queries and ranking instability. To this end, we propose semantic projection and alignment with relational constraints (SPARC), which elicits latent multimodal knowledge from frozen encoders to improve candidate discrimination and ranking stability. Specifically, we first devise a semantic calibration module on a product of spheres that refines incomplete visual and textual features through tangent-space updates, maintaining the unit-sphere structure used for cosine similarity. Second, we introduce a robust semantic guidance module that combines latent multimodal knowledge encoded in complete image-text features with cross-modal semantic anchors to promote semantic alignment of the calibrated features. Finally, we introduce a matching relation constraint module that fuses original query features with their calibrated counterparts and applies a soft ranking constraint to penalize reductions in initially positive matching margins, thereby limiting ranking perturbations. Extensive experiments on Flickr30K and COCO demonstrate that SPARC outperforms competing methods under various image occlusion and word deletion settings, while achieving consistent gains across different pretrained backbones.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "National University of Singapore",
+    "Sichuan University",
+    "North China University of Technology",
+    "Nanjing University of Science and Technology",
+    "Peking University",
+    "Ludwig-Maximilians-Universität München"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ],
+    [
+     5
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "National University of Singapore",
+    "Sichuan University",
+    "North China University of Technology",
+    "Nanjing University of Science and Technology",
+    "Peking University",
+    "Ludwig-Maximilians-Universität München"
+   ],
+   "institution_ids": [
+    "01tgyzw49",
+    "011ashp19",
+    "01nky7652",
+    "00xp9wg62",
+    "02v51f717",
+    "05591te55"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34344",
@@ -5504,17 +6123,37 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Diffusion models excel at image and video generation, but iterative denoising incurs substantial inference latency. Recent token-adaptive acceleration methods select Taylor prediction orders for the full-model residual using shallow-layer proxy scores. However, candidate orders are evaluated on these proxy features but used to predict the full-model residual, creating a proxy--target mismatch: the proxy-preferred order may not minimize residual prediction error. To address this mismatch, we propose TORE (Taylor Order selection via Residual Error estimation), which selects token-wise Taylor orders based on estimated prediction errors for the full-model residual. Yet direct error evaluation requires future ground-truth residuals, which are unavailable during order selection. TORE therefore estimates prediction error by analyzing how errors arise in Taylor extrapolation. Specifically, it decomposes prediction error into truncation error and finite-difference derivative error, then estimates both contributions from cached residuals to preselect token-wise orders for upcoming skip steps. Extensive experiments show that TORE achieves 4.31× speedup on FLUX.1-dev and 4.18× on Wan2.1 while maintaining high generation quality and fidelity.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Harbin Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology"
+   ],
+   "institution_ids": [
+    "01yqg2h08"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34261",
@@ -5795,14 +6434,236 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34232v1",
    "abstract": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Pennsylvania",
+    "Massachusetts Institute of Technology",
+    "Princeton University",
+    "University of Michigan",
+    "University of Waterloo",
+    "Boston University",
+    "University of Hong Kong",
+    "New York University",
+    "University of Wisconsin–Madison",
+    "Ohio State University",
+    "Stanford University",
+    "Morgan Stanley",
+    "University of Texas at Austin",
+    "Georgia Institute of Technology",
+    "National University of Singapore",
+    "University of Illinois Chicago",
+    "Carnegie Mellon University",
+    "ByteDance"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    null,
+    null,
+    [
+     4
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     5
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     6
+    ],
+    [
+     6
+    ],
+    null,
+    null,
+    [
+     7
+    ],
+    [
+     8
+    ],
+    [
+     1
+    ],
+    [
+     9
+    ],
+    [
+     6
+    ],
+    null,
+    [
+     8
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     10
+    ],
+    [
+     3
+    ],
+    [
+     9
+    ],
+    [
+     9
+    ],
+    [
+     6
+    ],
+    [
+     9
+    ],
+    [
+     9
+    ],
+    [
+     11
+    ],
+    [
+     12
+    ],
+    [
+     6
+    ],
+    [
+     6
+    ],
+    [
+     13
+    ],
+    [
+     14
+    ],
+    [
+     15
+    ],
+    [
+     15
+    ],
+    [
+     8
+    ],
+    [
+     3
+    ],
+    null,
+    [
+     16
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     17
+    ],
+    null,
+    [
+     6
+    ],
+    [
+     9
+    ],
+    [
+     6
+    ],
+    [
+     4
+    ],
+    [
+     6
+    ]
+   ],
+   "institutions": [
+    "University of Pennsylvania",
+    "Massachusetts Institute of Technology",
+    "Princeton University",
+    "University of Michigan",
+    "University of Waterloo",
+    "Boston University",
+    "University of Hong Kong",
+    "New York University",
+    "University of Wisconsin–Madison",
+    "Ohio State University",
+    "Stanford University",
+    "Morgan Stanley",
+    "University of Texas at Austin",
+    "Georgia Institute of Technology",
+    "National University of Singapore",
+    "University of Illinois Chicago",
+    "Carnegie Mellon University",
+    "ByteDance"
+   ],
+   "institution_ids": [
+    "00b30xv10",
+    "042nb2s44",
+    "00hx57361",
+    "00jmfr291",
+    "01aff2v68",
+    "05qwgg493",
+    "02zhqgq86",
+    "0190ak572",
+    "01y2jtd41",
+    "00rs6vg23",
+    "00f54p054",
+    "00aphdz18",
+    "00hj54h04",
+    "01zkghx44",
+    "01tgyzw49",
+    "02mpq6x41",
+    "05x2bcf33",
+    "04m8av638"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34232",
@@ -6051,7 +6912,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34220",
@@ -6674,14 +7535,48 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34141v1",
    "abstract": "Recent 3D generative models can produce high-quality meshes with complex structures and fine geometric details, with broad applications in games, film, and digital design. However, high-quality generation typically relies on long multi-step sampling processes that repeatedly evaluate large networks, leading to long inference times. At the same time, reference-driven tasks such as game-asset reconstruction and product digitization demand close correspondence to the input image: generated geometry must faithfully reconstruct the specific reference object. Acceleration must therefore reduce sampling computation while preserving the model's ability to reconstruct that object. To enable fast and faithful 3D generation, we introduce Spe3DUp, a coarse-to-fine framework based on Faithful Trajectory Distillation (FTD). FTD directly supervises few-step students with the teacher's input-conditioned denoising trajectories to preserve its generation behavior. We apply FTD separately to coarse geometry generation and geometric refinement, compressing both sampling processes while maintaining correspondence to the reference input. We further accelerate the complete mesh-generation pipeline with efficient geometry decoding and parallel remeshing. Experiments show that Spe3DUp maintains geometric quality and input correspondence close to those of the teacher, accelerates the coarse and refinement DiTs by 10.0x and 19.9x, respectively, and achieves a 7.7x end-to-end speedup over the original teacher pipeline.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Envision Energy",
+    "Nanjing University",
+    "Peking University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Envision Energy",
+    "Nanjing University",
+    "Peking University"
+   ],
+   "institution_ids": [
+    "03qh0mb25",
+    "01rxvg760",
+    "02v51f717"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34141",
@@ -7037,14 +7932,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.34115v1",
    "abstract": "Open-world aerial object search methods often rely on persistent spatial maps, learned world models, or task-specific policy training. To examine how far a minimal, training-free design can go, we introduce SimpleUAV, an agent built around a frozen, off-the-shelf vision-language model (VLM). SimpleUAV separates current-view target assessment from history-conditioned action selection, combining fresh candidate evidence with lightweight search context. Local geometry converts visual selections into bounded straight-line movements, depth-based checks halt blocked segments, and measured execution feedback guides subsequent decisions. This closed loop sustains search without persistent spatial maps or task-specific training. SimpleUAV achieves 41.61% Success Rate (SR) on UAV-ON and 11.98% on AerialDojo-200K, compared with 23.80% and 3.20% for the strongest prior baselines, respectively. With limited benchmark-specific adaptation, the same core agent transfers to aerial Vision-and-Language Navigation (VLN) on TravelUAV, improving Full SR by at least 19.66% across all three splits under L1 assistance. These results establish a strong baseline for evaluating when additional architectural complexity benefits aerial search.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Institute of Technology",
+    "Hong Kong Polytechnic University",
+    "Southeast University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology",
+    "Hong Kong Polytechnic University",
+    "Southeast University"
+   ],
+   "institution_ids": [
+    "01yqg2h08",
+    "0030zas98",
+    "04ct4d772"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34115",
@@ -7076,7 +8006,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34108",
@@ -7371,7 +8301,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34091",
@@ -8476,7 +9406,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33964",
@@ -8775,14 +9705,65 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.33940v1",
    "abstract": "Background: Testicular appendage torsion (TAT) is the leading cause of acute scrotal pain in prepubertal children. Yet, its diagnosis remains challenging due to nonspecific clinical manifestations and the absence of standardized datasets for pediatric acute scrotal emergencies. Results: We present TAT-Det, an expert-annotated ultrasound dataset specifically designed for TAT. TAT-Det comprises 2,600 ultrasound images from 1,203 patients collected at the Children's Hospital, Zhejiang University School of Medicine. Each TAT-positive image is accompanied by lesion-level bounding boxes for detection and pixel-level segmentation masks for fine-grained delineation. Annotations were produced through a multi-stage workflow involving independent annotation by board-certified pediatric sonographers, consensus review, and refinement. Baseline benchmarks for object detection and semantic segmentation using representative deep learning models are further provided, with YOLO11m achieving the best detection performance and RWKV-UNet the best segmentation performance. Conclusions: TAT-Det addresses the lack of publicly available resources for pediatric emergency ultrasound and establishes a foundation for developing and evaluating artificial intelligence methods for automated TAT analysis.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Children's Hospital of Zhejiang University",
+    "Zhejiang University",
+    "Vanderbilt University",
+    "Hangzhou Dianzi University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Children's Hospital of Zhejiang University",
+    "Zhejiang University",
+    "Vanderbilt University",
+    "Hangzhou Dianzi University"
+   ],
+   "institution_ids": [
+    "025fyfd20",
+    "00a2xv884",
+    "02vm5rt34",
+    "0576gt767"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33940",
@@ -9972,7 +10953,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33843",
@@ -10228,7 +11209,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33824",
@@ -10393,14 +11374,29 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.33809v1",
    "abstract": "Reconstructing 3D joint kinematics from a single video is ill-posed due to depth and stature ambiguity, limb occlusion, and missing uncertainty estimates. We introduce the Biomechanical Flow Model (BFM), a continuous-time flow-matching prior over subject anthropometry, anatomical joint-angle trajectories, and virtual markers, trained on multi-camera clinical recordings from 565 participants and steered toward monocular 2D keypoints at test time without paired video training. In a head-to-head comparison on the same clinical trials against a state-of-the-art deterministic trajectory optimizer fitting the identical skeleton, BFM achieves comparable joint-angle accuracy across walking and timed-up-and-go (TUG). Across held-out control, prosthetic, and neurologic participants, BFM reaches 3.91 deg and 4.97 deg mean absolute joint-angle error on walking and TUG while providing credible intervals that bridge temporal and whole-limb occlusions. Where keypoints are hidden, the intervals widen with the error and keep their coverage near nominal. Supplying individual anthropometric calibration removes most monocular pelvis depth error, whereas testing on out-of-distribution pediatric crouch gait produces biased, overconfident extension predictions, highlighting the need for pathologically diverse movement priors.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Northwestern University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Northwestern University"
+   ],
+   "institution_ids": [
+    "000e0be47"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33809",
@@ -11301,14 +12297,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.33750v1",
    "abstract": "Spectroscopic thermometry in explosion fields has attracted considerable attention in related engineering domains, primarily because it can mitigate the interference of traditional contact methods with temperature distributions and address the limitations of high-temperature measurement scenarios. However, existing physics-model-driven methods typically rely on regressing a single radiance-ratio pair, which limits their adaptability to wide-range temperature estimation. This limitation arises from notable variations in the mapping between grayscale ratios and radiance ratios at different temperatures. In contrast, existing data-driven methods often suffer from limited performance due to the scarcity of training data, a challenge exacerbated by the sensitivity of explosion fields. In this work, we propose a gated mixture of experts (GMoE) framework that integrates a divide-and-conquer strategy in deep learning with physical prior knowledge for temperature estimation, thereby decomposing the complex task into multiple expert-specific subtasks. Specifically, each expert is developed using physically calibrated polynomial functions to model the relationship between grayscale ratios and radiance ratios for a given pair of spectral bands, with temperature then estimated using a physical model incorporating the corresponding parameters. Additionally, a gating network is designed to adaptively weight the outputs of different experts and generate the final temperature estimate. Experimental results demonstrate that the proposed framework achieves the best performance when implemented with the Transformer-based gating network, yielding a mean RMSE of 12.70 ±1.32 K and a mean MAE of 7.96 ±0.86 K. Compared with conventional spectral colorimetry, the proposed framework reduces the mean RMSE and MAE by 63.4% and 70.8%, respectively.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Xi’an University of Posts and Telecommunications",
+    "Hainan Normal University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Xi’an University of Posts and Telecommunications",
+    "Hainan Normal University"
+   ],
+   "institution_ids": [
+    "04jn0td46",
+    "031dhcv14"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33750",
@@ -11333,14 +12355,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.33749v1",
    "abstract": "Fine-grained few-shot class-incremental learning (FG-FSCIL) aims to incrementally learn visually similar new classes from limited images without catastrophic forgetting. Prior work typically learns strong representations on base classes or leverages vision foundation models (VFMs) directly as backbones or via knowledge distillation. However, VFM backbones incur high computational costs and do not guarantee fine-grained recognition. Although knowledge distillation reduces inference cost, our preliminary experiments reveal that distilled students still lag substantially behind their VFM teachers, particularly on new classes. To address this limitation, we propose STAND, a systematic VFM-to-student distillation design tailored for FG-FSCIL. Specifically, STAND connects the teacher and student by equipping the student with a fixed copy of the teacher's classifier, aligning their outputs via projectors, and feeding both models composite images that combine different training images. On these composite images, relation distillation matches how the teacher and the student relate each image to other images, while difference distillation matches how this relation changes between two composite images. Finally, we freeze the student and classify new classes using length-calibrated prototypes, which restore the reduced similarity of few-shot prototypes. Extensive evaluations demonstrate that STAND achieves state-of-the-art performance across FG-FSCIL datasets at low computational cost, while generalizing across student backbones and broader datasets.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Ulsan National Institute of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Ulsan National Institute of Science and Technology"
+   ],
+   "institution_ids": [
+    "017cjz748"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33749",
@@ -11370,14 +12409,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.33734v2",
    "abstract": "Recent advances in world models for game interaction and control have increased the demand for large-scale gameplay videos paired with camera trajectories. However, capturing synchronized camera trajectories often requires game-specific pipelines, limiting scalability. We therefore propose GameWeaver, a unified diffusion framework that automatically produces paired video--camera data through three complementary tasks: camera pose estimation from observed video, video generation along a prescribed camera trajectory, and joint video--camera generation from a reference image and text. First, each tipxel stores the normalized 3D coordinates of a pixel ray's endpoint in a reference coordinate frame. The resulting three-channel tipxel fields and RGB frames share the pretrained video model's VAE. Next, a fully trainable dual-stream Transformer exchanges appearance and geometry features through bidirectional gated attention and conditions both streams on shared text features. Finally, deterministic fitting recovers camera intrinsics and normalized trajectories from generated tipxel fields. In our evaluation tasks, GameWeaver achieves a normalized translation MSE of 0.0029 for camera control; for joint generation, it scores 85.48 out of 100 on instruction adherence versus 64.71 for the best cascade on that metric, validating the feasibility of the proposed approach.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "00a2xv884"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33734",
@@ -12074,14 +13148,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.33650v1",
    "abstract": "Transformer-based 3D reconstruction models such as VGGT and $π^3$ predict cameras, depth and point maps directly from many input views. Causal attention models such as StreamVGGT extend them to online video but cache all past tokens, so their total compute grows quadratically with the stream length. Recurrent models such as CUT3R and TTT3R keep a fixed-size state at constant cost, but they progressively forget early geometry. We present LinearVGGT, a hybrid model distilled from StreamVGGT, which uses Mamba2 layers for efficient sequence modeling in three of every four global layers. The remaining layers use register-guided sparse attention to retrieve a few relevant past frames, compensating for the limited exact long-range recall of Mamba2. Our distillation needs only 9% of the GPU hours and 31% of the training frames that StreamVGGT uses to learn from VGGT. LinearVGGT keeps an almost constant latency of 27 ms per frame over 1,024 frames and is on average 12 × faster than StreamVGGT. It outperforms its teacher and is competitive with the state-of-the-art streaming model LingBot-Map, while running 2.5× faster and using 2.7× less memory.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of North Carolina at Chapel Hill"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of North Carolina at Chapel Hill"
+   ],
+   "institution_ids": [
+    "0130frc33"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33650",
@@ -12113,14 +13210,61 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.33643v1",
    "abstract": "Dental caries assessment is a structured clinical process requiring lesion localization, identification of the affected tooth and surface, and severity grading rather than simple image-level recognition. 3D intraoral scans (IOS) preserve detailed dental geometry and surface morphology and support standardized rendering from complementary viewpoints, enabling fine-grained visual assessment while introducing a distinct need for anatomically grounded multi-view reasoning. Despite recent advances in multimodal large language models (MLLMs) and dental vision-language benchmarks, existing evaluations do not jointly assess hierarchical arch-to-tooth-to-surface reasoning, cross-view evidence integration, and surface-level caries assessment. To address this gap, we introduce CariesBench, a hierarchical benchmark constructed from 5,932 3D IOS, comprising 85,455 standardized multi-view renderings and 133,994 clinically grounded visual question answering instances with expert quality control. CariesBench comprises three complementary task families: Arch-level Clinical Screening (ACS), Tooth-level Diagnostic Reasoning (TDR), and Structured Clinical Decision-Making (SCD). Using the CariesBench training set, we further fine-tune Qwen3-VL-8B-Instruct to obtain IntraoralGPT. Extensive evaluation of 24 representative baseline MLLMs reveals a substantial benchmark-level performance disparity between arch-level screening and tooth-level diagnostic reasoning, with higher accuracy on ACS than on TDR. CariesBench-specific supervision substantially improves the Qwen3-VL-8B-Instruct baseline, increasing the 19-task macro-average clinical accuracy from 52.7% to 69.5% and TDR Overall from 34.4% to 44.7%.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shenzhen University",
+    "Kunming Medical University",
+    "Xi’an Jiaotong-Liverpool University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shenzhen University",
+    "Kunming Medical University",
+    "Xi’an Jiaotong-Liverpool University"
+   ],
+   "institution_ids": [
+    "01vy4gh70",
+    "038c3w259",
+    "03zmrmn05"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33643",
@@ -12571,7 +13715,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33539",
@@ -13020,7 +14164,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33474",
@@ -13705,7 +14849,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33409",
@@ -14725,17 +15869,31 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated, composed, scaled in intensity and detail, or sampled anew. Our encoder expresses how a clip's DINOv2 features change over time in a fixed temporal basis, the discrete cosine transform (DCT), and compresses this change into 384 numbers. Because each frequency band is the same cosine pattern in every code, codes are aligned in time, ordered from coarse to fine, and can be blended or added without matching frames. What stays constant over a clip cancels, and keeping fewer frequencies leaves less of the performer and scene. The encoder is trained on real videos and on synthetic motions of several characters, and lightweight adapters let a frozen image-to-video model render any code with any subject. On unseen videos, our code ranks the same motion on other bodies higher than DisMo, a per-frame representation, while its nearest neighbors show the same performer about 40% less often with a seven times more compact code. In generation, without per-motion training, CoSMo transfers motion more faithfully than FlexiAct and a text-prompt baseline, at least as faithfully as DisMo on automatic metrics and clearly better between humanoid bodies, and its blends keep much more of both source motions than DisMo's. Users rank CoSMo first nearly twice as often as DisMo for motion transfer (59% vs. 30%), place it top-two 94% of the time, and prefer it in 76% of the interpolation comparisons.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Simon Fraser University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Simon Fraser University"
+   ],
+   "institution_ids": [
+    "0213rcc28"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33296",
@@ -15080,7 +16238,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     },
     "institutions": {
      "source": "openalex",
@@ -15701,14 +16859,72 @@
    "cross_list_from": "physics.optics",
    "html_url": "https://arxiv.org/html/2611.34607v1",
    "abstract": "Optical aberrations degrade fluorescence microscopy images and measuring the underlying point spread function (PSF) often requires dedicated acquisitions or isolated emitters. Here we introduce DeepBlur, a neural network that estimates spatially varying two-dimensional PSFs directly from single images of biological structures. Trained entirely on physical simulations spanning aberrations, illumination and noise, it adapts to diverse imaging conditions without requiring user-supplied optical parameters. Using a deformable mirror, we acquire 1,290 images and assess blind PSF estimates against independent references. DeepBlur estimates agree closely with these references and improve deconvolution of experimentally aberrated images. Local PSF estimation also enables correction of spatially varying defocus and improves random-illumination super-resolution reconstruction in biological tissue. Available through DeepInv, a napari plugin and a web demonstration, DeepBlur can be readily integrated into computational microscopy workflows.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Centre National de la Recherche Scientifique",
+    "Institut de Recherche en Informatique de Toulouse",
+    "Université de Toulouse",
+    "Centre de Biologie Intégrative de Toulouse",
+    "Institut de Mathématiques de Toulouse"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "institutions": [
+    "Centre National de la Recherche Scientifique",
+    "Institut de Recherche en Informatique de Toulouse",
+    "Université de Toulouse",
+    "Centre de Biologie Intégrative de Toulouse",
+    "Institut de Mathématiques de Toulouse"
+   ],
+   "institution_ids": [
+    "02feahw73",
+    "01rx4qw44",
+    "01ahyrz84",
+    "01f4pb571",
+    "014vp6c30"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34607",
@@ -15786,14 +17002,29 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2611.34581v1",
    "abstract": "In historical timber buildings, multiple environmental factors act over centuries on wood whose chemical composition varies across anatomical regions, producing complex patterns of degradation. Understanding how timber members degrade is important for the effective conservation and restoration of historical buildings, yet the mechanisms underlying these patterns remain unclear. To investigate these mechanisms, we used self-supervised learning to establish a common basis for comparing specimens from timber members that differ in wood species and service history. We examined transverse sections of 49 wood specimens from several historical buildings in Japan using near-infrared hyperspectral imaging. ChemoMAE, a self-supervised Transformer, learns pixelwise spectral representations through masked denoising that exploits multicollinearity among spectral variables. Clustering these representations yields spatial maps without predefined chemical-state categories. Because anatomy and degradation can produce spatially continuous regions, we formulated Local Label Agreement (LLA) to quantify agreement among labels assigned to neighboring pixels. Using spectra alone, ChemoMAE yielded higher mean LLA than baseline methods on validation specimens. We then trained ChemoMAE anew and fitted cluster centers across all specimens. Spatial structures consistent with wood anatomy and the expected effects of surface exposure emerged in the resulting maps. By cross-referencing regional spectra and spatial distributions across specimens in light of wood anatomy, service histories, and prior studies, we proposed models of internal and surface degradation as mechanistic hypotheses. This exploratory AI for Science framework gives researchers a basis for linking latent patterns learned through self-supervision with domain knowledge when investigating how material states form.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Kyoto University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Kyoto University"
+   ],
+   "institution_ids": [
+    "02kpeqv85"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34581",
@@ -16023,14 +17254,106 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2611.34397v1",
    "abstract": "Multi-teacher on-policy distillation (MOPD) integrates separately trained domain specialists into a single unified model. Existing methods focus on refining the distillation procedure while initializing the student from a base model or a multi-domain SFT checkpoint, which leaves capability integration largely to distillation itself. Instead, we treat the starting point as a design variable and propose Unified MOPD (Uni-MOPD), which pairs a strong start with a simple recipe: a training-free uniform merge of specialists from the same base model initializes the student, and short MOPD with uniform domain sampling and full-vocabulary reverse KL refines it. Across five multimodal domains and 19 benchmarks, our study establishes three findings. (1) The starting point matters more than subsequent training choices: before any training, the uniform merge already matches the score that the base model reaches after 200 MOPD updates, and after short distillation it matches higher-scoring, search-based starts. (2) Short MOPD recovers most of the capabilities the merge leaves unintegrated; it improves every domain, with the largest gains where the domain teacher still leads. (3) From a strong start, uniform domain sampling and full-vocabulary reverse KL match or exceed every evaluated sampling strategy and divergence, without schedules, per-token weighting, or truncation hyperparameters. Uni-MOPD outperforms Open-MOPD at the same training budget while training 3.3 times faster than its released code. We will release the training framework, specialist checkpoints, and unified student.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "Jingdong",
+    "University of Hong Kong",
+    "University of Science and Technology of China",
+    "Fudan University",
+    "Peking University",
+    "University of Tokyo",
+    "Tsinghua University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "Jingdong",
+    "University of Hong Kong",
+    "University of Science and Technology of China",
+    "Fudan University",
+    "Peking University",
+    "University of Tokyo",
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "01dkjkq64",
+    "02zhqgq86",
+    "04c4dkn09",
+    "013q1eq08",
+    "02v51f717",
+    "057zh3y96",
+    "03cve4549"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34397",
@@ -16062,14 +17385,58 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.34288v1",
    "abstract": "Embodied world models aim to predict future interactions that are both visually realistic and physically consistent. Yet explicit 3D motion prediction alone does not guarantee that object structure and contact relationships are preserved. Beyond motion prediction, 3D representations provide an explicit state space for imposing structural and physical constraints. Building on this insight, we introduce RehearsalWorld, an editable robot world model driven by 3D Interaction Rehearsal (3DIR). Given an initial RGB-D observation and robot actions, Interaction-Consistent Rehearsal (ICR) uses a pretrained 3D point-flow model as a motion prior. It refines the predicted trajectories through response-aware object grouping, persistent grasp memory, and contact structure refiner, preserving scene stability, object structure, and grasp attachments. Rehearsal-Aligned Video Generation (RAVG) then uses geometric projections of the rehearsal as temporal conditioning. We fine-tune a video generator on projection-video pairs to synthesize realistic interaction videos. Thanks to the decoupling of physical response from visual synthesis, RehearsalWorld also supports independent editing of material properties and camera viewpoints. Compared with PointWorld on real DROID grasping sequences, RehearsalWorld reduces gripper-relative offset by approximately 79% to 84% across deformable, articulated, and rigid objects and lowers reference motion error. For video prediction, it achieves a PSNR of 23.92 dB and an FVD of 149.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University",
+    "Tongji University",
+    "Huawei Technologies"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University",
+    "Tongji University",
+    "Huawei"
+   ],
+   "institution_ids": [
+    "00a2xv884",
+    "03rc6as71",
+    "00cmhce21"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.34288",
@@ -17133,17 +18500,34 @@
    "cross_list_from": "cs.IR",
    "html_url": null,
    "abstract": "Purpose: Figure retrieval from reference atlases in expert domains like forensic pathology, dentistry and geology must work without labels or training pairs, on content that often cannot leave local hardware, and on images outside the training data of image-text encoders. This work proposes a structure-aware pipeline that satisfies all three, retrieving figures through the page structure recovered by layout geometry and a local open-weight 8B VLM. Methods: A geometry-based pairing method is introduced, in which the model receives a schematic of the detected boxes and selects each picture's caption without access to pixels or text. Caption retrieval is evaluated on three private corpora (29 books, 10,421 figures, 218 queries) with blind human grading, against a lexical baseline, generated descriptions and five image-text encoders. Results: Geometric pairing was correct for 96%, 92% and 77% of pictures in the three domains, against 76%, 45% and 53% for the better of two document parsers. A hosted model given the schematic was equally accurate, while coordinates as text lost 22 points. Caption retrieval obtained an nDCG@5 of 0.85, 0.87 and 0.76, against 0.54, 0.51 and 0.27 for the best cross-modal encoder and 0.41, 0.28 and 0.30 for generated descriptions. Pairing errors carried over to retrieval. Conclusion: The proposed pipeline achieves accurate figure retrieval with small local models and no in-domain training, where general and biomedical image-text encoders fall far behind. Its geometry-only pairing is the most accurate of five methods and exposes no content, even to a hosted model. Code and prompts are released.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Piraeus"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Piraeus"
+   ],
+   "institution_ids": [
+    "02qs84g94"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33649",
@@ -17169,14 +18553,34 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2611.33632v1",
    "abstract": "Speckle, the multiplicative noise inherent to synthetic aperture radar (SAR) imaging, reduces the performance of pretrained SAR models. We use interpretability methods to examine its effects inside pretrained vision models. We identify neurons that respond selectively to speckle and test whether correcting their activations improves reconstruction. We study SARMAE, an Earth observation model pretrained on a million-scale SAR dataset. Synthetic scenes with known reflectivity allow us to measure recovery precisely. The model contains 38 speckle-selective neurons that track speckle's value distribution. Restoring these neurons to their clean values does not improve reconstruction. Activation patching across layers shows that the first MLP has the largest restoration and injection effects. Within this layer, a different set of 64 neurons recovers 44.1% of the correlation loss on held-out scenes. When the speckle-selective neurons are held at their noisy values, 96.5% of this gain remains, while holding the values of three decoder heads removes 37.4%. In an ImageNet-pretrained MAE, restoration is most effective in the third MLP block. On manipulated Sentinel-1 and Capella images, the same 64 neurons also improve reconstruction, whereas for land-cover classification, only restoring the entire first MLP yields a clear gain. The neurons that respond most to speckle are therefore not the ones the model uses to recover the scene.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tufts University",
+    "University of Texas at Austin"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Tufts University",
+    "University of Texas at Austin"
+   ],
+   "institution_ids": [
+    "05wvpxv85",
+    "00hj54h04"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33632",
@@ -17473,17 +18877,46 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2611.33309v2",
    "abstract": "Reconstructing seen images from fMRI has advanced through diffusion models, but the current state-of-the-art Brain-IT pipeline still has a lossy bottleneck: its low-level branch outlines the figure well, yet the diffusion model that follows frequently mispaints colour, object identity and layout. We move one step backward and condition the refiner directly on the fMRI-derived low-level image, using six one-hidden-layer MLP heads (scene, main-subject category, count, colour, object, layout) to predict the content prompt that guides a frozen Qwen-Image-Edit-2511 model. On the 930 shared NSD concepts, scored with Brain-IT's own metric code on the same ground truth, NeuroRefine reaches a CLIP image cosine of 0.755 against 0.735 for Brain-IT enhanced and produces markedly sharper images, while the saturated 2-way identification is unchanged. The low-level image supplies an explicit spatial prior rather than a lossless layout: refinement trades some layout agreement (0.541 against 0.638) for semantic fidelity and texture. We then show that the standard panel is multi-factor: a high PixCorr can coexist with completely different content, so we read the low-level and semantic factors separately and quantify where they disagree. Finally, we trace the cortical sources of the prompt heads across subjects and report their causal lesion profile and the fMRI noise ceiling. Direction errors are left to future work.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Georgia Institute of Technology",
+    "Emory University",
+    "Georgia State University",
+    "Center for Translational Research in Neuroimaging and Data Science"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   "institutions": [
+    "Georgia Institute of Technology",
+    "Emory University",
+    "Georgia State University",
+    "Center for Translational Research in Neuroimaging and Data Science"
+   ],
+   "institution_ids": [
+    "01zkghx44",
+    "03czfpz43",
+    "03qt6ba18",
+    "02qx6zf82"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.33309",
@@ -17935,7 +19368,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.30254",

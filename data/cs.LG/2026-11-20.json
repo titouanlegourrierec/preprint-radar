@@ -70,14 +70,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26598v1",
    "abstract": "Acquiring every feature of an instance is often costly: a measurement can carry a monetary price, a time delay, or a privacy cost. Active Feature Acquisition (AFA) addresses this by learning a policy that decides, per instance, which features to acquire under a budget. Existing AFA methods train this policy by optimizing a self-constructed utility target rather than distilling an explicit teacher. We construct this teacher explicitly. At training time the label and the unobserved feature values are available, and together they determine the teacher in closed form: an oracle that ranks every candidate by its effect on the downstream predictor's error. OracleImitator distills this ranking into a deployable policy by soft-target imitation. Across multimodal medical diagnosis and the AFABench benchmark, OracleImitator matches or outperforms existing AFA methods across the budget range, recovering 90% of the attainable accuracy gain at under a quarter of the acquisition cost. Because the teacher is an explicit algorithmic object rather than an implicit optimization target, we can also measure directly how much of its ranking is recoverable by a policy restricted to what is visible at deployment.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Chicago"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Chicago"
+   ],
+   "institution_ids": [
+    "024mw5h28"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26598",
@@ -289,7 +312,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26475",
@@ -1137,14 +1160,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26252v1",
    "abstract": "Continual reinforcement learning (CRL) aims to enable agents to adapt to changing tasks while preserving previously acquired capabilities. Evaluation often relies on final aggregate metrics that can hide temporary performance degradation during adaptation. This work introduces a simple CRL benchmark that varies observation representations while preserving environment dynamics and rewards, supporting proof-of-concept demonstrations, inexpensive experimentation, and easily reproducible sanity checks. Using this benchmark, we demonstrate the stability gap in CRL: a substantial drop in prior-task performance after the introduction of new tasks, followed by partial or complete recovery. This pattern occurs despite the agent having complete access to past tasks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Groningen"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Groningen"
+   ],
+   "institution_ids": [
+    "012p63287"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26252",
@@ -1172,14 +1215,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26232v1",
    "abstract": "Learning and inference on time series can pose significant statistical challenges, including autocorrelated observations, distribution shift over time, and the curse of dimensionality. These challenges complicate the practical application of causal discovery algorithms, which already suffer from high computational and sample complexity in the general case. To mitigate these issues, this work introduces Iterative Temporal Parent Discovery (ITPD): a sound and complete constraint-based procedure for causal structure learning on multivariate time series with causal nonstationarity. ITPD takes a local-to-global learning approach that discovers the global graph by sequentially discovering the parent set for each variable. ITPD exploits temporal structural priors, graph partitioning, and the local Markov condition to swap higher-order conditional independence tests for lower-order alternatives. With an exact oracle, ITPD performed the least number of tests and used the smallest average conditioning set sizes relative to baselines. In benchmarking simulations, ITPD sat on the Pareto frontier with respect to F1 and wall-clock time and was faster than baselines on large graphs (≥ 1000 nodes). For graphs with 2000 nodes, ITPD ran 2.3×, 9.1×, and 40.9× faster than iterative IAMB, DF-PC, and PCMCI, respectively.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Cornell Tech",
+    "Arizona State University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     1
+    ],
+    null
+   ],
+   "institutions": [
+    "Cornell Tech",
+    "Arizona State University"
+   ],
+   "institution_ids": [
+    "04qscbg47",
+    "03efmqc40"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26232",
@@ -1206,14 +1272,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26228v1",
    "abstract": "Attention heads specialize into distinct functions during training, often emerging in stages together with sharp changes in model behavior. While this phenomenon has mostly been studied as a function of training time, we ask how head specialization depends on the amount of available training data. Empirically, we find that heads specialized to syntactic relations in BERT emerge as the dataset size increases. We then study this phenomenon in a solvable high-dimensional model of multi-head attention and establish that, in this model, head specialization is a genuine phase transition in sample complexity, corresponding to a non-analyticity in the test error and other observables. Depending on data structure and regularization, specialization can follow uninformative head differentiation or occur through a cascade of phase transitions that progressively recover weaker latent features, providing a statistical form of simplicity bias. Finally, we relate these statistical transitions to the stagewise emergence of specialized heads during online learning, disentangling statistical from dynamical origins of head specialization.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "École Polytechnique Fédérale de Lausanne"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "École Polytechnique Fédérale de Lausanne"
+   ],
+   "institution_ids": [
+    "02s376052"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26228",
@@ -1413,14 +1499,32 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.26172v1",
    "abstract": "Reasoning models often become more accurate when they can generate longer answers at test time. This behavior is known as test-time scaling. However, RL with verifiable rewards (RLVR) usually trains them with a fixed rollout cap. We find that this cap changes model behavior, not only training cost. After training, models use few additional tokens beyond the training budget. They outperform the base models near that budget, but their accuracy stops improving and falls below the base model at larger budgets. The rollout cap thus becomes a learned constraint, that limits model's test-time scaling. We call this effect budget internalization. We observe it across Qwen3.5-4B, Gemma4-E2B, and Nemotron-3-Nano-4B and two reasoning training tasks: mathematical reasoning and diverse, procedurally generated problems. This effect also transfers from math training to science and coding tasks. Training-objective level ablations on Qwen3.5-4B show that most changes recover little test-time scaling. Stronger KL regularization and lower training-data truncation preserve more scaling, but stronger KL reduces in-budget accuracy. Forcing an answer on truncated training rollouts largely removes budget internalization, but also removes most of the in-budget gain. SFT on artificially truncated traces reproduces budget internalization, whereas SFT on naturally short traces does not, which shows that the effect is not specific to RL. This result links budget internalization to length-censored post-training rather than to an RL-specific objective term. Thus, a rollout cap does not only control training cost. It can trade low-budget gains for lower performance when additional inference compute is available.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Czech Technical University in Prague"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "Czech Technical University in Prague"
+   ],
+   "institution_ids": [
+    "03kqpb082"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26172",
@@ -2250,7 +2354,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25998",
@@ -3513,14 +3617,47 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25625v1",
    "abstract": "We formulate undersampling mask design for Cartesian magnetic resonance imaging (MRI) as a feature subset selection problem. Each sampling line is represented by a binary feature indicating whether it is included in each candidate mask. Using candidate masks and their training-set evaluations, we estimate mutual information (MI) and conditional mutual information (CMI). These estimates and a sampling-count penalty define a quadratic unconstrained binary optimization (QUBO) model. The model is solved using simulated annealing and quantum annealing to determine a feature subset and its corresponding sampling mask. We assess the selected subsets on the test set through zero-filled reconstruction in Fourier undersampling simulations using fastMRI knee magnitude reference images, with patient-disjoint training and test sets. At all six tested target sampling rates from 15% to 40%, the resulting reconstructions have lower mean root mean square error than those obtained with four conventional sampling methods. They also have higher mean structural similarity than those obtained using univariate mutual-information ranking at all tested rates. These results support information-theoretic feature selection as an approach to MRI undersampling mask design under the tested zero-filled simulation settings.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tohoku University",
+    "Institute of Science Tokyo",
+    "Sigma-i",
+    "Research and Education Institute for Semiconductors and Informatics, Kumamoto University",
+    "Kumamoto University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "institutions": [
+    "Tohoku University",
+    "Institute of Science Tokyo",
+    "Sigma-i",
+    "Research and Education Institute for Semiconductors and Informatics, Kumamoto University",
+    "Kumamoto University"
+   ],
+   "institution_ids": [
+    "01dq60k83",
+    "05dqf9946",
+    "008k9fy29",
+    "02kqhqy32",
+    "02cgss904"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25625",
@@ -3646,14 +3783,72 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25603v1",
    "abstract": "Stability bounds for graph neural networks limit how much node representations can drift when the graph changes, but they are rarely compared with the simplest alternative: a bound on the distance between any two outputs, whatever the graph. We derive structural stability bounds for Graph Isomorphism Networks (GINs) and single-head GATv1 networks under deterministic edge perturbations that need not be small, and compare each with such a perturbation-independent diameter bound. For GINs, we characterize exactly when the stability bound is tighter, through a condition linking perturbation size, depth and maximum degree; it holds with a wide margin on Cora, but fails beyond a few layers on the low-degree MUTAG graphs. For GATv1, the bound is never tighter, which calls for analyses based on attention masses.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Centre National de la Recherche Scientifique",
+    "Université Paris-Saclay",
+    "Laboratoire Interdisciplinaire des Sciences du Numérique",
+    "École Normale Supérieure - PSL",
+    "Singapore Institute of Technology",
+    "University of British Columbia",
+    "Institut polytechnique de Grenoble",
+    "Laboratoire d'Informatique de Grenoble",
+    "Université Grenoble Alpes"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     4,
+     1,
+     2
+    ],
+    [
+     5
+    ],
+    [
+     6,
+     0,
+     7,
+     8
+    ]
+   ],
+   "institutions": [
+    "Centre National de la Recherche Scientifique",
+    "Université Paris-Saclay",
+    "Laboratoire Interdisciplinaire des Sciences du Numérique",
+    "École Normale Supérieure - PSL",
+    "Singapore Institute of Technology",
+    "University of British Columbia",
+    "Institut polytechnique de Grenoble",
+    "Laboratoire d'Informatique de Grenoble",
+    "Université Grenoble Alpes"
+   ],
+   "institution_ids": [
+    "02feahw73",
+    "03xjwb503",
+    "00rd81916",
+    "05a0dhs15",
+    "01v2c2791",
+    "03rmrcq20",
+    "05sbt2524",
+    "01c8rcg82",
+    "02rx3b187"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25603",
@@ -3678,14 +3873,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25597v1",
    "abstract": "Large language models (LLMs) have shown promise as predictors across various tasks, benefiting from their ability to use information from unstructured context. However, when predictions serve as parameters of downstream optimization problems, higher prediction accuracy does not necessarily translate into lower decision costs. We propose decision-focused reinforcement learning (DFRL), a framework for post-training LLMs to predict optimization parameters using negative downstream decision regret as reward. DFRL trains LLM predictors to minimize the costs of the decisions induced by their predictions, without requiring downstream convexity or differentiability, and integrates readily into existing RL post-training frameworks. To address expensive reward evaluation, we develop two approaches. Heuristic warm-starting uses inexpensive approximate rewards during an initial phase before switching to refinement with exact rewards. Reward correction combines inexpensive estimates with randomized exact evaluations, preserving the expected policy gradient while reducing the expected number of exact solves per update. Experiments on three synthetic optimization problems demonstrate improvements over prediction-loss baselines, while a larger knapsack experiment shows faster early improvement under short training budgets. On inventory planning with H&M transactions and product descriptions, our best configuration, in which the LLM reasons before predicting, reduces regret by 31.4% relative to the SFT baseline and 12.4% relative to the strongest evaluated conventional forecasting baseline.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Texas at Austin"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Texas at Austin"
+   ],
+   "institution_ids": [
+    "00hj54h04"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25597",
@@ -3954,14 +4166,61 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25570v1",
    "abstract": "Global medium-range weather forecasting must not only generate ensembles efficiently to characterize uncertainty in future states, but also serve downstream applications such as extreme-event warnings and cross-sphere coupled simulations. We introduce WeatherCraft, a framework that unifies probabilistic generation and reinforcement learning alignment through discrete weather tokens, bringing the GPT-style pretraining--post-training paradigm to global medium-range weather forecasting. A multiscale tokenizer represents atmospheric states as a coarse-to-fine token hierarchy, while a Transformer models causal dependencies across time and scale and predicts tokens within each scale in parallel. Direct sampling generates diverse ensembles, and exact token log-probabilities enable Group Relative Policy Optimization (GRPO) to maximize downstream task rewards without differentiating through evaluators or coupled models. On the ERA5 benchmark, WeatherCraft's eight-member ensemble mean reduces day-15 normalized RMSE by 17.6% relative to the strongest evaluated deterministic baseline and, with KV caching, achieves an approximately 18× inference speedup over GenCast. Direct fair-CRPS adaptation improves ensemble probabilistic skill, while reward-based post-training improves forecasts of persistent land temperature extremes and coupled ocean heat extremes. This work establishes discrete autoregressive modeling as a general foundation for scalable, task-alignable Earth system foundation models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Science and Technology of China",
+    "Nanyang Technological University",
+    "Tsinghua University",
+    "Carnegie Mellon University",
+    "Tongji University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Science and Technology of China",
+    "Nanyang Technological University",
+    "Tsinghua University",
+    "Carnegie Mellon University",
+    "Tongji University"
+   ],
+   "institution_ids": [
+    "04c4dkn09",
+    "02e7b5302",
+    "03cve4549",
+    "05x2bcf33",
+    "03rc6as71"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25570",
@@ -5086,14 +5345,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25320v1",
    "abstract": "Residual reinforcement learning corrects an imitation-trained base policy using a limited budget of environment interaction. In a task with several phases, this budget must be divided among the phases, and the phase in which the base policy fails is not necessarily the phase in which a correction most improves task completion. We formalize this distinction through the completion gain: the change in full-task completion probability when, during a single phase, a state-feedback controller replaces selected components of the base policy's action. We decompose the completion gain into the probability of reaching the phase and the conditional improvement in completion from the start of the phase, and we estimate it from paired episodes. The positive estimates determine which action components the residual policy corrects and how training episodes are distributed across phases. In stochastic point-mass docking experiments, most failures occurred in the final docking phase, whereas the largest completion gain occurred in the preceding channel phase; gain-based allocation improved completion over allocation proportional to failure counts and, in a variant with a longer approach, over uniform allocation at half of the budget. In simulated bimanual robotic assembly, the completion-gain estimates were positive only for insertion and release, although few failures occurred during release; in a second assembly configuration, a residual policy trained in the release phase improved completion from held-out states at the start of release by 16.9%.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Maryland, College Park"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Maryland, College Park"
+   ],
+   "institution_ids": [
+    "047s2c258"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25320",
@@ -5242,14 +5524,39 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25300v1",
    "abstract": "Neural surrogates predict the aerodynamic forces on a car in seconds, compared with hours for a CFD simulation, but training them requires thousands of CFD simulations of different car designs, which car manufacturers keep proprietary. Federated learning allows several manufacturers to train a shared surrogate without exchanging data. We study which federated optimizer brings such a surrogate closest to one trained on pooled data. On DrivAerNet++, we train a Transolver surrogate across six clients that each hold cars of a single body type, and we compare three spectral optimizers, which orthogonalize the update of each weight matrix (FedMuon and two methods we propose, FedMARS-M and FedOLion), with three non-spectral ones (FedAvg, SCAFFOLD-Adam and FedLion), all tuned with the same protocol. FedMuon and FedMARS-M reach a drag error within 2% of centralized training with Muon, using two to four local epochs per round. The non-spectral methods perform best with sixteen local epochs, the largest number we tested, and still have a 17 to 37% higher drag error than FedMARS-M. We relate this gap to the low stable rank of the weight gradients, for which an orthogonalized step yields about twice the first-order decrease of a gradient step of the same spectral norm. Code: https://github.com/armanbolatov/fedmars_drivaernet",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "Innopolis University"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "Innopolis University"
+   ],
+   "institution_ids": [
+    "0258gkt32",
+    "02b7jh107"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25300",
@@ -5834,14 +6141,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.25185v1",
    "abstract": "Physics-informed neural network (PINN) optimization depends on global properties of the underlying PDE and how the physics residual evolves across the domain. Standard optimizers such as Adam use fixed gradient-based statistics, while learned PINN optimizers replace the fixed rule with a learned update built from local parameters and optimization-history features. However, none explicitly use PDE-level information. We study two coupled design questions: what PDE-level information should a learned optimizer observe, and how should that information influence its update? We introduce an 11-dimensional PDE state-capturing operator structure, residual geometry, and short-horizon update response, and use it to condition a structured meta-learned optimizer through bounded feature-wise modulation. Repeated design studies identify the compact residual-geometry state G2 and bounded FiLM as the strongest overall choices among those tested. The resulting PDE-State-conditioned optimizer improves all evaluation metrics (relative-L2, L1, solution MSE, and physics MSE) over Adam and the unconditioned learned optimizer on Linear Advection, KdV, and Burgers.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Texas at Austin"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Texas at Austin"
+   ],
+   "institution_ids": [
+    "00hj54h04"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25185",
@@ -6809,14 +7133,49 @@
    "cross_list_from": "cs.DC",
    "html_url": "https://arxiv.org/html/2611.26619v1",
    "abstract": "Hybrid architectures have become mainstream among open-weight language models. Their global-attention and bounded-state layers maintain heterogeneous caches whose demands vary with context length and concurrency. We present TideCache, a serving system on CPU--GPU superchips with three components for allocating GPU memory among caches and managing their residency across GPU and host memory. The Transparent Cache Pool redistributes physical pages among cache components behind fixed virtual addresses, preserving cache layouts and backend interfaces. The Cache Streamer uses computation intervals provided by bounded-state layers to prefetch the next global-attention layer's prefix into GPU slots shared across global-attention layers, reducing GPU residency while overlapping layer-wise transfers with computation. Generated KV remains resident. The Request Scheduler selects resident or streamed execution and triggers capacity adjustments according to request size and queue state. Together, they let HBM released by streaming accommodate other cache components and additional requests. Implemented in SGLang and evaluated on GB300 and GH200 across seven model/platform configurations, TideCache completes up to 2.04x as many agent turns, reduces overall P50 per-token latency by 20–59%, and improves agent P50 TTFT by 1.40–3.05x compared with SGLang with HiCache.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Massachusetts Institute of Technology",
+    "ETH Zurich",
+    "University of California San Diego"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Massachusetts Institute of Technology",
+    "ETH Zurich",
+    "University of California San Diego"
+   ],
+   "institution_ids": [
+    "042nb2s44",
+    "05a28rw58",
+    "0168r3w48"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26619",
@@ -7670,7 +8029,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-27"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26412",
@@ -7698,14 +8057,42 @@
    "cross_list_from": "stat.ME",
    "html_url": "https://arxiv.org/html/2611.26410v2",
    "abstract": "Random weight neural networks (RWNNs) are shallow networks whose hidden-layer parameters are randomly generated and then kept fixed, while only the output coefficients are estimated. Conditional on the sampled parameters, RWNN regression is a linear sieve problem with random approximation space. We show that such random sieves cannot remain uniformly well-conditioned as their dimension grows. For parametrized feature families satisfying polynomial covering and Lipschitz conditions, the eigenvalues of the population covariance matrix are proven to have polynomial upper bounds determined by the covering geometry of the parameter space, leading to a vanishing smallest eigenvalue. We develop approximation, estimation, and inference theory that explicitly treats the ill-conditioning. Under a β-Hölder source condition, we obtain both faster-than-Monte-Carlo $L^2$ approximation rates and new $L^∞$ approximation bounds based on stratified sampling. We then derive improved consistency guarantees for ridge-regularized least squares driven by ridge effective dimension, spectral, and leverage-based stability conditions. For inference, we establish asymptotic linearity and Gaussian limits for linear functional directions while allowing the smallest eigenvalue of the population covariance matrix to vanish. Nondegeneracy is directional: we characterize it with a ridge-normalized Rayleigh quotient and extend it to smooth functionals via Riesz representation. Consistency of ridge-adjusted variance estimators is proved, yielding feasible studentized inference. Numerical experiments illustrate the deterioration of random-feature conditioning and the finite-sample behavior of the resulting estimation and inference procedures.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of St.Gallen",
+    "Imperial College London",
+    "University of Warwick"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "institutions": [
+    "University of St.Gallen",
+    "Imperial College London",
+    "University of Warwick"
+   ],
+   "institution_ids": [
+    "0561a3s31",
+    "041kmwe10",
+    "01a77tt86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-27"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26410",
@@ -8178,14 +8565,31 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2611.26248v1",
    "abstract": "AI agents are increasingly expected to act as AI scientists, which requires three increasingly open abilities: carrying out a given computational workflow correctly, choosing the next measurements from a given design space, and designing their own experiments. Existing benchmarks mainly evaluate the first two abilities, in a terminal or in a closed loop that selects from predefined candidates. Evaluating the third ability requires reliably executing an experiment that an agent designs, with readings grounded in a real laboratory. We introduce TwinLab-Bench, which evaluates AI scientists on self-designed experiments in 52 tasks from laboratories in the physical sciences, the life sciences, and engineering. The benchmark supports more than 100 experimental action types, and the agent's report is scored by comparison with a hidden answer taken from real laboratory records. Each task has its own TwinLab agent, an agent that serves as the environment and executes the experiments that the tested agent designs, reading the raw materials of the laboratory and calling calculators that are built from its records. Compared with a language model that sees only the task description, the TwinLab agent almost eliminates readings that deviate from the real records and inconsistent answers to a repeated request, and closed-book probes control for answers recalled from memory. We find that these tasks remain hard for frontier models: the strongest, Claude Fable 5.2, averages a score of only 45.0, and we conduct an empirical study of where it fails.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "00a2xv884"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-27"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26248",
@@ -8418,7 +8822,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-27"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26111",
@@ -8849,14 +9253,31 @@
    "cross_list_from": "stat.ML",
    "html_url": "https://arxiv.org/html/2611.25936v1",
    "abstract": "Density ratios play a central role in two-sample comparison, distribution-shift adaptation, and generative-model evaluation. However, estimating a density ratio through separate estimation of the underlying densities can be unnecessarily challenging. In this paper, we develop a direct approach to the log density ratio estimation by minimizing a balanced Hellinger risk over additive ensembles of axis-aligned decision trees, trained using Newton boosting. We establish finite-sample guarantees for the estimator produced by the algorithm and derive an explicit convergence rate. Under suitable tail and Hölder smoothness conditions, together with an additional assumption on the progress made at each boosting iteration, our rate matches, up to logarithmic factors, the classical minimax-optimal $ L^{2} $ rate for function estimation. A key technical contribution is an optimization analysis that exploits the special exponential structure of the Hellinger risk. In particular, we show that the decrease in the second-order Taylor approximation (which is computable) of the empirical risk controls the actual decrease in that risk, yielding a direct optimization guarantee for the boosting algorithm. This allows us to establish statistical convergence guarantees for the algorithm's output without relying on an idealized empirical-risk minimizer. Experiments on synthetic data corroborate the predicted convergence behavior, while experiments on public datasets demonstrate the practical effectiveness of the proposed estimator.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Zhejiang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "00a2xv884"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-27"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25936",
@@ -9234,7 +9655,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-27"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25818",
@@ -9459,7 +9880,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-27"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25752",
@@ -10290,7 +10711,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-27"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25541",
@@ -10952,7 +11373,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-27"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.25315",

@@ -5153,7 +5153,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26929",
@@ -6105,14 +6105,64 @@
    "cross_list_from": "cs.AI",
    "html_url": "https://arxiv.org/html/2611.27899v1",
    "abstract": "Sustaining user experience (UX) quality in large-scale web search requires scalable evaluation. Traditional surveys are slow and bottleneck rapid A/B testing, while automated metrics often lack the granularity to diagnose visual-spatial UX anomalies. To address this, we introduce the Dual-Tier Sentiment Framework, a novel industrial architecture for automated UX attribution. Tier 1 (Macro System) acts as a scalable user sentiment regression detector, utilizing a fine-tuned encoder-decoder LLM (based on Gemini XS) on telemetry features. Through multi-task regularization and contextual feature engineering, this tier achieves a +9.8% PR-AUC gain on over 500,000 held-out records, matching baseline recall on all validated regressions with ~20% relative precision gain among the 12 held-out experiments. In production, it reduces measurement latency from weeks to hours and cuts survey overhead by over 40%. Tier 2 (Micro System) provides granular diagnostics by employing a Multimodal LLM (Gemini 3.0 Pro) to natively assess visual renderings and spatial layout of web result blocks, quantifying \"User Toil\" as the estimated effort required to reach a satisfactory result. Enhanced by RL-based automated prompt optimization and an AI judge for win/loss patterns, the MLLM yields a >6.5% F1 score improvement, offering deep insights into content quality and layout friction. Ultimately, this framework enables scalable, accurate, and diagnostic UX attribution, processing O(100k) live experiment queries daily.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Google"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Google"
+   ],
+   "institution_ids": [
+    "00njsd438"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27899",
@@ -6676,7 +6726,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27721",
@@ -7179,14 +7229,34 @@
    "cross_list_from": "math.NA",
    "html_url": "https://arxiv.org/html/2611.27582v1",
    "abstract": "Trunk-basis (TB) preconditioners build the coarse space of a two-level Schwarz preconditioner from the trunk functions of a trained deep operator network (DeepONet), restricted to subdomains. Their effectiveness has been attributed to spectral bias since networks learn low frequencies first, complementing a smoother that removes the high-frequency error. Spectral bias, however, is a property of training, whereas a randomly initialized trunk with a smooth activation is already smooth. We therefore ask whether TB preconditioners need training. In one dimension, we prove that on each subdomain the span of untrained trunk functions is close to the space of low-degree polynomials under suitable nondegeneracy assumptions. Numerically, for the Poisson equation and three-dimensional linear elasticity with constant coefficients, untrained TB and piecewise polynomial coarse spaces of equal dimension yield close conjugate gradient iteration counts, while training with the standard $ℓ^2$ loss sometimes increases them. Training can improve iteration counts when high-contrast coefficients make the low-energy modes non-smooth, and if the loss measures the error in the energy norm. For the Poisson equation with contrast $10^5$, energy-trained TB coarse spaces need fewer iterations than piecewise polynomials of equal dimension, whereas $ℓ^2$-trained ones do not. For a topology-optimized elastic cantilever with contrast $10^6$, the energy-trained TB space enriched with the rigid-body modes gives the fewest iterations at larger coarse dimensions. This suggests that for neural operator-based hybrid solvers, a network's inductive bias and training objective should match the solver.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Brown University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Brown University"
+   ],
+   "institution_ids": [
+    "05gq02987"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27582",
@@ -7997,7 +8067,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-26"
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27261",
@@ -8762,14 +8832,45 @@
    "cross_list_from": "hep-ph",
    "html_url": "https://arxiv.org/html/2611.27079v1",
    "abstract": "We demonstrate that weight-space programming and edits guided by sparse autoencoders can remove unwanted aspects of a particle-physics foundation model through direct edits to its weights. In a foundation model trained on jets, we observe that adding a single soft neutral particle causes large changes in jet classification, violating infrared safety. We locate the responsible attention heads with mechanistic analysis and trace the flaw's origin to pretraining on datasets with different reconstruction thresholds. We then propose two targeted approaches to repair the flaw: by removing three latent directions identified with sparse autoencoders, and by letting language-model agents edit the weights directly, without gradients and with only 50 queries to the model. Both their edits individually remove almost the entire flaw and leave the rest of the model's response nearly unchanged. Compared to fine-tuning, both methods change far fewer parameters. Although built only on W and QCD jets, the edits carry over to all signal classes, the pretrained generator, and a newly trained regression head.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Milan",
+    "Istituto Nazionale di Fisica Nucleare, Sezione di Milano",
+    "Istituto Nazionale di Fisica Nucleare, Sezione di Milano Bicocca",
+    "University of Copenhagen"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "institutions": [
+    "University of Milan",
+    "Istituto Nazionale di Fisica Nucleare, Sezione di Milano",
+    "Istituto Nazionale di Fisica Nucleare, Sezione di Milano Bicocca",
+    "University of Copenhagen"
+   ],
+   "institution_ids": [
+    "00wjc7c48",
+    "04w4m6z96",
+    "03xejxm22",
+    "035b05819"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27079",
@@ -8951,14 +9052,31 @@
    "cross_list_from": "eess.SY",
    "html_url": "https://arxiv.org/html/2611.27013v3",
    "abstract": "Learning for optimal power flow (OPF) has recently been advocated to accelerate OPF solutions by using a pre-trained neural network (NN) to predict directly from given inputs such as the load demand. However, existing learning-for-OPF methods largely fall short of ensuring the optimality and feasibility of their predictions. They also struggle to adapt at inference time to unseen topology scenarios, such as those caused by line or generator outages. This work puts forth Loop-OPF, a solver-informed NN that builds its layers from the iterations of the primal-dual hybrid gradient (PDHG) method. Under standard convexity and regularity conditions on DC-OPF, the resultant fixed-point output of Loop-OPF is thus optimal and feasible. To speed up PDHG across diverse OPF scenarios, Loop-OPF learns certain PDHG parameters in a self-supervised manner, without any OPF solution labels. We adopt the deep equilibrium (DEQ) framework for training so that the memory cost does not grow with the number of layers. As the grid topology enters every layer as an input, the same trained Loop-OPF directly adapts to unseen contingencies without retraining. Numerical tests on the IEEE 300-bus and PEGASE 1354-, 2869-, and 9241-bus networks have demonstrated the accuracy and topology adaptivity of the proposed Loop-OPF over competing learning-for-OPF methods.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Texas at Austin"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Texas at Austin"
+   ],
+   "institution_ids": [
+    "00hj54h04"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.27013",
@@ -10261,14 +10379,44 @@
    "cross_list_from": "stat.ML",
    "html_url": "https://arxiv.org/html/2611.26637v1",
    "abstract": "Recent gated linear attention models use state-independent gates, computed from token representations without directly reading the recurrent memory. This design supports efficient chunkwise computation: sequences are divided into chunks of consecutive tokens, with parallel computation within each chunk. However, the same token representation produces the same gate, even when the layer stores different information. We introduce State-Dependent Gating (SDG), which computes element-wise gates from the change in memory over a chunk and applies them at the chunk boundary. This provides state feedback for forgetting while preserving parallel computation within each chunk. We develop fused kernels for Gated DeltaNet, Kimi Delta Attention, Gated DeltaNet-2, and Mamba-3. Our theoretical analysis quantifies the potential reconstruction benefits of state-dependent, element-wise gating under a signal--noise model. We also show that boundary decay is an element-wise ridge proximal step when the gate is held fixed. Empirical evaluation of 1.3B linear attention and hybrid models trained on 100B tokens shows improvements across language modeling, commonsense reasoning, synthetic and real-world retrieval, and long-context understanding. These results demonstrate that SDG is an effective approach to enhancing existing linear attention models.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Meituan"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Meituan"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "0272kpg92"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-26"
+     "source": "openalex",
+     "at": "2026-12-28"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-28"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.26637",
