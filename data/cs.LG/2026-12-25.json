@@ -868,7 +868,8 @@
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
-    "Machine Learning (cs.LG)"
+    "Machine Learning (cs.LG)",
+    "Computational Physics (physics.comp-ph)"
    ],
    "comments": null,
    "journal_ref": null,
@@ -1517,7 +1518,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40927v1",
+   "html_url": "https://arxiv.org/html/2612.40927v2",
    "abstract": "Large language models (LLMs) are routinely evaluated on fixed benchmarks to understand their capabilities. Since LLM outputs are stochastic, standard errors across repeated runs of the full benchmark are often reported to quantify this variation, but they are costly and their coverage error is not quantified. In this paper, we propose Higher-Order Confidence Intervals (HOCI), a principled framework that quantifies how much the mean performance difference between LLMs varies across evaluation runs, at a small fraction of this cost. Concretely, HOCI repeats the evaluation only on a small random subset of benchmark problems and estimates the within-problem variance and skewness to refine the normal approximation with higher-order corrections, yielding simultaneous confidence intervals for these differences. We show that only O(√N) additional evaluations per model suffice to achieve an $O(N^{-1})$ simultaneous coverage deficiency for a fixed confidence level and comparison set, provided that the within-problem variances are bounded away from zero. Extensive experiments on synthetic data and three real-world applications demonstrate that HOCI attains coverage close to the nominal level with narrower confidence intervals than baselines at a matched evaluation budget.",
    "affiliations": [
     "Department of Statistics and Data Science, National University of Singapore, Singapore",
@@ -1617,11 +1618,11 @@
     "Hardware Architecture (cs.AR)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "8 pages, 2 figures, 8 tables. Code, standalone 6-second CPU verification script, and 216 archived raw JSON files across 15 domains: https://github.com/z2512690268/allint4_kit",
+   "comments": "Withdrawn by the author due to overstated claims and experimental/scope issues identified during post-submission audit",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40897v1",
+   "html_url": null,
    "abstract": "Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, parallel splits, and hardware, while aggregate accuracy masks 5%--15% per-sample decision flips even when |Delta Acc| < 1 pp. We decouple computation drift from representation loss via associative fixed-point integer accumulation (Q32, KL_compute = 0) over columnar, hole-free Radix-16 INT4 bit-planes, deriving a closed-form Three-Term Master Law for the minimum average bit-width b*(M, eps) bounding correctness flips by eps: b*(M, eps) = (1/2) log_2 C_fmt + (1/2) log_2(N λ̃(M)) + log_2(κ_corr(M) / eps). This unifies: (i) encoding efficiency C_fmt (FP4_E2M1 leads INT4 by 0.8–3.3 dB on 1-slice Gaussians, whereas hole-free 2-slice INT4 beats 2-slice FP4 by +4.8–12.3 dB and holey symmetric INT4 by +1.1–3.1 dB); (ii) Fisher curvature λ̃(M) with KKT water-filling over zero-copy S in 1, 2 planes; and (iii) margin geometry κ_corr(M) (accuracy converges as O(KL) under Lipschitz balance while flips decay as O(KL^1/2)). With zero fitted parameters: (1) a pre-registered N=80,000 blind test hits 0.486% and 0.483% flips vs. 0.500% target, saving 1.193 bits/param; (2) across 6 open LLMs x full 14,042 MMLU x 7 bit-widths (1.26M arm evals), 6/6 models obey KL^1/2 (R^2_log = 0.994–0.9997, flip drop 8.77x = sqrt(76.9x)), and exact diagonal Fisher water-filling raises strictly held-out end-to-end R^2_e2e from negative (-1.20 to +0.41) to 0.986–0.9975 on 4/6 models (0.849 on 0.8B; shape 0.964 on Qwen3-8B), cutting KL 4.7x--22.0x at lower bit-width; (3) paired GSM8K (2,638 items) confirms 1-slice degrades accuracy (p < 0.04) while 2-slice removes detectable loss (p > 0.24). A 1-file CPU script reproduces core checks in 6s.",
    "affiliations": [
     "Zhejiang University, China"
@@ -1638,6 +1639,7 @@
     "00a2xv884"
    ],
    "extractor": 24,
+   "withdrawn": true,
    "provenance": {
     "affiliations": {
      "source": "html",
@@ -1821,7 +1823,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40779v1",
+   "html_url": "https://arxiv.org/html/2612.40779v2",
    "abstract": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the model output changes with the input features, with well-known techniques such as the partial dependence plot (PDP) or the individual conditional expectation (ICE). However, when features are correlated, PDP evaluates the model on out-of-distribution points, which can make the explanations misleading. This work proposes the local partial dependence plot (l-PDP), a novel technique that uses kernel density estimation to generate a distribution-aware locality. % which yields explanations that better reflect the predictions of the model. Combined with existing feature response profile techniques, this approach provides more realistic and reliable feature explanations. It avoids some previous limitations such as feature dependence, and enables studying the feature response as a statistical distribution rather than a single summary value. Extensions are also proposed to handle classification tasks and to visualize categorical features for PDP and l-PDP. This paper discusses the theoretical strengths and limitations of PDP and l-PDP. Experiments on simulated and real-world datasets illustrate how the proposed approach improves clarity and reliability over previous methods.",
    "affiliations": [
     "Departamento de Métodos Cuantitativos, CUNEF UniversidadCalle Almansa, 101, 28040 Madrid, Spain",
@@ -1883,7 +1885,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40738v1",
+   "html_url": "https://arxiv.org/html/2612.40738v2",
    "abstract": "MXFP4 enables efficient inference with 4-bit weights and activations (W4A4), but its E8M0 block scales are restricted to powers of two. Macro Block Scaling (MBS) improves effective quantization resolution by selecting a shared macro factor to minimize weight reconstruction error. Finer-grained scaling offers more flexibility but requires rescaling partial dot products. Sharing one factor per output row allows the GEMM kernel to rescale the completed dot product once in the epilogue. This constraint also couples rounding errors across all MXFP4 groups in the row. We propose MacroFit, a per-row macro scaling method that models how weight quantization errors across groups reinforce or cancel one another in the dot product. Row sharing limits the joint search to 16 candidates regardless of row width. MacroFit scores them offline using the dense empirical Hessian of quantized calibration activations and selects the factor that minimizes weight-induced output error. Inference uses standard MXFP4 weight blocks with one additional factor per output row. In the default per-row comparison, MacroFit lowers WikiText-2 perplexity and raises six-task mean accuracy over MBS on Qwen3-8B, Gemma-4-12B, and Qwen3.5-35B-A3B. When serving Qwen3-8B with vLLM on AMD Instinct MI355X, MacroFit's per-row scaling incurs only a 0.44% reduction in output throughput relative to MXFP4 round-to-nearest (RTN).",
    "affiliations": [],
    "author_affiliations": null,
@@ -2019,7 +2021,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40728v1",
+   "html_url": "https://arxiv.org/html/2612.40728v2",
    "abstract": "Reinforcement learning with verifiable rewards (RLVR) has driven strong gains on tasks with deterministic verifiers or rule-based rubrics, yet optimizing verifiable rewards alone often degrades overall user experience (UX) and conversational naturalness. Since qualities like UX cannot be measured by discrete rubrics, they are typically modeled with continuous scores from a preference reward model (PRM). Combining discrete and continuous rewards is therefore essential in post-training, but symmetric reward aggregation often allows preference signals to interfere with verifier learning. We show that beyond variance imbalance under direct reward summation, even independently normalized rewards suffer from rollout-level sign inversions—an effect that intensifies as rising pass rates shrink positive verifier advantages during training. We propose Group Advantage-Invariance Policy Optimization (GAIPO), a hierarchical credit-assignment algorithm where the primary discrete verifier determines the update sign while the continuous preference reward scales advantage magnitude without reversing that sign. Instantiated across coupled additive, decoupled, and soft bounded settings on GLM-4.5-Air and Qwen3-32B, GAIPO eliminates verifier suppression and consistently improves both verifiable accuracy and pairwise UX win rates across five controlled instruction-following benchmarks.",
    "affiliations": [
     "ERNIE Team, Baidu"
@@ -2654,7 +2656,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40502v1",
+   "html_url": "https://arxiv.org/html/2612.40502v2",
    "abstract": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput.",
    "affiliations": [
     "Hashgrid",
@@ -2873,7 +2875,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40441v1",
+   "html_url": "https://arxiv.org/html/2612.40441v2",
    "abstract": "On-policy distillation (OPD) provides feedback on every student-generated token, yet recent work shows that a small fraction can suffice. Why does sparse supervision work? Using distinct teacher-student pairs for mathematical reasoning, code generation, and function calling, we find that dense supervision yields a surprisingly concentrated learning signal. On average, the top 5% of tokens by gradient norm account for over 90% of the net projection, which holds across tasks and training stages. To efficiently identify these tokens, we introduce NormProxy, a lightweight scoring method that requires no per-token backpropagation. With just 1% of tokens per batch, NormProxy rivals full OPD's final performance across all three tasks. Although existing methods score tokens differently, effective selection strategies also tend to favor high-norm tokens and better preserve the full OPD gradient direction, suggesting a shared underlying mechanism. To understand what drives these gains, we decompose each method's AdamW update into components parallel and orthogonal to the full OPD update. Across six selection rules and three tasks, training with the parallel component alone preserves most or all gains, whereas the orthogonal component alone is ineffective or even harmful. Finally, our analysis reveals that high-norm tokens often mark decisions that steer and structure a response.",
    "affiliations": [
     "Qwen Business Unit of Alibaba"
@@ -3289,7 +3291,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40352v1",
+   "html_url": "https://arxiv.org/html/2612.40352v2",
    "abstract": "Gradient Boosted Decision Trees (GBDTs) perform strongly on tabular data but typically assume that observations are independent and any latent structure in the data will be captured by the features. However, this is often inadequate in spatiotemporal contexts since it overlooks predictive information contained in nearby observations in space and time. We propose KERnel Margin Informed Trees (KERMIT-Boost), a spatiotemporal adaptation of Extreme Gradient Boosting (XGBoost). KERMIT-Boost applies kernel weighted local linear regression to the margins of earlier neighbouring observations to produce spatiotemporally informed margin estimates. A symmetric spatial kernel is combined with an asymmetric temporal kernel so that only past observations contribute to each prediction. In practice, the kernels can be interchanged depending on the context. The contribution of the past neighbourhood is adjusted by a credibility ratio based on effective kernel weights. KERMIT-Boost is first applied post-hoc to an ensemble and then incorporated into the boosting objective to influence tree construction directly. A smoothing operator can be constructed from the observation coordinates and kernel weights independent of the margins, so it can be constructed once and reused across boosting rounds. Predictive performance was evaluated across three real-world spatiotemporal case studies with a focus on pest and disease applications, including forecasting COVID-19 deaths in Europe, fruit fly count in Australia, and spur-throated locust (Austracris guttulosa) presence in Australia. The proposed method improved predictive performance relative to XGBoost for all datasets.",
    "affiliations": [
     "Department of Primary Industries, Toowoomba, QLD 4350, Australia",
@@ -3479,11 +3481,11 @@
     "Computational Physics (physics.comp-ph)",
     "Quantum Physics (quant-ph)"
    ],
-   "comments": "12 pages, 2 figures, 4 tables. Code and benchmarks: https://github.com/yumakemore/DIWM (Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25557870)",
+   "comments": "12 pages, 2 figures, 4 tables. Code and benchmarks: https://github.com/yumakemore/DIWM (Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25557870%29%3B v2: Added Conflicts of Interest and AI Use Disclosure statements",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.40287v1",
+   "html_url": "https://arxiv.org/html/2612.40287v2",
    "abstract": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular temporal intervals ($Δt_n$). Unfortunately, existing methods suffer from major conceptual limitations. Standard numerical integrators incur step-size stiffness or operator-splitting errors across coarse irregular intervals. Heuristic neural sequence layers conflate oscillatory phase mixing with dissipative amplitude decay. In this paper, we attack these limitations by introducing Dual-Interaction Wave Dynamics (DIWD). The guiding idea is to decouple wave evolution into two complementary operators: (1) an internal phase-coherent interference operator (PadongInterference), motivated by unitary superposition, that modulates modal squared-modulus intensities across coupled sub-waves without collapsing wave amplitudes; and (2) an external continuous-time integration operator (DAWINLinear) based on exact zero-order-hold (ZOH) propagation under a non-Hermitian effective generator. We establish exact norm-preservation conditions for the interference kernel. We also prove sampling-independent spectral boundedness and perturbation contraction for the exact ZOH recurrence, and formalize its correspondence to driven conditional non-Hermitian wave equations. Numerical experiments across a 32-mode stiff linear lattice and an independent spatially coupled nonlinear wave lattice with heterogeneous damping demonstrate stable exact propagation for the specified linear dynamics and lower prediction error than classical Strang operator splitting and complex-valued recurrent baselines.",
    "affiliations": [
     "Department of Computer Science and Information Technology, University of the District of Columbia, Washington, D.C., USA",
@@ -4791,11 +4793,11 @@
     "Computers and Society (cs.CY)",
     "Digital Libraries (cs.DL)"
    ],
-   "comments": "18 pages, 7 figures, 3 tables. Code and data: https://github.com/RylanSchaeffer/Scaling-Laws-of-ML-Conference-Peer-Review",
+   "comments": "21 pages, 10 figures, 3 tables. Code and data: https://github.com/RylanSchaeffer/Scaling-Laws-of-ML-Conference-Peer-Review",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39915v1",
+   "html_url": "https://arxiv.org/html/2612.39915v2",
    "abstract": "Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a model of the review process, grounded in the measurable outcome of how a submission fares if reviewed by two independent committees, and calibrated to real NeurIPS 2014 and 2021 experimental data. The answer depends primarily on how each tier -- Accepted, Spotlight, Oral, Best Papers -- scales with the number of submissions. We find that: (1) The number of submissions in each tier follows a power law in the number of submissions N; (2) Best Papers (N^0) are a lottery among good papers that become ever less meritocratic as submissions grow; (3) Acceptances (N^1.05) are invariant to conference size, but remain coin tosses; (4) Oral or Better (N^0.59) & Spotlight or Better (N^0.70) live in the middle; (5) Chairs give about half of the awards to papers the scores would not pick, usually without saying why; and (6) More reviewers cannot fix the award process, because the chair unilaterally decides. These conclusions are robust to modeling assumptions we tested, including rubric scores, noise distributions, and reviewer inattention. Overall, ML conference peer review is largely a lottery at every tier, and its awards become more of a lottery as conferences grow. Our recommendation is that machine learning conferences should (a) drop the meritocratic facade and allocate acceptances and awards by explicit lottery, or (b) work to reduce the number of submissions, or (c) commit to more independent chair reviewers and test by duplicating award decisions.",
    "affiliations": [
     "Department of Computer Science, Stanford University"
@@ -4996,11 +4998,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "48 pages, 13 figures",
+   "comments": "48 pages, 13 figures. Updated the Navier-Stokes simulations, numerical results, and discussion, including Figures 9 and 10 and Tables 7 and C.4",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39832v1",
+   "html_url": "https://arxiv.org/html/2612.39832v2",
    "abstract": "Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$ rows, one per spatial query point. The block contains a target vector for the selected state component and a library matrix with one column per candidate PDE term. We use randomized sketching to reduce storage. A single fixed Gaussian sketch, shared by all snapshots, reduces each block from $K_x$ to k rows. It combines only rows from the same sampling time. We integrate the retained blocks over the full observation interval. Sparse regression estimates PDE coefficients without reconstructing the original snapshots. For fixed k, storage per sketched block is independent of spatial resolution. The empirically selected k is the only additional tuning parameter. We derive a sufficient condition on k under which the relative difference between the solutions to the sketched and unsketched full-library least squares sub-problems associated with the sparse regression is bounded with high probability. Empirical tests on four benchmark PDEs show accuracy comparable to offline WSINDy with reduced memory requirements. The method provides more reliable recovery of the correct terms than an online variant of WSINDy under comparable, limited memory budgets.",
    "affiliations": [
     "Smead Aerospace Engineering Sciences, University of Colorado Boulder, 429 UCB, 3775 Discovery Drive, Boulder, Colorado, 80303, United States"
@@ -5461,7 +5463,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ME",
-   "html_url": "https://arxiv.org/html/2612.41200v1",
+   "html_url": "https://arxiv.org/html/2612.41200v2",
    "abstract": "Unstructured text is increasingly available in randomized trials but is rarely used in standard analyses, largely because it cannot be directly incorporated into conventional regression models. Motivated by the Brighten Study, which collected baseline text on study motivations, we develop a conformal causal inference framework that leverages text covariates to construct prediction intervals for individual treatment effects in randomized trials with missing outcomes. Text information is incorporated through embeddings or large-language-model-based predictions and is used to improve outcome and outcome missingness modeling. We propose two algorithms: one for individuals with observed treatment and outcome information, and one for individuals with baseline covariates only. Under missingness at random, we derive finite-sample marginal coverage bounds that account for estimation of inverse probability weights and, for the second algorithm, calibration using pseudo-outcomes. In addition, we extend our algorithms and their bounds to nonignorable missingness under conditional location shifts between observed and unobserved outcomes. Simulation studies demonstrate that incorporating text can improve coverage when it helps predict outcome missingness and shorten prediction sets when it provides additional prognostic information, particularly in larger trials. Applications to three randomized trials further illustrate our methods and the distinct roles of outcome and missingness prediction.",
    "affiliations": [
     "Department of Biostatistics, School of Public Health, University of Michigan, 1415 Washington Heights, Ann Arbor, MI, USA",
@@ -6384,7 +6386,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.40816v1",
+   "html_url": "https://arxiv.org/html/2612.40816v2",
    "abstract": "Multilevel Markov chain Monte Carlo (ML-MCMC) accelerates Bayesian inference across expensive likelihood hierarchies by coupling consecutive posteriors $π_{ℓ-1}$ and $π_ℓ$, yet classical couplings degrade when adjacent levels separate. We analyze discretization-scaled residual diffeomorphisms $T_ℓ= \\Id + ε_ℓg$ with mesh scale $ε_ℓ= h_ℓ^s$ on nested spaces $\\R^{d_ℓ}$, deriving leading-order expansions for Kullback--Leibler (KL) and Pearson $χ^2$ divergences alongside independent Metropolis--Hastings (IMH) and self-normalized importance sampling (SNIS) variances. Distributional fit and estimator variance obey distinct laws: for SNIS, the leading-order influence function shifts the identity estimator by a coarse Stein operator applied to the centered observable times g, establishing first-order equivalence with additive Stein control variates while yielding both constructive $O(ε_ℓ^4)$ rate doubling and a zero-set obstruction when the centered observable changes sign. Over finite-dimensional fields, these objectives reduce to closed-form ridge regression. On elliptic PDEs ($d_ℓ∈{2, 64, 256}$) and 32-dimensional Gaussian-process classification, the method confirms these laws, cuts coarse-level variance up to 6.7× over matched control variates (10.8× via a hybrid estimator), and reduces Darcy training work 38.9× through map reuse.",
    "affiliations": [],
    "author_affiliations": null,
@@ -6702,7 +6704,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.40750v1",
+   "html_url": "https://arxiv.org/html/2612.40750v2",
    "abstract": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14× (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12× on NPU (and across all 3D routes on A800) with native compositing.",
    "affiliations": [],
    "author_affiliations": null,
@@ -6732,11 +6734,11 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "20 pages, 4 figures, 14 tables",
+   "comments": "22 pages, 4 figures, 14 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.40712v1",
+   "html_url": "https://arxiv.org/html/2612.40712v2",
    "abstract": "Visual token pruning increasingly balances query relevance against visual diversity. We show that changing only the spacing between relevance scores can alter which tokens are retained and even reverse which selection rule performs better, despite leaving the ranking unchanged. We analyze two representative selection rules, determinantal point processes (DPP) and maximal marginal relevance (MMR). DPP relies on score ratios while MMR relies on score differences, so a rank-preserving transformation can shift them in opposite directions and swap their choices on the same candidates. Across five models, three benchmarks, and two pruning budgets, switching from Min-Max to rank-based spacing replaces an average of 15-29% of DPP's retained tokens and 50-54% of MMR's. The performance gap between DPP and MMR changes significantly in seven of ten model-budget settings after correction for multiple comparisons, with reversals observed in both directions. At both budgets, changing score spacing produces a larger mean absolute change in downstream performance than switching between the two rules. Comparing rules under a single or mismatched score mapping therefore conflates rule design with score scaling, so score spacing should be evaluated explicitly alongside the selection rule. Code is available at https://github.com/zju-SWJ/ScoreSpacing.",
    "affiliations": [
     "Zhejiang University",

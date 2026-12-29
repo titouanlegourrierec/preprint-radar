@@ -119,9 +119,8 @@
     "Cheng Zhang",
     "Chengzu Li",
     "Jiafei Duan",
-    "Yu Bryan Zhou",
+    "Yu Zhou",
     "Kenneth Li",
-    "Chuanxia Zheng",
     "Lei Cui",
     "Furu Wei",
     "Elisa Ricci",
@@ -143,11 +142,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "A handbook. 662 pages, 163 figures, 78 tables. Project page: https://spatial-agi.github.io",
+   "comments": "A handbook. 669 pages, 163 figures, 78 tables. Project page: https://spatial-agi.github.io",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.31362v1",
+   "html_url": "https://arxiv.org/html/2612.31362v2",
    "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
    "affiliations": [
     "University of Oxford",
@@ -234,9 +233,6 @@
     ],
     [
      11
-    ],
-    [
-     2
     ],
     [
      12
@@ -333,11 +329,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-21"
+     "at": "2026-12-29"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-21"
+     "at": "2026-12-29"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.31362",
@@ -4385,11 +4381,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "9 pages, 3 figures, 4 tables. Accepted at AAAI 2027. Code: https://github.com/brandinzhang/OCD-Bench",
+   "comments": "Accepted at AAAI 2027. v2: Corrected metric labels typo in Figure 2. Code: https://github.com/brandinzhang/OCD-Bench",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.30332v1",
+   "html_url": "https://arxiv.org/html/2612.30332v2",
    "abstract": "On-the-Fly Category Discovery (OCD) requires models to recognize known classes while discovering novel categories from a continuously arriving test stream. However, existing protocols largely inherit Hungarian-style evaluation from NCD and GCD, treating pre-established known-class outputs and newly created novel clusters as equally permutation-invariant. Such post-hoc relabeling can reinterpret committed known-class decisions, weaken penalties for known-novel routing errors, and conceal failures at the discovery boundary. Moreover, endpoint-only scores overlook the sequential nature of OCD. We therefore propose an AAUC-based online evaluation protocol that preserves known-class output identities, restricts Hungarian matching to anonymous novel clusters, penalizes missed and false discoveries through union-based evaluation, and measures performance throughout the stream using AAUC-H. A paired re-evaluation of six representative methods on seven benchmarks substantially changes their rankings and exposes boundary collapse, category fragmentation, excessive merging, and online degradation overlooked by conventional metrics. To further mitigate concerns about test-category overlap with vision-language pretraining data, we construct BYD-NEV-OCD-2023, a fine-grained dataset comprising vehicle categories introduced after the release of widely used pretrained backbones and curated through automated filtering, deduplication, and multi-round manual verification. Together, our protocol and benchmark provide a more faithful and reliable foundation for evaluating OCD.",
    "affiliations": [],
    "author_affiliations": null,
@@ -6591,11 +6587,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Graphics (cs.GR)"
    ],
-   "comments": "Accepted to ICLR 2027. 10 pages main text, 30 pages total. Code and weights: https://github.com/BinCVER/Flash4DGS",
+   "comments": "Accepted to ICLR 2027. 10 pages main text, 31 pages total. Code and weights: https://github.com/BinCVER/Flash4DGS",
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.30011v1",
+   "html_url": "https://arxiv.org/html/2612.30011v2",
    "abstract": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, we probe candidate four-dimensional spherical-harmonic (4DSH) bands with zero coefficients, preserving the current rendering. Cross-observation gradient agreement yields bounded coefficient updates, accepted only if they jointly lower the rendering loss on two disjoint sets of sampled observations not used to construct them. We evaluate on Neural 3D Video, MeetRoom, Technicolor light-field, and VRU Basketball. On Neural 3D Video, after the same 7k iterations on the same backbone, our method improves PSNR over Uniform 4DSH by 0.86 dB with 6.4% of non-DC coefficient rows active and 4.8x smaller models, while rendering at 1841 FPS. Code and pretrained weights are available at https://github.com/BinCVER/Flash4DGS.",
    "affiliations": [
     "University of Bristol",
@@ -8273,7 +8269,7 @@
   {
    "arxiv_id": "2612.29826",
    "announced": "2026-12-21",
-   "title": "Coherent but Wrong: Internal Incoherence and Transcript Reliance in Vision-Language Models",
+   "title": "Coherent but Wrong: Vision-Language Models Take Their Own Word for it",
    "authors": [
     "Mayank Gupta"
    ],
@@ -8282,11 +8278,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "29 pages, 7 figures. Under review at TMLR. Code, stimuli and raw outputs: https://anonymous.4open.science/r/re-read-re-look-0D08",
+   "comments": "31 pages, 14 figures, 17 tables. Code, stimuli and raw outputs: https://anonymous.4open.science/r/re-read-re-look-0D08",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.29826v1",
+   "html_url": "https://arxiv.org/html/2612.29826v2",
    "abstract": "Vision-language models (VLMs) have well-documented limitations in counting, often exhibiting inconsistency between their individual and collective count estimates. For instance, when presented with synthetic scenes composed of various types of objects, VLMs' stated total counts typically conflict with their respective count estimates for each object type. While some newer models are reportedly more coherent across multiple questions within a single conversation, this fix appears to be text-based. In such cases, the total count estimates simply align with the sum of the model's answers to previous questions, thereby shifting the accuracy of the total count estimate to match that of the component count estimates. To assess the causal nature of this alignment, we intervene by altering a model's recorded response to a counting question during conversation replay. The corruption propagates to subsequent responses to related questions in 15-97% of cases across the five open models tested, and impacts total count estimates 37-82% of the time. Conversely, the model never explicitly adopts the same value when the user asserts it while the model's original answer is still visible. Decreased reliance is observed when the corrupted turn is simply role-reversed. Reliance also grows where perception is weakest, and falls as the corruption grows larger. Altering the turn shifts answer probabilities even when the answer itself remains unchanged. This persists in real images, across sampled decoding, after numerous turns of the conversation, and even when instructed to disregard prior responses. This reliance emerges in state-of-the-art models when difficult counting tasks are presented. Model consistency is increasingly a property of the model's text rather than its perception, so it must be read jointly with accuracy. We release the stimuli, harnesses and raw outputs.",
    "affiliations": [],
    "author_affiliations": null,

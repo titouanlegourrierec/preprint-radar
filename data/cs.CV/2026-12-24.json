@@ -357,7 +357,7 @@
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
    "comments": "Accepted at IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2027",
-   "journal_ref": null,
+   "journal_ref": "Proc. IEEE/CVF Winter Conf. on Applications of Computer Vision (WACV), pp. 2978-2987, 2027",
    "venue": "WACV 2027",
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2612.37912v1",
@@ -6686,7 +6686,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39190v2",
+   "html_url": "https://arxiv.org/html/2612.39190v3",
    "abstract": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large camera motions and frequent shot transitions. However, existing open-source methods primarily treat references as passive conditioning signals, making reference following unreliable. Explicitly supervising reference-to-generation correspondence for arbitrary objects remains difficult due to the lack of reliable and standardized identity measures. Our key insight is that human identity, characterized by highly discriminative facial features and supported by well-established recognition models, provides a reliable and measurable supervision signal for learning such correspondence. Building on this insight, we propose CineRef, a unified framework that leverages human identity supervision to establish and maintain strong reference-to-generation connections throughout the generated video. This supervision enables robust reference following for human subjects. More importantly, the learned reference-to-generation correspondence can generalize beyond human identities to non-human objects. Extensive experiments demonstrate that CineRef achieves superior identity preservation under diverse camera motions and frequent shot transitions, while also generalizing to non-human objects.",
    "affiliations": [
     "Tencent"
@@ -6814,11 +6814,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "19 pages, 1 figure, 11 tables. Submitted to MIDL 2027. Code: https://github.com/alperbahcekapili/conwise-ft-midl2027",
+   "comments": "19 pages, 1 figure, 11 tables. Submitted to MIDL 2027. Code: https://github.com/alperbahcekapili/conwise-ft-biomedclip",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39196v1",
+   "html_url": "https://arxiv.org/html/2612.39196v2",
    "abstract": "Recent methods for few-shot adaptation of biomedical vision-language models (VLMs) add prompts, prototype learners or adapters to the model. These additions complicate training and, in some methods, inference as well, often unnecessarily. We propose ConWise-FT, a new few-shot adaptation method that fine-tunes only the image projection layer of BiomedCLIP and adds no new parameters. It keeps the image encoder and the full text pipeline frozen and updates the image projection layer with a cross-entropy loss and a supervised contrastive term. Selecting hyperparameters on just a few validation examples is unreliable, and some few-shot methods avoid validation altogether. Since training is lightweight (fine-tuning only one layer, the projector, on cached features), ConWise-FT instead trains projectors for all configurations of a fixed hyperparameter grid in one batched run. Then, it blends each trained projector back towards the pre-trained weights with a mixing weight chosen on validation, and averages the blends into a single projector. Once the features are cached, the whole procedure takes a median of under two minutes on one GPU. The VLM's inference path is kept intact, so inference costs the same as zero-shot BiomedCLIP. On the 11-dataset BiomedCoOp benchmark and among methods that keep BiomedCLIP's inference path, including BiomedCoOp, CLIP-SVD and ProLIP, ConWise-FT has the highest average accuracy at every shot count when compared on the same datasets (67.70% on average over 1 to 16 shots, against 64.17% for BiomedCoOp). It also has the highest average accuracy on unseen target datasets (domain generalization) among the compared methods, and a higher base-to-novel harmonic mean than BiomedCoOp at some cost in novel-class accuracy. Code is publicly available at https://github.com/alperbahcekapili/conwise-ft-midl2027",
    "affiliations": [],
    "author_affiliations": null,
@@ -6907,7 +6907,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39262v1",
+   "html_url": "https://arxiv.org/html/2612.39262v2",
    "abstract": "Neural encoding models aim to synthesize brain responses from visual stimuli, providing a computational perspective on human visual understanding. Functional magnetic resonance imaging (fMRI) offers high spatial resolution, but predicting fMRI responses from images is challenging because of the semantic gap between pixels and neural activations and the scarcity of costly fMRI data. Conventional approaches rely on pretrained feature spaces optimized for vision-language tasks rather than neural alignment. These spaces only partially bridge the semantic gap and do not explain how visual input drives neural responses. Their high dimensionality also increases the risk of overfitting when fMRI data are limited. To address these limitations, we propose NIFS, a neurocognitive prior-guided interpretable fMRI synthesis framework. NIFS translates brain-region functions into semantic probes and then uses a vision-language model to score each image against them. The resulting confidence scores form a low-dimensional, interpretable representation for aligning visual stimuli with fMRI responses. By associating each feature dimension with a neurocognitive prior, NIFS enables fine-grained semantic interpretation and analysis of the cortical localization of visual attributes. The observed probe-brain correspondences reflect the functional organization of the visual cortex, including low-level visual processing, category selectivity, and retinotopic mapping. NIFS synthesizes fMRI responses by relating each image to previously observed samples in this compact feature space, reducing the amount of training data required. Extensive experiments demonstrate that NIFS achieves state-of-the-art fidelity at both voxel and semantic levels and remains robust in few-shot settings. Code will be released.",
    "affiliations": [
     "School of Computer Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China",

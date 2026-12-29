@@ -779,13 +779,13 @@
    "authors": [
     "Wenhao Zhang",
     "Zhongliang Zhou",
-    "Yi Ping",
     "Shiyuan Zhang",
     "Pinqiao Wang",
     "Lehan Yang",
     "Tianlong Wang",
     "Yiqing Yang",
     "Daiqing Qi",
+    "Yi Ping",
     "John Kang",
     "Sheng Li"
    ],
@@ -793,11 +793,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "30 pages. Project page and video available at https://countersign-lab.silly-hake-1405.chatgpt.site/",
+   "comments": "16 pages, 4 figures, 4 tables. Updated main text and removed appendices. Project page and video available at https://countersign-lab.silly-hake-1405.chatgpt.site/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.37636v1",
+   "html_url": "https://arxiv.org/html/2612.37636v2",
    "abstract": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, SlideTwin, records every view an agent receives. Across nineteen systems, correct negative answers rested on a median 1.6% of the tissue. Our agent-agnostic harness, Countersign, controls the survey order, examines flagged fields at high magnification, and returns disagreements to the agent for review. The agent signs and the laboratory countersigns. Under exchangeability, the 95% upper confidence bound on false certification for slides with macrometastases is 3.8% for any agent policy. On CAMELYON17, Countersign raised mean balanced accuracy across twelve agents from 49.3% to 63.7%. More broadly, across eight standard slide benchmarks, Countersign improved accuracy in 49 of 56 paired comparisons.",
    "affiliations": [
     "University of Virginia",
@@ -850,11 +850,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-23"
+     "at": "2026-12-29"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-23"
+     "at": "2026-12-29"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.37636",
@@ -2880,7 +2880,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.37051v1",
+   "html_url": "https://arxiv.org/html/2612.37051v2",
    "abstract": "A Gaussian with zero gradient can still move under Adam because its momentum persists. This motion complicates sparse optimization in Gaussian splatting, where the renderer needs the geometry to decide which Gaussians are visible. We introduce \\method{}, which represents each geometric parameter by the value it would approach if all future gradients vanished. In these equilibrium coordinates, the renderer can test visibility without updating inactive geometry. Rendering from the new coordinates changes the gradients seen during training. We retain dense Adam for opacity to avoid premature pruning after resets and update spherical harmonic coefficients using only second moments. Across 11 public 3D Gaussian splatting scenes, \\method{} in FP32 reduced mean training time from 1,024 to 844 seconds, with mean PSNR of 28.180 versus 28.135 dB for dense Adam. On an aerial scene with 28.33 million Gaussians, \\method{} with stochastically rounded BF16 appearance moments reduced training time by 31.6% and peak allocated GPU memory by 20.3% relative to dense Adam, with a 0.011 dB drop in PSNR.",
    "affiliations": [],
    "author_affiliations": null,
@@ -3685,7 +3685,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.36843v2",
+   "html_url": "https://arxiv.org/html/2612.36843v3",
    "abstract": "Directly generating 3D assets is essential for scalable 3D content creation. Recent latent flow-based 3D generative models, such as TRELLIS.2, achieve impressive generation quality and efficiency by employing expressive 3D representations that support arbitrary topology. This flexibility can introduce non-manifold structures when regular topology is desired. We propose TopoFT, a topology-aware fine-tuning method for online post-training of pretrained 3D generators that improves topological regularity without modifying the underlying O-Voxel representation or restricting its support for arbitrary topology. Our diagnostic analysis identifies Stage-2 shape-SLat generation as a major source of topology irregularity. Since topology is evaluated globally while individual irregularities are spatially localized, TopoFT decomposes each mesh-level group-relative advantage into additive token attributions that sum to the mesh-level advantage. An anchored dual-branch objective then reinforces favorable local trajectories while stably suppressing unfavorable ones. Across four unseen benchmarks, TopoFT consistently reduces non-manifold edges, non-manifold vertices, and boundary edges without systematic degradation in geometric fidelity. These improvements translate into substantial downstream benefits: the target-reaching rate under aggressive QEM simplification increases from 52.7-91.0% to 95.8-99.4%, while the open-wall ratio in downstream slicing decreases from 15.7-22.9% to 8.0-14.5%.",
    "affiliations": [
     "School of Software, Shandong University, Jinan, China"
@@ -4114,7 +4114,7 @@
   {
    "arxiv_id": "2612.36772",
    "announced": "2026-12-23",
-   "title": "VicoBenchmark: a routing benchmark for commercial video generation, built on large-scale real production tasks",
+   "title": "ViCoBench: A Routing Benchmark for Commercial Video Generation and Editing Built on Large-Scale Real-World Production Data",
    "authors": [
     "Deng Weijian",
     "Wei MingKang",
@@ -4125,11 +4125,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": null,
+   "comments": "Change Title and add Contact mail",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.36772v1",
+   "html_url": "https://arxiv.org/html/2612.36772v2",
    "abstract": "Video generation models are proliferating and are being deployed at scale for commercial video production, with more models now reaching state-of-the-art quality. Evaluation practice has not kept pace: operator-based benchmarks are increasingly saturated, and both they and the public arenas score cases authored to probe specific capabilities rather than sampled from production traffic, in volumes too small for per-scenario conclusions. We argue that what is missing is a benchmark that is simultaneously non-saturated, comprehensive in case coverage, reproducible, and production relevant. We present VicoBenchmark, which measures commercial video generation capability as a capability map over 36+ industries and 180+ application scenarios, mined from more than ten million real production tasks. Every case is scored against 31 static, evidence-carrying questions (22 generation and 9 editing dimensions) by three different video-language models, and every verdict carries timecoded evidence, so the scoring is auditable rather than merely assertable. We specify four annotation-free checks of the judges, together with a human paired-comparison protocol on a 275-case cross-model set and three alignment metrics: score-gap direction consistency (wg), high-score inflation (qk), and task-achievement human-machine deviation (bm). Our deliverable is deliberately not a leaderboard but a capability map with per-scenario achievement rates. The current snapshot of seven models already shows why: the best-performing model changes with the application scenario, with the industry, and with the task-demand tier, a structure no single ranking can carry.",
    "affiliations": [
     "KUAIZI TECHNOLOGIES"

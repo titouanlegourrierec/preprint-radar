@@ -549,11 +549,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Project page at https://felixyuan-yf.github.io/TRACER/ | GitHub code at https://github.com/FelixYuan-YF/TRACER | Hugging Face checkpoints at https://huggingface.co/FelixYuan-YF/TRACER",
+   "comments": "Project page at https://robbyant-research.github.io/TRACER/ | GitHub code at https://github.com/robbyant-research/TRACER | Hugging Face checkpoints at https://huggingface.co/Robbyant-Research/TRACER",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35525v1",
+   "html_url": "https://arxiv.org/html/2612.35525v2",
    "abstract": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers and uniform low-rank compensation overlook this cross-chunk propagation structure, reconstructing all channels equally. To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity. Specifically, TRACER quantifies how strongly future chunks' attention outputs respond to perturbations in each cached channel, leveraging this sensitivity to allocate a finite low-rank budget toward the most impactful error directions. Guided by causal attention sensitivity, the low-rank correction branch is calibrated in closed form against full-precision targets on self-generated quantized trajectories via two-pass recollection. Experiments across four world models and four quantizers show that TRACER consistently improves visual quality and visual plausibility. Under W4A8, TRACER reduces end-to-end latency by up to 30.7% and peak memory by 59.0% over BF16.",
    "affiliations": [
     "Nanjing University",
@@ -2472,7 +2472,7 @@
     "Zhijing Yang",
     "Jiahan Chen",
     "Jiasheng Xue",
-    "Fence Yuan",
+    "Feng Yuan",
     "Yin Li",
     "Tianshui Chen"
    ],
@@ -2480,11 +2480,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "23 pages, 4 figures",
+   "comments": "23 pages, 4 figures. Corrected the spelling of the fourth author's given name. The scientific content is unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35089v1",
+   "html_url": "https://arxiv.org/html/2612.35089v2",
    "abstract": "Large language models have enabled Text-to-CAD systems that generate editable parametric models from natural-language descriptions. However, these systems are evaluated mainly in terms of program executability, geometric similarity, or visual plausibility. It therefore remains unclear whether a generated model can enter a simulation workflow and remain structurally reliable under load. We present PhysCAD, a framework in which a single pipeline, comprising program execution, volumetric meshing, and static finite-element analysis, serves as both the evaluation criterion and the source of the training signal. As the evaluation criterion, the pipeline underlies PhysCAD-Bench, a benchmark that pairs a simulation-screened corpus of text descriptions, CadQuery programs, and reference models with a unified evaluation protocol. The protocol measures pipeline reachability, geometry consistency, and Strict Static Pass, a static reliability criterion that combines solver completion, safety factors, and a displacement limit. As the source of the training signal, the same pipeline is run offline, and the outcomes are converted into preference pairs. Supervised fine-tuning first establishes an executable CadQuery prior, and Direct Preference Optimization then enables a discrete program generator to learn from non-differentiable finite-element feedback without any simulator calls during gradient updates. On 1,200 test prompts, the resulting model, PhysCAD-DPO, achieves a Strict Static Pass rate of 78.5%, compared with 60.0% after supervised fine-tuning. The proportion of outputs satisfying both the static and geometric criteria increases from 35.0% to 50.8%. PhysCAD provides a reproducible basis for evaluating and improving simulation-compatible Text-to-CAD generation under a controlled static-analysis protocol.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2493,7 +2493,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-22"
+     "at": "2026-12-29"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.35089",
@@ -5720,11 +5720,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "20 pages, 4 figures, 1 table, 86 pages of supplementary materials and protocol",
+   "comments": "20 pages, 4 figures, 1 table, 87 pages of supplementary materials and protocol",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34526v1",
+   "html_url": "https://arxiv.org/html/2612.34526v2",
    "abstract": "Personalising adjuvant therapy in early-stage colorectal cancer (CRC) requires more precise prognostic markers. Although numerous artificial intelligence-based systems have been proposed, none have reached routine clinical implementation. A main challenge is the lack of robustness to inter-laboratory and equipment-related variability. We aimed to develop and validate a method allowing consistent and accurate prognostic assessment in early-stage CRC. To enhance robustness, we employed a novel training framework that enforces consistent scoring of corresponding image regions obtained from two different scanners. The robust DoMore-v1-R-CRC marker was developed using five cohorts comprising 3365 patients operated for CRC. The Combined Analysis of Pathologists and Artificial Intelligence (CAPAI) system integrates DoMore-v1-R-CRC, pT, pN, and number of lymph nodes sampled. External validation of the systems followed a predefined protocol and included whole-slide images from 3073 SCOT trial patients. The DoMore-v1-R-CRC marker strongly predicted cancer-specific survival (CSS) with an HR for poor vs. good prognosis of 3.70 (95% CI 2.92-4.69). When applied to slides imaged on five different scanners, the marker demonstrated similar or better prognostic performance, with over fivefold lower inconsistency compared to previous state-of-the-art approaches. The DoMore-v1-R-CRC marker also performed consistently on slides prepared and imaged at different laboratories. CAPAI strongly predicted CSS with an HR for high-risk vs. low-risk of 8.00 (95% CI 5.79-11.05). The DoMore-v1-R-CRC marker achieves vastly superior robustness compared to previous state-of-the-art models, promoting safe decentralised use. When integrated with clinicopathological characteristics, it facilitates more personalised adjuvant therapy for patients with early-stage CRC in routine clinical practice.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7612,10 +7612,10 @@
     "Artificial Intelligence (cs.AI)"
    ],
    "comments": null,
-   "journal_ref": "IEEE Transactions on Circuits and Systems for Video Technology, 2026",
+   "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34196v1",
+   "html_url": "https://arxiv.org/html/2612.34196v2",
    "abstract": "Multi-action human video generation aims to produce a video where a character performs a coherent sequence of multiple actions from reference images and textual prompts. Existing Image-to-Video (I2V) models often fail to produce complete, logically ordered motions due to inherent difficulties in complex temporal reasoning. In this work, we present DemoChain, a novel decoupled paradigm that reframes this problem by separating high-level action planning from low-level visual rendering. Our core idea is to distill physical motion priors from Multimodal Large Language Models (MLLMs) in a \"Motion-Chain\" manner to guide the generation process. First, in the action planning stage, we introduce the Key Motion Reasoning module, which leverages the physical motion priors embedded in the MLLM to generate fine-grained and descriptive prompts. This translates a concise user prompt into fine-grained textual descriptions capturing the latent kinematic principles of each action. Subsequently, to better leverage the distilled physical priors, we propose a Motion Prior Visualization module. By visualizing the descriptions with an image proxy and then purifying them into background-invariant skeleton sequences, this module translates abstract textual priors into explicit geometric constraints. These skeletons are then served as direct spatiotemporal guidance for a pretrained I2V model, steering the generation process to ensure precise motion execution while maintaining character consistency. Experiments on our Multi-Action Human Animation (MAHA) benchmark show that DemoChain significantly outperforms existing I2V models and specialized methods in action integrity and motion fidelity. Code will be publicly available on GitHub.",
    "affiliations": [
     "School of Electronic and Computer Engineering, Peking University, Shenzhen 518055, China",
@@ -7854,7 +7854,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34122v1",
+   "html_url": null,
    "abstract": "Interactive video world models generate videos conditioned on user inputs and camera movements. Long-horizon interaction requires these models to preserve previously generated environments and recover historically consistent content during spatial revisits. Explicit memories either require growing storage and retrieval or rely on potentially inaccurate geometric estimates. Recurrent linear memory offers a compact alternative but suffers from imbalanced frame-wise updates and fixed capacity: spatial normalization weakens erasure relative to writing, while a single state cannot scale with video length, forcing a growing amount of historical information to compete for limited memory capacity. To address these limitations, we propose WorldState, a scalable implicit memory model built upon a hybrid attention backbone. WorldState decouples memory erasing and writing for fine-grained memory editing and uniformly organizes history into a logarithmically growing set of temporally isolated states. Completed historical states remain subject to channel-wise decay but are excluded from subsequent erasure and writing, preserving separately addressable historical components. Context-aware memory routing further retrieves relevant historical states according to the current generation context. Extensive experiments demonstrate that WorldState substantially improves long-term memory retention and spatial revisit consistency while maintaining scalable long-horizon generation efficiency, enabling high-fidelity and spatially coherent video generation over extended interaction horizons.",
    "affiliations": [
     "Beihang University",
@@ -8458,7 +8458,10 @@
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
    "subjects": [
-    "Computer Vision and Pattern Recognition (cs.CV)"
+    "Computer Vision and Pattern Recognition (cs.CV)",
+    "Artificial Intelligence (cs.AI)",
+    "Computation and Language (cs.CL)",
+    "Digital Libraries (cs.DL)"
    ],
    "comments": "Accepted at AAAI-27, Special Track on AI for Social Impact (AISI). 44 pages, 2 figures, including technical appendices A-L. Code and data: https://github.com/lin-du/MERLION-Bench",
    "journal_ref": null,
@@ -8868,6 +8871,7 @@
    "title": "Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models",
    "authors": [
     "Clara Petrova",
+    "Zhuo Chen",
     "Marin Soljačić"
    ],
    "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
@@ -8878,13 +8882,17 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.33940v1",
+   "html_url": "https://arxiv.org/html/2612.33940v2",
    "abstract": "We investigate image-defined traversal through tasks that vary in how readily their visual instructions can be verbalized and how far their processing orders depart from conventional spatial traversal. Our behavioral tasks range from glyph-conditioned branching to visual-key retrieval, symbolic traversal, and non-raster processing of natural-image grids. In behavioral evaluations, Gemini 3.1 Pro exhibits traversal failures despite strong recognition of individual visual elements. Mechanistic experiments with the open-weight Qwen3.6-27B reveal that increasing visual density substantially impairs ordinal judgments despite preserved object localization. Activation patching further reveals that visual information encoded in prompt coordinates exerts greater influence during high-jump than raster traversal. Blocking direct visual access during generation reduces this difference. Our findings suggest that VLM failures arise not only from limitations in visual perception, but also from difficulties adapting how visual information is accessed and used.",
    "affiliations": [
     "Department of Physics, Massachusetts Institute of Technology, Cambridge, MA, USA",
     "NSF AI Institute for Artificial Intelligence and Fundamental Interactions, Cambridge, MA, USA"
    ],
    "author_affiliations": [
+    [
+     0,
+     1
+    ],
     [
      0,
      1
@@ -8906,11 +8914,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-22"
+     "at": "2026-12-29"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-22"
+     "at": "2026-12-29"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.33940",
@@ -12557,11 +12565,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": null,
+   "comments": "Added a public scoring-code and aggregate-results link and acknowledgements for provider access; clarified MAIRA-2 text scoring and the 99% readability definition. Results unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.33094v1",
+   "html_url": "https://arxiv.org/html/2612.33094v2",
    "abstract": "Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics and coding to science. They also process photographs, documents, and charts, reason about them, and write detailed reports. In contrast, artificial intelligence for analysing chest radiographs usually relies on specialised models, namely medical VLMs trained specifically on medical data and classifiers trained on labelled radiographs. Yet the latest frontier VLMs have not been compared with these specialised models on the same images, for detecting a finding as well as locating it. We therefore compare Claude Fable 5.2, GPT-6.2 Astra, and Gemini 4 Neon with 15 open medical VLMs, 16 open general VLMs, and two classifiers on 1,000 public chest radiographs. A short prompt asks for two probabilities, one for lung opacity consistent with pneumonia and one for pneumothorax. A long prompt with boxes also asks the model to locate findings. We compare the predicted boxes with expert annotations. In accuracy, Astra ranks first on three of the four classification tasks, with an AUROC of 0.866 on lung opacity, against 0.857 for the best open medical VLM and at most 0.742 for the classifiers. In localisation, all three frontier VLMs place boxes with a higher mean overlap on lung opacity than every open VLM we could score. Furthermore, their AUROCs change by at most 0.024 under the long prompt, whereas those of the open medical VLMs fall by a median of 0.064. Taken together, these results show that frontier VLMs can match or beat models trained specifically for medicine, not only in accuracy, but also in localisation and in robustness to the prompt. However, the best open VLM on lung opacity has only 4.3 billion parameters, so a hospital can run it on its own graphics card and keep the images on site.",
    "affiliations": [
     "Future Health Technologies, Singapore-ETH Centre, Campus for Research Excellence And Technological Enterprise (CREATE), Singapore",
@@ -14703,7 +14711,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32835v1",
+   "html_url": "https://arxiv.org/html/2612.32835v2",
    "abstract": "Blind Face Restoration (BFR) is inherently ill-posed, requiring effective auxiliary guidance to recover faithful high-frequency details. Although Visual Autoregressive (VAR) models excel at coarse-to-fine image generation, their potential for BFR remains largely unexplored. Directly adapting VAR to BFR faces two critical issues: (1) prediction errors propagate and accumulate across scales, making restoration prone to collapse under severe degradations; and (2) parallel token prediction within each scale overlooks local spatial dependencies, resulting in structural inconsistencies. To address these issues, we propose GLARE-Face, a global-to-local DINO-guided VAR framework with a context-aware masked autoregressive refiner at each scale. Specifically, global DINO features guide coarse-to-fine inter-scale generation, while local DINO features provide context-aware initialization for masked tokens, enabling the refiner to better capture intra-scale spatial dependencies and reduce prediction ambiguity. Extensive experiments on synthetic and real-world datasets verify the effectiveness of our method.",
    "affiliations": [],
    "author_affiliations": null,
@@ -17366,7 +17374,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32502v1",
+   "html_url": "https://arxiv.org/html/2612.32502v2",
    "abstract": "Realistic 3D world simulation is essential for scalable, closed-loop robot learning. We present Caladan, a multimodal 3D world generator which unifies 3D generation and native sensor rendering in unbounded environments. Caladan generates a coarse scene representation composed of geometry and sensor attributes via latent-free flow matching, then lifts this into 3D Gaussians in a single feed-forward pass, trained adversarially in the union of all sensor domains. The resulting representation supports photorealistic camera and LiDAR rendering with view-dependent intensity and ray-drop. Caladan performs controllable generation of unbounded indoor and outdoor environments across multiple data modalities. By jointly generating scene structure and sensor appearance, Caladan addresses fundamental limitations of existing approaches that recover appearance through inverse rendering, generate observations exclusively in sensor space, or decouple 3D geometry generation from sensor rendering. Experiments on real-world indoor and outdoor datasets show that Caladan outperforms conditional scene generators and dedicated LiDAR generators across image and LiDAR metrics, matches multi-camera video models in realism with higher geometric consistency, and generates scenes up to an order of magnitude faster.",
    "affiliations": [
     "Princeton University",
@@ -19807,7 +19815,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32278v1",
+   "html_url": "https://arxiv.org/html/2612.32278v2",
    "abstract": "Reliable multimodal reasoning is increasingly important for understanding images, charts, and videos, yet inference-time scaling often repeats the same question and preserves shared perceptual errors. We seek to turn a fixed test-time budget into complementary visual evidence that can revise, rather than merely resample, a target answer. We introduce Question-Code Verification (QCV), which compiles relation-linked auxiliary questions as redundant measurements of a shared scene state. QCV selects complementary measurements in a covariance-whitened geometry and jointly projects calibrated distributions from a frozen vision-language model onto semantically feasible answer codes, requiring neither a learned verifier nor instance-level annotations at test time. With Qwen2.5-VL-7B, QCV achieves 88.9% macro-average accuracy across CLEVR, GQA, and ChartQA. It corrects 5.9% of initial errors while preserving 99.5% of initially correct answers. By cross-checking answers to related questions, QCV enables frozen models to correct perceptual errors that persist under repeated sampling.",
    "affiliations": [],
    "author_affiliations": null,
@@ -20737,7 +20745,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32054v1",
+   "html_url": "https://arxiv.org/html/2612.32054v2",
    "abstract": "Camera-controlled video retaking synthesizes a synchronized view of a source video along a prescribed camera trajectory. Preserving the same evolving event becomes challenging when rapid subject motion coincides with independently moving source and target cameras. We present SwiftCam, a framework for synchronized retaking in such highly dynamic scenes. SwiftCam expresses each target camera relative to its synchronized source camera, separating instantaneous viewpoint changes from accumulated source-camera motion. Trainable frame-wise attention layers exchange information between synchronized views, while a frozen video diffusion backbone handles temporal modeling. We further introduce Patch-wise Projective Positional Encoding (P$^2$-RoPE), which incorporates patch-local projective geometry into attention matching and value aggregation. To support training and evaluation, we construct GTA-SyncMotion, a synchronized and calibrated multi-camera dataset covering pedestrian motion and high-speed driving with diverse moving viewpoints. Experiments on GTA-SyncMotion demonstrate improved visual quality and camera accuracy while preserving cross-view synchronization, with competitive performance on real-world videos.",
    "affiliations": [
     "Shanghai Jiao Tong University",

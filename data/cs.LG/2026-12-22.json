@@ -1318,7 +1318,7 @@
   {
    "arxiv_id": "2612.35423",
    "announced": "2026-12-22",
-   "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
+   "title": "Time Asymmetry, Clairvoyance, and the Fundamental Limits of Optimal LLM Scheduling",
    "authors": [
     "Jerry Bao"
    ],
@@ -1329,11 +1329,11 @@
     "Data Structures and Algorithms (cs.DS)",
     "Optimization and Control (math.OC)"
    ],
-   "comments": "56 pages, 3 figures",
+   "comments": "48 pages, 4 figures. Revised title, substantially reorganized manuscript, expanded theoretical results, and improved proofs and exposition",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35423v1",
+   "html_url": "https://arxiv.org/html/2612.35423v2",
    "abstract": "Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achieved by clairvoyant schedulers, which are schedulers that know the output lengths of requests ahead of time. However, even the Smallest Volume First (SVF) scheduling algorithm, a state-of-the-art clairvoyant scheduler, only guarantees that its latency is no more than approximately 3× that of the optimal scheduler -- a relatively loose bound. In this paper, we investigate two fundamental open problems in LLM scheduling theory: 1) Does there exist any non-clairvoyant scheduler that approaches the optimal latency scheduler's performance? 2) How does one construct a scheduler that approaches the performance of the optimal latency scheduler? We prove that the answer to the first question, as it turns out, is \"no\". Subsequently, we introduce a clairvoyant polynomial-time scheduler called Time-Asymmetry, the very first LLM scheduling algorithm to provably approach the optimal latency scheduler's performance on nontrivial request workloads. Indeed, given that solving for the exact optimal scheduler is known to be strongly NP-hard, polynomial-time asymptotically optimal schedulers like Time-Asymmetry may be the best schedulers one can theoretically hope for. Finally, through simulations, we empirically demonstrate that Time-Asymmetry outperforms contemporary LLM scheduling algorithms that have some of the strongest proven latency guarantees at the time this paper was written. Moreover, the contemporary scheduling algorithms we benchmarked against were themselves clairvoyant, giving Time-Asymmetry no unique informational advantage.",
    "affiliations": [],
    "author_affiliations": null,
@@ -1899,7 +1899,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.35213v3",
+   "html_url": "https://arxiv.org/html/2612.35213v4",
    "abstract": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent--child lineage across stages for reward propagation and group-relative credit assignment; explicit stage contracts decouple model adapters from RL algorithms and training stacks for reuse across compatible architectures. Evaluating UniRL across language reasoning, image generation and editing, audio--video diffusion, and composed autoregressive-to-diffusion pipelines demonstrates three unified capabilities. First, under shared execution roles and stage contracts, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio--video models. Second, in composed prompt-rewrite-to-image RL behind a frozen rewriter, lineage-based root and rewrite credit groupings both substantially improve original-prompt preference over the base model and reproduce the group advantages of an explicit ID join without manual table joins. Finally, in distributed execution, reference transport eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, while microbatched scoring accelerates image-editing rollouts with remote vision--language judges. On native colocated diffusion benchmarks, UniRL further achieves 1.71× the throughput of VeRL-Omni.",
    "affiliations": [
     "Tencent Hunyuan",
@@ -2803,7 +2803,7 @@
   {
    "arxiv_id": "2612.34865",
    "announced": "2026-12-22",
-   "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
+   "title": "When Should Models Adapt? Risk-Controlled Test-Time Adaptation for Out-of-Distribution (OOD) Generalization via Conformal Prediction",
    "authors": [
     "Linhe Zheng",
     "Zhuolin Zhong",
@@ -2819,7 +2819,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34865v1",
+   "html_url": "https://arxiv.org/html/2612.34865v2",
    "abstract": "Test-time adaptation (TTA) helps on average but often hurts: applied always, published TTA methods lower accuracy on up to 92% of corruption domains, and without target labels nobody can tell when. We study the deployment decision itself: should a label-free update be used on this batch, and on which points? An update changes predictions only on its flip set, where it disagrees with the deployed model; the flip set is observed, only how its flips split into corrections and errors is not. CAG-Nest learns this split from labelled shift domains, applies an update only to flips expected to be corrections, and calibrates the decision by conformal prediction over domains, so that, under exchangeability of calibration and deployment domains, it is worse than the deployed model on at most an α fraction of new domains, whatever the learned split. On CIFAR-10-C, CIFAR-100-C and ImageNet-C with ten TTA methods or nine learning rates, CAG-Nest keeps the harm rate at 0-7% and, on unseen corruption types, beats the best of nine label-free baselines by 1.5-4.9 points, and any single update chosen with the test labels or by an A/B test with 300 labels per domain. A simpler point-wise gain regressor performs within 0.2 points of CAG-Nest, suggesting that learning which flips to retain accounts for most of the improvement. With a ResNet-50 CAG-Nest stays below α on held-out natural shifts, and so it does on census data, with a ViT and on single-image and continual streams, but it fails when the labelled shifts are unlike the deployment shift, as for zero-shot CLIP on held-out groups; 98 of 108 pre-registered checks pass.",
    "affiliations": [],
    "author_affiliations": null,
@@ -3197,11 +3197,11 @@
     "Machine Learning (cs.LG)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "31 pages, 15 figures, 10 tables. Code and training logs: https://github.com/serious017/twi-lm",
+   "comments": "Version 2: 35 pages, 15 figures, 16 tables. Adds write-and-hold resonator channels, a length-aware sharpness of the content score and models of one billion parameters. Code and logs: https://github.com/serious017/twi-lm",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34766v1",
+   "html_url": "https://arxiv.org/html/2612.34766v2",
    "abstract": "Positional encodings of Transformers either fail beyond the training length or impose one fixed distance penalty on every input. We introduce Temporal Wave Intelligence (TWI), a decoder without positional embeddings. Each block feeds the sequence through damped complex resonators with token-dependent memory and then through an attention layer whose queries and keys are built from the amplitude and phase of the resonator state. A distance penalty with an input-dependent horizon folds exactly into the dot product, so TWI runs on an unmodified FlashAttention kernel at 4 to 8% extra cost. We compared TWI with ALiBi, KERPLE, FIRE, RoPE, YaRN and the Forgetting Transformer (FoX) at 13M to 350M parameters, training on 512-token sequences under equal time and equal steps. TWI has the lowest perplexity from 512 to 8192 tokens at 13M, 31M and 125M, except against FoX at 8192 tokens at 13M. At 125M with equal steps it leads ALiBi by 4.2% at 512 tokens and stays ahead at 32,768 tokens. At 350M it is within 0.5% of ALiBi inside the training length and 2.5 to 2.9% better beyond it. It matches ALiBi on four zero-shot tasks, lowers LAMBADA perplexity by 11.8% and gives a hidden passkey a higher probability. Pre-registered ablations show that the gain comes from the resonator phase together with the query-dependent horizon. Without the phase, perplexity at 8192 tokens rises by 13.6 to 19.8%. A resonator in front of ALiBi attention does not reproduce it. The advantage appears after about two training tokens per parameter.",
    "affiliations": [
     "Edukom – Association for Education, Communications, and Modern Technologies, Vranje, Serbia",
@@ -5564,7 +5564,6 @@
    "title": "Sharp Resolution Limits for Recovering Metric Graph Topology from Diffusion Scores",
    "authors": [
     "Ziqi Zhao",
-    "Run Xu",
     "Yu Chen",
     "Chuanzheng Shi",
     "Qingjian Ni"
@@ -5574,19 +5573,16 @@
     "Machine Learning (cs.LG)",
     "Machine Learning (stat.ML)"
    ],
-   "comments": "37 pages, 7 figures, 15 tables (12-page main text with 5 figures and 2 tables, references, and Appendices A-E with 2 figures and 13 tables). Qingjian Ni is the corresponding author",
+   "comments": "36 pages, 7 figures, 14 tables (12-page main text with 5 figures and 2 tables, references, and Appendices A-E with 2 figures and 12 tables). Qingjian Ni is the corresponding author",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.34206v1",
+   "html_url": "https://arxiv.org/html/2612.34206v2",
    "abstract": "A diffusion score can achieve low average denoising error yet miss a short connector that holds a graph together. How accurately must a score be learned to preserve global topology? For regular embedded metric graphs, we characterize the critical population excess risk below which the score uniquely determines topology. Under a normalized power-law noise schedule with exponent a ≥0, this threshold scales as $C_a ρ^{a+1}$ with dimension-independent constants. At feature scale ρ, this rate combines the feature's probability mass with the schedule weight assigned near ρ. We derive matching bounds from a single weighted Jensen-Shannon heat-flow identity. Moment-matched graphs show when distinct topologies can share a score, while Gaussian probes with clipped denoising residuals recover the graph despite arbitrarily large local score errors. Analytic and learned-score experiments illustrate this resolution law and its impact on topology recovery.",
    "affiliations": [
     "School of Computer Science and Engineering, Southeast University, Nanjing, China"
    ],
    "author_affiliations": [
-    [
-     0
-    ],
     [
      0
     ],
@@ -5604,17 +5600,17 @@
     "Southeast University"
    ],
    "institution_ids": [
-    null
+    "04ct4d772"
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-22"
+     "at": "2026-12-29"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-22"
+     "at": "2026-12-29"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.34206",
@@ -8652,7 +8648,7 @@
    "journal_ref": null,
    "venue": "SANER 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.33523v1",
+   "html_url": "https://arxiv.org/html/2612.33523v2",
    "abstract": "A change to a machine learning model is often assessed by measuring the model before and after the change and treating the difference as its impact. However, the measured difference can also depend on how the evaluation is configured, making it unclear which factors should be controlled or considered when assessing change impact. This creates a fundamental attribution problem: a measured difference may reflect the model change, the measurement configuration, or both. We present a framework for change impact analysis that identifies the factors affecting an assessment, how they interact, and which must be controlled to attribute an observed change to the model. We instantiate it and study two complementary dimensions of impact: the accuracy of a packaged model and the throughput it sustains, using large-scale serving-evaluation and load-test data. Our results show that evaluation configuration can have effects comparable to or larger than model changes themselves. They also show that accuracy and throughput capture distinct dimensions of impact and cannot serve as proxies for one another, so evaluating only one can miss real effects of a change. These findings establish change impact analysis as a measurement problem requiring explicit consideration of evaluation factors, controlled comparisons, and complementary impact dimensions.",
    "affiliations": [
     "Meta Inc"
@@ -10449,7 +10445,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.33016v1",
+   "html_url": "https://arxiv.org/html/2612.33016v2",
    "abstract": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information retrieval, and scientific research. By holding the underlying language model and evaluation protocols constant, we find that Codex significantly outperforms purpose-built agents on 5 benchmarks, shows no statistically significant difference on 12, and significantly underperforms on only 3. To assess whether these findings generalize beyond Codex, we repeat the comparison with Claude Code on 9 benchmarks and observe a similar overall pattern. These findings reveal that many previously assumed benefits of bespoke engineering diminish under controlled conditions, and that in some cases, added system complexity can hinder performance compared to the end-to-end approach of general-purpose coding agents. However, specialized agents remain valuable for tasks requiring tailored tools or highly precise, verifiable procedures. Our work provides new empirical insights and an AI-assisted, reproducible framework for benchmarking and comparing AI agents across diverse domains.",
    "affiliations": [
     "Duke University",
@@ -11250,11 +11246,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "15 pages. v2: Syncs v0.1.1-v0.2.7 updates (ROCm Wave64 2.52x spill fix, 0 B GPU HostPolyakEMA, 3-seed A100 torchao head-to-head + v0.2.7 -2.18 GiB _mt_cache fix, Gemma-4-E2B 2-seed RLVR, Qwen3.5-4B, FLUX.1-schnell 11.89B, LeRobot PushT)",
+   "comments": "19 pages. Version 3: expands to three Apache-2.0 PyPI packages (zipsr-adamw v0.2.9, zipsr-mlx v0.1.3 Apple M4 Metal, zipsr-silicon v0.1.0 0-DSP RTL), adds Qwen3.5-0.8B WSD, MI300X, dual-T4 Kahan, Wave32 errata fix, and expanded related work",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32866v2",
+   "html_url": "https://arxiv.org/html/2612.32866v3",
    "abstract": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.10 B/p at 6.74B). Algebraic zero-division preconditioner-space Dyn4 SR with L1-cached codebooks and Philox-7 RNG achieves 0 mismatches over 100,000 elements and 0 register spills; dot-segment 2D-only Cautious masking protects untied lm_head layers. On RTX PRO 6000 Blackwell (SM120), opt.step() beats fused FP32 AdamW across 124M-3.48B (1.65x-2.68x) and torchao 4-bit by 4.73x-14.3x up to 6.74B (fused AdamW OOMs 96 GB); A100 SM80 reaches 1.43x (1.42B) and 1.44x (3.48B). In 24 GB VRAM, 3.48B runs in auto_bypass (17.80 GiB reserved; 14.29 GiB A100 / 14.52 GiB SM120 step-in-backward) and 6.74B runs via CPUOffloadZipSR plus step-in-backward (16.76 GiB alloc, 17.791 GiB reserved, 8.07 GB pinned host). A zero-confounder SM120 2x2 ablation isolates Cautious-2D gains of -0.0732 nat (124M) and -0.1259 nat (774M); ZipSR is 4.16x faster than torchao+Emb32 and 15.94x faster than nubank ZIP-SR at 774M. On RX 7800 XT ROCm 6.4, legacy v2 beats fused AdamW (1.365x/1.361x) while OSS v3.1 measures 0.779x/0.825x (Wave64 Philox-7). A single-seed Qwen2.5-1.5B RLVR check fits in 10.68 GiB reserved (0 nonfinite). Code: https://github.com/a2o-labs/zipsr-adamw",
    "affiliations": [
     "A2O Labs"
@@ -11382,7 +11378,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32857v2",
+   "html_url": "https://arxiv.org/html/2612.32857v3",
    "abstract": "Neural Probabilistic Circuits (NPCs) combine a neural attribute recognizer with a probabilistic circuit that models attributes and class labels jointly. The original NPC predictor averages the circuit's class conditional probabilities under the recognizer's attribute distribution. Evaluating this average by enumeration takes time exponential in the number of attributes. We propose generative inference, which averages the circuit's joint scores under the same attribute distribution and normalizes across classes. This approximates the original NPC predictor. We identify the resulting computation as a factorized soft-evidence query, which smooth and decomposable circuits can evaluate exactly in time linear in circuit size. One forward and one backward pass recover all class probabilities. The same differentiable computation supports training both the recognizer and circuit. We evaluate on six image benchmarks with 2 to 112 attribute groups, training and testing each method with its corresponding inference rule. On the four benchmarks where enumeration is feasible, our accuracy differs from enumerated NPC inference by at most 2.29 percentage points. On datasets with large attribute sets, such as CUB-200 and SUN, our method supports classification without enumeration and uses less circuit inference time than sampled discriminative inference.",
    "affiliations": [
     "University of Illinois Urbana-Champaign"
@@ -12660,7 +12656,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32696v1",
+   "html_url": "https://arxiv.org/html/2612.32696v2",
    "abstract": "We study arm-wise quantum bandit algorithms that query one classically selected arm at a time and may retain quantum memory between queries. For rewards with standard deviation at most a supplied bound σ and means in [0,1], we prove minimax lower bounds of $Ω(nσ\\log T)$ for the n-armed bandit and $Ω(σd\\log T)$ for a linear bandit on the d standard basis vectors. These bounds hold when $m\\max(1,σ)≤T^{1-α}$ for fixed α∈(0,1), with m=n or d, respectively, and m≥2. Using an improved quantum Monte Carlo mean estimator in the staged algorithms gives upper bounds of $O(n(σ+1)\\log T)$ and $O((σ+1)d^2\\log^{5/2}T)$. The latter holds for general compact action sets with fixed norm bounds and regularization. Both rates improve the direct Montanaro-based bounds by a factor of $\\log^{3/2}T\\log\\log T$. For the multi-armed bandit under this horizon condition with σ=Ω(1), the bounds match up to constants, so the minimax regret of arm-wise algorithms is $Θ(nσ\\log T)$.",
    "affiliations": [],
    "author_affiliations": null,
@@ -13275,11 +13271,11 @@
     "Machine Learning (cs.LG)",
     "Computer Science and Game Theory (cs.GT)"
    ],
-   "comments": "17 pages, 1 figure. Lean 4 formalization and exact rational certificates archived at Zenodo (DOI: https://doi.org/10.5281/zenodo.25328860)",
+   "comments": "v2: adds matching bounds for two bidders with unequal values, sharper results for tied top values, corrected abstract wording",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32572v1",
+   "html_url": "https://arxiv.org/html/2612.32572v2",
    "abstract": "When bidders in a repeated first-price auction run no-swap-regret algorithms, their empirical play is an approximate correlated equilibrium, so the seller's revenue after finitely many rounds is governed by the worst revenue of an epsilon-approximate correlated equilibrium. For bid grid 1/k, Ipsen and Skoulakis proved that this revenue is at least v_2 - Theta(1/k) - Theta(epsilon k^2), where v_2 is the second-highest value, and conjectured that the right bound is v_2 - Theta(1/k) - Theta(epsilon). We disprove the conjecture and find the correct rate. Every epsilon-approximate correlated equilibrium has revenue at least v_2 - 2/k - 2 sqrt(2 v_2 epsilon), for any number of bidders. Conversely, two bidders with equal values have an explicit epsilon-approximate Nash equilibrium with revenue at most v_2 - 2 sqrt(2 v_2 epsilon) + 2 epsilon + 4/k. The worst loss is therefore Theta(minv_2, 1/k + sqrt(v_2 epsilon)) with the exact leading constant, and its ratio to the conjectured 1/k + epsilon reaches sqrt(2k) + O(1). When t bidders share the top value, the loss is of order epsilon^(t-1)/t, so the conjectured linear rate appears only as t grows. The proofs rest on a discrete Gronwall inequality for the distribution of the price.",
    "affiliations": [],
    "author_affiliations": null,
@@ -14314,7 +14310,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32402v1",
+   "html_url": "https://arxiv.org/html/2612.32402v2",
    "abstract": "In-context reinforcement learning agents adapt to a new task from a prompt, and success on held-out tasks is often read as generalization. We study task families that differ in one continuous parameter, such as a target speed or a body mass, and ask what an agent infers when this parameter lies beyond the range of its training tasks. Because a wrong inference and a failed execution both lower return, we read the agent's task estimate while the state is held fixed and only the prompt changes. Where this reading is reliable, the estimate of a prompted decision transformer stops at the edge of the training range, although the prompt contains the target. Larger models move the estimate slightly past the edge, but their behavior still stops there. A transformer conditioned on expert transitions moves its estimate partway beyond the edge, and classical context encoders stay inside the range. We prove that a readout which averages training tasks cannot leave their range, whereas an affine function of a prompt statistic can, and a variant built on such a function moves its estimate beyond the range. Given the correct task code, this variant restores behavior below the range but not above it, so inference and execution fail separately. Claims of generalization therefore need each test task's position relative to the training range and a reading of the estimate.",
    "affiliations": [
     "Seoul National University"
@@ -17573,7 +17569,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.31592v1",
+   "html_url": "https://arxiv.org/html/2612.31592v2",
    "abstract": "Neural network parameter generation is a paradigm of producing the trained weights of a target network through a learned generator. It has emerged as a new direction for acquiring model parameters beyond hand-designed algorithms and backpropagation. However, the field still lacks a benchmark that enables comprehensive and standardized comparison across existing methods and provides a systematic understanding of the current state of development. To close this gap, we introduce ParaGen-Bench, the first benchmark for neural network parameter generation, covering image classification, text classification, image segmentation, reasoning, coding, multimodal understanding, and reinforcement learning. It comprises 44,000 trained checkpoints across 41 architectures and 29 datasets, each paired with 50 paraphrased prompts and structured metadata capturing training trajectories and hyperparameters. We conduct a comprehensive evaluation of ten representative methods spanning three paradigms: diffusion-based, hypernetwork-based, and large language model (LLM)-conditioned approaches. Results show that larger and more structurally complex target models exhibit greater performance gaps, parameter errors cause particularly severe downstream degradation in image segmentation and reinforcement learning, and gaps remain between generated and trained LoRA adapters across reasoning, coding, and multimodal tasks. Finally, we propose simple yet effective LLM-instructed parameter generation (LPG), a two-stage baseline that combines structure-aware weight tokenization with prompt-conditioned latent generation.",
    "affiliations": [
     "Auburn University",
@@ -20419,6 +20415,7 @@
     "Nan Nan",
     "Tianle Song",
     "Xuzheng He",
+    "Wei Xue",
     "Xiaohong Guan",
     "Chenhao Lin"
    ],
@@ -20428,11 +20425,11 @@
     "Computation and Language (cs.CL)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "46 pages, 16 figures, 45 tables",
+   "comments": "40 pages, 16 figures, 45 tables. We added a post hoc analysis of 143 prompt-seed pairs in which neither policy repeated a valid melody. The Verbalized Sampling comparison on APPS now spans three training seeds. Wei Xue is now a coauthor",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.34832v1",
+   "html_url": null,
    "abstract": "Homogenization and knowledge collapse persist in large language models even when answers are valid and distinct. A model can write seven different valid melodies yet skip low notes human tunes repeat, or pass Python tests with one dynamic-programming template, missing variants and closed forms. Binary verifiable rewards lock this in by scoring passes alike, leaving zero contrast when all pass. Even adding a Kullback-Leibler (KL) penalty to binary training yields mostly surface diversity, lifting per-prompt melody uniqueness from 49.0% to 98.2% while pitch coverage across six folk traditions at equal sampling budgets moves only 0.47 percentage points (pp). To break this lock-in, we introduce Group Unbalanced Optimal Transport (GroupOT), a post-training reward for verifiable tasks scoring passes against human references without strategy labels or imitation. GroupOT shifts reward from crowded defaults to rarer human patterns, keeping mean valid reward fixed. Over matched-KL binary training, it lifts folk pitch coverage by 6.30 pp, and on 120 held-out Python problems boosts structural coverage of human solutions from 19.1% to 27.1% and even Pass@1 by 4.86 pp. General language and coding accuracy hold, and blind listening confirms higher overall melodic variety. Countering knowledge collapse requires anchoring rewards to human references beyond surface uniqueness.",
    "affiliations": [
     "Frontier Institute of Science and Technology, Xi’an Jiaotong University, Xi’an, China",
@@ -20441,34 +20438,7 @@
     "Central Conservatory of Music, Beijing, China",
     "Center for Intelligent and Networked Systems, Tsinghua University, Beijing, China"
    ],
-   "author_affiliations": [
-    [
-     0,
-     1
-    ],
-    [
-     0,
-     1,
-     2
-    ],
-    [
-     2
-    ],
-    [
-     3
-    ],
-    [
-     0,
-     1,
-     2,
-     4
-    ],
-    [
-     0,
-     1,
-     2
-    ]
-   ],
+   "author_affiliations": null,
    "institutions": [
     "Xi'an Jiaotong University",
     "Xi'an Jiaotong University",
@@ -20795,7 +20765,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.34691v2",
+   "html_url": "https://arxiv.org/html/2612.34691v3",
    "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)—genome-wide nomination of novel clinical disease genes—and Perturbation-V2F (Medium)—coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
    "affiliations": [
     "Beijing Academy of Artificial Intelligence, Beijing, 100084, China",
@@ -30317,11 +30287,11 @@
     "Machine Learning (cs.LG)",
     "Quantitative Methods (q-bio.QM)"
    ],
-   "comments": "20 pages, 1 figure; supplementary material (8 tables, 4 figures) included. Reproduction code and results: https://github.com/ratschlab/pricu-paper",
+   "comments": "19 pages, 1 figure; supplementary material (8 tables, 4 figures) included. Version 2: text revisions, corrections in the supplement, updated comparison figures; results unchanged. Reproduction code and results: https://github.com/ratschlab/pricu-paper",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.DB",
-   "html_url": "https://arxiv.org/html/2612.31738v1",
+   "html_url": "https://arxiv.org/html/2612.31738v2",
    "abstract": "pricu is an independent Python implementation of the concept engine of the R package ricu on the Polars data frame library. It ports the concept definitions of ricu and extends them from 121 to 208 harmonized clinical concepts for six intensive care unit databases and three openly available demo datasets, with data import, cohort filtering, per-stay time series and event export. We validated pricu against ricu 0.6.3 on the same raw data. The validation revealed defects in ricu, which we corrected in the reference. Against the corrected reference, 1,878 of 1,882 pairs of concept and data source met the predefined agreement criteria, with the remaining differences explained. With eight threads, pricu ran 1.9 to 20 times faster. pricu is written in Python (version 3.11 or later) and released under the GNU General Public License, version 3. Source code: https://github.com/ratschlab/pricu; archived release: https://doi.org/10.5281/zenodo.24970393; installation: pip install pricu; documentation: https://pricu.readthedocs.io.",
    "affiliations": [
     "Department of Computer Science, ETH Zurich, Switzerland"
@@ -30565,7 +30535,7 @@
    "title": "FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes",
    "authors": [
     "Sai Krishna Ghanta",
-    "Ramvyas Parasuraman"
+    "Ramviyas Parasuraman"
    ],
    "primary_subject": "Robotics (cs.RO)",
    "subjects": [
@@ -30578,7 +30548,7 @@
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.31692v1",
+   "html_url": "https://arxiv.org/html/2612.31692v2",
    "abstract": "AI foundation models have significantly improved spatial reasoning over qualitative and quantitative relationships among physical objects, but many applications in robotics and sensing require reasoning about continuous spatial processes, such as temperature, gas, and radio propagation. These processes vary across space, are only partially observed through sparse measurements, and are shaped by physical structure and objects. To address this problem, we propose FLaME, which constructs a hierarchical spatial memory by combining scene context with spatial beliefs. By coupling this memory with large language models (LLMs), FLaME guides embodied decision-making and answers queries about partially observed spatial processes. To reason beyond current observations, FLaME couples this memory with a counterfactual model that predicts how the field changes under structured interventions. We also introduce FLaME-Sim, a simulator that generates diverse scenarios with ground-truth spatial fields and environment-specific Q&A pairs, and provides an embodied robotic interface for active sensing and perception measurements, reconstructing scene and spatial fields. We evaluate FLaME in both simulated and real-world experiments on static indoor WiFi fields across seven reasoning categories. In simulation, FLaME improves the overall reasoning score by 19.9 percentage points over the strongest baseline, demonstrating that grounding language in spatial memory enables embodied agents to sense, reason, and predict the effects of interventions on spatial processes.",
    "affiliations": [],
    "author_affiliations": null,
@@ -30587,7 +30557,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-23"
+     "at": "2026-12-29"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.31692",

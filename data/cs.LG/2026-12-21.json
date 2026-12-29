@@ -20,7 +20,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.31361v1",
+   "html_url": "https://arxiv.org/html/2612.31361v2",
    "abstract": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination, and high-confidence errors at the word and block levels. We define the correctness target used to evaluate each confidence score and specify which parsed outputs are included in our analysis. We evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. We assess words by agreement with aligned ground-truth text. For blocks, we use normalized character similarity for calibration and apply a similarity threshold to identify errors. Reviewing words with confidence below 0.95 would have flagged 36.17% of scored words and missed 16.82% of observed word errors for one parser. For another, the same cutoff would have flagged 0.19% of scored words and missed 96.05% of errors.",
    "affiliations": [
     "Pulse AI"
@@ -3179,11 +3179,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": null,
+   "comments": "The theoretical proof section requires further revision",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.30475v1",
+   "html_url": null,
    "abstract": "Federated learning (FL) has received widespread attention due to its distributed training and privacy protection. However, existing federated learning methods encounter significant challenges, such as increased communication costs and degraded model performance, when processing non-independently and identically distributed (non-IID) data. This paper jointly alleviates these problems by exploiting the low-rank properties of global model trajectories with a streaming subspace update strategy, which results in a general federated learning framework, Federated Learning in Streaming Subspace (FLSS). Specifically, FLSS maintains a dynamically updated streaming subspace at each edge device, designed to effectively represent global model behavior under heterogeneous data. Local updates are projected into this subspace to obtain low-dimensional representations, which are then aggregated by the server to update the global model, thereby reducing communication costs and relieving bandwidth pressure. Comprehensive experiments verify the effectiveness of our framework. On CIFAR-10, the FLSS-equipped FL method outperforms the baseline by 2.58% while reducing the communication cost by 80%. FLSS exploits the early training information of the global model to improve communication efficiency and promote the alignment of global and local models.",
    "affiliations": [
     "School of Information and Communication Engineering, University of Electronic Science and Technology of China, No. 2006, Xiyuan Ave, West Hi-Tech Zone, Chengdu, 611731, Sichuan, People’s Republic of China",
@@ -3242,7 +3242,10 @@
    "announced": "2026-12-21",
    "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
    "authors": [
-    "Jinyu Tian"
+    "Jinyu Tian",
+    "Tianlin Zhang",
+    "Chenchen Liu",
+    "Yongchuan Zhu"
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
@@ -3252,35 +3255,33 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.30467v1",
+   "html_url": "https://arxiv.org/html/2612.30467v2",
    "abstract": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop that aggregate storing-parent loss cannot quantify or localize, whereas thresholded per-fact ΔNLL screens individual lost facts. Fixed-setting TIES fails to rescue concentrated facts post hoc, yet pre-merge training obeys an Allocation Law: splitting a fixed per-fact exposure budget equally across branches lifts MergeWorld retention from 23-29% to 69-98% and OLMo-2-1B retention by +28 to +32 percentage points. Mechanistic tests show that weight dilution and drift interference erode singly-stored facts, while concave single-branch dose response converts split exposures into dilution-resistant dual-branch storage. Overall, weight averaging acts as a consensus filter that favors shared capabilities over unique facts, requiring pre-merge exposure allocation when training is controllable and scale-invariant, fact-level auditing on fixed checkpoints.",
    "affiliations": [
     "Beihang University",
+    "University of Chinese Academy of Sciences",
     "Preprint"
    ],
-   "author_affiliations": [
-    [
-     0,
-     1
-    ]
-   ],
+   "author_affiliations": null,
    "institutions": [
     "Beihang University",
+    "University of Chinese Academy of Sciences",
     "Preprint"
    ],
    "institution_ids": [
     "00wk2mp56",
+    "05qbk4x57",
     null
    ],
    "extractor": 24,
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-21"
+     "at": "2026-12-29"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-21"
+     "at": "2026-12-29"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.30467",
@@ -9586,7 +9587,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": "cs.CL",
-   "html_url": "https://arxiv.org/html/2612.30866v1",
+   "html_url": "https://arxiv.org/html/2612.30866v2",
    "abstract": "An LLM can continue generating long after its output has stopped making meaningful progress. What determines whether generation continues to develop the text or becomes generic, incoherent, or repetitive? Since Holtzman et al. (2020), much research has focused on decoding and fine-tuning methods to reduce these problems, but how they develop during generation remains poorly understood. We organize these forms of text degeneration through two autoregressive effects: drifting moves the distribution of generated text away from the natural-language distribution, while merging makes predictions from different histories increasingly similar. To test this framework quantitatively, we focus on persistent repetition, whose onset is relatively easy to identify. We call this onset time the collapse time. We define and measure drifting and merging times, $τ_{drift}$ and $τ_{merge}$, from prompts alone and use them to predict collapse time. Across 16 models, five corpora, and five attention temperatures, a regression using these two timescales explains 93.8% of the variance in mean log collapse time on the fitting data. Guided by this analysis, we propose a simple fine-tuning objective that increases $τ_{merge}$. This increases Llama-3.1-8B's geometric-mean collapse time to 5.52× its original value with zero additional data.",
    "affiliations": [
     "Shanghai Research Institute for Intelligent Autonomous Systems, Tongji University",
@@ -10630,7 +10631,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AR",
-   "html_url": "https://arxiv.org/html/2612.30573v1",
+   "html_url": "https://arxiv.org/html/2612.30573v2",
    "abstract": "Emerging AI workloads exhibit highly dynamic operational intensities, with alternating compute- and memory-bound phases. Prior heterogeneous architectures, such as systems combining GPUs with processing-in-memory (PIM) units, attempt to accommodate this phase variability. However, this heterogeneity induces excessive data movement between different hardware units and provides limited adaptability to varying operational intensities, causing severe resource underutilization. To address these challenges, we introduce elastic compute-bandwidth architecture (ECBA), which can dynamically convert memory bandwidth into compute capability within a unified architecture, thereby minimizing data movement between heterogeneous components. We propose DYNAMO, an ECBA realized on 3D DRAM, leveraging dense hybrid-bonding interconnects and massive bank parallelism. DYNAMO dynamically switches thousands of DRAM banks between storage and compute roles based on workload characteristics. We evaluate diverse AI workloads and analyze practicality under thermal, mechanical, and electrical constraints. DYNAMO achieves average throughput improvements of 4.3x over PIM, 4.5x over GPU, 3.1x over GPU-PIM, and 1.9-2.3x over hybrid-bonding accelerators, while improving energy efficiency by 5.4x, 6.4x, 3.5x, and 1.4-1.8x, respectively. The elasticity benefit delivers 1.3x higher throughput at a reconfiguration cost below 0.01% of bank accesses.",
    "affiliations": [
     "ETH Zurich",
@@ -10812,7 +10813,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": "physics.soc-ph",
-   "html_url": "https://arxiv.org/html/2612.30490v1",
+   "html_url": "https://arxiv.org/html/2612.30490v2",
    "abstract": "Do models trained on life histories and language learn similar relationships between events? We test the Platonic Representation Hypothesis by comparing (a) models trained on life-event histories, from nationwide Danish registries and from US hospital records, with (b) independently trained language models given descriptions of the same events. Across life models of increasing size, we measure local alignment, whether the two representation spaces agree on which events are neighbours, and global alignment, whether they agree on the similarities between all pairs of events. Following the Aristotelian critique, we calibrate these comparisons for chance agreement and layer selection. Local alignment increases at every life-model size step for every language model in the original comparison. Local alignment also increases with language-model scale and performance, which are nearly collinear, in this cohort and in a broader comparison of language models. These local-alignment findings persist after controls for shared wording and coding categories. Global alignment also exceeds chance for every pairing, but it stops increasing with life-model size beyond a few million parameters. The results support partial, local agreement between life-event and language representations, consistent with the local form of the Platonic Representation Hypothesis, in a modality that shares no training data with language.",
    "affiliations": [
     "Columbia University",
@@ -13577,7 +13578,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.29743v1",
+   "html_url": "https://arxiv.org/html/2612.29743v2",
    "abstract": "Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve training and five test conditions. Four forward validation folds restrict scaling, candidate selection and forecast-error calibration to the training data. LSTM and GRU networks and eight tabular comparators predict condition-mean firmness in the unit reported by the laboratory (kg). Validation on training data alone selects ordinary least squares (OLS), which yields a test mean absolute error (MAE) of 0.1373 kg. Ridge regression gives the lowest observed test MAE (0.1166 kg); GRU and LSTM give 0.1430 and 0.1636 kg, respectively. For each of the ten models, the nominal 95% model-based prediction intervals cover all five test-condition means, with mean interval widths of 0.570 to 0.861 kg. Paired group comparisons and seeded simulations of future humidity extend the evaluation beyond aggregate error. The experiment uses two observed prefixes as shared room context, and the model comparison is retrospective and confined to this study. The contribution is an executable integration and condition-level evaluation of firmness prediction that explicitly separates measurements, simulated future conditions, interval confidence and acceptability probability.",
    "affiliations": [],
    "author_affiliations": null,
