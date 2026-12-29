@@ -532,11 +532,11 @@
     "Machine Learning (cs.LG)",
     "Information Theory (cs.IT)"
    ],
-   "comments": "100 pages, 8 figures, 4 ancillary Python scripts",
+   "comments": "138 pages plus a 33-page applications supplement, 16 verification scripts. Revised exposition of Theorems 10 and 15. New finite-dimensional recovery bounds and a reproducible integer certificate for d=128. Appendices I and J cover stability, capacity and one-step training",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.37997v1",
+   "html_url": "https://arxiv.org/html/2612.37997v2",
    "abstract": "How much accuracy do tasks lose when they must use the same representation? We measure this cost by comparing the best joint prediction with what each task can achieve on its own. Consider two lists of d independent standard normal variables. One task asks for the table of all products between the lists and the other for its transpose. Either task alone needs one factor per row and one per column. Together they must agree on how to arrange the cells, but each fits its own coefficients. We allow each task to add up to $d^{α+o(1)}$ weighted output patterns and $d^{ω+o(1)}$ tables of row and column products. If $(\\max{α-1,0})^2+ω^2<1$, the smallest average squared error approaches half the error of predicting zero. Solving one task and ignoring the other already achieves this limit. On or above the boundary, exact prediction is possible within these exponents. Both results hold for real coefficients and for integer coefficients with modular corrections. We derive error bounds under limits on observations, memory and training. A separate example shows how a finite test for Gaussian features can miss a cost of sharing. Finally, for systems of linear equations, we give sharp bounds on how far the joint error can vary when smaller experiments agree and how much a decision based on those experiments can cost.",
    "affiliations": [],
    "author_affiliations": null,
@@ -4399,7 +4399,7 @@
   {
    "arxiv_id": "2612.38926",
    "announced": "2026-12-24",
-   "title": "Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations",
+   "title": "Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Limits of Linear Reconstruction, and Geometry-Aware Approximations",
    "authors": [
     "Daichi Watanabe"
    ],
@@ -4409,11 +4409,11 @@
     "Distributed, Parallel, and Cluster Computing (cs.DC)",
     "Performance (cs.PF)"
    ],
-   "comments": "6 pages, 2 figures, 2 tables. Code, raw logs, and negative results: https://github.com/i-Qbu/singul. Archived version: https://doi.org/10.5281/zenodo.25216582",
+   "comments": "Revision: clarified measurement conditions, corrected linear-reconstruction interpretation and documented downstream quality limits. Two figures. Project repository: https://github.com/i-Qbu/singul . Archived v2: https://doi.org/10.5281/zenodo.25677363",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38926v1",
+   "html_url": "https://arxiv.org/html/2612.38926v2",
    "abstract": "Serving a frozen 552B sparse Mixture-of-Experts (MoE) model at batch size 1 with cold prompts and strict tail guarantees (slowest 5% of 1s windows, p05) exposes bottlenecks hidden by aggregate benchmarks. On a dual-socket DDR4 host (448 GiB RAM; 107.6 GB/s measured single-node, 145.5 GB/s theoretical dual-socket) with two Tesla P40 GPUs (48 GB VRAM) and a 1 GbE TCP external-table server, we run a pre-registered falsification campaign under 0 bit-diff gates, same-day ABBA timing, and 13-gram-deduplicated evaluation sets. We establish three empirical facts. First, after cutting external-table latency from 129.7 to 0.685 ms/token via batched TCP (lifting p05 decode from 3.95 to 11.49 tok/s at 0 bit-diff), exact batch-1 MoE serving hits a memory-bandwidth wall: oracle 8-token speculative verification saturates at 16.0-16.5 tok/s (13.275 GB/step at 107.6 GB/s), and 128-token prefill takes 10.07-10.29 s (routed 5.58 s, attention 4.04 s). Parallelizing the indexer with O(1) epoch membership yields a 14.5-16.3x speedup at 0 bit-diff (14.5-15.3x without gate fusion), while BF16 gate fusion regresses GPU wait by +53%. Second, zero-read linear surrogates fail: neither shared-expert activations (R=0.909-0.966) nor all 384 router logits (R=0.887-0.960) recover >11% of routed-sum variance at layers 20 and 32, and pruned causal circuits underperform equal-read baselines while exposing late-body dominance at layer 36 (12/12 vs. 0/12 under swapped injection). Third, structured approximations succeed: restoring compressed long-range state reaches code KL 0.0486 (125/128 top-1), a LogSumExp gradient surface cuts layer-20 time by 15.1-28.5% (code top-1 99.22%, +1 hit; Japanese -6 hits), and a 4-layer causal core with one 128-strided head breaks the 509-token barrier at 0.9625 ms/token (dummy weights, core only; p05 1,043 tok/s). All code, raw logs, and negative results are public.",
    "affiliations": [
     "Independent Researcher"
@@ -4622,11 +4622,11 @@
     "Computational Complexity (cs.CC)",
     "Information Theory (cs.IT)"
    ],
-   "comments": "61 pages, 4 figures",
+   "comments": "84 pages, 5 figures. v2: explicit test, two different error probabilities, simpler lower bound, experiments; the results of v1 are unchanged, the text is rewritten",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38951v1",
+   "html_url": "https://arxiv.org/html/2612.38951v2",
    "abstract": "In identity testing, one observes samples from an unknown distribution p on [k] and must decide, with error probability at most δ, whether p equals a known reference q or is more than ε away from it in total variation. We determine the sample complexity $n^*(q,ε,δ)$ up to universal constant factors, for every q, every ε and every δ≤1/3. For constant δ this was an open problem of Canonne (COLT 2024), which several recent manuscripts solve. For small δ a formula was known only for uniform references, for the worst case over q, and for one heavy atom with a flat tail. For ε<1/2 the answer is explicit: the hiding capacity, a maximum of k elementary expressions, measures how much total variation can be hidden from n samples. It follows that the constant-confidence curve $ε'\\mapsto n^*(q,ε',1/3)$ determines $n^*$ up to constants at every confidence level. A single formula covers all distances: up to constants, the best way to fool a test is to replace q by a fixed distribution (tilt), at a price given by the Bhattacharyya coefficient, and then to move mass at random among similar atoms (hide), at a price given by collisions. When ε equals the total mass of all atoms but the heaviest, $n^*$ can grow like $\\log^θ(1/δ)$, over an arbitrarily long range of δ, for every θ∈(3/5,1). For Zipf's law we obtain $n^*$ in closed form. The tester adds up one piecewise linear function of each count and comes from a minimax argument; the lower bound combines random groups, signed pairs and a small deterministic shift. For constant δ we also give a direct proof with explicit constants.",
    "affiliations": [],
    "author_affiliations": null,

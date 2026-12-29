@@ -125,11 +125,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "50 pages (36 + 14 appendix), 5 figures, 15 tables. Submitted to Computers and Electronics in Agriculture. Code: https://github.com/mehran-tarif/sam3-finetune-or-fuse ; dataset: https://doi.org/10.5281/zenodo.25539662",
+   "comments": "57 pages including appendices and supplementary material, 5 figures, 18 tables. Code: https://github.com/mehran-tarif/sam3-finetune-or-fuse ; dataset: https://doi.org/10.5281/zenodo.25539662",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.37845v1",
+   "html_url": "https://arxiv.org/html/2612.37845v2",
    "abstract": "A segmentation model for a new crop often has few labelled images. With SAM 3, a foundation model that segments concepts from text prompts, two routes are open: fine-tune SAM 3 on the labelled images, or keep it frozen and average its output with the output of a small network trained on them. We compared the two routes on five public datasets of crops, vegetation and flowers, on which the fusion was developed, and on a new top-view greenhouse dataset of ranunculus, labelled by correcting automatically generated masks, with 1 to 50 labelled images and five random draws each. Accuracy was the intersection over union (IoU) on held-out images. Fine-tuning was repeated three times, and a difference counted as robust only if it held in every run. Neither route was better everywhere: of 28 dataset and support-size combinations, 13 robustly favoured fine-tuning and 9 favoured fusion, including all support sizes on the greenhouse data (without a post-hoc safeguard, 14 and 8; resampling draws too, 12 and 7). Fusion gained over its two parts mainly when the small network was about as accurate as zero-shot SAM 3. Combining the fine-tuned SAM 3 with the small network was often better than either route (secondary, single run). A rule that picks a route by cross-validation on the labelled images was, on average, not worse than always fine-tuning and better than always fusing, but not better than fine-tuning. The findings concern binary plant and flower segmentation. The dataset, code and per-image IoU values are released.",
    "affiliations": [
     "Department of Computer Science, University of Verona, Verona, 37134, Italy",
@@ -6036,11 +6036,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "32 pages, 8 figures, 29 tables. Code: https://github.com/inclusionAI/Uni-merge ; Project page: https://www.inclusion-ai.org/Uni-merge/",
+   "comments": "32 pages, 8 figures, 29 tables. v2: completed full 16-baseline Gemma-4-12B-IT evaluation (including TSV-M), full 14-baseline public Qwen3.5-9B suites, four-scale (0.8B--9B) Mix-16 stress test, and streamlined Figure 2",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38977v1",
+   "html_url": "https://arxiv.org/html/2612.38977v2",
    "abstract": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy with prompt activations to identify where to match each specialist through alignment-adaptive mixing, and can include the pretrained model (Base) as a zero-target boundary domain on unlabeled general prompts. Width-normalized finite-time spectral flow preserves Base on the joint kernel and bounds drift in weakly constrained directions, while a restarted second pass from the same update gives greater weight to specialists with larger relative pilot errors. Across four pretrained base models spanning two architecture families and merging settings ranging from 4 to 16 experts, CalibFlow outperforms competitive baselines in both general-capability retention and specialist absorption without task-specific hyperparameter retuning.",
    "affiliations": [],
    "author_affiliations": null,
@@ -7848,11 +7848,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "22 pages, 7 figures, 23 tables, including supplementary material. Code: https://github.com/mehran-tarif/light-from-above-depth ; Data: https://doi.org/10.5281/zenodo.25573291",
+   "comments": "25 pages, 6 figures, 26 tables, including supplementary material. Code: https://github.com/mehran-tarif/light-from-above-depth ; Data: https://doi.org/10.5281/zenodo.25573291",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39485v1",
+   "html_url": "https://arxiv.org/html/2612.39485v2",
    "abstract": "A crater lit from one side looks like a dome lit from the other. Humans resolve this ambiguity by assuming that light comes from above. We show that many monocular depth foundation models behave as if they made the same assumption, and that this has a practical cost. Maps and orthophotos are shown north up, so at northern latitudes the Sun is near the bottom of the image, and some of these models turn ridges into valleys. We use orbital images of Mars and the Moon and aerial images of Earth, where terrain models give the true relief. Each terrain tile is shown to a model in 12 orientations, and we count how often the sign of the predicted relief flips when the light moves from the top of the image to the bottom. The main tests were specified in advance, on sites chosen by written rules before any result was seen. On six new Mars sites, 17 of 21 models show a light-from-above prior. Of those 17, 14 show it again on six lunar sites and 12 on six Swiss sites in colour. Both meet the pre-specified 70%; the Moon falls below it under a Bonferroni correction and Earth under its pre-specified Holm correction. When we render the true terrain and move only the light, all 21 models show the prior on Mars. Turning the terrain under a fixed light also changes predictions, but about equally in both directions. In a post-hoc analysis, a plain 180-degree rotation raises accuracy on the Swiss tiles for 20 of 21 models, by up to 33 points. We release the planetary tiles, the code and all per-image results.",
    "affiliations": [
     "Department of Computer Science, University of Verona, Italy",

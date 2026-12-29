@@ -10754,11 +10754,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "19 pages, 4 figures, 3 tables",
+   "comments": "22 pages, 5 figures, 4 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.32962v1",
+   "html_url": "https://arxiv.org/html/2612.32962v2",
    "abstract": "Recorded technical meetings contain spoken accounts of practical experience alongside diagrams, photographs, and shared design documents. Making such material searchable requires more than producing plausible answers: a prototype must preserve source identity, respect the time at which evidence becomes available, and distinguish retrieved identifiers from semantically valid support. This paper specifies a prototyping methodology for locally executed, incremental multimodal meeting retrieval-augmented generation (RAG). Its contributions are a provenance-preserving conversion of utterances and representative screen frames; a checkpointed comparison between a transcript-only LightRAG condition and a direct-image RAG-Anything condition; and a reference-freeze and bounded-evidence review protocol that separates provisional AI-only assessment from human confirmation. The case study covers two chronological meeting snapshots of one repair-design project and five fixed organizational-experience questions. Graph growth, identifier-based retrieval coverage, citation existence, source support, perspective fit, and abstention appropriateness are treated as distinct observations. The pilot uses AI references and AI ratings only; expert-reviewed gold sets are future work. The completed prototype exposed low identifier coverage, unresolved factual support, and context truncation despite successful execution. A separately validated experience synthesis over the five questions produced one evidence-linked candidate and four unknown outputs; these are feasibility observations, not evidence of improved retrieval or organizational learning. Local model execution, bounded context use, validated candidate extraction, and explicit failure recovery support reproducibility without exporting meeting material. No retrieval-quality improvement or practical benefit is claimed.",
    "affiliations": [
     "Yachiyo Engineering Co., Ltd., Tokyo, Japan"
@@ -19462,7 +19462,7 @@
   {
    "arxiv_id": "2612.35144",
    "announced": "2026-12-22",
-   "title": "What Matters When Distilling a Chest X-Ray Foundation Model into an Efficient Student? A Controlled Study under Teacher-Familiar and Teacher-Unseen Cohorts",
+   "title": "What Matters When Distilling a Chest X-Ray Foundation Model into Compact Students? Transformer-to-Mamba and Transformer-to-CNN Distillation under Teacher-Familiar and Unseen Cohorts",
    "authors": [
     "Muhammad Awais Tariq",
     "Tehseen Zia",
@@ -19478,7 +19478,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.35144v1",
+   "html_url": "https://arxiv.org/html/2612.35144v2",
    "abstract": "Distilling domain-pretrained Vision Transformers into compact backbones offers a practical path to efficient chest X-ray (CXR) deployment, yet what actually drives cross-hospital generalization remains unclear. We conduct a controlled empirical study of RAD-DINO ViT-B/14 distillation on CheXpert-small across six evaluation panels: unseen VinDr-CXR and teacher-familiar NIH, MIMIC-CXR (validation, manual, automatic), and BRAX. Under matched foundations and 6-epoch budgets, we compare clean distillation (Clean-KD), patient-bank Fourier amplitude mixing with view-matched teacher targets (PB-FKD), and three-seed control experiments (No-KD, Photometric Jitter, Fourier + Clean Teacher, Random-Donor FDA), alongside ResNet-50 KD and native $518^2$ teacher evaluation. Clean-KD gained 4.08 percentage points of mean VinDr AP over No-KD. View-matched teacher targets improved mean AUROC over clean teacher targets on all six panels. PB-FKD had small, endpoint-specific effects relative to Clean-KD on both tested backbones. Photometric jitter exceeded PB-FKD on both NIH endpoints.",
    "affiliations": [
     "Department of Computer Science, COMSATS University Islamabad, Islamabad, Pakistan"
@@ -24480,11 +24480,11 @@
     "Information Retrieval (cs.IR)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "25 pages, 13 figures, 2 tables. Data and code: https://github.com/Iwakirito/sse-conductivity-pipeline",
+   "comments": "26 pages, 13 figures, 2 tables, Supplementary Information as ancillary file. v2: every conductivity converted to S/cm from its reported unit, out-of-range and ambiguous values flagged, statistics and query examples recomputed. Data and code: https://github.com/Iwakirito/sse-conductivity-pipeline",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.DB",
-   "html_url": "https://arxiv.org/html/2612.33421v1",
+   "html_url": "https://arxiv.org/html/2612.33421v2",
    "abstract": "The development of solid-state electrolytes (SSEs) is increasingly driven by data-centric screening and machine-learning approaches, yet the experimental conductivity record remains difficult to reuse at scale because it is fragmented and often not machine-linkable to a specific crystal structure. Generalist databases such as the Materials Project (MP) provide curated structures and computed descriptors, but typically lack experimentally measured ionic conductivities. Conversely, specialist SSE datasets curate conductivity measurements but frequently provide only coarse or inconsistent structural descriptors (e.g. family labels, space group), leaving it ambiguous which polymorph a reported conductivity pertains to. We address this bottleneck by harmonizing three open experimental SSE conductivity datasets against MP, creating a merged corpus in which each retained conductivity measurement is linked to a unique MP identifier and annotated with a tiered, transparent confidence label. The resulting dataset comprises 3106 measurements mapped onto 303 distinct MP entries. Of these, 554 entries fall into high-confidence tiers (T1-T3), while a broader set of lower-confidence matches (T4) is retained to preserve chemical coverage. A statistical analysis shows that the structure-assigned subset is dominated by oxide and sulfide families central to contemporary SSE research, reproduces expected conductivity trends across structural families, and quantifies key limitations. Finally, we demonstrate a retrieval-augmented query interface combining semantic search with deterministic ranking to explore the conductivity landscape in a numerically grounded manner. Overall, we deliver a reusable, structure-anchored SSE conductivity dataset and a generalizable blueprint for converting experimentally reported properties into interoperable, machine-readable links to large-scale materials repositories.",
    "affiliations": [
     "Chemical Engineering Department of the Norwegian University of Science and Technology, Gløshaugen, Trondheim, Norway",
