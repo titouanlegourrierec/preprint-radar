@@ -4575,11 +4575,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "17 pages, 4 figures (v3 revision). Code, aggregated logs, and verification tests: https://github.com/i-Qbu/singul/tree/main/research/r8-k2. Archived version: https://doi.org/10.5281/zenodo.25288871",
+   "comments": "Manuscript v4 revision: clarified evidence boundaries, methodology and related work, and expanded discussion of scale and limitations. Code and logs: https://github.com/i-Qbu/singul/tree/main/research/r8-k2. Archived v4: https://doi.org/10.5281/zenodo.25677369",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38938v1",
+   "html_url": "https://arxiv.org/html/2612.38938v2",
    "abstract": "Adaptive-depth recursive Transformers allocate token-level compute, but early halting at position t degrades key-value (KV) states read by future tokens. Using an exact four-way decomposition (F/I/M/J), we isolate this effect in a shared-KV baseline (R_3): (J-F)/(M-I) is 77.3% (probe A) and 79.9% (probe G), while stochastic mixed-depth training (R_4) degrades uniform-depth accuracy by +0.39% bpb. We introduce RefractLoop (formerly R8-K2), a write-decoupled hierarchical recursive architecture (K=2 loops) that: (i) writes read-only KV memory once from a causal lower layer, keeping persistent state independent of read depth for fixed sequences; (ii) offsets the write-once tax via top-down coarse-to-fine-to-word attention with parent weight propagation; (iii) replaces punctuation rules with a causal-EMA H-Net boundary router (91.18%-93.77% Loop-1 attention rows removed across three domains); and (iv) pairs an asymmetric FFN with p_1-free halting (0.30% FLOPs). At 4.51M parameters (ctx=512, 3-seed replications, 0.000 isolation error on 18/18 checks), Fixed-2 (~1.01B) beats FLOPs-matched T_std,eq,match by +0.43% on Japanese and +0.27% on English Wikipedia (0.8B dynamic routing beats F_mix by +1.47% and +1.87%), while trailing on shuffled Python code (-18.53% vs. T_std,eq,match, +2.61% vs. F_mix). On Japanese sealed_test (954 articles), Fixed-2 improves bpb by 0.96% and 0.8B routing beats F_mix by 1.46% and T_std,eq,match by 0.46%. In v3, a 3-seed 15.84M (ctx=1024) Japanese study shows Fixed-2 (+1.55%) and 0.8B routing (+1.02%) beat T_std,eq,match (0.000 isolation error), though Full trails RandEMA (-0.40%), so we do not claim learned-boundary superiority. On one Tesla P40, 15.84M Dyn08B reaches 4.001x prefill p05 (146,688 tok/s) and 1.291x decode vs. T_std,eq,match. Appendix A adds a 96.70M single-seed check (+5.15%).",
    "affiliations": [
     "Independent Researcher"
@@ -10068,11 +10068,11 @@
     "Artificial Intelligence (cs.AI)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "36 pages, 6 figures, 17 tables. Submitted to ICWM 2027. Equal contribution: A. Adarsh and H. Samrat (first authors); A. Shukla, S. Kumar, D. Tandon and A. Dohane (second authors). Code: https://github.com/RuntimeAgentlabs/ERP-JEPA. Dataset: https://huggingface.co/datasets/Runtimelabs/ERP-200k",
+   "comments": "34 pages, 3 figures, 9 tables. Code: https://github.com/RuntimeAgentlabs/ERP-JEPA Data: https://huggingface.co/datasets/Runtimelabs/ERP-56k",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.AI",
-   "html_url": "https://arxiv.org/html/2612.38630v1",
+   "html_url": "https://arxiv.org/html/2612.38630v2",
    "abstract": "Enterprise resource planning (ERP) software hides most of its state: one click can change the visible form while also moving stock or posting ledger entries in the database, so a world model of ERP software must predict both the next page and the hidden business state. We present ERP-JEPA, an action-conditioned joint-embedding world model that predicts learned latents of the next page and of the database, without generating text. We also release ERP-200k, 218,509 ERPNext transitions recorded with the database before and after every action in a self-hosted deployment with synthetic records; to our knowledge it is the first public dataset that pairs enterprise GUI actions with hidden business states. We evaluate on four document types never seen in training. In Planning, choosing which candidate action produces a given database change, ERP-JEPA picks the correct action in 68.9% of cases on average over three runs and ranks it above each wrong candidate 94.8% of the time; the same network trained to predict values instead of latents, and a fine-tuned 2-billion-parameter language model, pick it in only 1.6% and 1.0% of cases. Our results suggest that planning on unseen parts of an ERP system requires predicting hidden state in a learned latent space.",
    "affiliations": [
     "Runtime Agent Labs"

@@ -2372,7 +2372,7 @@
   {
    "arxiv_id": "2612.38336",
    "announced": "2026-12-24",
-   "title": "ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
+   "title": "ANR-RC: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
    "authors": [
     "Yuanhong Zhong",
     "Xiang Yan",
@@ -2383,11 +2383,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "9 pages, 13 figures, 3 tables",
+   "comments": "8 pages, 10 figures, 5 tables. Renamed ReCAP to ANR-RC, clarified the method overview, and added a processing speed comparison and ablation studies of the normal center and category axes. The main results are unchanged",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38336v1",
+   "html_url": "https://arxiv.org/html/2612.38336v2",
    "abstract": "Video anomaly detection (VAD) aims to localize events that deviate from routine activity in a scene. Training-free detectors often use descriptions of routine activity as a reference for normality. Yet the same description may match normal frames more closely in one video and anomalous frames more closely in another. We propose ReCAP, a training-free VAD framework that adapts the normal reference and the directions used to measure departures from it. ReCAP assigns less weight to normal descriptions that respond more strongly to candidate events than to reference windows in the same video. Reference-conditioned axis projection then discounts directions along which routine activity varies widely relative to the candidate displacement. A signed quadratic term distinguishes windows with similar linear scores by comparing their departures from visually matched references. To retain contrast when an event extends into neighboring windows, ReCAP combines local context with a video-specific normal reference and restricts the resulting feature residual to the span of the category axes. Positive gains in these projections calibrate the anomaly score. ReCAP achieves a frame-level area under the receiver operating characteristic curve (AUC) of 91.27% on UCF-Crime and 94.61% on XD-Violence, with 82.12% average precision on the latter.",
    "affiliations": [
     "School of Microelectronics and Communication Engineering, Chongqing University, Chongqing 401331, China"
@@ -6814,11 +6814,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Artificial Intelligence (cs.AI)"
    ],
-   "comments": "19 pages, 1 figure, 11 tables. Submitted to MIDL 2027. Code: https://github.com/alperbahcekapili/conwise-ft-biomedclip",
+   "comments": "19 pages, 1 figure, 11 tables. Code: https://github.com/alperbahcekapili/conwise-ft-biomedclip",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.39196v2",
+   "html_url": "https://arxiv.org/html/2612.39196v3",
    "abstract": "Recent methods for few-shot adaptation of biomedical vision-language models (VLMs) add prompts, prototype learners or adapters to the model. These additions complicate training and, in some methods, inference as well, often unnecessarily. We propose ConWise-FT, a new few-shot adaptation method that fine-tunes only the image projection layer of BiomedCLIP and adds no new parameters. It keeps the image encoder and the full text pipeline frozen and updates the image projection layer with a cross-entropy loss and a supervised contrastive term. Selecting hyperparameters on just a few validation examples is unreliable, and some few-shot methods avoid validation altogether. Since training is lightweight (fine-tuning only one layer, the projector, on cached features), ConWise-FT instead trains projectors for all configurations of a fixed hyperparameter grid in one batched run. Then, it blends each trained projector back towards the pre-trained weights with a mixing weight chosen on validation, and averages the blends into a single projector. Once the features are cached, the whole procedure takes a median of under two minutes on one GPU. The VLM's inference path is kept intact, so inference costs the same as zero-shot BiomedCLIP. On the 11-dataset BiomedCoOp benchmark and among methods that keep BiomedCLIP's inference path, including BiomedCoOp, CLIP-SVD and ProLIP, ConWise-FT has the highest average accuracy at every shot count when compared on the same datasets (67.70% on average over 1 to 16 shots, against 64.17% for BiomedCoOp). It also has the highest average accuracy on unseen target datasets (domain generalization) among the compared methods, and a higher base-to-novel harmonic mean than BiomedCoOp at some cost in novel-class accuracy. Code is publicly available at https://github.com/alperbahcekapili/conwise-ft-midl2027",
    "affiliations": [],
    "author_affiliations": null,

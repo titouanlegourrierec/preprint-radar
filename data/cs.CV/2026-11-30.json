@@ -522,14 +522,37 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37901v1",
    "abstract": "Deformable registration of longitudinal chest CT is essential for tracking pulmonary nodules and assessing disease progression, where the pulmonary vessels provide a dense, physiologically meaningful set of correspondences for recovering respiratory motion. Optimal transport (OT) frames deformable registration as a distribution-matching problem, establishing correspondence between two point sets through a transport plan, and thus offers an alternative to intensity- and learning-based registration. We adopt a training-free Iterative OT formulation that aligns vessel centerline point clouds through a smooth polynomial warp, alternating between an OT correspondence step and a warp-fitting step. However, when different vascular structures, such as pulmonary arteries and veins, are registered as a single combined point cloud, the OT plan suffers from anatomically invalid cross-structure correspondence that degrades the fitted deformation. To address this, we propose a structure-constrained correspondence approach. At each iteration, we solve a separate OT within each anatomical structure, while fitting a single shared deformation jointly to all structures. On 308 intra-patient pairs from 207 National Lung Screening Trial subjects, the method significantly reduces nodule target registration error (TRE) at both point budgets (p<0.001). At a budget of 1000 points, it lowers nodule TRE from 2.73 to 2.49 mm (8.8%), raises lung Dice from 0.9516 to 0.9537 and vessel Dice from 0.7426 to 0.7497, and converges in fewer iterations (42.2 to 27.9) while reducing fit time from 1.46 to 0.93 seconds. By restricting the transport to anatomically valid, smaller subproblems, the method is more accurate and faster than the combined baseline at equal point budget.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of California, Los Angeles"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of California, Los Angeles"
+   ],
+   "institution_ids": [
+    "046rm7j60"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37901",
@@ -996,14 +1019,41 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37846v1",
    "abstract": "Extracting editable object assets from a single image requires completing occluded regions, disentangling intrinsic properties, and removing object-induced background effects. Existing layering methods retain environment-dependent appearance, while inverse rendering typically estimates visible-surface attributes without completing occluded object regions. To address these limitations, we introduce IntrinsicPairs, a Blender-rendered dataset pairing object-present and object-absent scenes with amodal intrinsic annotations. We propose IntrinsicLayers, a shared diffusion Transformer with material query conditioning that jointly recovers foreground, background, and complete intrinsic layers, including attributes of occluded object regions. The companion IntrinsicInsert model synthesizes edited assets in target backgrounds and is frozen to provide insertion-response supervision during extraction training. It handles transparent and emissive object interactions without explicit target-scene geometry or lighting, which conventional rendering of 2.5D assets typically requires. Experiments demonstrate physically plausible amodal foreground completion, object removal, and intrinsic decomposition for material editing and cross-scene reinsertion. Project page: https://cr-1201.github.io/IntrinsicLayers/",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beihang University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Beihang University"
+   ],
+   "institution_ids": [
+    "00wk2mp56"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37846",
@@ -1444,14 +1494,82 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37727v1",
    "abstract": "We present Granite Docling V2, a family of two compact vision-language models, Granite Docling V2 500M and Granite Docling V2 2B, designed around one principle: a document's representation should preserve its structure as well as its text. Each model converts a page image directly into DocLang, a structured markup language in which every element carries its type, its position on the page and its place in the reading order, from headings, paragraphs and inline math to tables with full cell structure, formulas, code, nested lists, pictures and their captions. DocLang is also designed for compact tokenization: for instance, location coordinates map to single tokens, and structures like tables take fewer tokens than in HTML. The same representation is used for annotation, training and evaluation. Our data is labeled and curated in DocLang; both models are trained in four stages: vision-language alignment through captioning, document pre-training that teaches page-to-DocLang conversion under a resolution and context curriculum, supervised fine-tuning, and reinforcement learning with verifiable rewards computed on the DocLang output. The 2B model is built from Granite 4.0 1B, pruned and distilled for faster decoding; the 500M model is built from Granite 4.0 350M and adds a learned density router that allocates additional vision tokens only to dense pages. For reinforcement learning we introduce element-level credit assignment, prefix-conditioned rollouts and a validity gate. Finally, we describe our evaluation framework, which annotates benchmarks natively in DocLang and builds on the same representation as the models, so that every system is scored on the full structure of a page rather than on flattened text. Because we revise the ground truth of public benchmarks, these scores are not comparable with those reported on the original benchmarks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "IBM Research - Zurich"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "IBM"
+   ],
+   "institution_ids": [
+    "02js37d36"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37727",
@@ -1598,7 +1716,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-30"
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37711",
@@ -1685,14 +1803,33 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37699v1",
    "abstract": "Spatial reasoning remains a persistent bottleneck of multimodal large language models (MLLMs). Existing methods, whether training-based or relying on external information sources, almost universally conduct reasoning in natural language, which loses numerical precision and entangles perception with reasoning. We observe that spatial reasoning problems are inherently mathematical, and that the resulting mathematical formulations are typically elementary for modern MLLMs. Motivated by this, we propose MASIR, a new reasoning paradigm that abstracts spatial problems into their mathematical form and solves them accordingly. To train this capability, we develop a staged SFT pipeline with an automated data construction process. GRPO follows to improve generalization, with general reasoning problems incorporated to preserve the model's broader capabilities. Extensive experiments demonstrate consistent and substantial improvements across diverse benchmarks, attaining state-of-the-art performance among open-source models across all benchmarks, and surpassing closed-source models on half of the benchmarks.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Electronic Science and Technology of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null
+   ],
+   "institutions": [
+    "University of Electronic Science and Technology of China"
+   ],
+   "institution_ids": [
+    "04qr3zq92"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37699",
@@ -2243,14 +2380,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37635v1",
    "abstract": "Concept Bottleneck Models (CBMs) route classifications through human-readable concepts, enabling inspection of classifier decisions. Yet correct concept predictions can rely on co-occurring parts or context rather than the intended visual evidence. We introduce EA-CBM (Evidence-Aligned Concept Bottleneck Model), which averages one spatial evidence map per concept into the bottleneck used for classification. Region-filter matching and spatial concept grounding align these maps with annotated regions. Matched regional perturbations encourage larger response drops under target-region removal than under control-region removal, while limiting control-induced changes. Region annotations are used only during training; inference requires the image alone. Across six datasets with concept-region annotations, EA-CBM achieves the highest concept mAP and Concept Trustworthiness Score (CTS) among twelve CBM baselines, improving CTS over each dataset's strongest method by 8.6 to 42.2 percentage points. Classification accuracy remains competitive with concept-supervised CBMs. With concept labels and masks on only 5% of training images and class supervision elsewhere, EA-CBM surpasses every baseline in CTS on all six datasets with regions.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Institute of Technology",
+    "Hangzhou Dianzi University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology",
+    "Hangzhou Dianzi University"
+   ],
+   "institution_ids": [
+    "01yqg2h08",
+    "0576gt767"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37635",
@@ -3252,7 +3418,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-30"
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37475",
@@ -3728,7 +3894,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-30"
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37448",
@@ -4543,14 +4709,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37331v1",
    "abstract": "Online human motion reconstruction aims to recover 3D body motion in a common world coordinate system from amonocular video stream, using only current and past frames.Occlusions and ambiguity between body and camera motionmake temporal coherence particularly challenging, as in-consistent frame-to-frame estimates can produce jitter andunreliable global trajectories. We introduce MoVelo, whichuses explicit motion feedback to refine latent human repre-sentations for current-frame mesh prediction. To encouragetemporal consistency while allowing corrections from newobservations, MoVelo explicitly links successive body statesthrough a conditional velocity field. Conditioned on tempo-ral tokens and previously reconstructed body states, this fieldrelates joint positions, velocities, and accelerations in a fixedworld reference through integration and differentiation. In-spired by physics-informed neural networks, we jointly super-vise these quantities and feed field-derived motion featuresback into the human representations before mesh regression.Experiments on EMDB-2 and RICH demonstrate improve-ments in global motion accuracy and temporal consistency. Compared with Human3R, MoVelo reduces W-MPJPE from267.9 to 257.9 mm on EMDB-2 and from 184.9 to 170.7 mmon RICH. It also reduces world-coordinate jitter by 9.9% and14.5%, respectively, with lower foot sliding on both datasets.These results highlight the value of explicit motion feedbackfor temporally coherent online human motion reconstructionin world coordinates. Our implementation is available onthe project page: https:// dali936.github.io/ Movelo-page/.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shenzhen University",
+    "University of Auckland",
+    "Huazhong University of Science and Technology",
+    "Chinese University of Hong Kong, Shenzhen"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Shenzhen University",
+    "University of Auckland",
+    "Huazhong University of Science and Technology",
+    "Chinese University of Hong Kong, Shenzhen"
+   ],
+   "institution_ids": [
+    "01vy4gh70",
+    "03b94tp07",
+    "00p991c53",
+    "02d5ks197"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37331",
@@ -4916,14 +5117,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37268v2",
    "abstract": "Reasoning over long-horizon embodied experience requires models to understand how visual evidence relates to motion, location, and time. However, existing methods reconstruct scenes or build explicit scene graphs offline, providing limited flexibility for organizing task-relevant evidence across instances within the model's context. We introduce VimRobo for online, in-context reconstruction of task-relevant scene relations. Our pilot study examines how memory representations and retrieval perspectives influence evidence localization and end-to-end accuracy. Building on these findings, we propose visual and motion memory from embodied experience and design multi-perspective memory retrieval to distinguish semantically similar observations using spatial or temporal task anchors. We further introduce in-context scene relation reconstruction, using task-specific skills to organize and visually verify retrieved evidence within this memory, shaping the agent's context for reasoning about scene relations. For training and evaluation, we develop a Q&A synthesis pipeline and construct RoboMemBench to assess cross-instance reasoning. Experiments on various embodied memory benchmarks demonstrate gains over baselines in descriptive, spatial, and temporal reasoning. Our code is available at https://github.com/AtomRecur/VimRobo.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanyang Technological University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nanyang Technological University"
+   ],
+   "institution_ids": [
+    "02e7b5302"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37268",
@@ -6133,14 +6363,56 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37090v1",
    "abstract": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting template by at most 4.6 points and falls below it in three of six settings. We argue that what is missing is not more test-time reasoning but better communication with the VDM: the same agent produces markedly different videos depending on how it writes the prompt, and what works for one VDM need not work for another. Therefore, we propose FantasyEvo, which learns a model-specific communication policy through iterative self-improvement: a judge agent scores generated videos against physical criteria, an evolution agent revises the policy based on which criteria failed and how the prompt conveyed them, and only revisions that improve held-out performance are kept. At test time, the frozen policy adds a single prompt-writing step per task, with one VDM call and no feedback loop. On Physics-IQ and StEvo across three VDMs, FantasyEvo outperforms raw prompting by 8.5 and 24.7 points on average, surpassing prior agent-based methods by 3.4 and 13.3 points.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Alibaba Group"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Alibaba Group"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "00k642b80"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37090",
@@ -6400,14 +6672,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.37040v1",
    "abstract": "Attributing an edited image to a registered watermarked release faces a central tension: visual retrieval can match an edited image to its archived original even when it never descended from a watermarked release, whereas generative reconstruction often preserves scene content while erasing readable watermark codes. We present ScopeBind, a registered-release attribution framework that recovers exact release identifiers without a candidate claim at inference. ScopeBind combines global and local watermark hypotheses with a conditional original-gallery proposal, then verifies each candidate via a release-specific orthogonal latent decomposition derived from the registered original-release pair. Projecting the query displacement onto the issuance direction measures alignment with the watermarked release, while the orthogonal remainder retains content-consistency evidence that cancels out of endpoint distances. Using the same representation, a constrained manifold-aligned fusion rule strengthens watermark survivability before registration without retraining the codecs. Across natural and generated domains, ScopeBind reaches up to 97.50% and 89.38% exact attribution under strong generative reconstruction, outperforming the strongest public baseline by over 34 percentage points on COCO while keeping transfer and unmarked false acceptances near zero. Cross-editor tests on Stable Diffusion XL and InstructPix2Pix, writer-transfer studies, and gallery scaling to 10,000 originals confirm its robustness and scalability.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Jinan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Jinan University"
+   ],
+   "institution_ids": [
+    "02xe5ns62"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37040",
@@ -6688,7 +6989,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-11-30"
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37019",
@@ -7289,14 +7590,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36977v1",
    "abstract": "Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models. Here we study this problem in an open-world setting: given a set of outputs, can we identify the registered generator or model family that produced them, or detect that they came from an unseen generator? We introduce LineagePrint, which projects frozen forensic features onto a subspace that separates registered generators and averages them into one fingerprint per set. We use outputs processed in the same way as the test set to center the fingerprint and calibrate the threshold for flagging unseen generators. On sets of 8 images, LineagePrint separates 29 unseen models from 12 registered generators with an AUROC of 0.89 across ten processing pipelines. The strongest out-of-distribution baseline reaches 0.82 with the same set averaging and centering. LineagePrint also outperforms the baselines on a second image dataset and on speech across codecs, and the false-alarm rate stays close to the target. Light descendants and weight merges are often attributed to their base model, while heavy style fine-tunes rarely are. Using the distance to a base model's fingerprint, we verify family membership for 25 documented relatives with an AUROC of 0.92. Models with the same architecture can have different fingerprints: Playground v2, trained from scratch on the SDXL architecture, is as far from SDXL as from SD1 and SD2. Changing only the decoder switches the attribution from SD1 to SD2. By contrast, SDXL, FLUX.1, and SD3.5 are still attributed to their original families when they use another family's autoencoder.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Boston University",
+    "University of Southern California",
+    "University of Toronto",
+    "Google"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "institutions": [
+    "Boston University",
+    "University of Southern California",
+    "University of Toronto",
+    "Google"
+   ],
+   "institution_ids": [
+    "05qwgg493",
+    "03taz7m60",
+    "03dbr7087",
+    "00njsd438"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36977",
@@ -7325,14 +7667,61 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36966v1",
    "abstract": "Feature recovery targets the geometry of a clean visual representation; multimodal prediction depends on how a readout uses that representation. We examine this distinction in controlled systems connecting a shared visual encoder to frozen language-side models through learned readouts. Across four downstream models and nine benchmarks, recovery has mixed effects under a clean-trained readout. Readout adaptation improves the reported utility in most evaluated model--benchmark combinations, yet adapting directly to raw features is often competitive with or better than adapting after explicit recovery. In a GQA control, additional readout training on recovered clean features raises the score from 58.82 to 59.35, while adaptation using recovered clean and corrupted features reaches 59.67. This limits attribution of the entire adaptation gain to distribution matching. Separate fidelity analyses characterize task-specific and task-agnostic recovery settings. Together, the results motivate evaluating the representation--readout pair through distinct measurements of feature fidelity, fixed-readout utility, and adapted-readout utility.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Harbin Engineering University",
+    "South China Normal University",
+    "Heilongjiang University of Science and Technology",
+    "Sun Yat-sen University",
+    "University of Auckland",
+    "Nanyang Technological University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Engineering University",
+    "South China Normal University",
+    "Heilongjiang University of Science and Technology",
+    "Sun Yat-sen University",
+    "University of Auckland",
+    "Nanyang Technological University"
+   ],
+   "institution_ids": [
+    "03x80pn82",
+    "01kq0pv72",
+    "030xwyx96",
+    "0064kty71",
+    "03b94tp07",
+    "02e7b5302"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36966",
@@ -7656,14 +8045,76 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36927v2",
    "abstract": "Video generation benchmarks such as VBench assess visual quality and prompt adherence using metrics validated against human judgments on pixel-generated clips. Coding agents now answer the same prompts through executable scene programs. Yet action scores can reverse visible completion: a code-rendered baby wakes and stretches but scores zero, while a pixel-generated baby stays asleep but scores one. Recognition-based semantic scores can accept familiar content without verifying the requested event. We introduce CodingVBench, a benchmark for testing video evaluators across both production routes. It contains 360 matched code-rendered and MiniMax-H3 videos labeled by three annotators for task completion and visual preference, and 60 controlled pairs in which an edit to a verified scene program either removes a required behavior or only shifts the hue. Native modules often give an edited video the same score as its original, accept videos that lack the requested event, and rank aesthetics against human preference. Two eight-frame VLM judges outperform them in agreement with human completion, reaching 92.7% and 93.9% against 71.6%, and the primary judge ranks every behavioral violation below its original. Cross-route comparison therefore needs task completion, visual quality, and scoring coverage reported separately, and we will release the videos, labels, controlled pairs, and evaluation code.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Westlake University",
+    "Tongji University",
+    "University of Chinese Academy of Sciences",
+    "Tencent"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Westlake University",
+    "Tongji University",
+    "University of Chinese Academy of Sciences",
+    "Tencent"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "05hfa4n20",
+    "03rc6as71",
+    "05qbk4x57",
+    "00hhjss72"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36927",
@@ -7692,14 +8143,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36925v1",
    "abstract": "3D Gaussian Splatting (3DGS) achieves high-quality, real-time novel-view synthesis, but narrow baselines cannot satisfy the conditions of standard 3DGS. Even when poses and sparse depth can be recovered from such captures, weak parallax leaves the geometry highly uncertain. Previous depth-regularized methods may treat uncertain estimates as exact targets and guide Gaussians to erroneous geometry. More critically, the camera extents, which can be 1%-0.1% of the scene scale, are used to prune the scenes and collapse reconstructions. Beyond this scale mismatch, absolute near cutoffs ignoring reconstruction scale will blur or alias rendering results. To address these challenges, we propose the Narrow-Baseline 3DGS (NBGS). We first represent the scene scale by the depths instead of camera extents to stop the collapse. Then we model each sparse inverse-depth estimate as a normal distribution, and these distributions guide ray supervision. Finally, the near-side bounds of these distributions determine each camera's near plane to remove blurring and aliasing. Across small motion clips, our framework reaches 32.01 dB PSNR, exceeding the SOTA Mip-Splating by 1.38 dB. On narrow-baseline iPhone clips with LiDAR references, it also attains the highest $δ_{1.25}$ accuracy (72.5%), exceeding the SOTA Mip-Splating by 1.1%.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanjing University"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    [
+     0
+    ],
+    null,
+    null,
+    null,
+    null
+   ],
+   "institutions": [
+    "Nanjing University"
+   ],
+   "institution_ids": [
+    "01rxvg760"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36925",
@@ -7726,14 +8197,50 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36916v1",
    "abstract": "Image-to-video models can produce visually realistic videos, which, yet, often violate the physical constraints of motion and interactions. This is harmful for the downstream embodied prediction and planning. Recent remedies focus on reasoning-based prompt refinement or post-training of the video generator, which are, arguably, sub-optimal. This paper proposes to jointly optimizing the reasoning and generation parts of the image-to-video models to exhaustively infer physical dynamics and realize them in the generated videos. The resultant CoDance framework accomplish the joint optimization in a unified reinforcement learning procedure, dubbed CoDanceRL. Concretely, CoDanceRL couples the updates of a vision-language reasoner and a flow-based video generator through shared physical feedback, combining Coupled Policy Optimization, Physics-Aware Feedback, and Hierarchical Reward Normalization. As a result, CoDance achieves an IQ-Score of 48.3 on Physics-IQ Verified. On RBench, it achieves an average embodied video generation score of 67.9. For closed-loop action planning with the video model frozen, CoDance achieves an average success rate of 41.5% across two WorldArena tasks. CoDance outperforms all compared models across these evaluations, demonstrating improved physical consistency and the utility for downstream action planning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "Huazhong University of Science and Technology",
+    "East China Normal University",
+    "Hong Kong Polytechnic University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "Huazhong University of Science and Technology",
+    "East China Normal University",
+    "Hong Kong Polytechnic University"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "00p991c53",
+    "02n96ep67",
+    "0030zas98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36916",
@@ -7766,14 +8273,76 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36898v1",
    "abstract": "Vision-language foundation models excel on general-domain, vision-centric benchmarks, yet computer-aided oral image analysis is clinically important and practical but remains underexplored. General models lack oral domain knowledge, and oral diagnosis relies on multiple fine-grained semantics. Especially in the cross-modality clinical setting, where the same textual concept maps to different visual evidence across modalities, e.g., ``caries'' denotes a discolored surface in an intraoral photograph but a radiolucency on a radiograph. Consequently, general-domain detectors transfer poorly, and naively fine-tuning general foundation models with multi-modal datasets may conflate text semantics with visual semantics. To this end, we present OralDetect Suite, an open model family for open-vocabulary oral condition detection across modalities. We curate and purify 718,839 dental image-text pairs, 466,951 of them diagnostic images from eight modalities, and pretrain OralDetect, which couples an OralCLIP vision-language model with an OralBERT text encoder. To address the cross-modality gap, we inject a modality special token into the vision tower and a modality-conditioned semantic calibration module into the text tower. We further build cross-modality benchmarks for open-vocabulary detection and vision-language retrieval. Our proposed OralDetect family surpasses general-domain and domain-specific baselines on both benchmarks. All data, benchmarks, and models will be released to the community.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Pittsburgh",
+    "University of Hong Kong",
+    "University of Science and Technology of China",
+    "Nanyang Technological University",
+    "Chinese University of Hong Kong",
+    "Nankai University",
+    "Shanghai Artificial Intelligence Laboratory"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Pittsburgh",
+    "University of Hong Kong",
+    "University of Science and Technology of China",
+    "Nanyang Technological University",
+    "Chinese University of Hong Kong",
+    "Nankai University",
+    "Shanghai Artificial Intelligence Laboratory"
+   ],
+   "institution_ids": [
+    "01an3r305",
+    "02zhqgq86",
+    "04c4dkn09",
+    "02e7b5302",
+    "00t33hh48",
+    "01y1kjr75",
+    "03wkvpx79"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-11-30"
+     "source": "openalex",
+     "at": "2026-12-30"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-30"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36898",
