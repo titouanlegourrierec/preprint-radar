@@ -14102,14 +14102,116 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38268v1",
    "abstract": "Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning about conceptual (e.g., what happens) and perceptual information (e.g., what it looks like) to produce predictions that can be checked against observations, letting an agent reason about the outcomes of its choices before acting. We build PAN 2, an open-source world model for these requirements, by combining a pretrained large language model (LLM), which predicts the next conceptual state as a structured, time-grounded description, with a latent diffusion model (LDM) we pretrain from scratch on large-scale visual data to predict the corresponding perceptual state, within a generative latent prediction (GLP) architecture. We examine six dimensions of physical intelligence (6D-PI) that faithful simulation requires, from physical consistency to viewpoint invariance, and the simulation of multi-step plans, checking every step. PAN 2 scores 84.5% on 6D-PI, exceeding or competitive with leading open-weight and proprietary baselines, and achieves the highest full-plan completion (34.0%, with 75.1% step completion). Full-plan completion follows a compounding curve that predicts rapid growth as per-step reliability improves. Both LLM-based conceptual and LDM-based perceptual reasoning prove essential: without either, full-plan completion drops to 0% and step completion collapses. PAN 2 also simulates conditions absent from its training data, enabling counterfactual reasoning, and supports agents that learn from simulated interaction. These findings point towards general-purpose world simulators that learn faithful, actionable physical reasoning from observed data and interaction.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "institution_ids": [
+    "0258gkt32"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38268",
@@ -14774,7 +14876,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38027",
@@ -29668,14 +29770,48 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.38061v1",
    "abstract": "Learning robust LiDAR representations is critical for autonomous systems, yet dense 3D annotation is expensive and difficult to scale. Image-to-LiDAR distillation offers a scalable alternative by transferring semantic knowledge from pre-trained Vision Foundation Models without requiring annotated 3D data. However, existing approaches typically align corresponding image and LiDAR features in Euclidean space and treat visual supervision uniformly, despite substantial variation in semantic specificity and correspondence reliability. We introduce CoHiD, a confidence-aware image-to-LiDAR distillation framework that operates in hyperbolic space. Specifically, we embed cross-modal features in the unit Poincaré ball and use hyperbolic radial distance as a confidence proxy, emphasizing informative teacher signals while suppressing uncertain ones. We further perform distillation at three complementary scales. Pixel-to-point alignment transfers fine-grained visual information, superpixel-to-superpoint alignment promotes region-level semantic consistency and reduces sensitivity to individual correspondence errors, and global alignment preserves scene-level semantic context. Together, these components enable selective and structured transfer of semantic knowledge from pre-trained vision foundation models to LiDAR representations. Extensive experiments on five large-scale autonomous driving benchmark settings demonstrate improved downstream LiDAR semantic segmentation, together with stronger robustness under corruptions and cross-domain shifts.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Commonwealth Scientific and Industrial Research Organisation",
+    "Queensland University of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Commonwealth Scientific and Industrial Research Organisation",
+    "Queensland University of Technology"
+   ],
+   "institution_ids": [
+    "03qn8fb07",
+    "03pnv4752"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38061",
@@ -30022,17 +30158,28 @@
    "cross_list_from": "cs.CV",
    "html_url": null,
    "abstract": "Does an error in composing two learned actions change what an agent chooses? Planning with action-conditioned predictors in JEPA-style world models assumes that actions learned one at a time predict what happens when two of them are applied in either order. We measure how well this holds, and what it costs for decisions, in four frozen vision encoders (DINOv2, CLIP, SigLIP, MAE) and in two pretrained world models. On frozen encoders, composing affine maps fitted one action at a time on initial states predicts the order gap worse than a direct read-out of the initial representation in all 24 paired contrasts (fidelity margins 0.05 to 1.26). Training each map on initial and transformed states recovers much of this deficit and cuts the regret of a two-action choice by 0.40-0.57 for scale and translation; a shared non-linear operator adds fidelity, while the identity of the previous action adds almost nothing in the sequences studied. In Push-T, two pretrained world models from the JEPA-WMs release recover about half of the latent order gap. Their planners recognise which order produced a goal image even when the block ends in the same pose, yet, with goals and costs defined on the block pose alone, among the 221 of 300 fresh scenes meeting the pose-effect threshold, observing the true intermediate state reduced block-pose regret by about a quarter for both models (JEPA-WM 0.081 [0.042, 0.125], DINO-WM 0.065 [0.022, 0.114]). When the better order depends on an object's visible heading, choices track how linearly the heading can be read from each layer. Appendices report causal tests of weekday-shift operators in two language models and a test of operator transfer between encoders. Recognising a trajectory is not the same as predicting the consequence that matters for the goal.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "NEOMA Business School"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "NEOMA Business School"
+   ],
+   "institution_ids": [
+    "01g1pe685"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38023",
@@ -30063,14 +30210,46 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.38003v1",
    "abstract": "Interactive digital humans and live storytelling require real-time audiovisual streams whose visual evolution remains controllable over long durations. First and last frames guide each segment toward a specified visual state, while linking successive transitions through shared boundary states supports smooth long-video continuation. The challenge is to reach these targets while preserving temporal continuity, since emitted content becomes irreversible history that constrains subsequent generation. We introduce Taomate-F1, which, to the best of our knowledge, is the first method for streaming first-and-last-frame-to-video-and-audio (FL2VA) generation. Given two boundary images, text, and a duration, our model causally emits synchronized audiovisual blocks. During distillation, we encode the target image at its global terminal time using rotary position embeddings and combine endpoint reconstruction with supervision of intermediate spatial structure and temporal change from paired teacher trajectories. Full-chain gradients propagate this supervision through every retained denoising step within each block. We then refine the distilled generator through reinforcement learning with Cross-Block Group Relative Policy Optimization (CB-GRPO). Building on consistency-model policy optimization, CB-GRPO propagates reward-weighted losses from later blocks through selected history dependencies into earlier content generation. Quality and terminal-image rewards define preferences over complete rollouts. On 168 one-minute transitions, Taomate-F1 leads on eight of nine quality metrics, including temporal stability and color consistency. At ten seconds, its quality is comparable to the bidirectional base model.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Alibaba Group",
+    "University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Alibaba Group",
+    "University of Hong Kong"
+   ],
+   "institution_ids": [
+    "00k642b80",
+    "02zhqgq86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38003",

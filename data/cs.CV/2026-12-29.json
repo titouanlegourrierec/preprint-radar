@@ -453,7 +453,7 @@
   {
    "arxiv_id": "2612.45252",
    "announced": "2026-12-29",
-   "title": "Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity",
+   "title": "Judging lossy compression of calcium and voltage imaging against a second recording of the same activity",
    "authors": [
     "Saifelden Mohamed Ismail"
    ],
@@ -461,11 +461,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "26 pages, 6 figures. Code: https://github.com/XHCFS/secondtake. Benchmark and all experiments: https://github.com/XHCFS/cavabench",
+   "comments": "42 pages, 6 figures, supplementary material included. v2: restructured, claims scoped to simulated second recordings, noisier copies and mask overlap 0.8; adds penalized matrix decomposition under the rule and the store on the published recordings. Code: https://github.com/XHCFS/secondtake (results use v0.1.0). Benchmark and all experiments: https://github.com/XHCFS/cavabench",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.45252v1",
+   "html_url": "https://arxiv.org/html/2612.45252v2",
    "abstract": "Calcium and voltage imaging recordings are costly to store, and lossy files can be much smaller but may change which cells an analysis finds. Here we present a benchmark of 48 public recordings from 12 labs and a fair rule, which accepts a decoded movie when Suite2p and CaImAn find it no further from the original than a simulated second recording of the same activity. A lossy store that keeps every pixel value with a coarse step met all ten conditions on 40 held-out recordings at 20 times smaller than raw. The Anscombe codec used in the field met the nine conditions on the analysis at 4.5 times, and the video codec x265 failed five of them at 20 times. A store that keeps only the cells and redraws the noise was 75 times smaller but failed on the cells CaImAn found again. Our lossless codec matched the size of JPEG XL, the best of 8 compressors, and wrote faster than its fastest setting. The result holds for the median recording, not for each one, and most held-out recordings hold few cells.",
    "affiliations": [
     "University of Bologna, Bologna, Italy"
@@ -1001,6 +1001,7 @@
     "Chunmei Qing",
     "Ruixi Liang",
     "Haichuan Wei",
+    "Yi He",
     "Gao Wu",
     "Wanxiang Luo",
     "Haodong Li",
@@ -1015,7 +1016,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.45107v1",
+   "html_url": "https://arxiv.org/html/2612.45107v2",
    "abstract": "Differences across participants and electroencephalography (EEG) systems induce substantial cross-dataset distribution shifts, hindering EEG-to-image retrieval. The challenge is to reduce domain shifts shared across stimuli while retaining the neural cues that distinguish semantically related images from visually similar distractors. To address these challenges, we propose MontageBridge, a test-time neural response harmonization framework for cross-dataset EEG-to-image retrieval. Its plug-and-play waveform corrector estimates batch-shared temporal and channel-mixing coefficients from unlabeled target EEG to mitigate domain shifts before encoding. To preserve semantic discriminability, we introduce cross-image shared perturbation learning, which estimates corrections and supervises retrieval on disjoint image sets subjected to identical perturbations. This encourages the correction of shared domain shifts while preserving stimulus-specific neural representations, enabling test-time adaptation without parameter updates. Combined with statistical STAGE, MontageBridge improves 200-way Top-1 retrieval accuracy from 10.40% to 16.30% when transferring from THINGS-EEG2 to Alljoined and from 8.15% to 24.10% in the reverse direction using pooled queries. Top-5 accuracy rises from 25.83% to 36.15% and from 27.00% to 52.45%, respectively.",
    "affiliations": [],
    "author_affiliations": null,
@@ -1024,7 +1025,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-29"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.45107",
@@ -2393,11 +2394,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Preprint. 10 pages, 7 figures, 5 tables",
+   "comments": "Preprint. 12 pages, 10 figures, 8 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.44773v1",
+   "html_url": "https://arxiv.org/html/2612.44773v2",
    "abstract": "A partial point cloud may admit several completions that differ in the shape of a missing part or even in object category. We present Reason, Complete, Verify (RCV), an agent that infers these alternatives from a single scan. For each hypothesis, RCV describes how the missing parts attach to the observed surface and synthesizes an image of the complete object. We fine-tune the sparse structure generator of TRELLIS.2 on point clouds, descriptions, and images. At each attachment site, the generator gives greater weight to the words describing the connection. The agent checks the same connection in the image and the mesh to decide whether to revise the hypothesis, edit the image, or adjust the 3D constraints. It retains verified candidates that differ in the missing region. On Redwood, RCV reduces mean Chamfer distance (CD) and approximate Earth Mover's distance (EMD) by 13.6% and 22.0% relative to SymmCompletion. On 120 ScanNet objects, it ranks first in mean unidirectional CD and second in mean unidirectional Hausdorff distance. On Omni-Comp, RCV achieves the lowest mean CD and EMD under all three missing patterns. Geometric revisions reduce mean CD for 28 of the 30 objects.",
    "affiliations": [],
    "author_affiliations": null,
@@ -3452,7 +3453,7 @@
   {
    "arxiv_id": "2612.44538",
    "announced": "2026-12-29",
-   "title": "InvFace: Privacy-Preserving Face Recognition using Identity-Distilling Inversion",
+   "title": "InvFace: Privacy-Preserving Face Recognition Using Identity-Distilling Inversion",
    "authors": [
     "Yichun Zhou",
     "Yuxi Mi",
@@ -3473,7 +3474,7 @@
    "journal_ref": null,
    "venue": "ICLR 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.44538v1",
+   "html_url": "https://arxiv.org/html/2612.44538v2",
    "abstract": "Sharing unprotected images for face recognition can expose sensitive visual information beyond what is needed for identity comparison. Existing protection methods transform face images into identity-preserving and visual-obscuring representations, yet their effectiveness is validated mainly empirically, leaving privacy disclosure unquantified. This paper proposes a stepwise paradigm that decomposes monolithic protection into explicit, atomic transitions whose cumulative effects are auditable. It is instantiated as a novel protection method, InvFace. InvFace performs identity-distilling inversion, where an identity-conditioned diffusion model, inverted without the identity condition, produces noise-like yet recognition-exploitable latents. This is followed by mirrored classifier-free guidance, which strengthens identity retention and disrupts direct recovery, and quantization, which makes the representation finite-valued. Taken together, this design admits information-theoretic bounds on visual disclosure beyond identity and generic reconstruction error. Extensive experiments show that InvFace matches leading prior works in recognition utility while providing stronger resistance to multiple reconstruction attacks.",
    "affiliations": [
     "Fudan University",
@@ -3979,11 +3980,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "15 pages, 7 figures, 12 tables",
+   "comments": "20 pages, 8 figures, 20 tables. Code: https://github.com/KohsukeIde/structure-first",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.44466v1",
+   "html_url": "https://arxiv.org/html/2612.44466v2",
    "abstract": "Labels for 3D object detection are expensive, and self-supervised pretraining on neural radiance fields can reduce the number of labels needed. NeRF-MAE, a masked autoencoder for radiance fields, reconstructs occupancy and color with equal weight, although the two signals carry different information: occupancy describes the geometric structure of a scene, and color describes its appearance. We study how the color loss should be weighted when pretraining an encoder for detection. We vary only this weight and find that a low color weight early in pretraining yields representations that transfer better with few labels. With 10% of the Front3D labels (twelve scenes), a constant color weight of 0.1 improves average precision (AP@50) from 0.109 with equal weighting to 0.171. A structure-first schedule, which starts with occupancy only and gradually introduces color, achieves 0.149, and with 50% of the labels it matches the performance of training from scratch with 100%. The timing of color supervision also matters: with 100% of the labels, the schedule outperforms a constant weight equal to its mean. Pretraining with a randomly shuffled occupancy target performs worse than training from scratch, so the gain from pretraining depends on the spatial structure of this target. On the real-world ScanNet dataset with 100% of the labels, pretraining improves detection and semantic voxel labeling, with similar gains for equal weighting, the constant weight of 0.1 and the schedule.",
    "affiliations": [
     "National Institute of Advanced Industrial Science and Technology (AIST)",
@@ -11362,7 +11363,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.43159v1",
+   "html_url": "https://arxiv.org/html/2612.43159v2",
    "abstract": "Automated cell counting reports totals and locations but rarely says which detections can be trusted. We present GeoCell, which learns one two-channel offset field from approximate point annotations, decodes cell locations and the count from where the vectors converge, and reads a reliability score for every detected cell from the geometry of the same field. It needs no second network, ensemble, or repeated forward pass: a small logistic model, fitted on validation data, maps vote convergence and basin shape to the probability that a detection matches a reference annotation. On 120 retinal ganglion cell (RGC) images from five unseen mice, GeoCell reaches a counting error of 6.09% and localization F1 of 0.888. The field-based score identifies unmatched detections with an AUROC of 0.818, compared with 0.764 for vote-peak height and 0.791 for eight-pass test-time augmentation, which takes about four times as long per image. The score is also well calibrated (expected calibration error 0.009), and among the 2% most doubtful detections, 72% are unmatched, against 28% when ranked by peak height. Used as the detection filter, it raises F1 from 0.888 to 0.916 at a similar observed counting error. In a separate mask-assisted model for DSB2018 nuclei, the same features reach an AUROC of 0.918, versus 0.719 for peak height and 0.866 for eight-pass test-time augmentation. One forward pass therefore yields the count, a location for every counted cell, and an indication of which cells merit review.",
    "affiliations": [
     "Faculty of Computer Science, Dalhousie University, Halifax, Canada",
@@ -14351,11 +14352,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted to AAAI-27. 11 pages, 2 figures, including appendices. Code: https://github.com/naamiinepal/cs-jepa",
+   "comments": "Accepted at AAAI-27, Special Track on AI for Social Impact. 11 pages, 2 figures, including appendices. Code: https://github.com/naamiinepal/cs-jepa",
    "journal_ref": null,
    "venue": "AAAI 2027",
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.42631v1",
+   "html_url": "https://arxiv.org/html/2612.42631v2",
    "abstract": "Blind Sweep Obstetric Ultrasound (BSOU) videos combined with Artificial Intelligence (AI) offer a promising approach to expanding access to obstetric imaging in low-resource settings. As BSOU research and deployment evolve - with new handheld devices, acquisition protocols, clinical tasks, and patient populations - models increasingly encounter distribution shifts that often require collecting and annotating new datasets for adaptation, an expensive and time-consuming process. Label efficiency and domain robustness therefore remain major challenges for scaling BSOU AI systems. Self-supervised learning (SSL) addresses this challenge by learning transferable representations from abundant unlabeled videos. Among SSL approaches, Video Joint-Embedding Predictive Architectures (V-JEPA) have shown promising performance for medical ultrasound. However, existing adaptations treat each video independently, overlooking a valuable self-supervisory signal inherent to BSOU: multiple sweep videos acquired from the same patient image the same fetus from different probe trajectories. To exploit this structure, we propose Cross-Sweep JEPA (CS-JEPA), a domain-specific adaptation of V-JEPA that learns to predict a shared patient-level representation from a single sweep. We hypothesize that this objective encourages representations that preserve consistent fetal anatomy while suppressing sweep-specific variation, improving both label efficiency and robustness to geographic, cohort and acquisition shifts. We pretrain CS-JEPA on 42,290 BSOU videos from 7,705 studies, representing the first large-scale V-JEPA pretraining on BSOU. Across four downstream tasks, CS-JEPA consistently outperforms competitive baselines under multiple annotation budgets and demonstrates superior zero-shot and few-shot transfer across cohorts collected on different continents using different acquisition protocols.",
    "affiliations": [],
    "author_affiliations": null,
@@ -16227,7 +16228,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.42204v1",
+   "html_url": "https://arxiv.org/html/2612.42204v2",
    "abstract": "Superpixels are used as image units, for example as tokens of vision transformers. This calls for methods that scale to large images and run on GPUs, both with and without gradients. We present CRISP, a superpixel algorithm that clusters a block-averaged image with SLIC and then refines the segment boundaries from coarse to full resolution while keeping every segment connected. On BSDS500, NYUV2, SBD, and SUNRGBD, CRISP is comparable to or better than ETPS in boundary recall and undersegmentation error and runs 12–39× faster on a single CPU thread. It processes a 256-megapixel image at 43 MP/s on one thread, and a CUDA implementation reaches up to 374 MP/s on a Tesla T4. We also present SoftCRISP, a differentiable version with fused CUDA kernels. SoftCRISP has a lower undersegmentation error than DiffSLIC on all four datasets, and is 2.7–6.1× faster than an accelerated DiffSLIC on a Tesla T4 while using less memory. Code: https://github.com/perrying/CRISP.",
    "affiliations": [],
    "author_affiliations": null,
@@ -18175,7 +18176,7 @@
   {
    "arxiv_id": "2612.41765",
    "announced": "2026-12-29",
-   "title": "Selective Transfer of Motion Priors for Monocular and Multi-View Human Motion Capture",
+   "title": "STOMP: Selective Transfer of Motion Priors for Monocular and Multi-View Human Motion Capture",
    "authors": [
     "Kaiwen Wang",
     "Kaili Zheng",
@@ -18192,7 +18193,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.41765v1",
+   "html_url": "https://arxiv.org/html/2612.41765v2",
    "abstract": "Vision-based motion capture brings 3D movement analysis to everyday sports settings. A single camera can capture an athlete's posture clearly while leaving motion in depth ambiguous. Video-conditioned motion models can recover plausible trajectories while missing details of the observed pose. We selectively transfer two motion priors from a frozen model to a body fitted to the images. Predicted foot support constrains translation during stance. Predicted pelvis displacements guide depth refinement. The same framework extends naturally to multiple cameras by incorporating geometric constraints from additional views. Compared with temporal SMPL fitting, our method reduces foot sliding on EgoHumans and Harmony4D by 52.3% with one camera and 19.4% with four. Monocular world-space acceleration error decreases by 23.6% across these datasets and by 26.7% in the fast-paced basketball sequences of Human-M3.",
    "affiliations": [
     "Department of Electronic Engineering, Tsinghua University",
@@ -19364,10 +19365,10 @@
    "announced": "2026-12-29",
    "title": "MeshPrior: Training-Time 3D Supervision for Photorealistic Generation",
    "authors": [
-    "David Yang",
+    "David Dongjun Yang",
     "Luis Park",
-    "Amber Eikenberry",
-    "Travis Hammond",
+    "Amber Elise Eikenberry",
+    "Travis Jon Hammond",
     "Kevin Villanueva",
     "Steven Hogue"
    ],
@@ -19380,7 +19381,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.41529v1",
+   "html_url": "https://arxiv.org/html/2612.41529v2",
    "abstract": "Portrait captions often describe an action yet leave body position unclear. We introduce MeshPrior, a method that uses body geometry during training while keeping generation text-only. We fit a 3D mesh to each training photograph and render it in place of the person, preserving the surrounding scene. The model learns to reconstruct the photograph from this guide and its caption. We also compare upper-body joint locations in the decoded prediction with targets projected from the mesh. At inference, the generator needs only a text prompt. In a paired study of 64 Ming Image 0.2 cases, MeshPrior earned 68.8% of preference credit for photographic realism against the base model. Across 200 matched portrait prompts, MeshPrior scored higher on average than plain fine-tuning on five automated preference measures for both Ming Image 0.2 and FLUX.3. The guide accounted for most of the observed gain in image quality on Ming Image 0.2, whereas quality changed little on FLUX.3.",
    "affiliations": [
     "Woven Solutions"
@@ -19415,11 +19416,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-29"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-29"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.41529",
@@ -19853,11 +19854,11 @@
     "Robotics (cs.RO)",
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "18 pages, 7 figures. Project page: https://chujie-wang.github.io/S2Ctrl/",
+   "comments": "20 pages, 8 figures. Project page: https://chujie-wang.github.io/S2Ctrl/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.45130v1",
+   "html_url": "https://arxiv.org/html/2612.45130v2",
    "abstract": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control. We introduce S$^2$Ctrl, a speculative steering framework for non-blocking vision-language-action (VLA) control. While the VLA continuously executes actions, S$^2$Ctrl employs an independent VLM for asynchronous lookahead reasoning and a lightweight Cross-Temporal Semantic Alignment (CTSA) module to selectively apply external steering signals based on the current execution state. With both foundation models frozen, S$^2$Ctrl trains only 1.71M parameters, enabling concurrent reasoning and execution without blocking the control loop. Across 10,000 paired episodes on LIBERO and LIBERO-Pro, S$^2$Ctrl improves the average success rate of $π_{0.5}$ by 3.31 percentage points across four generalization perturbations -- including an average gain of 7.15 percentage points under position and task perturbations -- while maintaining comparable in-distribution performance. Ablation studies further show that CTSA reduces harmful interventions by 90.4%. Moreover, S$^2$Ctrl transfers across VLMs and VLA implementations without retraining, offering a lightweight, non-blocking, and transferable paradigm for coordinating independently pretrained VLMs and VLAs.",
    "affiliations": [
     "Wuhan University",
@@ -20736,7 +20737,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.44398v1",
+   "html_url": "https://arxiv.org/html/2612.44398v2",
    "abstract": "World models promise scalable robot learning by predicting how actions change the physical world, but frontier video generators distort unfamiliar robot embodiments, lose consistency across synchronized camera views, lack action and state interfaces, and remain too slow for real-time control. We show that scaling causal next-frame prediction yields a generalist world model for simulation and emergent zero-shot robot control. We introduce Mochi 2, a 45-billion-parameter sparse mixture-of-experts model trained on video that includes egocentric and robot video and covers more than 70 human and robot embodiments. We train it with a pure next-frame objective on action-free video and synchronized robot trajectories, using structured language to specify behavior. Mochi 2 simulates supplied action trajectories or decodes robot commands directly from backbone features with a lightweight inverse-dynamics action head, without rendering pixels. We propose distribution-matching self-distillation (DMSD), a joint alignment and distillation objective that transfers privileged teacher conditioning into a few-step student for real-time inference. Mochi 2 ranks first among nine frontier video models on WorldJudge, a blind pairwise benchmark for bimanual robot manipulation. It tracks held-out YAM trajectories with 1.2 cm median end-effector error after two minutes of self-forced simulation. On MolmoSpaces, Mochi 2 is the top end-to-end robot policy at 59.6% zero-shot success, 10 points above the next learned policy and 20.6 points above the best world action model on the leaderboard. It also controls bimanual YAM and Unitree G1 robots zero-shot across more than 70 physical tasks, without target-task demonstrations or task- or embodiment-specific fine-tuning. Mochi 2 marks a zero-shot moment for robotics: scaled next-frame prediction provides a foundation for generalist robot simulation and control.",
    "affiliations": [],
    "author_affiliations": null,
@@ -23004,7 +23005,7 @@
    ],
    "institution_ids": [
     null,
-    "00te3t702"
+    null
    ],
    "extractor": 24,
    "provenance": {

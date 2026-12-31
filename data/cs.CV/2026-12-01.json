@@ -130,14 +130,38 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38002v1",
    "abstract": "A video-language grounder should be able to detect both when an event occurs and when it does not occur, which is an omission anomaly. However, previous tests involve either unrelated videos or language model edited sentences. The latter can be identified based on their content. We maintain the original sentences, and pair them with videos annotated to indicate that the event does not occur. These may show the opposite event occurring. Annotations were verified by human raters on a sample. On a held out test set, six video-language grounders from three model families flag videos showing opposite events less frequently (by 26.8 to 43.4 percentage points) than unrelated videos. When a grounder is trained to reject altered sentences, it performs better than the baseline model on that altered sentence benchmark, but not on the opposite-action videos. A previously existing training-free test, which asks the same yes/no question with frames in order and reversed, can catch many of these missed examples at the cost of approximately 5 additional false alarms per 100 original videos. Real videos showing opposite events should be included in tests of detecting event absence.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Siksha O Anusandhan University",
+    "Odisha University of Technology and Research"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Siksha O Anusandhan University",
+    "Odisha University of Technology and Research"
+   ],
+   "institution_ids": [
+    "056ep7w45",
+    "031jmyr19"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38002",
@@ -168,14 +192,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38003v1",
    "abstract": "Interactive digital humans and live storytelling require real-time audiovisual streams whose visual evolution remains controllable over long durations. First and last frames guide each segment toward a specified visual state, while linking successive transitions through shared boundary states supports smooth long-video continuation. The challenge is to reach these targets while preserving temporal continuity, since emitted content becomes irreversible history that constrains subsequent generation. We introduce Taomate-F1, which, to the best of our knowledge, is the first method for streaming first-and-last-frame-to-video-and-audio (FL2VA) generation. Given two boundary images, text, and a duration, our model causally emits synchronized audiovisual blocks. During distillation, we encode the target image at its global terminal time using rotary position embeddings and combine endpoint reconstruction with supervision of intermediate spatial structure and temporal change from paired teacher trajectories. Full-chain gradients propagate this supervision through every retained denoising step within each block. We then refine the distilled generator through reinforcement learning with Cross-Block Group Relative Policy Optimization (CB-GRPO). Building on consistency-model policy optimization, CB-GRPO propagates reward-weighted losses from later blocks through selected history dependencies into earlier content generation. Quality and terminal-image rewards define preferences over complete rollouts. On 168 one-minute transitions, Taomate-F1 leads on eight of nine quality metrics, including temporal stability and color consistency. At ten seconds, its quality is comparable to the bidirectional base model.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Alibaba Group",
+    "University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Alibaba Group",
+    "University of Hong Kong"
+   ],
+   "institution_ids": [
+    "00k642b80",
+    "02zhqgq86"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38003",
@@ -328,14 +384,83 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38006v1",
    "abstract": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to generalist agents under one rule: the image reaches only the model's vision encoder, and the result map must be drawn by a program the agent writes, re-executed without images and scored against hidden ground truth. The suite comprises 54 tasks in eight families: detecting edges and restoring strokes; grouping pixels into parts and instances; separating surfaces, reflectance, and illumination; inferring occluded structure; estimating motion and cross-frame correspondence; restoring warped or degraded images; parsing layouts and graphics; and extracting structures from scientific imagery. Each task is scored by two to five checkpoints with fixed task-specific weights that prioritize the defining pixel geometry of dense outputs. Across ten high-effort multimodal models, Gemini 4 Argon leads with 65.2/100, followed by Claude Opus 5.5 and GPT-6.1 Sol at 60.2. Every model earns 14.0–36.4 points more coarse- than pixel-level credit within the same tasks, so recognition remains substantially easier than pixel delineation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology",
+    "Zhejiang University",
+    "Northwestern Polytechnical University",
+    "Zhejiang Lab",
+    "National University of Singapore"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology",
+    "Zhejiang University",
+    "Northwestern Polytechnical University",
+    "Zhejiang Lab",
+    "National University of Singapore"
+   ],
+   "institution_ids": [
+    "00q4vv597",
+    "00a2xv884",
+    "01y0j0j86",
+    "02m2h7991",
+    "01tgyzw49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38006",
@@ -701,14 +826,32 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38013v1",
    "abstract": "Depth completion predicts a dense depth map from an image and a few depth measurements, and current zero-shot methods train dedicated networks for it on hundreds of thousands of images. We ask whether this training is necessary, and cast depth completion as in-context tabular regression. A tabular foundation model, trained only on synthetic tables, then predicts the depth of every pixel with no parameter updates. Our method, TabDepth, needs no completion-specific training. Using only pixel position, colour, and self-supervised image features, so that no component has seen depth, it reaches an RMSE of 0.117 m on NYUv2 from 500 measurements, close to the zero-shot completion network OMNI-DC (0.111 m) and well ahead of classical regressors given the same inputs (0.168 m). When we also give it the output of an off-the-shelf monocular depth network, TabDepth outperforms OMNI-DC on NYUv2, VOID, and all 20 synthetic-pattern settings on four unseen datasets, and it handles depth super-resolution and missing regions without any change. An analysis of when the approach works shows that accuracy depends on how well the measurements cover the scene and whether they agree with it, which explains why OMNI-DC remains more accurate on real LiDAR and structure-from-motion inputs.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Birla Institute of Technology and Science, Pilani - Goa Campus",
+    "Birla Institute of Technology and Science, Pilani"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Birla Institute of Technology and Science, Pilani - Goa Campus",
+    "Birla Institute of Technology and Science, Pilani"
+   ],
+   "institution_ids": [
+    "046sh6j17",
+    "001p3jz28"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38013",
@@ -753,14 +896,121 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38014v1",
    "abstract": "Multimodal large language models (MLLMs) are increasingly developed to support satellite-based disaster response, allowing responders to query imagery in natural language for rapid damage assessment and triage. Operational requests routinely specify where an image was taken to provide local context, such as topography or building practices. However, such context may also activate what models have learned about previous disasters at the same place. Here we show across 27 MLLMs that merely naming the place shown in an image alters damage reports. Relative to unassociated control places, disaster-linked places increase false alarms fivefold and raise real-damage detection by 18 percentage points. The false-alarm increase over no cue triples with bi-temporal input and grows further when the event date ties the cue to a specific disaster. The effect extends to simulated response decisions, grows with independently measured disaster knowledge, and internally shifts the answer towards damage while leaving image representations intact. Even without a cue, models infer locations and report more damage when assigning scenes to conflict-affected countries. Common safeguards cannot remove the effect completely, and they either cause under-reporting or leave more cases unanswered. Left unchecked, as MLLMs enter emergency workflows, this knowledge-driven bias risks diverting scarce rescue teams and relief supplies towards intact areas with prominent disaster histories and away from real damage elsewhere, amplifying existing inequities in who receives aid.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "RIKEN Center for Advanced Intelligence Project",
+    "University of Tokyo",
+    "Hokkaido University",
+    "ETH Zurich",
+    "National University of Singapore",
+    "Munich Center for Machine Learning",
+    "Ludwig-Maximilians-Universität München",
+    "Centre Inria de l'Université Grenoble Alpes",
+    "Université Grenoble Alpes",
+    "University of Connecticut"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     4
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "RIKEN Center for Advanced Intelligence Project",
+    "University of Tokyo",
+    "Hokkaido University",
+    "ETH Zurich",
+    "National University of Singapore",
+    "Munich Center for Machine Learning",
+    "Ludwig-Maximilians-Universität München",
+    "Centre Inria de l'Université Grenoble Alpes",
+    "Université Grenoble Alpes",
+    "University of Connecticut"
+   ],
+   "institution_ids": [
+    "03ckxwf91",
+    "057zh3y96",
+    "02e16g702",
+    "05a28rw58",
+    "01tgyzw49",
+    "02nfy3535",
+    "05591te55",
+    "00n8d6z93",
+    "02rx3b187",
+    "02der9h97"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38014",
@@ -790,14 +1040,56 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38015v1",
    "abstract": "Multimodal Large Language Models (MLLMs) struggle with fine-grained visual understanding, where decisive evidence is easily overlooked. Recent privileged vision on-policy distillation (OPD) trains a full-image student to imitate a teacher given privileged visual evidence (e.g., an enlarged ground-truth crop view). However, token-level imitation transfers the teacher's confident answering behavior instead of perceptual access. This induces a two-level imitation gap: an end-to-end yes-bias, in which the student affirms false visual claims more often than its base model, and behavior-level suppression of native tool use. To let the student acquire the teacher's view from its own image instead of imitating across the gap, we propose LEAP (Learning to Equalize Access to the Privileged View), shifting privileged distillation from passive answer imitation to active evidence acquisition. LEAP factorizes one policy into trigger, tool-call, and answer tokens, each with its own supervision: the student's direct-answer failures calibrate when to look, overlap with the evidence region rewards where it looks, and contrastive privileged distillation teaches what to answer. Across six fine-grained benchmarks, LEAP improves over Vision-OPD by 5.49 points at 4B and 3.49 at 9B and on average outperforms prior privileged distillation, agentic ``Thinking with Images'' methods, closed-source models, and larger open-source models. It mitigates the imitation gap by cutting false affirmations below the released methods, preserving 87% native zoom calls, matching ground-truth evidence views on ZoomBench with self-acquired views, and transferring zero-shot to remote sensing. Code and models will be released at https://github.com/Da1daidaidai/LeapOPD.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "RIKEN Center for Advanced Intelligence Project",
+    "University of Tokyo"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "RIKEN Center for Advanced Intelligence Project",
+    "University of Tokyo"
+   ],
+   "institution_ids": [
+    "03ckxwf91",
+    "057zh3y96"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38015",
@@ -824,14 +1116,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38016v1",
    "abstract": "Deep learning has been widely adopted for organ segmentation in medical images, yet its predictions can still contain errors, such as missing target tissue or incorrectly including surrounding structures. Experts typically identify these errors by examining tissue contrast, anatomical continuity, and organ-specific characteristics across multiple views. However, manual review is time-consuming, and existing automated methods often require experts to interpret the detected errors. We propose SERA, an agentic framework for detecting and localizing errors in 3D organ segmentations. SERA follows a structured review process that combines rapid screening, organ-specific analysis, and evidence-based verification. First, a lightweight logistic regression model scores slices using features inspired by expert review, including boundary contrast, mask area changes, and inter-slice overlap; the agent sets a threshold to select slices for inspection. For each selected slice, SERA generates initial bounding boxes based on organ-specific intensity and geometric features. The agent then examines windowed images, multiplanar views, and tissue measurements, using organ profiles to distinguish segmentation errors from normal anatomical structures. It further refines the bounding boxes through additional observations and geometric tools to improve localization accuracy. Finally, a verification step resolves ambiguous cases and reduces incorrect predictions. SERA outputs the location, type, confidence, and supporting evidence for each detected error. We evaluate SERA across multiple organs and CT and MRI datasets, demonstrating its effectiveness in detecting and localizing segmentation errors.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Cornell University",
+    "University of Texas Rio Grande Valley"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Cornell University",
+    "University of Texas Rio Grande Valley"
+   ],
+   "institution_ids": [
+    "05bnh6r87",
+    "02p5xjf12"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38016",
@@ -862,7 +1180,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38018",
@@ -933,17 +1251,28 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Does an error in composing two learned actions change what an agent chooses? Planning with action-conditioned predictors in JEPA-style world models assumes that actions learned one at a time predict what happens when two of them are applied in either order. We measure how well this holds, and what it costs for decisions, in four frozen vision encoders (DINOv2, CLIP, SigLIP, MAE) and in two pretrained world models. On frozen encoders, composing affine maps fitted one action at a time on initial states predicts the order gap worse than a direct read-out of the initial representation in all 24 paired contrasts (fidelity margins 0.05 to 1.26). Training each map on initial and transformed states recovers much of this deficit and cuts the regret of a two-action choice by 0.40-0.57 for scale and translation; a shared non-linear operator adds fidelity, while the identity of the previous action adds almost nothing in the sequences studied. In Push-T, two pretrained world models from the JEPA-WMs release recover about half of the latent order gap. Their planners recognise which order produced a goal image even when the block ends in the same pose, yet, with goals and costs defined on the block pose alone, among the 221 of 300 fresh scenes meeting the pose-effect threshold, observing the true intermediate state reduced block-pose regret by about a quarter for both models (JEPA-WM 0.081 [0.042, 0.125], DINO-WM 0.065 [0.022, 0.114]). When the better order depends on an object's visible heading, choices track how linearly the heading can be read from each layer. Appendices report causal tests of weekday-shift operators in two language models and a test of operator transfer between encoders. Recognising a trajectory is not the same as predicting the consequence that matters for the goal.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "NEOMA Business School"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "NEOMA Business School"
+   ],
+   "institution_ids": [
+    "01g1pe685"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38023",
@@ -1931,7 +2260,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38051",
@@ -1961,14 +2290,48 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38061v1",
    "abstract": "Learning robust LiDAR representations is critical for autonomous systems, yet dense 3D annotation is expensive and difficult to scale. Image-to-LiDAR distillation offers a scalable alternative by transferring semantic knowledge from pre-trained Vision Foundation Models without requiring annotated 3D data. However, existing approaches typically align corresponding image and LiDAR features in Euclidean space and treat visual supervision uniformly, despite substantial variation in semantic specificity and correspondence reliability. We introduce CoHiD, a confidence-aware image-to-LiDAR distillation framework that operates in hyperbolic space. Specifically, we embed cross-modal features in the unit Poincaré ball and use hyperbolic radial distance as a confidence proxy, emphasizing informative teacher signals while suppressing uncertain ones. We further perform distillation at three complementary scales. Pixel-to-point alignment transfers fine-grained visual information, superpixel-to-superpoint alignment promotes region-level semantic consistency and reduces sensitivity to individual correspondence errors, and global alignment preserves scene-level semantic context. Together, these components enable selective and structured transfer of semantic knowledge from pre-trained vision foundation models to LiDAR representations. Extensive experiments on five large-scale autonomous driving benchmark settings demonstrate improved downstream LiDAR semantic segmentation, together with stronger robustness under corruptions and cross-domain shifts.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Commonwealth Scientific and Industrial Research Organisation",
+    "Queensland University of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Commonwealth Scientific and Industrial Research Organisation",
+    "Queensland University of Technology"
+   ],
+   "institution_ids": [
+    "03qn8fb07",
+    "03pnv4752"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38061",
@@ -2188,7 +2551,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38083",
@@ -2215,17 +2578,43 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Memory-based visual object trackers must adapt to appearance changes while preventing erroneous predictions from contaminating subsequent tracking. Different memory policies make different trade-offs between these objectives, creating complementary strengths that a tracker can exploit. Inspired by mixture of experts, we propose PARMA (PARallel Memory Arbitration), a framework that treats parallel memory-policy branches as tracking experts and learns which output to trust at each frame. The experts share a frozen Segment Anything 2.1 model and image features while maintaining distinct tracking histories. A learned gate uses current and past branch signals to select among competing predictions, without modifying any branch's memory. With common box extraction and scoring, PARMA achieves SOTA results among the SAM 2.1-L trackers in our controlled evaluation. It outperforms all five re-run baselines on all three metrics across LaSOT, LaSOT-ext, UAV123 and NFS, reaching 77.20 success AUC on LaSOT and 63.30 on LaSOT-ext. On TNL2K, an external benchmark unused during development, PARMA reaches 62.73 success AUC on 699 test sequences. Pre-registered tests show gains of 1.89 AUC points over the DAM4SAM branch of the same run and 1.32 over an untrained consensus rule whose switching rate was matched on training data.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Wisconsin–Madison",
+    "Rutgers, The State University of New Jersey"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Wisconsin–Madison",
+    "Rutgers, The State University of New Jersey"
+   ],
+   "institution_ids": [
+    "01y2jtd41",
+    "05vt9qd57"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38094",
@@ -2416,14 +2805,35 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38128v1",
    "abstract": "A foundation model should serve many tasks with one encoder. In CT, finding classification and segmentation are the two most common tasks, yet no model leads on both. Image-text alignment learns global representations adapted for classification, but leaves spatial features weakly structured. Image-only self-supervision and segmentation training give well-structured spatial features, but lag behind on classification. We argue that this trade-off comes from a missing spatial signal in report alignment, and that organ masks can supply it. We introduce Jolia 2, a foundation model trained with a novel method, MaTIS (Masks, Text and Image Self-supervision), which adds organ masks to report alignment and image-only self-supervision. It builds on ConQuer, which aligns organ queries with the matching sections of the report and was used to train the first version of Jolia. The masks now guide where each organ query looks and train the spatial features through a segmentation head. Masks come from an automatic segmentation model, with no human annotation, and are used as training targets, not at inference, unlike most mask-based methods. On five backbones, this improves both tasks by 1.8 AUC on finding classification, and 3.0 Dice for segmentation on average over ConQuer. A coarse signal, like a point or a box per organ keeps most of the gain. Jolia 2, trained with MaTIS on public data, ranks first among about 30 CT models on finding classification (mean AUC 88.9 vs. 85.9), and leads zero-shot classification and retrieval. Additionally, Jolia 2 helps to bridge the gap between finding classification and segmentation: with a frozen encoder, it is ahead of all self-supervised and vision-language models, only behind a supervised segmentation model. These results show that one frozen encoder can serve both tasks, once report alignment receives a spatial signal. Weights will be released shortly.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hôpital Beaujon"
+   ],
+   "author_affiliations": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Hôpital Beaujon"
+   ],
+   "institution_ids": [
+    "03jyzk483"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38128",
@@ -2500,17 +2910,40 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Post-training is widely used to leverage the broad capabilities of state-of-the-art vision-language models (VLMs) and adapt them to the specific needs of specialized domains, yet the impact of such adaptation on model generalizability within the target domain as a whole remains incompletely understood. Improving performance on the tasks used for adaptation does not establish successful domain specialization: the resulting model can become less capable than its general-purpose counterpart on new tasks within the same domain, which self-defeats the purpose of adaptation. To make this effect measurable, we introduce the In-Domain Retention Audit (IDRA), a training and evaluation framework that exposes these hidden costs by assessing what adapted models retain or forget alongside what they learn. IDRA systematically excludes one task from adaptation, trains on the remaining tasks, and rotates the exclusion across independent runs, measuring changes relative to the original model. We instantiate IDRA across three visually and conceptually distinct domains -- surgery, underwater imagery, and remote sensing -- and compare supervised fine-tuning (SFT), Group Relative Policy Optimization (GRPO), and on-policy self-distillation (OPSD). Our audit surfaces in-domain skill degradation that evaluations on targeted tasks can miss. SFT can achieve large gains but also severe negative transfer, whereas GRPO generally limits degradation without consistently maximizing positive transfer. OPSD also shows mixed transfer behavior, improving some unseen tasks while substantially degrading others. By making these shortcomings measurable, IDRA establishes a practical basis for evaluating successful specialization through both capability acquisition and in-domain retention while challenging the assumption that task-specific post-training necessarily produces broader domain specialization.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Intuitive Surgical"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Intuitive Surgical"
+   ],
+   "institution_ids": [
+    "05g2n4m79"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38139",
@@ -2727,14 +3160,124 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38192v1",
    "abstract": "Surgical phase recognition can turn robot-assisted radical prostatectomy videos into timelines for training, review and intraoperative assistance. They could also show how workflows differ between centres, which remains unclear. We previously developed SKiT, a streaming model that outputs the current phase while a fixed-size memory retains key information at constant per-frame cost. Here we trained SKiT separately in London, Milan and Beijing and compared the centres through annotations, cross-centre testing and model memory. Annotated phase order differed between centres. The Milan and Beijing models reached 87.14% and 89.35% frame accuracy at home but 72.27% and 62.66% on nine London recordings. Beijing was stronger in bladder mobilisation and Milan in posterior bladder-neck dissection. Averaging their probabilities recovered Beijing's strength but not Milan's. Compact eight-channel models retained frames from particular phases, in an order consistent only in London. Phase-level evaluation and traceable memory provide a basis for cross-centre analysis of surgical workflow.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "King's College London",
+    "IRCCS Ospedale San Raffaele",
+    "University of Science and Technology of China",
+    "Guy's Hospital",
+    "St Thomas' Hospital",
+    "Guy's and St Thomas' NHS Foundation Trust",
+    "Peking University First Hospital"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     6
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     6
+    ],
+    [
+     6
+    ],
+    [
+     6
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0
+    ],
+    [
+     3,
+     4,
+     0,
+     5
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "King's College London",
+    "IRCCS Ospedale San Raffaele",
+    "University of Science and Technology of China",
+    "Guy's Hospital",
+    "St Thomas' Hospital",
+    "Guy's and St Thomas' NHS Foundation Trust",
+    "Peking University First Hospital"
+   ],
+   "institution_ids": [
+    "0220mzb33",
+    "039zxt351",
+    "04c4dkn09",
+    "04r33pf22",
+    "054gk2851",
+    "00j161312",
+    "02z1vqm45"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38192",
@@ -3112,7 +3655,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38245",
@@ -3136,17 +3679,31 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Diffusion and flow matching human motion models require three coupled design choices: the motion representation (raw joint positions, engineered redundant features, or autoencoder latents), the prediction target (velocity, noise, or clean motion), and the loss space. Current works inherit their prediction targets and loss objectives from image generation or set them for convenience and rely on redundant or latent representations, which can help hide unwanted generative noise at the cost of error-prone processing, lossy reconstruction, and challenges in applying spatial control. Raw joint positions are a simpler representation, but we observe that standard velocity and noise prediction models operating on them produce motion jitter and bone-length fluctuations that metrics such as FID fail to capture. We conduct a systematic study on this design space and train a flow-matching Transformer with all nine prediction-loss combinations on the HumanML3D and KIT-ML datasets. We find that clean motion prediction is key to producing high-quality predictions for diffusion models trained on raw joint position data. This matches the FID of velocity prediction with half the Jerk (a proxy for jitter), converges in half the training iterations, and performs well even at 5M parameters. When combined with a logit-normal timestep sampler and simple Euler solver, it lowers HumanML3D FID by 40% over prior raw-motion diffusion methods at three to four times fewer network evaluations. This advantage vanishes when applied to autoencoder latent motion features, which supports our hypothesis that the relative advantage of clean motion prediction stems from the intrinsic low-dimensional nature of plausible human motion data. https://setarehc.github.io/LessNoiseMoreMotion/",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of British Columbia"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of British Columbia"
+   ],
+   "institution_ids": [
+    "03rmrcq20"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38246",
@@ -3990,7 +4547,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38027",
@@ -4118,7 +4675,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38089",
@@ -4655,7 +5212,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38239",
@@ -4712,14 +5269,116 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2611.38268v1",
    "abstract": "Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning about conceptual (e.g., what happens) and perceptual information (e.g., what it looks like) to produce predictions that can be checked against observations, letting an agent reason about the outcomes of its choices before acting. We build PAN 2, an open-source world model for these requirements, by combining a pretrained large language model (LLM), which predicts the next conceptual state as a structured, time-grounded description, with a latent diffusion model (LDM) we pretrain from scratch on large-scale visual data to predict the corresponding perceptual state, within a generative latent prediction (GLP) architecture. We examine six dimensions of physical intelligence (6D-PI) that faithful simulation requires, from physical consistency to viewpoint invariance, and the simulation of multi-step plans, checking every step. PAN 2 scores 84.5% on 6D-PI, exceeding or competitive with leading open-weight and proprietary baselines, and achieves the highest full-plan completion (34.0%, with 75.1% step completion). Full-plan completion follows a compounding curve that predicts rapid growth as per-step reliability improves. Both LLM-based conceptual and LDM-based perceptual reasoning prove essential: without either, full-plan completion drops to 0% and step completion collapses. PAN 2 also simulates conditions absent from its training data, enabling counterfactual reasoning, and supports agents that learn from simulated interaction. These findings point towards general-purpose world simulators that learn faithful, actionable physical reasoning from observed data and interaction.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "institution_ids": [
+    "0258gkt32"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38268",

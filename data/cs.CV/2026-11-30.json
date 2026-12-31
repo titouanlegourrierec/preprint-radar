@@ -1597,17 +1597,51 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Large-scale tree species and crop type mapping is strongly limited by the scarcity of labeled data. Foundation models (FMs) for Satellite Image Time Series (SITS) offer new opportunities by providing easy-to-use representations. However, whether these representations generalize geographically well enough for large-scale vegetation map production has not been sufficiently evaluated. In addition, a growing number of models integrate auxiliary variables, which could partly inform them about intra-class spatial variability, yet their use as inputs and as pre-training targets has rarely been compared. In this study, we introduce a benchmark that assesses spatial generalization over Europe on crop type and tree species mapping, and covers 18 transfers between spatial domains. On this benchmark, we first compare four existing SITS FMs in a realistic spatial generalization setting, where the pre-trained encoders are kept frozen. Second, we propose SEMIS, a reference backbone used to evaluate the integration of auxiliary variables as inputs or as pre-training targets. Our results show that all models exhibit a large performance drop when tested on an unseen region and that, for crop types, this drop increases with the distance between regions. They also suggest that auxiliary variables used as inputs tend to give the best in-domain scores, whereas, when used as pretraining targets, they tend to give the best cross-domain scores. However, our in-depth analysis shows that these results vary with the auxiliary variables used and with the pair of source and target regions considered.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "École Normale Supérieure - PSL",
+    "Département d'Informatique",
+    "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+    "Centre National de la Recherche Scientifique"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    null,
+    null,
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "École Normale Supérieure - PSL",
+    "Département d'Informatique",
+    "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+    "Centre National de la Recherche Scientifique"
+   ],
+   "institution_ids": [
+    "05a0dhs15",
+    "05y6rqs46",
+    "00jjx8s55",
+    "02feahw73"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37724",
@@ -1900,17 +1934,32 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Face recognition scores in forensic casework are increasingly reported as likelihood ratios (LRs). Whether these are equally well calibrated for every demographic group is hard to test, for lack of casework-like data with known identities. I generated 4,991 synthetic persons, balanced over 18 ancestry groups, gender and age, and rendered them as passport photos, edited scenes, degraded CCTV stills and simulated video (689,484 comparisons). A commercial system used in forensic practice and seven open-source recognisers were tested, with LRs calibrated by logistic regression with ELUB bounds, globally and per group. Results were checked on real faces (FairFace, BFW, RFW, SCface) and with a second image generator. On passport photos the groups hardly differed. On CCTV and video all systems ranked the groups in the same way: South and Southeast Asian and Afro-Caribbean faces had two to three times the average false match rate, European faces almost none. One global calibration therefore overstated the LR for the first groups and understated it for European faces, about fivefold between the extremes. Newer recognisers were more accurate, but not fairer. Real faces with identities showed the same direction, with a similar size on BFW and a smaller one on the cleaner RFW images, and a second generator halved the effect. Label-free cohort normalisation reduced but did not remove the differences. Synthetic faces show the direction of demographic bias and are useful for testing mitigation, but do not give its exact size; validation per group and image condition on real material remains necessary.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Netherlands Forensic Institute",
+    "University of Amsterdam"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Netherlands Forensic Institute",
+    "University of Amsterdam"
+   ],
+   "institution_ids": [
+    "04s2z4291",
+    "04dkp9463"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37694",
@@ -4269,17 +4318,40 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "AI-generated image detection requires generalization and robustness to unseen scenarios. Many existing detectors rely on low-level forensic traces that common post-processing can weaken or erase. Some detectors draw on pretrained vision models to distinguish real from generated images. However, such methods may underuse the rich semantic structure of the learned representations, limiting generalization to unseen scenarios. To address this challenge, we propose PE-SMP, which pairs a frozen Perception Encoder(PE) with a Spherical Multi-Prototype (SMP) head. Its design is guided by two observations of PE features. First, real and generated feature centroids exhibit systematic angular offsets within semantic classes. Second, these offsets structure exhibit a shared direction, with residual directions that align more closely among semantically related classes. To exploit this structure in pretrained features, we design SMP to learn paired real and fake prototypes for each visual context using shared and local offsets. It aggregates angular distance differences across prototype pairs through soft routing. Extensive experiments show that PE-SMP, trained solely on GenImage SD v1.4, outperforms prior baselines by 23.88% across seven benchmarks and remains robust to common post-processing. SMP also improves mean accuracy in all five tested pretrained backbone configurations. The code will be available at https://github.com/guokun111/PE-SMP.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Fudan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Fudan University"
+   ],
+   "institution_ids": [
+    "013q1eq08"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37378",
@@ -4831,17 +4903,46 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "The coding efficiency of neural lossless image compression is determined not only by the architecture of the probability model, but also by the prediction problem induced by the representation and conditional factorization. We investigate how invertible representations can improve coding efficiency while preserving image information. Our analysis decomposes expected ideal residual codelength into conditional entropy and two excess terms arising from independent within-group prediction and imperfect model fitting. Guided by this perspective, we develop a base-guided progressive residual codec that combines integer-reversible color decorrelation with modular residuals relative to a transmitted low-resolution base. A deterministic block-raster plan organizes residual recovery into successive groups, exposing exact decoded values as context alongside multi-scale base features. Training directly targets the conditional distributions required by this recovery process, and the resulting codec reconstructs every RGB value exactly. On a controlled 256-image development set, color-residual coordinates reduce complete-file rate by 8.71% relative to direct RGB prediction under the same base, grouping, and training protocol. Evaluation on 226 original-resolution images shows lower complete-file rates than JPEG XL at effort 11 on DIV2K and both CLIC2020 subsets. These results connect information-preserving representation design and conditional organization to measurable reductions in actual coding cost.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Fudan University",
+    "Shanghai Institute for Mathematics and Interdisciplinary Sciences",
+    "University of Waterloo"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Fudan University",
+    "Shanghai Institute for Mathematics and Interdisciplinary Sciences",
+    "University of Waterloo"
+   ],
+   "institution_ids": [
+    "013q1eq08",
+    "0489cd473",
+    "01aff2v68"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37312",
@@ -8600,14 +8701,64 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36875v1",
    "abstract": "Existing exposure correction datasets, typically captured using conventional low dynamic range sensors, often suffer from irreversible information loss in severely under- or over-exposed regions. This limitation hinders the accuracy and robustness of image reconstruction, particularly in complex real-world scenarios. To address this challenge, we leverage the high dynamic range sensing capability of event cameras to better capture illumination variations under extreme exposure conditions. We introduce REEC, a large-scale, real-world dataset containing 11,100 spatially and temporally aligned event-image pairs, collected using a precisely calibrated, high-resolution hybrid-camera system. The dataset covers a wide range of exposure levels, scene types, and lighting conditions, serving as a resource for event-driven low-level vision research and applications. Building upon this dataset, we propose EvENet, an event-guided exposure correction network that employs exposure-aware cross-modal masks and a similarity-driven fusion strategy with information-theoretic motivation to integrate image and event modalities. Extensive experiments across diverse datasets demonstrate that our method significantly improves detail restoration under challenging lighting conditions, advancing the state of the art in event-guided exposure correction. Our project is available at https://github.com/zhangisland/EvENet.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beijing University of Posts and Telecommunications",
+    "State Key Laboratory of Networking and Switching Technology",
+    "Beijing Normal University",
+    "Stony Brook University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Beijing University of Posts and Telecommunications",
+    "State Key Laboratory of Networking and Switching Technology",
+    "Beijing Normal University",
+    "Stony Brook University"
+   ],
+   "institution_ids": [
+    "04w9fbh59",
+    "00qtv5q45",
+    "022k4wk35",
+    "05qghxh33"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36875",
@@ -9761,14 +9912,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36614v1",
    "abstract": "Remote sensing of the Moon's surface from orbit is vital to further our understanding of its composition and support future exploration. Advanced remote sensors however require highly accurate positioning of the Moon-orbiting spacecraft that radar tracking from Earth is unable provide due to the distances involved. Vision-based navigation has emerged as a compelling approach to achieve lunar global localization. However, existing approaches rely on detecting and matching natural landmarks on the surface such as craters, which are impractical over landmark-poor regions and brittle due to the need to accurately detect and segment the observed landmarks. In this paper, we propose a direct lunar global localization method that employs all pixel information in the query image to determine the pose of the spacecraft. Central to our method is using a physically accurate lunar rendering engine and a pretrained foundation model to overcome the sim-to-real gap to achieve robust matching across diverse lunar terrains. An efficient Monte Carlo algorithm that conducts global search with the renderer in the loop is developed to precisely localize the query image. Results on a novel real lunar image dataset indicates the accuracy and computational efficiency of our method.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Adelaide University",
+    "Hokkaido University",
+    "Institute of Science Tokyo"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Adelaide University",
+    "Hokkaido University",
+    "Institute of Science Tokyo"
+   ],
+   "institution_ids": [
+    "028g18b61",
+    "02e16g702",
+    "05dqf9946"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36614",
@@ -9900,14 +10089,48 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36567v1",
    "abstract": "Looped Transformers trade independent parameters for repeated computation, yet effective training, scaling, and performance at matched compute remain open questions. We introduce Loo-P, a pretraining recipe that combines structured residuals with hyperparameter transfer. Normalized module-wise and visit-wise coefficients allocate computation across attention, feed-forward modules, and recurrent visits, while coordinated residual and optimizer scaling support transfer across recurrence counts and unique depths. Selected on small task-specific proxies, these coefficients add no learned parameters. In language pretraining, Loo-P achieves lower validation cross-entropy than prior looped baselines while retaining effective learning rates as recurrence and unique depth grow, separately or together. Beyond scalability, our evaluation across language pretraining, 3D reconstruction, class-to-image generation, and text-to-image generation reveals that the effectiveness of parameter sharing is task-dependent. Under each task's compute-matching protocol, sharing offers a more favorable parameter-performance trade-off in the studied vision tasks than in language pretraining, where Loo-P narrows but does not close the gap to independent layers. In 3D reconstruction, Loo-P improves both pose accuracy and novel-view quality with 34.6% fewer parameters at matched encoder compute. Image generative models retain comparable pretraining losses, and our text-to-image model surpasses a non-looped baseline on GenEval and DPG-Bench after fine-tuning with 45% fewer parameters at matched compute. This contrast motivates the hypothesis that sharing is particularly effective when successive stages can reuse a common refinement operation, whereas other tasks benefit more from distinct transformations. Our results connect scalable training with where repeated computation can substitute for independent parameters.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Adobe Systems",
+    "Chinese University of Hong Kong",
+    "University of Wisconsin–Madison"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "institutions": [
+    "Adobe",
+    "Chinese University of Hong Kong",
+    "University of Wisconsin–Madison"
+   ],
+   "institution_ids": [
+    "059tvcg64",
+    "00t33hh48",
+    "01y2jtd41"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36567",
@@ -10459,7 +10682,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
@@ -10604,7 +10827,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36484",
@@ -11046,7 +11269,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36445",
@@ -11077,14 +11300,53 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36444v1",
    "abstract": "Brain decoding typically aligns neural recordings with features from a pretrained vision model. To enrich this target, prior work aligns brain signals to multiple layers of a model, mirroring the visual hierarchy, or fuses features from several models. Both, however, distill into a single target space, whose similarity geometry need not retain the complementary structure that each teacher captures. We introduce BHA (Beyond Hierarchical Alignment) to learn shared brain-visual alignment while composing predictions across distinct visual spaces. BHA jointly learns the brain encoder and the fused visual target, allowing visual supervision to adapt to brain signals. To retain each teacher's structure, teacher-specific readouts additionally predict each teacher's own space. Learned weights compose their matching scores with the shared score, allowing complementary notions of visual similarity to contribute to retrieval. The same brain representation also drives reconstruction through semantic and spatial adapters into a pretrained generator. BHA improves within-subject retrieval on EEG and MEG, with gains persisting under reduced EEG training data. To examine what distinct visual spaces contribute, we analyze the learned representations and their matching behavior. Experts can assign opposing contributions to the same image regions, while learned model neurons exhibit semantic selectivity. These findings suggest that shared alignment can support distinct visual matching functions that can be composed for brain decoding.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Southern University of Science and Technology",
+    "Tsinghua University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Southern University of Science and Technology",
+    "Tsinghua University"
+   ],
+   "institution_ids": [
+    "049tv2d57",
+    "03cve4549"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36444",
@@ -11562,14 +11824,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36376v1",
    "abstract": "Spatial transcriptomics links gene expression to tissue morphology, but sequencing-based assays remain too costly and labor-intensive for routine profiling at scale. This has motivated a growing line of work on inferring spatial expression from standard hematoxylin-and-eosin (H&E) histology. Current methods, however, remain largely tied to assay-indexed prediction: they estimate expression at measured locations, with spatial context primarily used to inform predictions defined at those locations. This view is misaligned with how molecular signal is organized in tissue. Gene expression is not a set of isolated measurements, but a morphology-conditioned expression field shaped by regional tissue structure and resolved through local transcriptional variation. We formulate histology-based spatial gene expression prediction as field reconstruction. Carta reconstructs a morphology-conditioned expression field over the measured spatial coordinates of a spatial transcriptomics assay. It first estimates regional expression states from histology and then refines local expression by propagating information across nearby measured locations. To move beyond losses evaluated independently at sampled coordinates, Carta employs a bidirectional conditional transport objective to shape gene-expression distributions across the reconstruction hierarchy, improving the preservation of sparse expression signals and heterogeneity. Across 16 organ-specific prediction tasks, Carta improves average PCC over the UNI baseline and the strongest baseline. It is particularly effective for sparse genes and spatially localized expression patterns, whose weak but structured variations can be under-represented by coordinate-level regression. These results show that morphology-conditioned field reconstruction provides a principled formulation for spatial expression prediction when direct molecular profiling is impractical.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Stony Brook University",
+    "Yale University",
+    "Xidian University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Stony Brook University",
+    "Yale University",
+    "Xidian University"
+   ],
+   "institution_ids": [
+    "05qghxh33",
+    "03v76x132",
+    "05s92vm98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36376",
@@ -11986,7 +12286,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36305",
@@ -12295,7 +12595,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36272",
@@ -12461,14 +12761,49 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36226v1",
    "abstract": "Vision-language models (VLMs) incur substantial computational costs during prefilling for long-context visual understanding. Many visual token reduction methods rely on fixed-budgets or predefined training schedules without sparsity-adaptivity, while content-adaptive approaches may entail train-inference discrepancies, complex training pipelines, or incompatibility with progressive sparsification. We propose Sparsity-Adaptive Mixture-of-Depth (SA-MoD), a single-stage post-training framework that progressively learns content-adaptive, layer-wise visual token routing through a dense-to-sparse transition, by integrating The Parameterized Thresholding Mechanism, RouterNorm, and Density-aware Regularization. We adopt On-Policy Distillation as the training objective and introduce Online Hidden-State Alignment (OHiSA), which aligns teacher and student hidden representations conditioned on the student's sparse trajectory, to provide reliable layer-wise supervision. Extensive experiments on Qwen3.5-4B across 12 image and 5 video understanding benchmarks demonstrate that SA-MoD retains 99.60% and 95.57% of the dense model's performance on image tasks with 25% and 5% vision-token retention, respectively, while preserving 97.78% and 96.77% of the dense model's performance on video tasks at 25% and 10% retention, respectively. For efficiency, SA-MoD achieves up to 3.95× end-to-end speedup. These results demonstrate the potential of SA-MoD for efficient VLM inference under long visual contexts.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong Polytechnic University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong Polytechnic University"
+   ],
+   "institution_ids": [
+    "0030zas98"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36226",
@@ -13226,17 +13561,44 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Model predictions can be sensitive to small, unrelated variations in the input, which questions the reliability of the model. Randomized smoothing provides robustness guarantees against small, adversarial perturbations, giving a certifiably robust predictor for such perturbations. However, these perturbations are applied across all directions of the ambient space, irrespective of the underlying data manifold. Consequently, its guarantees largely cover perturbations of the input that are not seen in reality rather than semantically meaningful variations in the data. To address this, we introduce Randomized Manifold Smoothing, which adapts the smoothing distribution to local data geometry by shaping Gaussian perturbations along principal directions of a locally estimated subspace. This yields anisotropic certificates over locally supported variations while retaining the statistical certification machinery of randomized smoothing. We evaluate manifold smoothing across image classification, semantic segmentation, interpretable concept representations, and vision-language retrieval tasks, including semantic distribution shifts. Across these settings, we show that manifold smoothing consistently preserves task performance while providing stronger robustness guarantees along semantically meaningful perturbations compared to standard randomized smoothing in high-dimensional data and representation spaces.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Saarland University",
+    "Max Planck Institute for Informatics",
+    "Helmholtz Center for Information Security"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Saarland University",
+    "Max Planck Institute for Informatics",
+    "Helmholtz Center for Information Security"
+   ],
+   "institution_ids": [
+    "01jdpyv68",
+    "01w19ak89",
+    "02njgxr09"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36126",
@@ -13503,7 +13865,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36099",
@@ -13539,14 +13901,76 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36088v1",
    "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanjing University",
+    "Alibaba Group",
+    "Hong Kong University of Science and Technology",
+    "Institute of Automation"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nanjing University",
+    "Alibaba Group",
+    "Hong Kong University of Science and Technology",
+    "Institute of Automation"
+   ],
+   "institution_ids": [
+    "01rxvg760",
+    "00k642b80",
+    "00q4vv597",
+    "022c3hy66"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36088",
@@ -13653,14 +14077,51 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.36077v1",
    "abstract": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requiring fully annotated support sets that share the same distribution as the test queries. In open-world applications, this ideal condition is frequently violated, leading to a critical yet underexplored challenge: the inherent ``imperfection'' of available support data. To bridge this gap, we formalize a novel and practical ICL setting termed Hybrid-Context ICL (HC-ICL), which constructs a heterogeneous support set by integrating data from two realistic but suboptimal scenarios: (1) labeled out-of-distribution support sets, which suffer from severe domain shifts, and (2) unlabeled in-distribution support sets, which contain test samples without ground-truth annotations. Under this paradigm, we investigate whether and how effectively combining these sources can overcome the limitations of relying on either source alone. Crucially, our analysis reveals fundamental alignments and contrasts between HC-ICL and traditional ICL mechanisms. Building upon these insights, we propose Progressive Arbitration of Contextual Evidence (PACE), a novel framework explicitly designed to guide robust hybrid-context reasoning. Extensive experiments demonstrate that our method establishes a strong baseline for this challenging setting, paving the way for practical multimodal ICL in the wild.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Chinese Academy of Sciences",
+    "Chinese Academy of Sciences",
+    "Computer Network Information Center"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "institutions": [
+    "University of Chinese Academy of Sciences",
+    "Chinese Academy of Sciences",
+    "Computer Network Information Center"
+   ],
+   "institution_ids": [
+    "05qbk4x57",
+    "034t30j35",
+    "01s0wyf50"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36077",
@@ -14354,14 +14815,41 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35983v1",
    "abstract": "Training 3D segmentation models typically requires extensive expert annotation, which is costly and often unavailable for rare or low-prevalence pathologies. We propose a hypernetwork-based framework that amortises the prediction of parameters for compact 3D U-Nets, enabling task-specific specialisation from as little as a single annotated volume. By learning shared anatomical structure, such as coarse shape, scale, and spatial organisation, across organs and imaging modalities, the hypernetwork generates task-conditioned network parameters, allowing controlled adaptation to previously unseen but anatomically related targets without full retraining. We evaluate the proposed approach on the CT TotalSegmentator and Medical Segmentation Decathlon benchmarks. The method achieves strong one-shot performance for anatomically homogeneous structures (e.g., liver, spleen, atrium) and demonstrates stable few-shot adaptation for more heterogeneous or low-contrast targets (e.g., tumours, prostate). In regimes with two to four annotated volumes, hypernetwork-generated U-Nets consistently outperform pretrained baselines and substantially reduce the performance gap to fully supervised models while using minimal annotation. These results indicate that weight prediction serves as an effective task-informed prior for data-scarce 3D medical image segmentation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+    "Imperial College London"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+    "Imperial College London"
+   ],
+   "institution_ids": [
+    "00f7hpc57",
+    "041kmwe10"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35983",
@@ -14501,7 +14989,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35966",
@@ -15226,7 +15714,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35913",
@@ -15342,14 +15830,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35896v1",
    "abstract": "The rapid evolution of deepfake technologies, particularly with the emergence of advanced AIGC models, erodes digital trust and is even weaponized for fraud and harassment. Although state-of-the-art detectors report high detection accuracy, they often fail in many real-world scenarios. This failure stems from a fundamental disconnect between controlled laboratory datasets and the ``in-the-wild'' characteristics of online content. To dissect this failure, we conduct a comprehensive study of real-world deepfakes. We present DeepFake-MIX, a comprehensive and challenging benchmark curated from 50,000+ video clips. The dataset uniquely incorporates: 1) content from major social platforms (TikTok, YouTube, etc.) with native disturbances, and 2) a diverse ecosystem of 26 AIGC-driven forgery techniques. Our evaluations reveal that current detectors, despite achieving near-perfect scores on existing datasets like FF++ (99.6%). See their performance plummet heavily on DeepFake-MIX's collection of trending deepfakes from the real world, exposing critical vulnerabilities. Moreover, we study the detectors' behavior with different factors, e.g., occlusions, lighting, head positions and motions, etc. Our findings may provide the research community with a crucial diagnostic framework and a public dataset to build and validate the next generation of deepfake detectors that are robust to real-world challenges, which is a critical step towards mitigating the adverse social impacts of malicious AI-generated content.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Fudan University",
+    "University of Wisconsin–Madison",
+    "Xi’an Jiaotong-Liverpool University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Fudan University",
+    "University of Wisconsin–Madison",
+    "Xi’an Jiaotong-Liverpool University"
+   ],
+   "institution_ids": [
+    "013q1eq08",
+    "01y2jtd41",
+    "03zmrmn05"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35896",
@@ -15887,7 +16416,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35802",
@@ -16128,14 +16657,128 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35786v1",
    "abstract": "Everyday type-free workflows, such as organizing files and adjusting settings, require interface understanding, progress tracking, and constraint-aware decisions. Strong GUI agents often rely on explicit reasoning for these decisions, adding decoding latency at each interaction. Yet type-free GUI execution uses fixed operation types and structured parameters. GUI-JEV turns this structured interface into single-pass grounded control, predicting executable action blocks without generating explicit reasoning traces. A shared visual pointer with within-patch offset refinement grounds targets directly in screenshots, while specialized heads predict operations and finite parameters. A replay-verified data flywheel provides demonstrations validated by native task evaluation and exact replay on fresh desktops. We further introduce OSWorld-JEV, a 129-task benchmark evaluating grounded action selection and constraint-aware execution across six categories of everyday type-free workflows. With a 35B-total, 3B-active backbone, GUI-JEV leads the evaluated models on ScreenSpot-v2 and ScreenSpot-Pro at 97.72 and 79.95. On OSWorld-JEV, it reaches 48.84 at 1.65 s per step, exceeding Qwen-CUA by 5.44 points with a 4.30× relative speedup. Composed with an on-demand writer, the same policy reaches 62.33 on OSWorld-Verified.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Fudan University",
+    "Jingdong",
+    "Shanghai Innovation Institute",
+    "Peking University",
+    "Shanghai Artificial Intelligence Laboratory",
+    "University of Tokyo",
+    "Tsinghua University",
+    "University of Hong Kong",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "Hong Kong University of Science and Technology",
+    "Stanford University",
+    "Chinese University of Hong Kong"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     12
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Fudan University",
+    "Jingdong",
+    "Shanghai Innovation Institute",
+    "Peking University",
+    "Shanghai Artificial Intelligence Laboratory",
+    "University of Tokyo",
+    "Tsinghua University",
+    "University of Hong Kong",
+    "Chinese Academy of Sciences",
+    "Institute of Automation",
+    "Hong Kong University of Science and Technology",
+    "Stanford University",
+    "Chinese University of Hong Kong"
+   ],
+   "institution_ids": [
+    "013q1eq08",
+    "01dkjkq64",
+    "01fatbw66",
+    "02v51f717",
+    "03wkvpx79",
+    "057zh3y96",
+    "03cve4549",
+    "02zhqgq86",
+    "034t30j35",
+    "022c3hy66",
+    "00q4vv597",
+    "00f54p054",
+    "00t33hh48"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35786",
@@ -16544,14 +17187,70 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35723v1",
    "abstract": "Despite strong visual recognition abilities, modern vision-language models (VLMs) struggle with holistic perceptual organization (PO), the ability to integrate local visual elements into coherent global percepts. Drawing on Gestalt psychology, which provides the theoretical basis for such perceptual phenomena, we introduce GestaltBench, a benchmark comprising 3,613 instances across 12 PO task families and 1 reference set based on four key Gestalt principles: reification, emergence, invariance, and multistability. Extensive evaluations of 11 VLMs reveal substantial limitations in this capability: models average only 18.68% macro-averaged accuracy across the PO task families (best: 29.69%), compared with 78.39% on the reference family and 66.43% for human participants. Building on these findings, we develop a proof-of-concept Gestalt-based CAPTCHA for Web human verification. On 16 held-out challenges, humans achieve 66.07% exact-set accuracy, while three VLMs average just 20.83%; this substantial Human--VLM gap is a prerequisite for human verification, indicating the Web-security potential of GestaltBench. Code and data are available at https://github.com/ranydb/GestaltBench.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Beihang University",
+    "Nanyang Technological University",
+    "RWTH Aachen University",
+    "Hong Kong University of Science and Technology",
+    "East China Normal University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Beihang University",
+    "Nanyang Technological University",
+    "RWTH Aachen University",
+    "Hong Kong University of Science and Technology",
+    "East China Normal University"
+   ],
+   "institution_ids": [
+    "00wk2mp56",
+    "02e7b5302",
+    "04xfq0f34",
+    "00q4vv597",
+    "02n96ep67"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35723",
@@ -16579,14 +17278,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35717v1",
    "abstract": "Multimodal survival analysis has substantially advanced prognosis prediction by integrating heterogeneous data such as pathology, genomics, and textual reports. While existing studies primarily focus on cross-modal fusion, effective analysis also depends on the quality of the modality-specific representations learned prior to fusion. Two challenges remain. First, massive whole slide image (WSI) patches with high-frequency redundancies impose a severe computational burden, making compression essential. However, existing methods often achieve representation compactness at the cost of discarding locally informative evidence. Second, small-scale cohort datasets are insufficient to support the training of high-dimensional multimodal representations, leaving models prone to overfitting prognosis-irrelevant noise. To address these issues, we propose CRMSurv, a novel framework that learns Compact and Risk-discriminative representations for Multimodal cancer Survival analysis. Specifically, we develop Reconstructability-aware Patch (RP) Compression. By combining compact prototypes and high-reconstruction-error patches, it optimally balance primary morphology and complementary local details with fewer tokens. Furthermore, we introduce patient-level Risk-discriminative Learning (RL) with a dynamic risk prototype bank to explicitly supervise representation learning, which mitigates overfitting by anchoring representations to stable prognostic patterns. Finally, we adopt multi-branch Q-Formers and cross-attention to align these refined representations for multimodal fusion. On six cancer datasets, CRMSurv achieves a state-of-the-art average C-index of 0.728 while retaining just 25% of WSI patches.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Second Affiliated Hospital of Zhejiang University",
+    "Zhejiang University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Second Affiliated Hospital of Zhejiang University",
+    "Zhejiang University"
+   ],
+   "institution_ids": [
+    "059cjpv64",
+    "00a2xv884"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35717",
@@ -16618,7 +17355,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35716",
@@ -17127,14 +17864,46 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35666v1",
    "abstract": "Video search often ranks videos by a short description that a vision-language model writes before any query arrives, and that description can omit what separates a full match from a near miss. This paper investigates whether splitting the query helps, or whether the system needs richer evidence. We build 722 LLM-written, human-checked queries over 8,603 videos, with static visual constraints and hard-negative near misses, and test both options. The results show that splitting does not help search: per-constraint search loses to one whole-query search; on its top descriptions one LLM judgment of the whole query outperforms our per-constraint grading by about 0.10 nDCG@10, while the two perform comparably on frames. The best-performing of three 2B cross-encoders, which also read the whole query, recovers about three quarters of the LLM's gain over whole-query search and outperforms our per-constraint grading. Richer visual evidence does help: reranking the description reranker's top ten on video frames adds 0.08 nDCG@10 but needs nearly 9× its input tokens, and a human check agrees with it on cases where the two rerankers disagree. Longer descriptions recover two thirds of this gain at a fraction of the cost, while reranking only close calls on frames cuts input tokens by a fifth to a third. We release the dataset and code.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "FoAM"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "FoAM"
+   ],
+   "institution_ids": [
+    "00m5fe987"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35666",
@@ -17703,14 +18472,67 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35609v1",
    "abstract": "World action models (WAMs) typically condition actions on appearance-dominated RGB features, conflating what the action reads with what the world model predicts. We ask whether action needs appearance. Inspired by the what and where pathways of primate vision, we hypothesize that action requires only current and predicted semantics and geometry, with appearance serving as a learning signal. We present SeGo-WAM, which represents appearance, semantics and geometry as RGB, DINOv3 and metric-depth latents in a shared video diffusion transformer with a dense, modality-routed mixture of experts. A visibility mask restricts the action expert to semantic and geometric streams, so appearance prediction serves only for training and is omitted at deployment without changing actions. Initialized from a pretrained video generator, SeGo-WAM is trained in a single stage without embodied action pretraining. Ablations show that exposing appearance to the action or removing appearance prediction degrades randomized-scene success. SeGo-WAM achieves 91.04% Easy and 55.20% Hard success on RoboTwin clean-to-random transfer, outperforming methods with additional pretraining, and reaches 99.3% on LIBERO and 79.70% (trial-weighted) on LIBERO-Plus. These results suggest that action does not need appearance: semantics and geometry suffice.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Jilin University",
+    "Tencent",
+    "Tsinghua University",
+    "Horizon Robotics"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Jilin University",
+    "Tencent",
+    "Tsinghua University",
+    "Horizon Robotics"
+   ],
+   "institution_ids": [
+    "00js3aw79",
+    "00hhjss72",
+    "03cve4549",
+    "05cmv6g68"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35609",
@@ -18338,7 +19160,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35519",
@@ -18592,7 +19414,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35484",
@@ -19968,14 +20790,65 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35306v2",
    "abstract": "Point trackers turn video into motion trajectories that robotic systems can rely on to learn from demonstrations and guide their manipulation. However, we find that off-the-shelf trackers with strong performance on established benchmarks struggle with the varied interactions and viewpoints of real-world manipulation. To address this gap, we introduce \\benchmark{}, a benchmark and training suite for point tracking in robotic manipulation. Our benchmark, \\benchmarkreal{}, contains 307 real-world clips with 2,522 human-annotated tracks covering four robot embodiments and human manipulation from exocentric and egocentric views. Evaluation shows that many existing trackers achieve lower scores on \\benchmarkreal{} than on prior robotics benchmarks, with even the strongest baseline achieving only 63.9 Average Jaccard (AJ), compared with 85.5 on RGB-Stacking and \\proto{73.5}70.5 on RoboTAP. To improve tracking in robotic manipulation, we extend the MolmoSpaces simulator to generate \\benchmarkdata{}, a synthetic training set of manipulation-aligned point tracks. We find that fine-tuning on this data improves \\benchmarkreal{} by up to 2.1 AJ without hurting general-video tracking and yields state-of-the-art results on all robotics benchmarks, reaching 66.0 AJ on \\benchmarkreal{}. Lastly, we demonstrate how point tracking can be applied to a realistic robotics task in a wet lab setting. Using point tracks from our fine-tuned tracker, a robot can transfer liquid between two vials in 17 of 20 trials despite occlusions, compared with at most 8 for flow- and mask-based alternatives.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Washington",
+    "Allen Institute for Artificial Intelligence",
+    "University of North Carolina at Chapel Hill"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Washington",
+    "Allen Institute for Artificial Intelligence",
+    "University of North Carolina at Chapel Hill"
+   ],
+   "institution_ids": [
+    "00cvxb145",
+    "05w520734",
+    "0130frc33"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35306",
@@ -20346,7 +21219,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35262",
@@ -20693,7 +21566,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35159",
@@ -21076,14 +21949,43 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.35112v1",
    "abstract": "Few-step diffusion models enable efficient image generation, but their quality depends on distribution matching. On ImageNet-256, we find that pixel-space DMD supervision for few-step pixel generators converges more slowly and yields a higher best FID than latent-space supervision. We therefore introduce Latent-to-Pixel Distribution Matching Distillation (L2P-DMD), which uses a latent teacher and online latent critic to supervise a pixel student through a frozen encoder. L2P-DMD improves one-step FID by 24% and converges about 2x faster than pixel matching. At 1024 x 1024, FLUX.2 9B supervision improves a four-step AsymFLUX pixel student over pixel matching on HPSv3 and DPG-Bench. Finally, L2P-DMD transfers FLUX.3 supervision across VAEs and architectures to a 0.39B four-step DreamLite pixel U-Net, reaching 14.77 HPSv3 and 85.07 DPG-Bench, with absolute gains of 4.51 and 0.47 over the official four-step latent DreamLite Mobile.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Adobe Systems",
+    "Massachusetts Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Adobe",
+    "Massachusetts Institute of Technology"
+   ],
+   "institution_ids": [
+    "059tvcg64",
+    "042nb2s44"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35112",
@@ -21127,7 +22029,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35081",
@@ -21159,7 +22061,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
@@ -21466,14 +22368,58 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.37854v2",
    "abstract": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be built from the body up, establishing reliable motor capabilities before introducing language and vision. We present ALV, a progressive framework that learns Action, Language, and Vision in this order. First, we construct an execution-grounded action space from tracker-verified motion. We then train a language-conditioned flow policy that generates and continually reconditions whole-body motion from instructions and proprioception, enabling interactive control as intent changes. Finally, we introduce visual conditioning and post-train the generative backbone on teleoperated demonstrations. Experiments show that ALV generates realistic motions with strong execution robustness across trackers, perturbations, and long horizons, while significantly improving online instruction switching. Furthermore, the learned motion prior enhances subsequent VLA training, achieving first-class performance among humanoid models. ALV offers a bottom-up path toward humanoid whole-body intelligence, where higher-level capabilities build upon reliable motion.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tsinghua University",
+    "Peking University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Tsinghua University",
+    "Peking University"
+   ],
+   "institution_ids": [
+    "03cve4549",
+    "02v51f717"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37854",
@@ -21828,7 +22774,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37700",
@@ -21906,7 +22852,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37510",
@@ -21948,7 +22894,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37375",
@@ -22381,14 +23327,34 @@
    "cross_list_from": "eess.IV",
    "html_url": "https://arxiv.org/html/2611.37085v1",
    "abstract": "Pathology foundation models classify mitotic figures robustly on unseen scanners but are too slow for every candidate cell, so they are distilled into compact networks; whether the teacher's scanner robustness survives at a fixed operating point is unknown. On the breast subset of MIDOG++, with one of three scanners held out at a time, we distil four LoRA-adapted foundation models into ResNet-18 and ConvNeXt-T students, decompose the student's loss into three layers (operating point, normalisation statistics, representation) and repair each in order of cost, with pre-specified contrasts and a paired bootstrap over images and seeds. Distillation transfers the teacher's ranking (AUROC) but not its robustness (F1). Most of the loss, however, needs no retraining: for ResNet-18 and three of the four teachers, the operating point and BatchNorm statistics account for 51% to 75% of the teacher's advantage, and for BatchNorm-free ConvNeXt-T the operating point alone accounts for 41% to 46%. One logit offset fitted to the teacher's predictions on unlabelled images (TGR) reaches the bound of a labelled cutoff (within 0.005 F1 from five images on) and, unlike source-referenced recalibration and prior-shift estimators, survives changes in mitosis prevalence. Retraining on unlabelled target images gives the largest gain, mostly without the teacher, although for ConvNeXt-T the teacher adds 0.030 F1. Repaired layer by layer, a ConvNeXt-T student with 23 to 41 times fewer parameters and 62 to 98 times the throughput recovers 86% to 99% of its teacher's advantage and is non-inferior to Virchow2 at a margin of 0.02 F1; it stays 0.005 to 0.012 F1 below three LoRA trainings of H-optimus-0, and non-inferiority to any one of them is not established.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Washington University in St. Louis"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Washington University in St. Louis"
+   ],
+   "institution_ids": [
+    "01yc7t268"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37085",
@@ -23453,14 +24419,46 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.36564v1",
    "abstract": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states. Lean thus serves as a unified representation of actions. We instantiate it in LEAP-Harness, which writes feasible actions in Lean from observations and an instruction, then samples verified joint commands. We validate its effectiveness on RoboDojo, RoboCasa365, and LIBERO-Pro.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanyang Technological University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nanyang Technological University"
+   ],
+   "institution_ids": [
+    "02e7b5302"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36564",
@@ -23498,14 +24496,63 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.36418v3",
    "abstract": "Collecting real-robot demonstrations across varied layouts and visual conditions is costly. Simulation can broaden this coverage, but discrepancies in geometry, contact dynamics, and appearance often hinder sim-to-real policy transfer.We introduce RoboExpand, an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse action trajectories and visual observations for policy learning. A reconstruction agent first replays the recorded actions and uses discrepancies in contact and object motion to refine the scene's geometry and physics. A trajectory generalization agent then adapts the demonstrated motion to new object layouts by planning paths that account for the new object positions. For each successful trajectory, the engine's learned multi-view transfer model finally generates synchronized videos under different visual conditions, preserving alignment with the trajectory's actions and states. Across four tasks on three real robot platforms, with 80 demonstrations per task, policies trained on RoboExpand-generated data achieved an average success rate of 72.5%, up from 40.0% with raw simulator renderings and close to the 75.0% achieved with real demonstrations.In additional generalization experiments on two Astribot tasks, policies trained on synthetic data covering the five tested visual conditions achieved an average success rate of 68.0%, compared with 39.0% for policies trained on real demonstrations from the default scene.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Renmin University of China",
+    "University of Hong Kong",
+    "Beihang University",
+    "China University of Mining and Technology - Beijing"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    [
+     2
+    ],
+    null,
+    null,
+    [
+     3
+    ],
+    [
+     2
+    ],
+    null,
+    null,
+    null,
+    [
+     1
+    ],
+    null,
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Renmin University of China",
+    "University of Hong Kong",
+    "Beihang University",
+    "China University of Mining and Technology - Beijing"
+   ],
+   "institution_ids": [
+    "041pakw92",
+    "02zhqgq86",
+    "00wk2mp56",
+    "003ncxf91"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36418",
@@ -23790,7 +24837,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "openalex",
@@ -23821,14 +24868,37 @@
    "cross_list_from": "cs.LG",
    "html_url": "https://arxiv.org/html/2611.36251v1",
    "abstract": "Pre-trained models ease class-incremental learning, in which new classes must be learned over time without forgetting previous ones, since a frozen backbone can be complemented with a lightweight adapter and an analytic classifier. However, if the adapter keeps learning, the statistics stored by the classifier become obsolete, and a growing trend instead isolates knowledge in additional adapters. In this work, we question whether multiple adapters are necessary. We show that a substantial part of the forgetting of a single adapter that keeps learning stems from classifier obsolescence rather than from a loss of representation quality. Once this obsolescence is corrected through closed-form drift compensation and feature distillation, a single adapter outperforms multi-adapter methods on all three benchmarks, with one forward pass instead of one per task and about 11x less energy consumption. Finally, a controlled study shows that isolating knowledge in separate adapters only helps when tasks are clearly distinct; otherwise, even ideal isolation suffers from classifier obsolescence, whereas a single adapter remains stable.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Universidade da Coruña"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Universidade da Coruña"
+   ],
+   "institution_ids": [
+    "01qckj285"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.36251",
@@ -24462,14 +25532,67 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.35690v1",
    "abstract": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode rather than by their content, or select what to keep by content but rely on additional supervision. Moreover, even when the relevant frame is kept, an unexpected event, which cannot be predicted from the observed history, is often visible in a small region for only a few frames, so the policy may not attend to it. To address both limitations, we present EM-WAM, a world action model with two complementary memories, which use the video expert's own signals without additional supervision. Specifically, the endogenous memory is driven top-down by the task goal and records how the state changes as the task progresses. It uses a state-refresh score from the gated layers of the video expert to retain informative frames in full and compress the others into a few visual summary tokens. The exogenous memory is driven bottom-up by unexpected events. It stores these events and uses them to modulate the action expert, even after they are no longer visible. To evaluate how a policy maintains and updates its memory, we introduce RMBench-Dynamic, a benchmark of eight dual-arm manipulation tasks with unexpected events. Experiments show that EM-WAM achieves state-of-the-art performance on both RMBench (81.7%) and RMBench-Dynamic (58.8%), and succeeds in 57 of 60 real-robot trials.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Sensetime",
+    "Nanyang Technological University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "SenseTime",
+    "Nanyang Technological University"
+   ],
+   "institution_ids": [
+    "049wsmj07",
+    "02e7b5302"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-01"
+     "source": "openalex",
+     "at": "2026-12-31"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35690",
@@ -24626,7 +25749,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35508",
@@ -24665,7 +25788,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-01"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.35487",

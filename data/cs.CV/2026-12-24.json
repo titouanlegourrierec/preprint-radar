@@ -3848,7 +3848,6 @@
     "Arnaud Bougaham",
     "Maxence Bomo",
     "Tom Paunet",
-    "Sidi Ahmed Mahmoudi",
     "Denis Mariano-Goulart",
     "Florentin Kucharczak"
    ],
@@ -3860,7 +3859,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.38550v1",
+   "html_url": "https://arxiv.org/html/2612.38550v2",
    "abstract": "Objective: Evaluate a dual-output PET/CT pipeline for hypermetabolic lesion detection: a refined lesion mask plus a synthetic normal-reconstructed image, for practitioner-in-the-loop review. Methods: On an AutoPET IV challenge subset (144 patients diagnosed with lymphoma), we trained a U-Net to segment gold-standard lesions and a diffusion model to reconstruct them with its normal estimated version. At inference, a first pass segmentation (pass1) flags suspicious regions, a diffusion model inpaints them with a normal reconstruction, and a second pass (pass2) highlights differences of this reconstruction compared to pass1. Shared patch features (SSIM/PSNR/RMSE and the soft masks) then follow two independent rules: slice screening (flag a slice) and lesion cleaning (voxel mask refinement). On the test set, we report: (i) slice screening before/after filtering, (ii) lesion Dice on GT>0 for pass1 vs pass1 cleaned, (iii) a recall-matched pass1 baseline. Results: Slice-screening F1 rises from 0.547 to 0.571 and false-positive slices are reduced by 16.7% relative to unfiltered pass1, with recall falling from 0.908 to 0.870. For lesion capture, relative to the same permissive pass1, Dice falls from 0.930 to 0.899 while FP voxels drop by 62% and recall from 0.868 to 0.817. At matched recall, a single-threshold pass1 baseline reaches Dice 0.895 with fewer FP than the cleaned pipeline. Conclusions: The pipeline is a dual-output generator (filtered mask + normal reconstructed). It reduces FP compared to a very sensitive segmentation, but does not outperform a carefully chosen pass1 threshold at matched recall.",
    "affiliations": [
     "Department of Computer Science, Software and Artificial Intelligence, University of Mons, Rue de Houdain 9, Mons, Belgium",
@@ -3876,9 +3875,6 @@
     ],
     [
      2
-    ],
-    [
-     0
     ],
     [
      2
@@ -3901,11 +3897,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-24"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-24"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.38550",

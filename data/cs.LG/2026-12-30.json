@@ -430,11 +430,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "20 pages, 4 figures, 13 tables",
+   "comments": "25 pages, 4 figures, 16 tables. Code available at https://github.com/Greek-Guardian/Kadllm",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.47086v1",
+   "html_url": "https://arxiv.org/html/2612.47086v2",
    "abstract": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior stitches limited to perplexity or multiple-choice scoring, our relays generate autonomously at near-native quality on demanding reasoning benchmarks -- reaching 82.2% on GSM8K at 30B scale and 75.8% on MATH-500 across scales via pure distillation, while matching the 31B donor's single-order likelihood accuracy on GPQA Diamond (42.9%) -- and generalize zero-shot across languages and visual inputs. This framework contains Plato's Key as a single-position special case, redirecting factual recall zero-shot without swap supervision. Treating W as a direct causal instrument reveals that end-to-end re-embedding through a rank-64 bottleneck (2.5% of 2,560 hidden width) already reaches 66.4% SQuAD and 58.6% GSM8K on matched within-family splits. Together with directional and task-stratified rank analyses, this motivates the Rank of the World conjecture: even if the shared Platonic representation of world structure is intrinsically nonlinear, it can be linearly embedded into a compact, task-stratified linear ambient subspace transferable across models.",
    "affiliations": [],
    "author_affiliations": null,
@@ -605,7 +605,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.47037v1",
+   "html_url": "https://arxiv.org/html/2612.47037v2",
    "abstract": "Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, or when a learned split could have been told apart from a single unbranched course. We answer this in the setting where each observation's position along the progression (its progression time) is known. We show that a matched-filter summary loses no information, so that the timing of observations matters only through a single per-unit exposure R, and the problem is governed by the signal-to-noise ratio $β^2=δ^2R/σ^2$, where δ is the branch separation and σ the noise level. Learning the structure then splits into three tasks with different thresholds: detecting a branch needs $β^2=Θ(√(p/n))$, assigning most units needs β=Θ(1), and assigning every unit needs $β^2≈2\\log n$. As the number of units n grows, the first falls, the second is unchanged, and the third rises. We prove matching bounds for detection, an impossibility result and a spectral algorithm for assignment, and show that the impossibility results hold when progression time must be learned. Without a noise model, detection depends on how units deviate from the trunk, and when the deviations are only known to be unimodal it is no easier than assigning most units.With four observations per unit, archetypal analysis, Slingshot, and a deep clustering model report a branch in 45–100% of draws on no-branch controls from a turbofan simulator and lineage-traced cells, whereas our test reports none and detects the true branch with sufficiently many observations.",
    "affiliations": [
     "Department of Computer Science, University of Cincinnati"
@@ -2333,11 +2333,11 @@
     "Computational Engineering, Finance, and Science (cs.CE)",
     "Computational Physics (physics.comp-ph)"
    ],
-   "comments": "30 pages, 8 figures, 7 tables",
+   "comments": "37 pages, 10 figures, 10 tables. v2: speed-ups on the flows also against a solver corrected with the same labels; groups of 4 and 16 cylinders tested at Re = 100; times on all groups of 8; reuse varied within four problems; other error measures; claims narrowed; six references added; corrects the ratio of the speed-ups between the two Reynolds numbers",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.46479v1",
+   "html_url": "https://arxiv.org/html/2612.46479v2",
    "abstract": "Learned models of partial differential equations are often reported to be much faster than classical solvers, but against weak baselines. We ask where, at equal accuracy, a learned model of long-range interactions beats a classical solver that we first strengthened. We compare them over seven two-dimensional cases in radiative transfer, Helmholtz problems, multiple scattering and flows around groups of cylinders, at errors of 1 to 20%; all are timed on one CPU core under protocols frozen before measurement. Where the classical solver can reuse its kernel, through transmission tables, a factorization or T-matrices, learned models are at best 2.6 times faster, and often slower. Where it must recompute a nonlinear flow for each new configuration, a learned model of groups of cylinders at Re = 40, trained on labels from a steady body-fitted finite-element solver, is about 700 times faster than this solver at equal accuracy. It repays its labels and training after about 3,600 queries. Strengthening our own baselines divided three earlier speed-ups by 5.1 to about 70. Among attention models of kernel operators, a hierarchical attention shaped by the operator is the most accurate at equal cost in our tests, though no faster than the classical solver with the same structure; the kernel's decay law in its scores divides its error on a linear operator by 1.96, whereas a wake law degrades interacting wakes. The resulting rule predicted the cost of two unseen cases, not the learned accuracy: at Re = 100, models trained on 200 groups missed our 10% target. Trained on 1,600 groups labelled by an unsteady body-fitted solver, and started from a learned steady base, the network errs by 7.7% on fresh groups and is about 5,000 to 6,000 times faster than this solver at equal accuracy. Without the base, it errs by 8.3% and is about 8,000 to 10,000 times faster.",
    "affiliations": [
     "Direction Scientifique Générale, ONERA",
@@ -2744,7 +2744,8 @@
    ],
    "primary_subject": "Machine Learning (cs.LG)",
    "subjects": [
-    "Machine Learning (cs.LG)"
+    "Machine Learning (cs.LG)",
+    "Statistical Mechanics (cond-mat.stat-mech)"
    ],
    "comments": "30 pages, 6 figures. Second paper of a series; the first is arXiv:2612.07486. Code and data: https://github.com/ronyellin1/rate-class-pinned-token",
    "journal_ref": null,
@@ -7108,11 +7109,11 @@
     "Machine Learning (stat.ML)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "48 pages, 5 figures, and 2 tables",
+   "comments": "27 pages, 5 figures, and 2 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.46775v1",
+   "html_url": "https://arxiv.org/html/2612.46775v2",
    "abstract": "Tabular foundation models based on in-context learning are pretrained across tasks and take an observed sample as context to predict at new query points without parameter updates. Their competitive performance in recent benchmarks raises the question of when such pretrained predictors achieve smaller prediction risk than conventional regression estimators. Focusing on prior-data fitted networks, we compare their mean squared prediction error, averaged over deployment tasks, with that of both specific estimators and entire competing function classes. This comparison centers on the deployment posterior predictive mean, contrasting a competitor's approximation and estimation errors with the pretrained predictor's implementation error and prior-mismatch error. In Gaussian linear, Gaussian process, and smooth nonparametric regression, we characterize when pretrained predictors outperform specific estimators, establish approximation lower bounds for restricted function classes, and derive finite-pretraining conditions for uniformly smaller risk. Across these three settings, numerical studies show that the relative performance of pretrained models and conventional estimators varies with context size. Experiments with matched and misspecified priors illustrate how implementation error and prior mismatch affect prediction risk.",
    "affiliations": [
     "The Hong Kong Polytechnic University, Hong Kong, China"
@@ -8099,7 +8100,7 @@
   {
    "arxiv_id": "2612.46405",
    "announced": "2026-12-30",
-   "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+   "title": "Evaluation of post hoc explanations: fusing fidelity, concentration and robustness",
    "authors": [
     "Mehdi Borjkhani",
     "Hadi Borjkhani",
@@ -8111,11 +8112,11 @@
     "Machine Learning (cs.LG)",
     "Risk Management (q-fin.RM)"
    ],
-   "comments": "31 pages, 13 figures, 5 tables",
+   "comments": "31 pages, 13 figures, 5 tables. v2: the explainability criterion is renamed concentration; references corrected and updated",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ML",
-   "html_url": "https://arxiv.org/html/2612.46405v1",
+   "html_url": "https://arxiv.org/html/2612.46405v2",
    "abstract": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness on one rank-based scale, as areas under rank graduation curves (AURGA, AURGE and AURGR), and compares all weightings of the three criteria with a mean-variance efficient frontier, as in Markowitz portfolio theory. The frontier shows, for any weighting a user may choose, which methods are worth considering and which are dominated, and a known truth shows what the truth-free criteria actually reward. We apply the approach to credit scoring, a high-risk use under the EU AI Act. Simulated loan portfolios with correlated predictors, look-alike features, nonlinear effects and interactions provide exact explanations; six models, from scorecards to gradient boosting and a neural network, are explained by seven methods: interventional and conditional SHAP, KernelSHAP, LIME, permutation importance, Shapley-Lorenz values and Rank Graduation Explainability. The three criteria are only weakly related, and the method that is best on one of them is best on their equally weighted combination in only 19-50% of cases. Interventional SHAP is the most faithful method and is efficient when fidelity weighs most; explainability favours methods that concentrate importance on few variables, more than the true explanation does; LIME is the most robust and is efficient for 75% of the weightings; KernelSHAP is never efficient. These conclusions hold for noise of 0.2 to 5 standard deviations. On public credit-card data, LIME and Shapley-Lorenz values lead the truth-free frontier. Explanation methods should be benchmarked on all criteria together, with fidelity to a known truth among them.",
    "affiliations": [
     "HTW Berlin – University of Applied Sciences, Berlin, Germany",

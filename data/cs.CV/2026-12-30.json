@@ -144,11 +144,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Project page: https://jarrentwu1031.github.io/WorldBind; Code: https://github.com/TencentARC/WorldBind",
+   "comments": "Project page: https://jarrentwu1031.github.io/WorldBind Code: https://github.com/TencentARC/WorldBind",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.47186v1",
+   "html_url": "https://arxiv.org/html/2612.47186v2",
    "abstract": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe textures. Rather than relying on metric 3D alignment, our approach tracks surface correspondences in 2D space, updates 3D surfel geometry only when multi-view rays are consistent, and anchors appearance to trusted earlier keyframes, which are backward-warped through surfel depth to synthesize geometrically aligned conditioning views. Across controlled memory corruptions, multi-cycle revisits, and long-horizon roaming benchmarks, WorldBind suppresses closed-loop drift, maintains a compact memory footprint, and outperforms existing explicit 3D and retrieval-based systems.",
    "affiliations": [
     "Huazhong University of Science and Technology",
@@ -489,7 +489,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.47094v1",
+   "html_url": "https://arxiv.org/html/2612.47094v2",
    "abstract": "Reconstructing sports scenes from monocular video enables free-viewpoint replay and analysis of athletic performance. In badminton, the camera records the shuttle's flight even when impact falls between frames. A reconstructed racket can reach the shuttle yet move too slowly to produce the observed return. We reconstruct rallies by constraining each swing to produce the observed flight. A calibrated impact model links the change in shuttle velocity to the motion of the strings. Since different swings can produce the same return, we use inverse dynamics to favor those with lower peak and sustained joint torques. On EgoHumans, adding the impact constraint to a torque-regularized fit reduces outgoing velocity error against multiview estimates from 10.37 m/s to 2.95 m/s. With impact enforced, torque regularization reduces racket center displacement error in a second view by 32.3% on fast forehands in additional professional rallies. Our 4D replays let viewers follow both players and the shuttle throughout a rally and examine individual strokes in slow motion.",
    "affiliations": [
     "Department of Electronic Engineering, Tsinghua University, Beijing, China",
@@ -2205,11 +2205,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Main text 8 pages with supplementary material, 32 pages in total",
+   "comments": "Main text 8 pages with supplementary material, 31 pages in total",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.46540v1",
+   "html_url": "https://arxiv.org/html/2612.46540v2",
    "abstract": "Accurate camera-space hand mesh reconstruction from egocentric monocular RGB images is important for robot learning from human demonstrations. However, depth ambiguity and unreliable keypoint observations under occlusion hinder pose recovery. To address this, we propose CharmHand, a framework that treats anatomical hand regions as unified observations for precise camera-space pose estimation without explicitly relying on hand keypoints. A region-guided Transformer integrates regional responses, visibility, and kinematic relationships to recover wrist orientation and finger articulation from visible hand evidence. For camera-space alignment, we back-project regional boundaries into support planes to estimate wrist translation and refine rotation via variable projection. By learning a monotone risk derivative conditioned on geometric observations and the regressed wrist position, we further reduce translation correction to one-dimensional convex optimization along a geometrically constrained direction. Extensive experiments demonstrate that CharmHand achieves state-of-the-art accuracy among the evaluated single-frame reconstruction methods, highlighting the effectiveness of anatomical region modeling for this task. Code will be released soon.",
    "affiliations": [],
    "author_affiliations": null,
@@ -2362,6 +2362,7 @@
     "Shu Han",
     "Baorui Peng",
     "Hu Zhu",
+    "Yanqi Bao",
     "Chao Ma",
     "Xin Jin",
     "Hao Zhao",
@@ -2376,7 +2377,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.46525v1",
+   "html_url": "https://arxiv.org/html/2612.46525v2",
    "abstract": "Driving world models typically generate video along a single ego trajectory, coupling scene evolution to the observer's viewpoint. We present OmniNWM-fast, a real-time interactive 4D driving world model that unifies action-controlled causal generation, online 4D scene reconstruction, and lightweight 3D sensor prediction. Building on OmniNWM's joint multimodal latent space and canonical Plucker ray maps, we distill a 50-step bidirectional generator into a few-step causal model with a rolling key-value cache. Staged distillation limits long-horizon drift across modalities. To sharpen RGB images while preserving metric depth and semantic alignment, we introduce geometry-protected Frechet distance calibration with frozen ConvNeXt features and asymmetric gradient projection. Each decoded frame updates a four-layer 4D Gaussian scene without per-scene optimization. Decoupling scene time from viewing pose enables continuous off-trajectory navigation and frozen-time inspection. A single-pass refiner uses past observations to fill disocclusions in real time. A joint sensor head uses a shared encoder and ego-motion-aligned history to predict 3D semantic occupancy and LiDAR returns. On nuScenes, map-free OmniNWM-fast streams RGB at 19.2 FPS with four steps and 31.5 FPS with two steps on eight H100 GPUs. It reduces long-horizon rollout FVD by 70.3% relative to HD-map-conditioned OmniDreams. Compared with OmniDreams paired with monocular depth and semantic predictors, it achieves 1.78 times the front-frustum occupancy IoU and twice the front LiDAR range recall. On a single GPU, OmniNWM-fast renders refined views at 29 Hz and predicts joint sensor outputs at 90.6 Hz. It also transfers zero-shot to unseen nuPlan camera rigs.",
    "affiliations": [
     "Eastern Institute of Technology, Ningbo",
@@ -2407,6 +2408,9 @@
     [
      0,
      5
+    ],
+    [
+     6
     ],
     [
      1
@@ -2452,11 +2456,11 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-30"
+     "at": "2026-12-31"
     },
     "institutions": {
      "source": "ror",
-     "at": "2026-12-30"
+     "at": "2026-12-31"
     }
    },
    "abs_url": "https://arxiv.org/abs/2612.46525",

@@ -3300,11 +3300,11 @@
     "Artificial Intelligence (cs.AI)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "41 pages",
+   "comments": "41 pages. Updated the project page and code repository links",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.44503v1",
+   "html_url": "https://arxiv.org/html/2612.44503v2",
    "abstract": "On-policy distillation (OPD) trains a student using dense teacher supervision via token-level advantages. We find that stronger teachers can yield worse OPD outcomes than weaker ones across domains and model families. We trace this failure in OPD to a few opposite advantage signs between the teachers. Specifically, we compare the OPD dynamics between effective and ineffective teachers and decompose their advantages into sign and magnitude during training. We find that swapping only signs between the two teachers swaps their OPD outcomes. Yet in most domains, the student still improves when we flip nearly half of the effective teacher's signs at random. By contrast, further analysis shows that the student can retain nearly all of the OPD gain when we keep only the signs at the 20% of positions with the largest advantage magnitudes from effective teachers and flip the rest. At these critical positions, the two teachers often assign opposite advantage signs to the same token. Replacing the ineffective teacher's signs with those of the effective teacher only at critical positions where they disagree closes nearly 90% of the OPD performance gap. Even simply masking these updates with opposite signs can turn a drop in student performance into a substantial gain with the same teacher. However, identifying which updates to mask remains difficult without a reference. We find that the student's own early reinforcement learning (RL) checkpoint provides a useful reference, and starting OPD from it yields further gains when we mask updates that oppose earlier RL at critical positions. Thus, what a student learns through early RL can also guide how it learns from a stronger teacher in OPD.",
    "affiliations": [
     "National Key Laboratory for Novel Software Technology, Nanjing University, China",
@@ -9140,7 +9140,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.43045v2",
    "abstract": "Food recommenders for phenylketonuria (PKU) must match personal taste while respecting strict limits on phenylalanine (PHE) and protein. We compare preference models on a PKU-adapted dish catalog and examine a per-meal portion check once the nutrient data are verified. Volunteers from a university community rated dishes from a 638-dish, ten-cuisine catalog; 3,193 ratings from 102 eligible users were analyzed. Collaborative filtering (CF), TF-IDF content-based filtering (CBF), an adaptive hybrid, and popularity and random baselines were compared with and without a cuisine filter, using a per-user 80/20 split, five-fold cross-validation and paired t-tests. Dish PHE, protein and energy were computed from ingredient weights, and a deterministic check examined whether a 30-500 g portion satisfies the per-meal PHE and protein constraints derived from a published PKU protocol. Cuisine-filtered CF and hybrid models had the highest F1@10 (13.0% and 12.8%; random 0.5%) and did not differ significantly (p=0.854); the hybrid did not significantly outperform cuisine-filtered popularity (p=0.120). Cuisine filtering improved CBF by 5.3 percentage points (p<0.001). Auditing the nutrient table revealed unit conversion errors in USDA phenylalanine values and incorrect matching of low-protein products to regular foods. After correction, 98-99% of dishes had a feasible portion for each profile, compared with 54-57% before correction. Personalized models ranked liked dishes far above chance, but the hybrid provided no significant accuracy improvement. In a PKU-adapted catalog, per-meal feasibility rarely excludes a dish; portion sizing, daily intake monitoring and nutrient data quality remain essential. This offline study does not establish clinical validity.",
    "affiliations": [],
    "author_affiliations": null,
@@ -11556,11 +11556,11 @@
    "subjects": [
     "Machine Learning (cs.LG)"
    ],
-   "comments": "33 pages, 5 figures",
+   "comments": "35 pages, 5 figures. v2 adds a controlled architecture axis (depth and width) and negative vs positive branch control on three more networks",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.42428v1",
+   "html_url": "https://arxiv.org/html/2612.42428v2",
    "abstract": "Recent work introduced Renyi sharpness, a reparameterization-invariant measure of loss-Hessian geometry, and reported that it correlates strongly with the generalization gap. That evidence comes from varying the optimizer while the activation function is held fixed. We fix the optimizer (SGD) and vary the activation function across seven functions, datasets, and architectures, and compare weight-space, input-space, and activation-level measures by their signed Kendall rank correlation with the gap. Renyi sharpness is weak and changes sign across settings (mean Kendall tau +0.07). In contrast, the input Jacobian and the negative-branch leak, the mean squared activation slope on negative pre-activations, are positively associated with the gap in every setting of our main comparison (mean tau +0.63 and +0.82). Gating only the negative branch provides causal evidence that the leak contributes to input sensitivity. Scaling down the negative branch improves clean accuracy most for high-leak activations, by up to 2.45 points, and by up to 10.85 points on a wide residual network. A leak penalty added to the training loss mainly affects clean accuracy, while the input-Jacobian penalty drives corruption robustness. Which geometry predicts generalization depends on the axis along which models vary.",
    "affiliations": [
     "West Virginia University, USA",
@@ -12940,7 +12940,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.42050v1",
+   "html_url": "https://arxiv.org/html/2612.42050v2",
    "abstract": "Passive intermodulation (PIM) is a form of self-interference that can limit the performance of modern wireless systems. Digital PIM cancellation has been studied primarily within the signal-processing community, whereas the machine-learning community has extensively investigated a closely related problem class: learning nonlinear mappings with memory from sequential data. The two conceptually close research directions have largely evolved independently, using different terminology and lacking a widely adopted open benchmark for direct comparison. This paper aims to bridge this gap. We provide an accessible introduction to PIM cancellation for readers outside the signal-processing community and establish a common framework in which classical signal-processing model structures and neural network models can be described and compared. Using a common evaluation protocol, we compare neural network models and a polynomial Wiener-Hammerstein baseline on synthetic external-PIM data. The benchmark covers two and four transceiver channels. We find that RNN based model achieves the greatest mean cancellation on all three datasets.",
    "affiliations": [
     "Applied AI Institute",
@@ -17343,11 +17343,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "15 pages, 7 figures, 12 tables",
+   "comments": "20 pages, 8 figures, 20 tables. Code: https://github.com/KohsukeIde/structure-first",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CV",
-   "html_url": "https://arxiv.org/html/2612.44466v1",
+   "html_url": "https://arxiv.org/html/2612.44466v2",
    "abstract": "Labels for 3D object detection are expensive, and self-supervised pretraining on neural radiance fields can reduce the number of labels needed. NeRF-MAE, a masked autoencoder for radiance fields, reconstructs occupancy and color with equal weight, although the two signals carry different information: occupancy describes the geometric structure of a scene, and color describes its appearance. We study how the color loss should be weighted when pretraining an encoder for detection. We vary only this weight and find that a low color weight early in pretraining yields representations that transfer better with few labels. With 10% of the Front3D labels (twelve scenes), a constant color weight of 0.1 improves average precision (AP@50) from 0.109 with equal weighting to 0.171. A structure-first schedule, which starts with occupancy only and gradually introduces color, achieves 0.149, and with 50% of the labels it matches the performance of training from scratch with 100%. The timing of color supervision also matters: with 100% of the labels, the schedule outperforms a constant weight equal to its mean. Pretraining with a randomly shuffled occupancy target performs worse than training from scratch, so the gain from pretraining depends on the spatial structure of this target. On the real-world ScanNet dataset with 100% of the labels, pretraining improves detection and semantic voxel labeling, with similar gains for equal weighting, the constant weight of 0.1 and the schedule.",
    "affiliations": [
     "National Institute of Advanced Industrial Science and Technology (AIST)",
@@ -17566,7 +17566,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.44398v1",
+   "html_url": "https://arxiv.org/html/2612.44398v2",
    "abstract": "World models promise scalable robot learning by predicting how actions change the physical world, but frontier video generators distort unfamiliar robot embodiments, lose consistency across synchronized camera views, lack action and state interfaces, and remain too slow for real-time control. We show that scaling causal next-frame prediction yields a generalist world model for simulation and emergent zero-shot robot control. We introduce Mochi 2, a 45-billion-parameter sparse mixture-of-experts model trained on video that includes egocentric and robot video and covers more than 70 human and robot embodiments. We train it with a pure next-frame objective on action-free video and synchronized robot trajectories, using structured language to specify behavior. Mochi 2 simulates supplied action trajectories or decodes robot commands directly from backbone features with a lightweight inverse-dynamics action head, without rendering pixels. We propose distribution-matching self-distillation (DMSD), a joint alignment and distillation objective that transfers privileged teacher conditioning into a few-step student for real-time inference. Mochi 2 ranks first among nine frontier video models on WorldJudge, a blind pairwise benchmark for bimanual robot manipulation. It tracks held-out YAM trajectories with 1.2 cm median end-effector error after two minutes of self-forced simulation. On MolmoSpaces, Mochi 2 is the top end-to-end robot policy at 59.6% zero-shot success, 10 points above the next learned policy and 20.6 points above the best world action model on the leaderboard. It also controls bimanual YAM and Unitree G1 robots zero-shot across more than 70 physical tasks, without target-task demonstrations or task- or embodiment-specific fine-tuning. Mochi 2 marks a zero-shot moment for robotics: scaled next-frame prediction provides a foundation for generalist robot simulation and control.",
    "affiliations": [],
    "author_affiliations": null,
@@ -21772,7 +21772,7 @@
   {
    "arxiv_id": "2612.42983",
    "announced": "2026-12-29",
-   "title": "Do Embodied In-Context Learners Infer Physics from Demonstrations?",
+   "title": "What Physics Do Embodied In-Context Learners Infer from Demonstrations?",
    "authors": [
     "Kaizhen Tan",
     "Xin Xu",
@@ -21790,7 +21790,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.42983v1",
+   "html_url": "https://arxiv.org/html/2612.42983v2",
    "abstract": "A robot policy that learns in context can use a demonstration in three ways: it can copy the action, infer the physics of the scene from the goal that the action was chosen for, or infer it from the outcome that followed. Because a successful demonstration reaches its goal, all three uses prescribe the same action when the query has the demonstrated goal. We tell them apart with interventions that change the goal or the outcome of a demonstration while keeping it physically valid. We apply them to small transformers in a task with a closed-form solution, to vision-language models with up to eight billion parameters that we fine-tune on manipulation tasks with hidden physics, and to language models that act as policies without any training on robot data. The demonstrations seen in training decide which use a policy learns. Successful demonstrations of the goal at hand teach copying, whereas successful demonstrations of other goals teach a policy to divide its reliance between goals and outcomes, in proportions that a minimum-norm analysis predicts from how strongly each enters the input. The division does not show in the success at new goals, but policies that rely on goals are misled by imperfect demonstrations and hardly learn from their own failed attempts. A small share of imperfect executions in the training contexts shifts the reliance to outcomes, which lets the policies correct themselves after a single failure on the mechanisms seen in training. Language models differ in their use when they answer at once, and all but the two smallest rely on outcomes after reasoning.",
    "affiliations": [
     "New York University",
@@ -23756,7 +23756,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.IR",
-   "html_url": "https://arxiv.org/html/2612.42339v1",
+   "html_url": "https://arxiv.org/html/2612.42339v2",
    "abstract": "Generative recommenders replace flat million-scale item embedding tables with compact L-token Semantic IDs (SIDs) from residual quantization of pretrained content embeddings. Existing offline evaluations share a structural flaw: the SID tokenizer is fit on the full multi-year item catalog before leave-last-one-out splitting, leaking future item distributions and hiding longitudinal codebook drift. We introduce DriftSID-Bench, an open-source, strictly causal 12-window benchmark of 396,166 chronological interactions across 22,993 users and 12,259 items in three permissively licensed domains (fashion, media, knowledge), where 57.3% of items arrive after the $T_4$ tokenizer freeze, yielding 83,304 Day-0 cold-start events. Evaluating four tokenizers and six sequential recommenders across three seeds yields four findings. First, scale-aware orthogonal projection (SRQ-VAE) reduces inter-level residual coupling $|\\cos(e_l, r_{l+1})|$ by 1.9× to 6.7× vs. Euclidean RQ-VAE and achieves the lowest out-of-distribution collision rate in all domains. Second, continuous dense retrieval (Dense-SASRec) beats discrete SID models on zero-shot Day-0 cold recall by 1.9× to 6.7× as leaf collisions bury cold items behind warm incumbents, whereas discrete prefix-decoded SIDs sharpen Head-Repeat memorization by up to 2.1× in compact parameter footprints. Third, parallel Multi-Token Prediction with joint listwise ranking loss (MTP-Rank) cuts single-query GPU P99 decode latency by 1.3× to 2.3× over 3-step Trie Beam Search while leading discrete SID models on Day-0 cold recall. Fourth, refitting a codebook at $T_8$ mutates over 99% of historical tuples and collapses frozen-recommender accuracy by 34% to 92%, whereas retraining recommender weights over a frozen SRQ-VAE codebook recovers up to 97% of a full joint re-index.",
    "affiliations": [],
    "author_affiliations": null,
