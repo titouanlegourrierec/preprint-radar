@@ -4413,7 +4413,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.44374v1",
+   "html_url": "https://arxiv.org/html/2612.44374v2",
    "abstract": "Identifying traffic hazards requires understanding which scene entities matter to the ego vehicle, how each affects driving safety, on which side, and how urgently. Existing traffic scene graphs either enumerate numerous triplets that obscure safety-critical hazards, or reduce relations to generic spatial positions and scalar distance weights. HATS highlights ego-centric, hazard-aware relations, yet operates on a single image and leaves motion cues unobserved. We propose T-HATS, incorporating preceding clip frames to construct explicit, traffic-specific relational representations for interpretable hazard identification and prioritization. It encodes each reference entity with heterogeneous descriptors, fusing them across time via reference-anchored attention to decode severity level and, for relevant entities, effect mechanism and relative side. We augment 1500 Cityscapes sequences with 37528 entity-level severity annotations (19320 relevant entities with additional relational attributes) via an interactive web portal combining adaptive suggestions and mask-based verification. T-HATS matches HATS on relevance classification while substantially improving fine-grained reasoning. It raises prominence F1 from 84.1% to 91.6%, hazard-prioritization MRR@1 from 90.1% to 97.1%, relevant-entity scene-graph detection R@50 from 39.7% to 65.3% (62.3% mR@50), and relation-prediction R@1 by 9.7–15.7 points across mechanism, side, and severity. Ablations confirm the contribution of each component and show that wider temporal span outweighs higher frame density. Additionally, a lightweight risk head on frozen outputs remains competitive on drive-disjoint Honda-571 (AUC 0.908) and leads on syn-1043 (AUC 0.988). These findings demonstrate that reference-anchored temporal context enables interpretable, transferable hazard reasoning and risk assessment. Code and annotations will be released upon acceptance.",
    "affiliations": [
     "Australian Center for Robotics (ACFR), The University of Sydney, NSW, Australia"
@@ -4928,7 +4928,7 @@
   {
    "arxiv_id": "2612.44289",
    "announced": "2026-12-29",
-   "title": "Efficient Gaussian Image Initialization with Optimal Transport",
+   "title": "OTSR: Efficient Gaussian Image Initialization and Upscaling with Optimal Transport and Signed Distance Field",
    "authors": [
     "Hao Wang",
     "Ashish Bastola",
@@ -4950,7 +4950,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.44289v1",
+   "html_url": "https://arxiv.org/html/2612.44289v2",
    "abstract": "Anime post-production demands faithful preservation of fine line art and clean color boundaries. Gaussian image representations offer a continuous model of such content, yet efficient Gaussian image fitting requires allocating a limited primitive budget across smooth regions and fine contours. Importance sampling adapts this allocation to image content, but leaves the local arrangement of primitives unconstrained, allowing clusters and gaps to persist. We present an optimal transport (OT)-based initialization that jointly determines Gaussian positions and shapes through a single geometric map. A regular grid is transported towards an image importance density: its vertices define Gaussian centers, while the local deformation determines their scales and orientations. The map is computed using entropic OT on a coarse grid, without external training data or pretrained networks. We evaluate reconstruction quality and fitting efficiency on anime, illustration, and photographic benchmarks, together with controlled comparisons of initial layouts. Our results demonstrate that an established Gaussian rendering pipeline can still match the state-of-the-art reconstruction quality through improved initialization strategies.",
    "affiliations": [
     "School of Computing and Augmented Intelligence, Arizona State University, Tempe, AZ, USA",
@@ -8063,11 +8063,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Project page: https://grumpysloths.github.io/LumiOmini/ ; Code: https://github.com/GrumpySloths/LumiOmini ; Weights: https://huggingface.co/jiuhao/LumiOmini",
+   "comments": "11 pages, 10 figures. Updated Figures 3 and 5 and dataset statistics (Lumi-64K). Project page: https://grumpysloths.github.io/LumiOmini/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.43471v1",
+   "html_url": "https://arxiv.org/html/2612.43471v2",
    "abstract": "Interactive lighting design requires direct and precise control over the spatial placement and photometric properties of light sources. However, existing image editing methods struggle to translate user-specified lighting adjustments into spatially coherent and consistent changes in scene appearance. We present LumiOmini, a unified framework for spatially grounded, interactive lighting editing from a single indoor image. At its core, LumiOmini employs Multi-Plane Light Irradiance (MPLI), a physically motivated representation that translates light position, color, and intensity into spatially structured illumination fields, providing a unified interface for continuous and compositional lighting control. To establish the correspondence between MPLI and illuminated scene appearance, we jointly train light-conditioned image generation and editing within a shared generative model. We further introduce MPLI-Aware Continuous Control Training, which incorporates consecutive lighting states, MPLI-guided noise initialization, and fixture-region supervision to improve control responsiveness and preserve fixture appearance across successive edits. To support learning and evaluation, we construct Lumi-47K, an indoor relighting dataset comprising paired lighting edits and continuous lighting trajectories, and introduce the Indoor Lighting Control Benchmark (ILCBench), covering both single-image editing and continuous control. Extensive experiments on ILCBench demonstrate the effectiveness of LumiOmini in spatially grounded lighting manipulation, achieving accurate control over light position, color, and intensity while maintaining visual fidelity and consistency across successive lighting adjustments.",
    "affiliations": [
     "Sun Yat-sen University, Guangzhou, China"
@@ -8305,7 +8305,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.43412v1",
+   "html_url": "https://arxiv.org/html/2612.43412v2",
    "abstract": "Feed-forward 4D reconstruction models infer scene geometry and motion from video in a single pass, yet evaluating trajectory fields densely across pixels and timestamps remains computationally expensive. We present SCLR, a training-free, plug-and-play framework for Structure-Constrained Low-Rank Temporal Reconstruction in frozen feed-forward 4D models. SCLR first applies Query Support Aware Exact Computation (QSE) to evaluate the trajectory decoder only at queried pixels while preserving the dense output layout. It then uses Chebyshev Temporal Rank Reduction (CTR) to compute exact projected coefficients at sparse anchors using DTSH's channel-wise linearity, and reconstructs intermediate timestamps with piecewise-linear interpolation. Finally, Geometry Preserving SE(3) Temporal Reconstruction (GSR) interpolates anchor poses on SE(3) and maps them back to 3D point trajectories. Experiments across multiple datasets show that SCLR reduces inference time and memory while maintaining reconstruction quality; SE(3) temporal-anchor reconstruction also transfers to other feed-forward 4D models.",
    "affiliations": [
     "University of Science and Technology of China, Hefei, China"
@@ -10819,11 +10819,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "15 pages, 5 figures, 7 tables. Preprint under review",
+   "comments": "15 pages, 5 figures, 7 tables. Under review at ACIIDS 2027",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.43178v1",
+   "html_url": "https://arxiv.org/html/2612.43178v2",
    "abstract": "Ground penetrating radar (GPR) B-scans represent computational images of subsurface electromagnetic wavefields where buried utilities manifest as hyperbolic diffraction patterns. Developing learning-based interpretation for urban excavation safety requires open benchmarks combining instance-level annotations with verified physical geometry across variable moisture regimes. We introduce GPR-Urban-VN, a physics-validated dual-frequency benchmark spanning 10,000 independent urban pavement scenarios (5,000 at 400 MHz and 5,000 at 700 MHz, unpaired) with 19,000 targets across seven classes. The dataset is structured in three tiers (scene metadata, float32 wavefield tensors, and 640×640 images) with 17,758 visible targets whose bounding boxes are analytically formulated and validated against FDTD background-subtraction scattered wavefields at a median pulse IoU of 0.76 (0.82 on cylindrical pipes). We establish a dual-task protocol evaluated on a leak-free geometry-disjoint split. For detection (Task 1), modern detectors achieve $mAP_{50}$ up to 0.893, revealing an asymmetric cross-frequency performance drop of 0.31–0.44 $mAP_{50}$. For depth estimation (Task 2), a visual regressor achieves a mean absolute error of 2.26 cm (versus 4.80 cm for analytical baselines), reducing error by 64.2% in saturated subgrades (2.45 cm vs. 6.85 cm). While zero-shot sim-to-real transfer fails, joint training with scarce field labels (8–20 radargrams) yields a +0.29 $mAP_{50}$ gain over COCO pretraining, with genuine feature learning confirmed by a label-shuffled control ($p < 10^{-4}$). Splits, code, and preview data are publicly accessible.",
    "affiliations": [
     "High School for the Gifted, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam",
@@ -16854,11 +16854,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Accepted at ICLR 2027. 19 pages, 9 figures, 6 tables. Project Page: https://fomo-4d.github.io/",
+   "comments": "This paper has been withdrawn by the authors because it was submitted prematurely prior to completing institutional patent and intellectual property (IP) review and obtaining final release approval from all co-authors and affiliated institutions",
    "journal_ref": null,
-   "venue": "ICLR 2027",
+   "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.42019v1",
+   "html_url": null,
    "abstract": "We present FoMo, a generative model for 4D motion tracking of a known mesh from monocular video. We formulate the problem as generative 4D morphing natively in 4D vertex trajectory space with flow matching, with FoMo most notably resolving the resulting noise-to-vertex transport ambiguity through a dual-geometry architecture. FoMo significantly outperforms prior methods on mesh tracking and, when applied to skeletal tracking, also surpasses specialized skeletal trackers. It further generalizes to in-the-wild and synthetic videos, enabling tracking of reconstructed real-world meshes, cross-identity motion capture, and the use of video generation models as 4D motion generators.",
    "affiliations": [
     "HKUST",
@@ -16901,6 +16901,7 @@
     "013q1eq08"
    ],
    "extractor": 24,
+   "withdrawn": true,
    "provenance": {
     "affiliations": {
      "source": "html",
@@ -19381,7 +19382,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.41529v2",
+   "html_url": null,
    "abstract": "Portrait captions often describe an action yet leave body position unclear. We introduce MeshPrior, a method that uses body geometry during training while keeping generation text-only. We fit a 3D mesh to each training photograph and render it in place of the person, preserving the surrounding scene. The model learns to reconstruct the photograph from this guide and its caption. We also compare upper-body joint locations in the decoded prediction with targets projected from the mesh. At inference, the generator needs only a text prompt. In a paired study of 64 Ming Image 0.2 cases, MeshPrior earned 68.8% of preference credit for photographic realism against the base model. Across 200 matched portrait prompts, MeshPrior scored higher on average than plain fine-tuning on five automated preference measures for both Ming Image 0.2 and FLUX.3. The guide accounted for most of the observed gain in image quality on Ming Image 0.2, whereas quality changed little on FLUX.3.",
    "affiliations": [
     "Woven Solutions"
@@ -22920,7 +22921,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.RO",
-   "html_url": "https://arxiv.org/html/2612.41875v1",
+   "html_url": "https://arxiv.org/html/2612.41875v2",
    "abstract": "Long-horizon robotic manipulation requires coordinating sequential interactions across diverse objects, evolving physical states, and multiple work areas, yet existing benchmarks rarely unify scalable, reproducible simulation with real-world egocentric human demonstrations. Leveraging JD Cloud's real-world scenarios and resources, we introduce JoyBench, a simulation benchmark paired with a large-scale egocentric dataset for long-horizon household manipulation. JoyBench defines 20 multistage tasks spanning fixed-base, single-room mobile, and cross-room mobile manipulation. To support scalable data generation and standardized benchmarking, we build FastSim, a unified multi-backend simulation platform backed by over 100 modeled household scenes and 4,000 annotated assets; FastSim automates layout generation, robot demonstration synthesis, and physics-based evaluation that jointly scores whole-task success, subgoal dependencies, and execution quality. Alongside simulation, JoyBench provides over 1,000 hours of annotated human egocentric demonstrations across 135 household task types, aligned with the benchmark through all 11 shared atomic actions. Evaluating π0.5 and GR00T-N1.7 policies alongside a closed-loop GPT-6-Astra agent reveals substantial headroom: the strongest baseline (π0.5) reaches only 15.1% overall success rate, the agentic model excels at simple pick-and-place but struggles with precision-critical manipulation, and no method completes any mobile manipulation task. By bridging reproducible simulation with action-aligned human demonstrations, JoyBench establishes a foundation for studying egocentric-to-robot transfer in complex long-horizon manipulation.",
    "affiliations": [
     "JoyBench Team"

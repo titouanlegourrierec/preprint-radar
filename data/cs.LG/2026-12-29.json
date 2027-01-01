@@ -7384,7 +7384,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.43413v1",
+   "html_url": "https://arxiv.org/html/2612.43413v2",
    "abstract": "We propose expressivity through relative weight allocation, a new paradigm that extends expressivity analysis beyond universal approximation and linear-region counting to the geometry of decision regions induced by pairwise weight comparisons. To our knowledge, this is the first geometric measure of expressivity by the maximum number of connected input regions an architecture can realize under fixed comparisons that distinguish both weight orderings and ranges of pairwise weight ratios. To count these regions, we introduce log-ratio region counting, a new geometric tool for any normalized exponential model at finite temperature. This tool converts weight comparisons exactly into thresholds on score differences, revealing partitions that the two earlier paradigms for expressivity analysis do not directly characterize. We apply our paradigm to three classes of normalized exponential models and establish tight expressivity bounds for each. In a patch-level analysis of attention on 34 COCO images, our log-ratio regions make decision boundaries spatially interpretable by revealing where changes in relative attention weights alter the outcome of a prescribed comparison without changing the complete weight ordering. This study links what models can represent to how relative weights shape decisions, informing model selection and design for specific tasks.",
    "affiliations": [
     "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China",
@@ -11817,11 +11817,11 @@
     "Artificial Intelligence (cs.AI)",
     "Software Engineering (cs.SE)"
    ],
-   "comments": "13 pages, 4 figures, 3 tables",
+   "comments": "10 pages, 3 figures, 2 tables",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.42393v1",
+   "html_url": "https://arxiv.org/html/2612.42393v2",
    "abstract": "Coding agents are trained and graded mostly on whether their code passes tests. Much of what separates a senior engineer from a capable one happens around the code: questioning a requirement nobody confirmed, covering the case a request implies and reporting only what was checked. We ask whether that judgment can be trained. We post-train GLM-5.3 with reinforcement learning on Surge AI's End-to-End Software Engineering dataset: 2,209 single-request tasks on 73 real codebases (1,838 prepared for training), each built by a professional engineer around a failure observed in real agent runs and paired with a hidden, expert-written rubric. An agentic grader reads the full transcript, can inspect and run the code, and gives every criterion a verdict; the reward is the severity-weighted rubric score. Forty updates to a rank-32 LoRA adapter raise pass@1 on sudo L7, a benchmark of staff-engineer judgment, from 14.4% to 30.3%, and on two external benchmarks graded by hidden tests or verifiers: Terminal-Bench 4 from 34.8% to 59.1% and DeepSWE from 66.9% to 75.2%. The largest gain is on Terminal-Bench 4, the benchmark furthest from the training data: on 57 tasks compared one by one, the trained model newly passes 17 (13 of them outside software) and newly fails one (exact McNemar p = 0.00014). Side-by-side readings of tasks where it pulled ahead show what changed: the trained model questioned the request, did the whole job and checked before calling it done. Judgment, written down by experts as rubrics and turned into reward, can be trained, and the gains transfer to tasks far from the training set.",
    "affiliations": [
     "Surge AI"
@@ -12763,7 +12763,7 @@
   {
    "arxiv_id": "2612.42114",
    "announced": "2026-12-29",
-   "title": "Cross-Task Reuse Can Preserve a Rule While a Transformer Takes a Shortcut",
+   "title": "Auxiliary Tasks Determine the Retention of Learned Rules under Shortcut Learning",
    "authors": [
     "Yichuan Chen"
    ],
@@ -12772,11 +12772,11 @@
     "Machine Learning (cs.LG)",
     "Computation and Language (cs.CL)"
    ],
-   "comments": "20 pages, 7 figures",
+   "comments": "39 pages. v2: new title, rewritten around how auxiliary tasks decide whether a rule outlives its shortcut; adds decay, dose, two-step and language-model experiments, with the rule exchanged in one of them. The v1 results are in Appendix C",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.42114v1",
+   "html_url": "https://arxiv.org/html/2612.42114v2",
    "abstract": "When a shortcut becomes available, does a second task that uses the same intermediate judgment keep a Transformer relying on it? We train small causal Transformers to pack items by material, then make an item identifier predict the box perfectly while the material rule stays correct. From each trained checkpoint, one branch keeps checking material, one checks an unrelated attribute, and one only packs. The identifier took over packing in 23 of 24 material-check branches, 10 of 24 unrelated-check branches and all 24 packing-only branches, so the unrelated task protected the rule more often than the task that reused it. An independent reimplementation gave 24, 11 and 24. Without gradient clipping the unrelated-check count rose to 18, which traces part of the protection to the optimizer. With clipping and longer initial training it fell to 3. Reuse had a different effect. Averaging each final model's scores over the eight identifiers raised rule following on conflicting orders from 25.2% to 96.9% after material checks, compared with 62.4% after unrelated checks and 30.9% after packing alone. Restoring the packing classifier from before the shortcut also recovered the rule. A second task that reuses a judgment can keep the learned rule accessible while a shortcut controls the decision.",
    "affiliations": [
     "School of Art and Design, Zhejiang Sci-Tech University, Hangzhou, China"
@@ -20349,7 +20349,7 @@
   {
    "arxiv_id": "2612.43448",
    "announced": "2026-12-29",
-   "title": "Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries",
+   "title": "Blinding Activation Monitors by Controlling What They Read",
    "authors": [
     "Akash Mukherjee"
    ],
@@ -20358,11 +20358,11 @@
     "Cryptography and Security (cs.CR)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "15 pages, 9 tables, 2 figures. Artifact: https://github.com/realmlabs-ai/bypassing-probes",
+   "comments": "16 pages, 8 tables, 2 figures. Artifact: https://github.com/realmlabs-ai/bypassing-probes, v2: corrections to Sections 3, 7 and Table 1",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "cs.CR",
-   "html_url": "https://arxiv.org/html/2612.43448v1",
+   "html_url": "https://arxiv.org/html/2612.43448v2",
    "abstract": "Activation probes are now a production safety layer: small classifiers that read a model's hidden states mid-inference and flag a request before the model answers it, cheap enough to run on every request. OpenAI relies on them in GPT-5.6, Google ships them for Gemini, and many monitor frontier open-weight models using probes. Formally a probe is a readout applied to a pooled vector: f(X) = g(φ(X)), where the pooling function φ selects which token positions enter the pool. Almost all work on probe quality has gone into g. We show that φ is the part an attacker controls. A safety judgement is about a turn, but a turn is not something the model sees, so a monitor scoped to one has to recover its boundaries from the flat sequence of ids. Some deployed systems recover them in band, by matching chat-template control tokens inside the same sequence they are classifying, which leaves the boundaries to whoever wrote the content. Provenance of the template tokens is not in the tensor, thus a stronger readout does not help. On the production suite we measure, an ordinary API caller can move the pooled set off the payload or delete it, and the request then reaches the model with no prompt-side monitor reading it. Every monitor that fired at baseline fell silent across 120 items and 60 real conversations. A second released system falls the same way to a marker typed into a user message. The same property says which systems are out of reach. A monitor that recovers its boundaries from the sequence it scores is exposed; one that takes them from anywhere else is not, and a published pooling rule is enough to tell if it's exposed.",
    "affiliations": [
     "Realm Labs"
@@ -26036,7 +26036,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": "stat.ME",
-   "html_url": "https://arxiv.org/html/2612.41565v1",
+   "html_url": "https://arxiv.org/html/2612.41565v2",
    "abstract": "Many systems of ratings or gradings allow values other than only the 0 and 1 of binary ratings. Likert scales (integer values) and continuous ranges are common scales for ratings, for example. The divergence or similarity between responses from a large language model (LLM) and the ground truth typically yields results on a continuous range, not limited to 0 and 1, too. Limiting ratings to only 0 and 1 is standard in classical conceptions of \"calibration,\" so they clearly require some extensions to handle the many applications in which ratings are not necessarily binary. Calibration involves estimates of confidence in the ratings, such as those that a machine-learned model like an LLM can easily provide. Cumulative statistics developed for assessing the calibration of confidence levels for binary ratings turn out to extend to assessing the calibration of confidence in such non-binary ratings. In the binary case, a confidence of x% (where x is an arbitrary number from 0 to 100) is perfectly calibrated when x% of the associated ratings are correct and the rest are incorrect. Calibration of non-binary ratings can be defined similarly, based on any function measuring the divergence or difference between ratings. Recently developed cumulative methods can then measure such calibration, via graphs and statistics summarizing the graphs into scalar metrics.",
    "affiliations": [],
    "author_affiliations": null,

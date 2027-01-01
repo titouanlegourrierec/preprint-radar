@@ -456,7 +456,7 @@
   {
    "arxiv_id": "2612.49018",
    "announced": "2026-12-31",
-   "title": "StreamSearch:What to Search and When to Answer in Streaming Video",
+   "title": "StreamSearch: What to Search and When to Answer in Streaming Video",
    "authors": [
     "Fang Liu",
     "Huankang Guan",
@@ -465,9 +465,9 @@
     "Yang Bo",
     "Dunyuan Xu",
     "Xintong Guo",
-    "Shuhan LI",
+    "Shuhan Li",
     "Zhenqi He",
-    "Yuhao LIU",
+    "Yuhao Liu",
     "Jinpeng Chen",
     "Gerhard Hancke",
     "Rui Liu",
@@ -481,7 +481,7 @@
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": null,
+   "html_url": "https://arxiv.org/html/2612.49018v2",
    "abstract": "From mobile camera assistance to wearable companions, users interacting over live audiovisual streams often ask about in-stream entities while seeking open-world facts absent from the video itself. Because the visual or spoken cue identifying the target may lie in past history, appear at query time, or emerge only in future frames, an assistant must jointly decide what to search and when to answer. Yet existing streaming systems and benchmarks assume answers are contained in the video, while video search benchmarks operate offline on complete videos without online timing constraints. We present StreamSearch, spanning 821 open-ended questions across Backward, Instant, and Future regimes over 495 videos, built via a four-stage QA generation and tool-replay verification pipeline and evaluated in a causal stream-inspection and web-search environment under strict response windows. Across 12 general-purpose and streaming-specialized MLLMs (21 Direct Answer and Zero-shot Agentic runs), enabling tools and their instructions improves models by 15.56 Overall points on average across nine paired comparisons, yet the strongest system reaches only 60.63/100, exposing family-asymmetric gains under tool-enabled prompting and a persistent decoupling between online response timing and grounded multi-step retrieval. Code and data will be released at https://fawnliu.github.io/project/streamsearch.",
    "affiliations": [],
    "author_affiliations": null,
@@ -837,11 +837,11 @@
     "Computer Vision and Pattern Recognition (cs.CV)",
     "Machine Learning (cs.LG)"
    ],
-   "comments": "38 pages, 4 figures, 8 tables. Version submitted to Building and Environment before peer review; the paper has been accepted and the accepted manuscript will follow as version 2",
+   "comments": "55 pages, 5 figures, 19 tables. Accepted manuscript, Building and Environment",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.48949v1",
+   "html_url": "https://arxiv.org/html/2612.48949v2",
    "abstract": "Maintaining national housing stocks at scale is constrained by the cost of in-person Energy Performance Certificate (EPC) inspections. Image-based methods cannot replace formal EPC assessment, since attributes such as insulation and building services are not visible from the exterior. However, the visible component of energy efficiency provides a strong signal for automated pre-inspection. This paper presents HOVE, a multi-modal framework that predicts EPC-aligned efficiency ratings from street-view imagery by fusing supervised visual features with semantic attributes extracted by a vision-language model (VLM). HOVE introduces observability-aware gating, which weights each attribute by its facade visibility, and hierarchical dual-head classification with a Kullback-Leibler consistency loss. On the dataset of 3,912 UK buildings, HOVE outperforms supervised visual-only baselines by up to 3.1 percentage points and exceeds zero-shot and LoRA-tuned VLM baselines by larger margins, supporting scalable automated retrofit prioritisation as a complement to formal EPC inspection.",
    "affiliations": [
     "School of Engineering, Stanford University, Y2E2 Building, 473 Via Ortega, Stanford, 94305, California, United States"
@@ -2258,11 +2258,11 @@
    "subjects": [
     "Computer Vision and Pattern Recognition (cs.CV)"
    ],
-   "comments": "Project page: https://thyuu215.github.io/CamDoctor/",
+   "comments": "37 pages, 18 figures, including supplementary material. Minor formatting improvements in v2. Project page: https://thyuu215.github.io/CamDoctor/",
    "journal_ref": null,
    "venue": null,
    "cross_list_from": null,
-   "html_url": "https://arxiv.org/html/2612.48447v1",
+   "html_url": "https://arxiv.org/html/2612.48447v2",
    "abstract": "Camera-controlled video generation enables viewpoint control through prescribed camera trajectories, yet existing models remain susceptible to three typical failure modes: camera under-following (UF), background geometry drift (BG), and subject collapse (SC). Despite advances in camera-controlled video generation, video evaluation and video refinement, systematic diagnosis and targeted correction of these failures remain underexplored. To address this gap, we introduce CamDoctor, a training-free, plug-and-play framework that unifies failure diagnosis and targeted correction in a closed loop. For cross-generator evaluation, we introduce CamFailBench, a structured benchmark comprising 960 prompt-trajectory pairs formed by crossing 120 prompts balanced across five scene categories with eight camera-trajectory settings. CamDoctor first performs shared subject and background analysis on generated videos to diagnose failures. These diagnoses and the shared analysis further guide camera-response refinement, background repair, and subject restoration to produce candidate videos. These candidates are then re-diagnosed and accepted only when they resolve the target failures and pass all safeguards. Across seven camera-controlled generators, CamDoctor achieves a macro-averaged complete correction rate of 83.45% on initially flagged videos. Controlled validation and human annotations support diagnostic reliability, while human evaluation indicates that correction clearly improves visual quality.",
    "affiliations": [
     "Chongqing University"

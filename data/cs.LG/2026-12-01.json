@@ -249,14 +249,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.41870v2",
    "abstract": "Linear probes on frozen language model activations cheaply monitor safety, truthfulness, and prompt injection, yet require retraining across model upgrades. Can read-only probes transfer across models from unlabeled text? Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 pairs), probes mapped via 600-sentence Orthogonal Procrustes rotations retain 94%-99.5% matched native above-chance AUROC on core input-property tasks, beat full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC, and fold into one dot product with negligible memory (16 KB/head). Transfer degrades on behavioral sycophancy (reflecting label disagreement and direction loss), long-context injections, and adaptive evasion. Across four core tasks (hh-rlhf, XSTest, TruthfulQA, MATH-500), two findings stand out. First, zero-hyperparameter mean-shift probes transfer best, matching or beating source-tuned logistic regression. Second, better anchor fit does not aid transfer: whitened, Ridge, Kernel Ridge, and neural maps fit anchors better up to 20,000 sentences yet trail Procrustes because anisotropic shrinkage distorts target directions 3x-7x and lowers mean test SNR. Balanced four-domain anchors lift deepset OOD transfer (+0.10), unlabeled in-domain anchors further raise four-task transfer (+0.02), and multi-source averaging closes 38%-46% of non-ceiling gaps without target labels.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Boğaziçi University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Boğaziçi University"
+   ],
+   "institution_ids": [
+    "03z9tma90"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41870",
@@ -286,14 +303,57 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.41862v1",
    "abstract": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to train the sampler, since it is the sampler's performance at test time that we ultimately care about. Therefore, we view the trainer merely as a mechanism to get an approximation of the sampler's true gradient. We propose Sampler Replay, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient. Across tasks and model scales, we show that Sampler Replay stabilizes training under severe train-inference mismatch induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines. Furthermore, we show that Sampler Replay is a generalization of techniques that have been widely used in the literature to address TIM but that, so far, have been treated independently. Notably, we mathematically prove that Score Centering is a special case of Sampler Replay, where only the logits are replayed.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Mila - Quebec Artificial Intelligence Institute",
+    "Canadian Institute for Advanced Research",
+    "Polytechnique Montréal",
+    "Université de Montréal"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0,
+     3
+    ]
+   ],
+   "institutions": [
+    "Mila - Quebec Artificial Intelligence Institute",
+    "Canadian Institute for Advanced Research",
+    "Polytechnique Montréal",
+    "Université de Montréal"
+   ],
+   "institution_ids": [
+    "05c22rx21",
+    "01sdtdd95",
+    "05f8d4e86",
+    "0161xgx34"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41862",
@@ -398,17 +458,62 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the difficulty of prediction. Progressive inference, where representations are incrementally computed and refined as needed, can address this challenge. This has traditionally been achieved through early-exiting methods that operate along the depth dimension of the network. Elastic networks that operate along the width dimension can select a different computational budget per input, but the resulting outputs cannot be progressively refined. We identify the missing property as prefix invariance: the intermediate representations of smaller submodels are prefixes of larger ones. To this end, we propose Prefix-LM: an architectural design that achieves prefix invariance by enforcing block-triangular maps, enabling KV cache sharing and full reuse of intermediate computations. We apply Prefix-LM at the 1B scale, demonstrating practical speedups and establishing prefix invariance as a useful foundation for adaptive computation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Politecnico di Torino",
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "University of Wisconsin–Madison",
+    "Amazon"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Politecnico di Torino",
+    "Mohamed bin Zayed University of Artificial Intelligence",
+    "University of Wisconsin–Madison",
+    "Amazon"
+   ],
+   "institution_ids": [
+    "00bgk9508",
+    "0258gkt32",
+    "01y2jtd41",
+    "04mv4n011"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41819",
@@ -1154,7 +1259,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41627",
@@ -1185,7 +1290,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41588",
@@ -1616,7 +1721,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41457",
@@ -1644,14 +1749,57 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.41425v2",
    "abstract": "Interactive inspection of two-dimensional (2D) quantum materials requires visual characterization and reasoning over successive requests. The existing OpenQlaw workflow uses a general-purpose agent to coordinate a separate material-analysis expert, requiring two model deployments. In this work, we introduce OpenQlaw-v2, a unified agentic artificial intelligence (AI) assistant that extends a physics-aware multimodal model from a material-analysis expert to the central reasoning agent. We adapt its language component using tool-use conversations generated from executable inspection tasks. The same checkpoint operates in two modes. Task reasoning is performed with the adapter enabled, while image analysis uses the original model with the adapter disabled. Image-specific records retain observations and calibration across requests, supporting deterministic counting, ranking, calibrated bounding-box measurement and visual annotation. We compare OpenQlaw-v2 with the original two-model workflow and an unadapted domain expert. The results show that adaptation improves tool coordination while preserving the original characterization outputs. The unified approach reduces serving requirements and supports multi-turn inspection, although the separate orchestrator completes full workflows more reliably. These findings demonstrate the potential of adapting a domain expert into an inspection agent for material selection and fabrication planning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Arkansas at Fayetteville",
+    "U.S. National Science Foundation",
+    "University of Utah",
+    "Montana State University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Arkansas at Fayetteville",
+    "U.S. National Science Foundation",
+    "University of Utah",
+    "Montana State University"
+   ],
+   "institution_ids": [
+    "05jbt9m15",
+    "021nxhr62",
+    "03r0ha626",
+    "02w0trx84"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41425",
@@ -1747,7 +1895,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41360",
@@ -2102,14 +2250,39 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.41224v1",
    "abstract": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously learned. The computational cost of continual adaptation has motivated the widespread adoption of parameter-efficient training methods such as low-rank adaptation (LoRA). However, sequentially updating a shared LoRA adapter can lead to interference between tasks and catastrophic forgetting, while maintaining task-specific adapters complicates the integration of acquired knowledge into a unified model. This raises a natural question: can parameter-efficient training be achieved by directly updating a small subset of the model's existing weights, without relying on low-rank parameterization? Surprisingly, we find that this is indeed possible. We introduce LiT, a simple yet effective training method that directly optimizes a uniformly random subset of model weight coordinates without imposing low-rank constraints. Under matched trainable parameter budgets, LiT outperforms LoRA in both continual learning and reinforcement learning settings. On TRACE, LiT outperforms LoRA by up to 18.95 points in sequential learning, while reducing performance degradation relative to single-task training by up to 58.2% when merging independently trained updates. Across both settings, LiT also incurs substantially less degradation to general capabilities and safety alignment. In reinforcement learning, LiT outperforms both LoRA and full fine-tuning across all six evaluated settings. These results demonstrate that LiT provides a more effective alternative to LoRA for the efficient training of continual learning.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanyang Technological University",
+    "Fudan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    null,
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Nanyang Technological University",
+    "Fudan University"
+   ],
+   "institution_ids": [
+    "02e7b5302",
+    "013q1eq08"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41224",
@@ -2764,17 +2937,28 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Partial minimization of a quadratic form (PMQ), which minimizes a quadratic form over a subset of variables while the other variables are fixed, underlies second-order pruning methods such as Optimal Brain Surgeon, where the loss increase caused by removing weights is compensated by adjusting the remaining weights. We extend this use of PMQ to the task of compensating for the performance degradation of neural networks deployed on noisy hardware. We treat Noise as Pruning (NaP): noise parameters play the role of pruned weights as constrained variables. In the proposed framework, we express the full solution set as a pseudo-inverse solution plus a null vector of the coefficient block for the adjustable variables, which requires no damping even when the block is singular. We distinguish three noise-compensation problems: weight NaP, where the PMQ is formulated in the weight space with the quadratic form coefficients carrying information of the training; decomposed-weight NaP, where the quadratic form is transformed from the weight space to the space of device parameters and noise parameters; and noise-extended NaP, where the domain of the quadratic form is extended from the space of learning variables to the space augmented by noise parameters. Experiments on an optical neural network and quantum neural networks demonstrate that all three types of NaP improve noise tolerance, as measured by test accuracy. NaP offers a way of repurposing network pruning techniques for noise compensation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Mitsubishi Electric"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Mitsubishi Electric"
+   ],
+   "institution_ids": [
+    "033y26782"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40982",
@@ -2992,14 +3176,55 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.40952v1",
    "abstract": "Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We identify low-progress continuation, where compact agents continue searching or invoking tools without meaningfully updating their answer state. We present Δ-OPD, a progress-aware distillation method that conditions teacher supervision on the student's realized progress. We quantify progress through the magnitude of the step-wise change in answer readiness, which measures the student's support for the reference answer at its current state. Δ-OPD retains reverse KL for progressing interactions and applies forward KL to low-progress interactions to strengthen supervision on teacher-supported alternatives. For verified-success trajectories, it masks low-progress continuation losses when readiness exceeds the trajectory-specific successful-answer reference. The method operates entirely on student-generated trajectories, requires no additional rollouts, and introduces no inference-time overhead. Experiments on OmniGAIA, VideoDR, and VisualSimpleQA show improved average accuracy for both Qwen3.5-4B and Qwen3.5-2B students. On OmniGAIA, Δ-OPD improves Qwen3.5-4B accuracy from 40.8% under standard OPD to 45.4%, while reducing the budget-exhaustion rate from 15.3% to 9.8%, a relative reduction of 35.9%. Ablation studies show that selecting where to apply forward KL matters beyond its overall frequency, while readiness-based masking provides further gains. Code is provided in the supplementary material.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Alibaba Group"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Alibaba Group"
+   ],
+   "institution_ids": [
+    "00k642b80"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40952",
@@ -3145,7 +3370,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40944",
@@ -3337,7 +3562,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40895",
@@ -3871,17 +4096,28 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Evaluations of language models at a confidence threshold t score a correct answer 1, an abstention 0 and a wrong answer -t/(1-t). The shortfall from a perfect score is the risk of realizable learning with Chow's reject option, which interpolates between PAC learning at t=0 and reliable learning without errors at t=1. For nontrivial classes, the minimax rates at these two ends are set by the VC dimension and the star number, respectively. We determine how the rate depends on 1/(1-t) in between, for every binary class. Up to t=1/2 abstention gives no gain, and above 1/2 the minimax risk of a nontrivial class after n examples is π/n up to absolute constants, where π is the largest value of a panel system on at most n+1 points shattered by the class. A panel system consists of two adjacent layers of sets in which every lower set lies in many upper sets and every upper set contains many lower sets. The parameter π lies between $\\frac{1}{2}\\min{d,n+1}$ and $\\min{s,n+1}$, where d is the VC dimension and s the star number, and its dependence on n is necessary, since no rate $\\min{D,n+1}/n$ with D independent of n holds for all classes with constants uniform in t. As 1/(1-t) grows, abstention lowers the risk by a factor of order 1/(1-t) for threshold functions and parities, of order $\\log(1/(1-t))$ for dictators and monotone conjunctions on many features, and of constant order for intervals, boxes and affine halfspaces in dimension at least two, the last two regimes at large sample sizes. The shattered panel systems of a class, compared with its VC dimension, decide how much abstention removes from the cost 1/(1-t) of an error.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Hong Kong University of Science and Technology (Guangzhou)"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology (Guangzhou)"
+   ],
+   "institution_ids": [
+    "050h0vm43"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40653",
@@ -3905,14 +4141,28 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.40652v1",
    "abstract": "In self-play theorem proving without external data, a curriculum proposes problems from the prover's pass rates under a fixed verifier, and we ask whether this loop can keep growing when the prover may forget every problem it is not currently trained on. Chen and Li (2026) proved that a random-walk curriculum grows the knowledge exponentially below training error $Φ^2/2$, where Φ is the conductance. We show that on the 3-regular tree with edges subdivided into paths of length L, for each fixed k, every memoryless, time-homogeneous curriculum whose proposals lie within distance k and depend only on the anonymous local graph and its pass rates can be stalled at training error $O(k^5/L^2)$, the order of $Φ^2$, by a prover that meets this error bound in every round. This class contains abstractions of the local scoring rules of STP, R-Zero and Absolute Zero. One step of memory changes the order. The curriculum that stores the parent of each sample and proposes away from it tolerates exactly $1-2^{-1/L}$, about $(\\ln 2)/L$, at the per-proposal oracle cost of the lazy random walk. The stored parent supplies the outward direction that an anonymous local view cannot detect, and on these trees it keeps the loop growing at training errors larger by a factor of order L for each fixed k.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Hong Kong University of Science and Technology (Guangzhou)"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology (Guangzhou)"
+   ],
+   "institution_ids": [
+    "050h0vm43"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40652",
@@ -3937,14 +4187,44 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.40616v1",
    "abstract": "Long-term time series forecasting models often suffer from over-smoothed predictions, especially at long horizons, where local fluctuations and informative mid- to high-frequency components are suppressed. Existing fixes either typically redesign the forecasting backbone or try to address distribution shifts in the time domain via plug-in normalization. We propose Future-distilled Spectral Enhancement (FSE), a lightweight, model-agnostic post-hoc framework that refines prediction from a pre-trained forecaster by correcting the spectral bias. During training, a teacher branch encodes the ground-truth future spectrum as privileged information, while a student branch learns to infer a corresponding latent representation from the historical input alone. To transfer this training-only future knowledge without explicit negative samples, we derive a non-contrastive dual-alignment objective that combines matched-pair cosine alignment with an EMA-based marginal regularizer. At inference time, the teacher branch is removed, and the student representation guides a bounded spectral correction network applied to the baseline prediction. Experiments on seven benchmarks and six forecasting backbones show that FSE improves accuracy in most settings, reduces high-frequency errors, and adds only small inference overhead. These results support future-distilled post-hoc correction as a practical way to recover predictable spectral residuals in long-term forecasting.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "RIKEN",
+    "University of Osaka",
+    "Shiga University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "RIKEN",
+    "University of Osaka",
+    "Shiga University"
+   ],
+   "institution_ids": [
+    "01sjwvz98",
+    "035t8zc32",
+    "01vvhy971"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40616",
@@ -4133,17 +4413,29 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "This work presents a novel approach to enhance the convergence of physics-informed neural networks (PINNs) for solid mechanics problems by utilizing a rigid-body motion reduction (RBMR) technique. Although known to harness the physical laws into machine learning models, PINNs frequently suffer from imbalances in the loss function and rigid-body motion artifacts. There are solutions to such challenges in our RBMR approach: it incorporates a modified collocation loss function allowing for a few arbitrary points to be anchored to eliminate the rigid-body motion of the problem analytically, which ensures physical realism. Validation of the proposed method is performed on numerical experiments conducted on 2D elastostatic problems, including a pure bending cantilever beam as well as a curved cantilever beam under end loading. The results show performance substantially improved in accuracy and convergence against the conventional PINN approach, revealing that digesting specific domain insights inside the training process proved beneficial.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Amirkabir University of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null
+   ],
+   "institutions": [
+    "Amirkabir University of Technology"
+   ],
+   "institution_ids": [
+    "04gzbav43"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40600",
@@ -4176,7 +4468,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40596",
@@ -4208,7 +4500,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
@@ -4241,7 +4533,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
@@ -4269,14 +4561,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.40572v1",
    "abstract": "Independently trained deterministic networks can exhibit linear mode connectivity at large width even without permutation alignment. We ask whether width has the same effect in Bayesian neural networks by comparing the posterior mean network and the Bayesian model average (BMA) along the same Wasserstein paths between mean-field variational posteriors. For ResNet20 on CIFAR10, increasing width lowers the calibrated loss barrier of the posterior mean network, whereas the BMA barrier remains large. At widths ×16 and ×32, the posterior standard deviations change little along each path, while each hidden layer of the interpolated mean network produces a much smaller output relative to its input at the midpoint. This drop in layer gain reaches a median factor of about four and makes the same weight noise larger relative to the mean output by the same factor. We show that averaging the endpoint outputs reduces the gain similarly across widths, whereas the endpoint weight matrices retain less of their gain on midpoint inputs as width grows. We then propose a rescaling that shrinks the standard deviations between the endpoints by the predicted amount and prove that it keeps this relative noise at or below its endpoint value under idealized conditions. Experiments show that this rescaling removes most of the calibrated BMA barrier while preserving the mean path and both endpoint posteriors.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Korea Advanced Institute of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Korea Advanced Institute of Science and Technology"
+   ],
+   "institution_ids": [
+    "05apxxy63"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40572",
@@ -4307,7 +4616,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40569",
@@ -4380,17 +4689,54 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Joint-embedding predictive architectures (JEPAs) provide a framework for learning world models and planning from visual observations in the learned latent space. A key design choice is how to structure latent representations and model their temporal evolution during predictive rollouts. In this work, we introduce LiND-JEPA, which partitions the latent space into two jointly learned subspaces with Linear and Nonlinear Dynamics. An action-conditioned linear map predicts the evolution of one subspace, while a causal Transformer models history-dependent dynamics in the other. The two branches are trained jointly with a prediction loss and subspace-specific regularization to discourage representation collapse and reduce redundancy in the linear coordinates. Experiments on four image-goal control environments show higher average planning success than the evaluated baselines, particularly for distant goals. Ablation studies support the contributions of the predictive structure and subspace-specific regularization. The source code is available at https://github.com/shenhongxu123/LiND-JEPA.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Beijing Institute of Technology",
+    "Chinese Academy of Sciences",
+    "Institute of Automation"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     1,
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Beijing Institute of Technology",
+    "Chinese Academy of Sciences",
+    "Institute of Automation"
+   ],
+   "institution_ids": [
+    "01skt4w74",
+    "034t30j35",
+    "022c3hy66"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40543",
@@ -4536,17 +4882,38 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Molecular strings interface chemical structures with large language models (LLMs), yet the features supporting molecular reasoning remain unclear. We propose two design principles: unit-query alignment, whereby units correspond to queried chemical concepts, and representational locality, whereby structural edits remain local in the string. We instantiate both in LAUGHS, a hierarchy of named moieties with explicit linkers, locants and unit boundaries. In instruction-guided editing, LAUGHS raised exact-match accuracy from 48.4% for SMILES to 64.8%, reaching 75.0% with a locality-preserving variant. Introducing query-aligned units improved substructure recognition while reducing generated tokens by up to 70%. LAUGHS also strengthened property-guided redesign, particularly for complex molecules, and produced more high-scoring trajectories on the harder objectives in oracle-guided optimization. Controlled changes to serialization and naming probe the respective contributions of locality and alignment, supporting them as testable criteria for molecular representation design with potential relevance to other structured scientific data.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Seoul National University",
+    "Institute of Engineering Research"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Seoul National University",
+    "Institute of Engineering Research"
+   ],
+   "institution_ids": [
+    "04h9pn542",
+    "04scsat82"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40429",
@@ -4933,14 +5300,52 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.40316v1",
    "abstract": "We develop a unified framework for flow-based reinforcement learning (RL) grounded in diffusion-flow duality and establish its theoretical foundations. The framework enables RL for deterministic flow matching inference by introducing diffusion stochastic inference dynamics that supports exploration while admitting deterministic deployment. We show that our framework subsumes several existing flow-based RL methods as special cases and inspire effective new methods. Then we provide theoretical foundations for the frameworks by establishing the correctness and performance transfer guarantee. Specifically, we prove that the policies optimized under stochastic dynamics close to deterministic dynamics at deployment when the pretrained model is well-trained. Moreover, we show that the policy improvement achieved under training-time SDE inference transfers to deployment-time ODE inference. Experiments on synthetic and continuous-control tasks validate the theory and demonstrate the proposed algorithms' effectiveness.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Northwestern University",
+    "National Taiwan University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Northwestern University",
+    "National Taiwan University"
+   ],
+   "institution_ids": [
+    "000e0be47",
+    "05bqach95"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40316",
@@ -6114,17 +6519,38 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Explainability, privacy and accuracy are three essential principles for achieving trustworthiness in AI systems. However, there exists an inherent conflict in achieving these principles simultaneously. In this research, inspired by the mechanistic interpretability approach for neural networks, we propose an explainability method that leverages intrinsic model components to build local post-hoc explanations for points of interest. We demonstrate the approach on tree-based ensemble models by applying multi-objective optimization objectives on the constituent decision trees using a combination of decision tree and rule properties. We study the effect of applying differential privacy and its impact on all three principles: local explainability, mitigation of membership inference attacks and accuracy. When using strong privacy guarantees, membership inference success rates are held at random guess and the local explanations maintain consistency with their non-private versions when larger number of trees are contained in the ensemble. Our proposed explanation consistency metrics enable the quantification of the drift in explanations in the presence of privacy enhancing technologies and are applicable to local and global explanation methods that use explicitly scoped rules.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Guelph",
+    "National Research Council Canada"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Guelph",
+    "National Research Council Canada"
+   ],
+   "institution_ids": [
+    "01r7awg59",
+    "04mte1k06"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40069",
@@ -6315,7 +6741,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40040",
@@ -7099,14 +7525,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.39876v1",
    "abstract": "We study robust online resource allocation against an adaptive adversary, where future request may depend on the resource state created by earlier allocation decisions. The firm commits to an allocation policy, while an adversary chooses admissible request types as the resource state evolves. Observing request types before allocation is the key structure: it lets the robust problem decompose by type and makes the learning dynamics triangular across periods. Building on it, we develop an adversary-in-the-loop reinforcement learning method in which adversary and allocation actors take natural policy steps from a critic fitted once per epoch and reused. We prove global linear last-iterate convergence to the regularized robust equilibrium, up to an explicit error floor under tabular setting. We also give sampling conditions for realizing the required accuracy. A deep reinforcement learning implementation with neural network design scales the method. On personalized assortment and online linear programming, it attains near-optimal robust revenue on small tabular instances and consistently outperforms inventory balancing and dual mirror descent on large ones with neural policies.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "University of Toronto"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "University of Toronto"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "03dbr7087"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39876",
@@ -7187,17 +7639,46 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "In sampled-token on-policy distillation (OPD), the teacher scores only the token the student chose on its own rollout. Discouraging an unfavorable choice leaves open what should replace it, giving little direct feedback when the student rarely tries the teacher's preferred alternative. Fork Preference Distillation (FPD) addresses this limitation at decision forks, prefixes where a strong teacher and a frozen foil policy rank different next tokens first. At each fork, FPD augments standard OPD with a soft-label Bradley-Terry loss matching the strong teacher's conditional odds over the two candidates, even when the student samples neither. In three-domain multi-teacher distillation across math, code, and instruction following, FPD reuses a specialist from another domain as the cross-domain foil. In a two-token model, FPD preserves the strong teacher's distribution as the stationary target; for fixed teacher odds and step size, raising the preferred token's probability from ε to at least 1/2 takes $Θ(1/(ε\\log(1/ε)))$ gradient steps under vanilla OPD versus $O(\\log(1/ε)/λ)$ under FPD (λ> 0, ε→0). With Qwen3-1.7B students and 4B/8B teachers, FPD improves the seven-benchmark average over vanilla OPD by 3.0 and 8.4 points at matched steps; with Qwen3-4B specialists across three domains, FPD gains 4.6 points and stays stable over 240 updates, whereas vanilla OPD degenerates after about 180.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Shanghai Jiao Tong University",
+    "University of Hong Kong",
+    "Renmin University of China"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Shanghai Jiao Tong University",
+    "University of Hong Kong",
+    "Renmin University of China"
+   ],
+   "institution_ids": [
+    "0220qvk04",
+    "02zhqgq86",
+    "041pakw92"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39843",
@@ -7347,14 +7828,29 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.39814v1",
    "abstract": "Revisable Evidence Update (REU) lifts Bayesian conditioning into $(Z×R)^{Ω}$ with masked softmax readout, separating zero multiplicity $n_z$ from positive log mass $b_z$ so named evidence can be withdrawn and blocked support can recover. Embedding REU in a learned memory system raises three obstacles: hard zero masks block gradients and return $\\bot$ under total contradiction, log-domain subtraction suffers catastrophic cancellation in binary64, and addressing gradients must respect discrete commit authorization. We introduce SoftREU under a unified ledger invariant. First, $p_β= softmax(b - βn)$ uniquely minimizes a conflict-penalized variational free energy, converges exponentially to exact REU as β→∞ on consistent ledgers, concentrates on minimum-conflict worlds under zero mass, and obeys a tight $\\tanh(ε/2)$ total-variation bound under log-sum perturbations uniformly over β> 0; for smooth factor encodings, $ε≥e^{-β}$ characterizes score monotonicity. Second, a subtraction-free segment tree updates slots in $O(|Ω|\\log H)$ additions, matches a fixed-tree rebuild bitwise without withdrawal drift, supports atomic block deltas, and folds immutable records into the base aggregate with explicit rounding and total-variation bounds. Third, comparing commit-gated straight-through (ST) updates against the exact gradient of expected committed loss, we prove a Popoviciu curvature remainder and sign-agreement test, and construct a positive-support, exact-arithmetic witness where deterministic and sampled ST updates both point uphill while a later withdrawal flips branch preference. Ancillary scripts verify all bounds, binary64 stability, exact-rational protocol and ST witnesses, $O(|Ω|\\log H)$ scaling to H = 16,384, and a binary-channel fit on fixed zero-masked ledgers.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Communication University of China"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Communication University of China"
+   ],
+   "institution_ids": [
+    "04facbs33"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39814",
@@ -7893,7 +8389,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39749",
@@ -8901,7 +9397,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39510",
@@ -9087,7 +9583,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39443",
@@ -9599,14 +10095,28 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.39337v1",
    "abstract": "Vision-language-action (VLA) models are trained by imitation learning, so they are limited by the quality of their demonstrations and cannot use the experience that they gather after deployment. A critic learned from this experience can score the action chunks that a frozen VLA samples at test time, but existing critics are trained by temporal-difference (TD) learning and rely on target networks and ensembles to keep it stable. We instead obtain the critic from a linear program. We formulate the Lifted Bellman Linear Program (LBLP) on the macro MDP whose actions are h-step action chunks, prove that its unique solution is the optimal Q and V over the chunks in the data, and solve it with the method of multipliers (CAL-LBLP): a single Q and V on one vision-language backbone, with no target network, no Q ensemble, and no call to any policy during training. Since a critic tends to overestimate chunks that it did not see in training, we use fence selection, which removes the candidates above the upper Tukey fence of their values before taking the maximum. On the 18 Atomic-Seen tasks of RoboCasa365, one critic trained on $π_{0.5}$ rollouts raises the success rate of $π_{0.5}$ from 49.7% to 59.2%, against 50.8% for the TD critic DEAS with the same architecture, data, and selection. Because the critic is not tied to a policy, it also scores the pooled chunks of $π_{0.5}$ and GR00T N1.5, a policy ensemble with a single Q, which reaches 75.8%, against 71.1% for the better policy alone.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Naver"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Naver"
+   ],
+   "institution_ids": [
+    "04nzrnx83"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39337",
@@ -10442,7 +10952,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39147",
@@ -10752,14 +11262,40 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.39073v1",
    "abstract": "When a load is added to the arm or a muscle tires, the cerebellar adaptive-filter account explains motor recalibration through sensory prediction errors that adjust a readout over a stable representation. We bring this computation to a pretrained world-model controller whose body has changed. We call this Fast Plasticity: a small fast state recalibrates the frozen latent world model online. It is written once per real transition by a local prediction-error rule and read by every imagined transition in model predictive control. Nothing is backpropagated at test time and no pretrained weight changes. The central finding is how little state this requires. A latent bias of 512 coefficients recovers substantial control alongside a 64-fold larger state-action-keyed matrix. With one fixed update shared across tasks and evaluated on 20 held-out seeds, the bias raises Walker Walk return from 705 to 861 when actuation is 40% weaker, Cheetah Run from 350 to 446 when it is 30% weaker, and Hopper Hop from 243 to 296 after a 30% increase in torso mass, where it improves on all 20 seeds. On identical transitions, earlier writes lower latent prediction error by 4-19%, and fixed-candidate interventions show that the correction changes which plan the controller selects. Swimming marks the boundary of the method: there, large corrections improve prediction and lower return. Fast plasticity gives a pretrained internal model a direct path from recent sensory error to the next decision.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Korea Advanced Institute of Science and Technology",
+    "Sungkyunkwan University",
+    "LG"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Korea Advanced Institute of Science and Technology",
+    "Sungkyunkwan University",
+    "LG"
+   ],
+   "institution_ids": [
+    "05apxxy63",
+    "04q78tk20",
+    "02b948n83"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39073",
@@ -10916,7 +11452,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39066",
@@ -10946,7 +11482,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39057",
@@ -10976,7 +11512,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
@@ -11140,7 +11676,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39030",
@@ -11333,7 +11869,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38980",
@@ -11364,7 +11900,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38977",
@@ -11395,7 +11931,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38968",
@@ -12265,7 +12801,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38593",
@@ -12357,17 +12893,34 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "Increasing neural network width has been demonstrated to simplify optimization, but its effect on Bayesian neural network posterior sampling is less understood. We show that width improves the effectiveness of posterior sampling for classification networks with bounded smooth activations and Gaussian priors, under explicit bounds on the prior means. For a network of width m and prior variance $σ^2$, the unrestricted posterior has Poincaré constant at most $σ^2+O(m^{-1/3})$ at fixed data and depth. The global Poincaré bound follows from controlling negative curvature and removing weight restrictions. Exploiting convexity in the output weights yields sharper logarithmic Sobolev inequalities (LSI). With two layers and n observations, the global LSI constant is at most $σ^2+O(n/\\sqrt m+n^2/m)$, approaching the prior scale when $m≫n^2$. For general fixed depth, when $m≫n^3$, the same conclusion holds on a convex spectral domain with posterior mass tending to one, leaving the output weights and first layer unrestricted. Experiments further support the predicted improvement in sampling with width. These results show that width based overparameterization can improve the geometry governing posterior fluctuations and Langevin relaxation, even as the parameter space grows.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Illinois Urbana-Champaign"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Illinois Urbana-Champaign"
+   ],
+   "institution_ids": [
+    "047426m28"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38578",
@@ -12557,14 +13110,44 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38543v1",
    "abstract": "Representation learning for high-dimensional continuous signals (e.g., physiological sensors, temporal sequences, and scientific data) is a central challenge in modern machine learning. While deep supervised and contrastive models achieve remarkable performance, they typically rely on iterative gradient optimization, complex negative sampling heuristics, and massive datasets, which can lead to overfitting or computational bottlenecks in sample-constrained regimes. Conversely, traditional statistical dimensionality reduction methods are hampered by discretization biases (slicing) or hyperparameter fragility. To bridge this gap, we propose the Martingale Difference Divergence Operator (MDDO), a rigorous spectral operator that captures exact conditional mean dependencies in Hilbert spaces. Strikingly, MDDO naturally translates into a closed-form supervised contrastive mechanism, achieving discriminative separation without explicit negative sampling. Building upon this theoretical foundation, we further introduce Functional Slicing-Free Inverse Regression (FSFIR), an analytical representation learning framework. By solving a single generalized eigenvalue problem, FSFIR extracts the optimal task-relevant subspace, completely bypassing iterative training epochs and manual slice selection. Comprehensive experiments demonstrate that FSFIR provides a highly sample-efficient, robust, and interpretable frontend for continuous signals, achieving competitive performance to deep baselines in a fraction of the computational time.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Tsinghua University",
+    "Okinawa Institute of Science and Technology Graduate University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Tsinghua University",
+    "Okinawa Institute of Science and Technology Graduate University"
+   ],
+   "institution_ids": [
+    "03cve4549",
+    "02qg15b79"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38543",
@@ -12907,14 +13490,42 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38504v1",
    "abstract": "Interpretability has catalogued the manifolds on which language models represent concepts, such as a helix for numbers, but mostly to describe trained models. We turn them into a training technique, manifold pretraining engineering: an auxiliary loss that pulls each item's representation towards its own point on a target manifold. A helix prior raises the held-out addition accuracy of a 53M model pretrained on scarce arithmetic data from 18% to 70% (averaged over training, each model at its best learning rate); the gain holds at every size up to 1.07B parameters and, with the amount of data fixed, grows with model size. Six priors used together, five with targets that encode the answers, raise held-out accuracy, averaged over training, on all six concepts without detected interference; with them, a model reaches the final accuracy of the best model without priors after only 8-30% of training. At 1.07B, the largest model we train, they raise accuracy on all six in every seed, by 49.9 points on numbers and 45.0 on dimensions, at no language-modelling cost on average. On an OLMo-2-7B checkpoint still learning addition, fine-tuning with the prior reaches 90% held-out accuracy about five times sooner and ends at 100%, against about 95% without it. The prior helps most with the right geometry (a regular manifold matched to the computation), at the right time (while the task is being learned) and in the right place (the concept's own tokens, even in web text).",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "New York University Shanghai",
+    "New York University",
+    "Peking University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "New York University Shanghai",
+    "New York University",
+    "Peking University"
+   ],
+   "institution_ids": [
+    "02vpsdb40",
+    "0190ak572",
+    "02v51f717"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38504",
@@ -13948,14 +14559,34 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38300v1",
    "abstract": "Decision support systems can accommodate human preferences by recommending several high-performing alternatives at each decision epoch. Repeated choices among these alternatives can reduce performance as small losses accumulate, especially under model uncertainty. To address this challenge, we develop an approach to obtain near-optimal set-valued policies for Markov decision processes with uncertain rewards and transition probabilities. We aim to retain as many actions as possible in the set-valued policy while limiting performance loss across a set of plausible models. This loss is the difference between the optimal expected cumulative reward and that achieved by choosing from the near-optimal recommended sets under the same model, regardless of how actions are selected over time. For rectangular uncertainty, we give an exact verification formulation and establish NP-hardness of finding violations and maximizing flexibility. We derive loss bounds for constructing set-valued policies. For continuous model families, we compare action values under shared uncertain parameters and account for the loss from potential subsequent choices. Controlled experiments on synthetic interval models compare the flexibility of the resulting policies with exact solutions. A separate hypertension case study evaluates personalized models for a large patient population with uncertain future blood pressure and cholesterol. Among approximately 32.0 million adults with multiple admissible treatments, we certify alternatives for 93.6% at a loss limit of 0.03 quality-adjusted life-years (QALYs). Within certified sets, worst-performing policies lose a survey-weighted mean of 0.0067 QALYs relative to the unrestricted nominal optimum. This approach could help clinical decision support offer treatment choices within an explicit loss limit.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Princeton University",
+    "Dartmouth College"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Princeton University",
+    "Dartmouth College"
+   ],
+   "institution_ids": [
+    "00hx57361",
+    "049s0rh22"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38300",
@@ -13989,7 +14620,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38283",
@@ -14243,7 +14874,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38266",
@@ -14329,14 +14960,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38252v1",
    "abstract": "Synthetic tabular data lets sensitive datasets be shared, but every synthesizer in wide use releases the same artifact: a table of rows, or a trained model that emits one. What the generator concluded about the sensitive data is either invisible, locked inside parameters, or fixed in advance as a workload of chosen marginals, and the data holder cannot read what was learned, edit it, or reuse it. We present a method that learns a specification from a sensitive dataset: a context-free grammar paired with declarative constraints over value domains, fitted marginals, and cross-column rules mined from the leaves of a discriminator trained to separate real rows from synthetic ones. The specification is human-readable, allowing reviewers to inspect what information has been extracted and declare what is already public knowledge before using it for generation. Early auditing allows one to tune the specification to meet the desired privacy constraints. The resulting specification can be used to generate not only one synthetic dataset but an unbounded family of them, all satisfying the same stated properties. To our knowledge, this is the first approach to produce a synthetic dataset together with a specification that generates it. The data owner can then decide if they only want to share the synthetic data or both. On seven datasets, we measure statistical similarity, task utility, and empirical privacy. Models trained on our synthetic data and applied to real data match or exceed AIM, MST, and DP-CTGAN on all datasets, while empirical privacy risk remains low.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Helmholtz Center for Information Security"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Helmholtz Center for Information Security"
+   ],
+   "institution_ids": [
+    "02njgxr09"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38252",
@@ -14360,14 +15008,31 @@
    "cross_list_from": null,
    "html_url": "https://arxiv.org/html/2611.38213v1",
    "abstract": "Many operational decisions depend on whether an outcome exceeds a capacity, safety, or risk threshold, making reliable characterization of the tails of predictive distributions consequential. Common notions of reliability such as marginal quantile calibration and calibration of the probability integral transform (PIT) average over cases, allowing threshold-specific errors to cancel across heterogeneous predictions. We propose a model-agnostic post-hoc calibration method for models that produce univariate predictive distributions when a threshold of interest is known in advance. Using held-out calibration data, it separately recalibrates threshold exceedance probabilities and excess-PIT values, which represent the percentiles of observed exceedances within their predicted upper tails, before recombining the corrections into a complete predictive distribution. We show that the construction defines a valid distribution and, under population recalibration maps and stated regularity conditions, attains occurrence and excess-PIT calibration at the chosen threshold while preserving the normalized distribution below it. Controlled synthetic experiments examine targeted corrections and finite-sample estimation effects. Across eight UCI datasets, PostTail improves aggregate fixed-threshold calibration relative to unmodified predictions and global PIT recalibration, with trade-offs in proper scores and global calibration.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Tartu"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Tartu"
+   ],
+   "institution_ids": [
+    "03z77qz90"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38213",
@@ -14453,7 +15118,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38168",
@@ -15342,17 +16007,28 @@
    "cross_list_from": null,
    "html_url": null,
    "abstract": "The topic of uncertainty in machine learning intersects both statistics and machine learning. Statistics is the art of data and uncertainty, while machine learning is the science of building models that learn from data and attempt to make correct predictions. The combination of both is uncertainty in machine learning, where the aim is to jointly make correct predictions and estimate their error. Uncertainty in machine learning is very relevant to society, with the rise of Large Language Models, Vision Language Models, and other types of machine learning models being used in tasks that affect humans, it is imperative for any model to estimate a confidence in its prediction, so humans are communicated if the model is making a random guess or a truthful prediction. These are the Lecture Notes for the course \"Uncertainty in Machine Learning\", designed for the Bachelor programme in Artificial Intelligence, at the Bernoulli Institute, Faculty of Science and Engineering, University of Groningen, in Groningen, The Netherlands. This course is aimed at advanced Bachelor (3rd year) and starting Master students in Artificial Intelligence and Machine Learning, or PhD students in non-AI majors. It covers the basics of Uncertainty Quantification in Machine Learning models, up to performing Out of Distribution Detection and some Applications. These Lecture Notes aim to expand the content in slides/lectures, including additional details, references, and mathematical derivations needed to understand the course material in-depth.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Groningen"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Groningen"
+   ],
+   "institution_ids": [
+    "012p63287"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.37960",
@@ -15496,7 +16172,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
@@ -15905,14 +16581,64 @@
    "cross_list_from": "cs.CL",
    "html_url": "https://arxiv.org/html/2611.41747v1",
    "abstract": "Large language models (LLMs) increasingly act through tools, enabling them to retrieve information and interact with external systems. Reliable tool use requires LLMs to recognize when none of the available tools can serve a request, yet models often make calls even in such situations. A natural safeguard is to withhold calls based on uncertainty estimates. However, on the Berkeley Function-Calling Leaderboard (BFCL), a widely used tool-calling benchmark, uncertainty alone is insufficient to prevent many inappropriate calls. We show that a model's hidden state carries a complementary signal: whether the available tools apply to the request. We introduce T-Lens, a label- and training-free method that withholds inappropriate tool calls before they run. It reads two signals from the model's hidden state: uncertainty, using U-Space directions, and applicability, using concepts such as necessity and compatibility recovered from the model's vocabulary. It combines these with output entropy to decide whether to withhold the call. On BFCL, T-Lens stops 52% of inappropriate calls at a 5% false positive rate, compared with at most 37% for label-free baselines at the same rate. The advantage carries over to RelyToolBench and MetaTool: using the same directions, T-Lens prevents 55% and 17% of inappropriate calls, respectively, compared with at most 23% and 13% for baselines requiring no extra model calls.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University College London",
+    "Technische Universität Darmstadt",
+    "University of Lübeck",
+    "Columbia University",
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "institutions": [
+    "University College London",
+    "Technische Universität Darmstadt",
+    "University of Lübeck",
+    "Columbia University",
+    "Mohamed bin Zayed University of Artificial Intelligence"
+   ],
+   "institution_ids": [
+    "02jx3x895",
+    "05n911h24",
+    "00t3r8h32",
+    "00hj8s172",
+    "0258gkt32"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41747",
@@ -16601,14 +17327,49 @@
    "cross_list_from": "quant-ph",
    "html_url": "https://arxiv.org/html/2611.41541v1",
    "abstract": "We present jVMC 2.0, the second generation of the JAX-based jVMC library for variational Monte Carlo with neural quantum states. This new version was rebuilt from the ground up for large-scale simulations: samples, network evaluations and Jacobian products are sharded across multiple GPUs and nodes, and memory-efficient distributed linear algebra allows models with large numbers of parameters. A modular design around networks, samplers, operators, objective functions, solvers, time integrators and optimizers makes the library easy to extend, and it now supports continuous-space systems, fermions, symmetry projections, autoregressive and transformer architectures, and mixed-precision arithmetic. After benchmarking its scaling across devices, we showcase exemplary applications: ground states of the frustrated $J_1$--$J_2$ model with mixed precision and of electrons in a two-dimensional quantum dot, and quench dynamics in the two-dimensional transverse-field Ising model on lattices of up to 10×10 sites.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Regensburg",
+    "Forschungszentrum Jülich"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Regensburg",
+    "Forschungszentrum Jülich"
+   ],
+   "institution_ids": [
+    "01eezs655",
+    "02nv7yv05"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41541",
@@ -16791,14 +17552,49 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.41530v1",
    "abstract": "Robotic manipulation of deformable objects increasingly relies on learned dynamics models and policies, whose data efficiency and generalization improve markedly by embedding known physical structure as inductive bias. This paper studies morphological symmetries as one such structure, inherent to many deformable objects yet largely ignored, that arises from dynamically-equivalent body parts such as the two ends of a rope, or the sleeves of a shirt. We formalize them as relabelings of material points combined with rotations and reflections in O(3), and derive the conditions under which the dynamics of continuous and discretized deformable objects are equivariant. We then establish that the morphological symmetry group exploitable in a manipulation problem is the intersection of the symmetry groups of all its constituents, i.e., shape, mass, material, environment, task, and discretization, and introduce a lattice-based taxonomy to identify it in practice. Our experiments show that simulators and learned dynamics models do not preserve these symmetries by default, and that policies exploiting them generalize to unseen symmetric scenes.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "KTH Royal Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "KTH Royal Institute of Technology"
+   ],
+   "institution_ids": [
+    "026vcq606"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41530",
@@ -17541,14 +18337,37 @@
    "cross_list_from": "stat.ML",
    "html_url": "https://arxiv.org/html/2611.41411v1",
    "abstract": "We show how commonly used deep generative models, when trained on sufficiently diverse data from multiple environments, are capable of out-of-distribution generation. The model we study uses ReLU architectures, does not impose similarity conditions between training and testing environments, and does not require any samples from the test distribution. This is a strong form of zero-shot OOD generation that is enabled by learning structured nonlinear representations that disentangle the differences between training environments. We discuss two applications to concept alignment and compositional generalization. As a matter of independent interest, the proof involves a quantitative stability result for nonlinear decoders defined through ReLU networks. These results establish the provable benefits of representation learning on finite samples for downstream applications.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Chicago",
+    "Shanghai Jiao Tong University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Chicago",
+    "Shanghai Jiao Tong University"
+   ],
+   "institution_ids": [
+    "024mw5h28",
+    "0220qvk04"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41411",
@@ -17656,14 +18475,44 @@
    "cross_list_from": "stat.ML",
    "html_url": "https://arxiv.org/html/2611.41390v1",
    "abstract": "We study estimation and inference for an interior population-loss minimizer on a compact Riemannian manifold from a single stationary Markov trajectory. In the sample-average approximation (SAA) framework, finite-sample bounds distinguish sampling error from numerical error under mild conditions. For exact SAA, we obtain expectation expansions for parameter and excess risk and a limiting distribution. On every compact manifold, exact SAA attains the minimax squared-error order on a constructed smooth model class that remains fixed across sample sizes. We give sufficient numerical accuracy conditions for preserving the exact-SAA limiting distribution; one intrinsic Newton correction permits coarser localized initial estimates. For geometrically ergodic Harris chains with positive definite long-run score covariance, batch means at the computed solution yield asymptotically valid geodesic confidence regions in fixed dimension. Simulations and an application to MetroPT-3 train-compressor sensor data examine estimation error, numerical accuracy, and coverage.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Nanyang Technological University",
+    "Shanghai University of Finance and Economics",
+    "Ruhr University Bochum",
+    "Beijing University of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "institutions": [
+    "Nanyang Technological University",
+    "Shanghai University of Finance and Economics",
+    "Ruhr University Bochum",
+    "Beijing University of Technology"
+   ],
+   "institution_ids": [
+    "02e7b5302",
+    "00wtvfq62",
+    "04tsk2644",
+    "037b1pp87"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41390",
@@ -17748,14 +18597,31 @@
    "cross_list_from": "cs.NE",
    "html_url": "https://arxiv.org/html/2611.41343v1",
    "abstract": "Hand-wired spiking networks can solve Sudoku, but their constraints are designed, not learned. We ask how much of a solver must be built in before a small spiking network can learn the rest. In 4×4 Sudoku every uniquely solvable puzzle yields to waves of single-candidate inference, which gives an exact difficulty scale. With learning rates tuned for every network on held-out validation grids, and tested on solution grids never seen in training, a learned one-wave operator inside a provided loop solves 98.7% of puzzles. Keeping the loop but training on full solutions, or giving internal recurrence the same per-wave targets, each reaches 69%; networks that output full solutions largely recall training grids and fail mainly on the grid type that admits deep puzzles. Non-spiking counterparts show the same ordering, although with clean input per-wave targets and internal recurrence come within 6 points of the provided loop. Under feedback alone, a spiking policy that can represent a zero-lookahead rule learns it to 61% from outcome reward and to 90% from rule-aligned reward. The spiking operator matches its non-spiking counterparts on clean input. It also still solves 93% of puzzles when 10% of its input bits flip at random over time, but so does a non-spiking network that, like a spiking neuron, integrates its input before the nonlinearity: the robustness comes from that integration, not from spikes.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Seoul School of Integrated Sciences and Technologies"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Seoul School of Integrated Sciences and Technologies"
+   ],
+   "institution_ids": [
+    "02xj62754"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41343",
@@ -18411,14 +19277,58 @@
    "cross_list_from": "cs.AR",
    "html_url": "https://arxiv.org/html/2611.41132v1",
    "abstract": "Data-intensive applications spend significant time and energy moving large volumes of data between storage, memory, and processing units. In-flash processing (IFP) reduces these costs by computing inside NAND flash chips, where datasets reside. Prior IFP techniques distribute computation across chips and aggregate partial results. However, two bottlenecks limit IFP's scalability in solid-state drives (SSDs). First, shared channels serialize transfers. While adding chips increases compute parallelism, channel bandwidth remains fixed. Second, every partial result passes through the SSD controller, increasing aggregation latency and energy. Prior network-in-SSD architectures provide more paths but still rely on controller-orchestrated transfers and lack in-network aggregation. We propose Lattice, a lightweight IFP architecture that enables flash chips to exchange and aggregate partial results directly. Lattice is based on three key ideas. First, Lattice places an IFP-aware router next to each flash chip and connects neighboring routers via short, high-speed links. Second, IFP-aware communication primitives support operand distribution, synchronization, and in-network aggregation. Third, Lattice performs complex computations (e.g., matrix multiplication) across flash chips and simple non-linear operations (e.g., masking) in routers during transfer. We reformulate general matrix-matrix multiplication (GEMM) and convolution as distributed vector-scalar multiplications that map efficiently to IFP primitives. Across five GEMM- (convolution-) intensive machine learning workloads, Lattice outperforms IFP on a state-of-the-art network-in-SSD architecture by 2.6x (2.5x) and reduces energy consumption by 1.3x (1.7x) on average. Each router chip adds printed circuit board area equal to 8% of a flash die's footprint and consumes 2.2 mW. Each link consumes 1.08 mW during a 4 KB page transfer.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "ETH Zurich"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "ETH Zurich"
+   ],
+   "institution_ids": [
+    "05a28rw58"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41132",
@@ -18536,7 +19446,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41099",
@@ -18856,14 +19766,31 @@
    "cross_list_from": "cs.GT",
    "html_url": "https://arxiv.org/html/2611.41020v1",
    "abstract": "Recent work established logarithmic and even horizon-independent external regret bounds for Optimistic Hedge with a constant step size in general-sum games. However, the horizon-independent upper bound of Ha (2026) left its dependence on the number of players n and the number of actions d implicit, and Dagan et al. (2026) recently showed that such dependence can be exponential, namely $2^{Ω(nd)}$. In this work, we ask whether simple adaptive step sizes can overcome such a pathological lower bound. We answer this question affirmatively with Cautiously Adaptive Optimistic Hedge (CAOH), which chooses its step sizes following the principle of cautiousness and deliberately slows down a player when they perform excessively well. We show that CAOH achieves a horizon-independent $O(\\sqrt n\\log d)$ individual regret bound under self-play, demonstrating an exponential improvement in the number of players n and a doubly exponential improvement in the number of actions d compared to Optimistic Hedge with a constant step size. This upper bound matches the state-of-the-art upper bound achieved by the MORM algorithm of Soleymani and Piliouras (2026). Unlike MORM, however, CAOH additionally admits an efficient kernelized implementation for extensive-form games, and more generally, 0/1-polyhedral games whose normal-form representations can be exponentially large.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Southern California"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Southern California"
+   ],
+   "institution_ids": [
+    "03taz7m60"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.41020",
@@ -18955,7 +19882,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
@@ -19472,14 +20399,99 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.40817v2",
    "abstract": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refinement, leaving a gap between using visual feedback and learning from it. We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses observation-to-render consistency as a general learning principle across 2D and 3D images and videos. A unified harness executes and renders SVG, HTML, ThreeJS, Blender, and animation programs, returning visual renders alongside execution diagnostics. Starting from supervised fine-tuning on verified teacher trajectories, multi-turn RL trains the agent to write, render, inspect, and revise code in this harness. Each trajectory is rewarded by execution validity and visual consistency with the target, measured using frozen DINO features and relative depth. Across six image-to-code and video-to-code benchmarks, CodingDINO rivals frontier LLMs such as Opus 5.5 and GPT-6 Astra, ranking first on 10 of 12 headline metrics and in the top three on 10. With no rendering feedback at all, its single-pass variant CodingDINO-Single retains 85.4% of this quality on average. These results position code-based reconstruction as a route to learning reusable internal visual representations, extending DINO's representational ambition to language models that reason and act through code.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Peking University",
+    "Xiaopeng Motors",
+    "Chinese Academy of Sciences",
+    "University of Hong Kong",
+    "Tsinghua University",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "National University of Singapore"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ],
+    [
+     0
+    ],
+    [
+     6
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     5
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Peking University",
+    "Xiaopeng Motors",
+    "Chinese Academy of Sciences",
+    "University of Hong Kong",
+    "Tsinghua University",
+    "Hong Kong University of Science and Technology (Guangzhou)",
+    "National University of Singapore"
+   ],
+   "institution_ids": [
+    "02v51f717",
+    "05a5cgn70",
+    "034t30j35",
+    "02zhqgq86",
+    "03cve4549",
+    "050h0vm43",
+    "01tgyzw49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40817",
@@ -19527,7 +20539,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40816",
@@ -19671,14 +20683,37 @@
    "cross_list_from": "cs.CL",
    "html_url": "https://arxiv.org/html/2611.40773v1",
    "abstract": "Census geography supplies an exact symbolic constraint: the population of a tract equals the sum of the populations of its block groups. We use this constraint to test the consistency of large language model (LLM) estimates without ground truth. Queried one area at a time about 30 Cook County tracts and their 89 block groups, two frontier reasoning models returned block-group estimates whose sum, averaged over three runs, differed from their own tract estimates by a median of 12.0% and 12.6%, against 4.8-6.4% attributable to run-to-run noise; all seven further settings also exceeded their noise floors. A pre-specified confirmatory study of 300 tracts and 964 block groups, scored against exact 2020 Census counts, replicated the violation in all three settings and showed that the same area receives estimates 17-29% lower when presented as a block group rather than a tract. The census contains none of these effects: they are spurious scale effects produced by the models. Shrinking each area toward a typical size reproduces the violation, and its size tracks tract error across settings (Spearman ρ 0.83). Enforcing the constraint after generation, by reconciling the two levels, lowered tract error in every setting, whereas requesting both levels in a single call satisfied the constraint, usually at a cost in block-group accuracy.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Southern California",
+    "Carnegie Mellon University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "University of Southern California",
+    "Carnegie Mellon University"
+   ],
+   "institution_ids": [
+    "03taz7m60",
+    "05x2bcf33"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40773",
@@ -20087,14 +21122,40 @@
    "cross_list_from": "eess.SP",
    "html_url": "https://arxiv.org/html/2611.40625v1",
    "abstract": "Existing EEG systems struggle with degraded signal fidelity under motion and limited responsiveness due to latency and power constraints of tethered processing - limiting their use in real-world Brain-Computer Interface (BCI) applications. We present EdgeWizard, a fully integrated, motion-resilient EEG wearable that combines spring-loaded dry electrodes, a six-layer flexible PCB with a dedicated noise electrode layer, and a low-power SoC with a coarse-grained reconfigurable accelerator (CGRA). To enable efficient edge inference, we developed LPEEGNet, a 6-bit quantized, hardware-aware EEGNet variant that achieves 794x speedup and 25x memory reduction over the float32 baseline at 59.2GOPS/W. In a 15-participant IRB-approved trials, EdgeWizard achieved 95% Steady State Visual Evoked Potential (SSVEP) classification accuracy while users were walking at 3km/h, with end-to-end latency at 34.1ms and 71mW total power consumption (23 hours on a 500 mAh battery). To demonstrate the system's architectural robustness, we further validated the CGRA running LPEEGNet using the Siena Scalp EEG dataset, achieving 94.96% balanced accuracy, nearly matching the performance of the full-precision EEGNet (95.21%) across high-density, wet-electrode clinical data.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "National University of Singapore"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "National University of Singapore"
+   ],
+   "institution_ids": [
+    "01tgyzw49"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40625",
@@ -20129,17 +21190,58 @@
    "cross_list_from": "cs.CV",
    "html_url": null,
    "abstract": "Group-wise post-training is widely used to align diffusion models, yet treating rewards purely as scalar weights without differentiating through the sampler makes optimization indirect and sample-inefficient. Direct reward-gradient methods such as ReFL, DRaFT-LV, DRTune, and LeapAlign improve efficiency by backpropagating differentiable rewards, but rely on truncated or partially detached surrogate paths that deviate from multi-step inference; consequently, increasing reward along the surrogate path does not guarantee higher quality on full inference rollouts. We propose Value-assisted Reinforcement Learning (VaRL), an on-policy endpoint-distillation framework that learns a differentiable approximation to the current policy's remaining denoising trajectory. In each round, a frozen snapshot of the current policy generates complete trajectories, from which a student velocity model learns scheduler-consistent endpoint predictions at intermediate states. The policy is then updated through a single local denoising step composed with the student endpoint map and a differentiable reward model, keeping the backward path short while anchoring supervision to recent full rollouts. Under local endpoint-accuracy and smoothness conditions, we bound the discrepancy between the student-induced adjoint and the full-rollout reward gradient. On FLUX.1-dev, VaRL achieves 0.4229 on HPSv2.1 and 78.58 on GenEval while maintaining stable reward growth over more than 10,000 updates. On Wanx-T2V-14B, our 20-step model achieves aesthetic and motion GSB gains of 44.33% and 33.33% over the pretrained model and consistently outperforms a ReFL-style baseline. Finally, simply averaging the trained teacher and student weights yields competitive 4-step and 8-step generators without extra distillation.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "University of Hong Kong",
+    "Renmin University of China",
+    "Chinese University of Hong Kong",
+    "École Normale Supérieure - PSL"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    null,
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     2
+    ],
+    null,
+    null,
+    [
+     3
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Hong Kong",
+    "Renmin University of China",
+    "Chinese University of Hong Kong",
+    "École Normale Supérieure - PSL"
+   ],
+   "institution_ids": [
+    "02zhqgq86",
+    "041pakw92",
+    "00t33hh48",
+    "05a0dhs15"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40610",
@@ -20316,14 +21418,32 @@
    "cross_list_from": "stat.ME",
    "html_url": "https://arxiv.org/html/2611.40551v1",
    "abstract": "Minimax space-filling designs minimize the covering radius of a point set, but computing them separately for each sample budget and dimension is expensive. We introduce V7, a geometric graph neural operator that refines classical designs and generates designs from random initializations. V7 is equivariant to point permutations and all hypercube symmetries, and its parameter count is independent of the number of points and the dimension. A feasibility restoration step prevents point collisions. To refine classical designs, V7 learns residual updates from a zero-initialized gate and evaluates each update against its input using the same witness points. Training on both structured and random inputs allows the operator to refine its own output over successive passes. Across 2,041 held-out specifications spanning dimensions 2 to 12 and sample sizes 10 to 300, a 1,130-parameter V7 operator outperforms six larger neural baselines on 94.66% of specifications and Sobol' designs on 96.52%. The tests include three dimensions unseen during training. When initialized with Mak-Joseph clustering+PSO designs, V7 improves the covering radius on 8 of 9 held-out specifications while increasing pairwise separation. Starting from uniform random points, a 14.4K-parameter V7 operator outperforms clustering+PSO on 6 of 9 specifications after two passes and on 7 of 9 when witness points guide the selection of the final design. GPU speedups over clustering+PSO range from 530 to 11,900 times.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Chinese Academy of Sciences",
+    "Academy of Mathematics and Systems Science"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ]
+   ],
+   "institutions": [
+    "Chinese Academy of Sciences",
+    "Academy of Mathematics and Systems Science"
+   ],
+   "institution_ids": [
+    "034t30j35",
+    "02jkmyk67"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40551",
@@ -20671,14 +21791,31 @@
    "cross_list_from": "cs.CL",
    "html_url": "https://arxiv.org/html/2611.40458v1",
    "abstract": "Communication barriers between site managers and a growing foreign workforce are a serious safety risk on construction sites. General-purpose translation applications misread construction-specific terminology, including Japanese-derived site slang, and such errors can become a latent cause of serious accidents. We propose a real-time, domain-specific translation system that combines a small language model (sLLM) with retrieval-augmented generation (RAG). Using LLM-based synthetic data generation, we build a Korean-English parallel corpus of 750 sentences centered on 50 key construction terms, and compare six configurations: a multilingual NMT baseline (M2M100 1.2B), its LoRA fine-tuned variant, a general-purpose sLLM (Gemma 3 4B), a fine-tuned Gemma 3 4B, the fine-tuned model with RAG, and the proposed Gemma 3 4B with RAG, which retrieves exact term translations from an external knowledge base. On 250 held-out sentences, the proposed model attains the highest semantic accuracy (COMET 0.846, against 0.833 for the fine-tuned sLLM and 0.770 for the zero-shot sLLM) without any parameter update, while fine-tuning yields the highest lexical overlap (BLEU 23.35, chrF 59.20). Adding RAG to an already fine-tuned model brings no gain, which we interpret as redundant knowledge. A qualitative case study of a safety-relevant term shows that RAG avoids the transliteration and unrelated-word errors of the other systems. These results suggest that RAG is an efficient and easily maintainable route to on-device, domain-specific translation in safety-critical settings.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Seoul National University of Science and Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Seoul National University of Science and Technology"
+   ],
+   "institution_ids": [
+    "00chfja07"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40458",
@@ -20713,7 +21850,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40453",
@@ -20867,17 +22004,48 @@
    "cross_list_from": "cs.CL",
    "html_url": null,
    "abstract": "LLM unlearning is often implemented by assigning surrogate targets, such as refusal, uniformity, or likelihood suppression, to forget-related prompts. We argue that this surrogate assignment view is misaligned with the counterfactual goal of unlearning: recovering the retain-only predictive posterior. This mismatch is especially problematic in mixed-evidence regimes, where a response may be associated with forgotten evidence while still being partially supported by retained evidence. We propose EASE (Evidence Attribution and Subtraction Estimator), a logit-space posterior-correction method that estimates the forget-induced component of the deployed model's predictive support and subtracts it at inference time. EASE uses lightweight deletion and compensation assistants to remove forget-neighbour evidence while restoring nearby retain-supported evidence. We formalize the suppression-scope dilemma and provide guarantees showing when posterior correction recovers the retain-only posterior. Experiments on TOFU and MUSE show that EASE improves forgetting-retention trade-offs over strong baselines, achieving the best aggregate score in 5/6 main TOFU settings, reducing mixed-query semantic leakage by 22.2%, and matching or exceeding full-retain baselines with 9x fewer retain examples. Our code is available at https://github.com/JingyueCong/EASE.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "RMIT University",
+    "University of Melbourne"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "RMIT University",
+    "University of Melbourne"
+   ],
+   "institution_ids": [
+    "04ttjf776",
+    "01ej9dk98"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40439",
@@ -20963,14 +22131,28 @@
    "cross_list_from": "cs.DS",
    "html_url": "https://arxiv.org/html/2611.40409v1",
    "abstract": "In pairwise fair clustering, the input points are partitioned into ℓ protected groups, and a clustering is called fair only if, inside every cluster, no group dominates any other group by more than a factor t: the number of points of any group is at most t times the number of points of any other. We study algorithms that never violate this constraint and approximate the clustering cost. For the k-center objective such algorithms achieve a constant approximation ratio in polynomial time, while for k-median the best ratio achieved in polynomial time was $O(k^{2}ℓt)$. For k-means with more than two groups, polynomial-time algorithms were known only for perfect balance (t=1); beyond that, known algorithms violate the constraint or run in exponential time. We give a single randomized polynomial-time algorithm that improves both cases. For pairwise fair k-median it returns a clustering that is always exactly fair and whose expected cost is within a factor $O(\\log k)$ of the optimal fair clustering. This is best possible up to constants short of a breakthrough: an $o(\\log k)$ bound would give an $o(\\log k)$ approximation for uniform capacitated k-median, where $O(\\log k)$ has stood for decades. The algorithm relies on a structural observation: on integral cluster loads, pairwise fairness is equivalent to the existence of a single nonnegative integer base h with h ≤(load of each group) ≤t·h, and these bases add along a hierarchical decomposition. This collapses an apparently ℓ-dimensional feasibility condition to one scalar, so that a dynamic program on a tree embedding of the centers can carry one integer per subtree instead of ℓ group counts.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Rutgers, The State University of New Jersey"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Rutgers, The State University of New Jersey"
+   ],
+   "institution_ids": [
+    "05vt9qd57"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40409",
@@ -21154,14 +22336,46 @@
    "cross_list_from": "cs.IR",
    "html_url": "https://arxiv.org/html/2611.40349v1",
    "abstract": "Semantic IDs have emerged as an effective representation for generative recommendation, where each item is represented by multiple discrete codes. These codes are typically serialized along the user interaction sequence into a flattened token sequence for generative modeling. However, such a formulation couples two structurally different sources of positional variation: the sequential order of user interactions and the hierarchical order induced by residual quantization. We argue that these two structures should be modeled on their respective positional axes. Based on this insight, we propose SimPos, a simple structure-aware positional modeling method that replaces the Transformer backbone's positional encoding with separate interaction-level and residual-level attention biases, requiring no additional learnable parameters. Experiments on four real-world recommendation datasets with different backbones and residual tokenizers show that SimPos consistently outperforms existing positional encoding methods, with relative gains of up to +24.88% in Recall@5. These results indicate that positional encoding matters in semantic ID-based generative recommendation, and that directly inheriting it from the Transformer backbone is suboptimal. Our code and data are available at https://github.com/KevinC2015/SimPos.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Illinois Chicago",
+    "Amazon",
+    "Stanford University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Illinois Chicago",
+    "Amazon",
+    "Stanford University"
+   ],
+   "institution_ids": [
+    "02mpq6x41",
+    "04mv4n011",
+    "00f54p054"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40349",
@@ -21203,14 +22417,82 @@
    "cross_list_from": "cs.RO",
    "html_url": "https://arxiv.org/html/2611.40310v1",
    "abstract": "Robot policies are often pre-trained on diverse real-world demonstrations and then fine-tuned for individual tasks. For mobile manipulation tasks such as shelf restocking, demonstrations must capture both base motion and object handling. Collecting such data across sites requires consistent procedures, yet a finished dataset reveals little about how demonstrations were recorded, checked, and selected for training. We present the AIRoA MoMa (Mobile Manipulation) platform, which we used to collect over 80,000 hours of teleoperation data with 56 Toyota Human Support Robots across eight sites. We record the order and outcome of each step so users can select individual steps while retaining their task context. We release rebake, which converts ROS recordings into LeRobot episodes, and AIRoA MoMa 5k, a dataset of 5,025 hours of successful steps. We continually pre-trained the $π_{0.5}$ vision-language-action model on 15,952 hours of internal data and release the checkpoint and training code. Fine-tuned policies succeeded in 60 of 70 real-robot trials (85.7%) across 14 steps from five tasks, each tested from its designated initial state.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "University of Tokyo",
+    "Toyota Motor Corporation",
+    "Kyushu Institute of Technology",
+    "National Institute of Advanced Industrial Science and Technology",
+    "Waseda University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    null,
+    [
+     1
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     2
+    ],
+    [
+     3
+    ],
+    null,
+    null,
+    [
+     1
+    ],
+    null,
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     4
+    ],
+    null,
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "University of Tokyo",
+    "Toyota Motor Corporation",
+    "Kyushu Institute of Technology",
+    "National Institute of Advanced Industrial Science and Technology",
+    "Waseda University"
+   ],
+   "institution_ids": [
+    "057zh3y96",
+    "02zqm6r10",
+    "02278tr80",
+    "01703db54",
+    "00ntfnx83"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40310",
@@ -21793,7 +23075,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40199",
@@ -21832,7 +23114,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40192",
@@ -21864,7 +23146,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40130",
@@ -21959,14 +23241,34 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.40119v2",
    "abstract": "Retinal layer segmentation in optical coherence tomography (OCT) is essential for quantitative assessment of ocular anatomy and disease but remains challenging across imaging devices and complex retinal anatomies. We developed AA-OCTSeg (Anatomy-Aware OCT Segmentation), an open-source framework for cross-device 2D OCT segmentation. AA-OCTSeg incorporates anatomy-aware augmentations to model variations in retinal morphology and anatomy-aware perturbations to simulate local signal degradation. A semi-supervised cross-teaching strategy enables a SAM-based network and a U-Net to learn from labeled and unlabeled OCT scans from the AI-READI, JHU HC-MS, Duke DME, and OCT5k datasets. At inference, predictions are fused and refined using Viterbi decoding to enforce anatomical ordering of retinal layers. AA-OCTSeg ranked first in the MICCAI 2026 Domain Adaptation for OCT Segmentation Challenge, achieving a score of 0.8068 on the hidden test set. On an external Duke AMD dataset from an unseen Bioptigen device, AA-OCTSeg achieved the lowest mean absolute error of 2.49 pixels among the evaluated methods and a Dice score of 84.0%. Ablation studies demonstrated that anatomy-aware augmentation and anatomical post-processing improved segmentation robustness. Cross-device OCT segmentation is particularly challenging around complex anatomical and pathological structures, including the fovea, optic disc, and retinal lesions. Incorporating anatomical priors throughout augmentation, semi-supervised learning, and post-processing improves segmentation robustness across devices and scan types while reducing reliance on manual annotations. AA-OCTSeg provides an openly available framework and trained models for retinal layer segmentation across OCT devices, supporting research and clinical applications that rely on quantitative retinal measurements.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Yale University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Yale University"
+   ],
+   "institution_ids": [
+    "03v76x132"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40119",
@@ -22101,14 +23403,56 @@
    "cross_list_from": "cond-mat.mtrl-sci",
    "html_url": "https://arxiv.org/html/2611.40041v1",
    "abstract": "Accurate prediction of energy-dependent optical responses directly from crystal structures can accelerate the discovery of energy materials. This study develops attribute-enriched Graph Isomorphism Networks with Edge Features (AE-GINE) and a self-supervised variant (SAE-GINE) to predict dielectric spectra from periodic crystal structures. Explicit physicochemical node and edge descriptors distinguish chemically different neighboring atoms with similar geometric separations. Using 9,915 paired crystal-spectrum samples, AE-GINE reduces the test mean absolute error by approximately 10–12% relative to the basic GINE representation. Self-supervised initialization provides further improvements under selected optical-label conditions. A dedicated SAE-GINE directly predicts absorption-coefficient spectra for photovoltaic screening of 1,172 external Zintl-like and ternary $AB_2C_2$ structures (C=P or N). The procedure identifies 50 Zintl-like and 16 $AB_2C_2$ candidates above a spectroscopic limited maximum efficiency threshold of 30%, corresponding to 65 unique structures after deduplication. First-principles optical calculations are used to assess the shortlisted candidates. The framework connects chemically informed crystal representations, optical-spectrum learning, and targeted photovoltaic materials screening.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Vietnam National University Ho Chi Minh City",
+    "Ho Chi Minh City University of Science",
+    "Massachusetts Institute of Technology",
+    "Tohoku University",
+    "Frontier Research Institute for Interdisciplinary Sciences, Tohoku University"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "institutions": [
+    "Vietnam National University Ho Chi Minh City",
+    "Ho Chi Minh City University of Science",
+    "Massachusetts Institute of Technology",
+    "Tohoku University",
+    "Frontier Research Institute for Interdisciplinary Sciences, Tohoku University"
+   ],
+   "institution_ids": [
+    "00waaqh38",
+    "05jfbgm49",
+    "042nb2s44",
+    "01dq60k83",
+    "0388qbr12"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.40041",
@@ -22394,14 +23738,41 @@
    "cross_list_from": "stat.ME",
    "html_url": "https://arxiv.org/html/2611.39959v1",
    "abstract": "We study identification and estimation of linear Gaussian structural equation models with sparse hidden confounding when both the directed structure and the error covariance are unknown. Although observationally equivalent representations can form continua, minimizing the joint count of directed and bidirected edges generically yields a finite set of regular representations containing the generating parameter whenever the generating graph is bow-free, or more generally has a generically finite-to-one covariance map. Every such representation is algebraically, hence Markov, equivalent to the generating graph, even when competitors contain bows. On a compact domain, a broad family of continuous saturated penalties minimizes the population likelihood exactly at these sparsest representations, whereas an $ℓ_1$ penalty can leave the generating Markov class, even for standardized variables. For fixed dimension, thresholded approximate global minimizers consistently select the generating algebraic class, and refitting inherits the convergence rate of the covariance estimator. We establish explicit separation conditions for class recovery and an information-theoretic lower bound. Finally, a proximal alternating algorithm with exact vertex-order search converges globally to critical points and achieves one-cycle support identification and geometric convergence locally, with a computable a posteriori certificate; exhaustive three- and four-variable experiments illustrate selection and local-optimization traps.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Vanderbilt University Medical Center",
+    "Johns Hopkins University",
+    "University of Texas MD Anderson Cancer Center"
+   ],
+   "author_affiliations": [
+    null,
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "institutions": [
+    "Vanderbilt University Medical Center",
+    "Johns Hopkins University",
+    "University of Texas MD Anderson Cancer Center"
+   ],
+   "institution_ids": [
+    "05dq2gs74",
+    "00za53h95",
+    "04twxam07"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39959",
@@ -22587,14 +23958,71 @@
    "cross_list_from": "cs.CV",
    "html_url": "https://arxiv.org/html/2611.39922v1",
    "abstract": "Wildfire response, agriculture, and urban heat planning need surface weather forecasts at finer scales than operational models provide, yet at these scales observations exist only at sparse weather stations. We present Vernier, which bias-corrects and downscales 3 km HRRR forecasts of 2 m temperature, 2 m dew point and 10 m wind to a 100 m grid, supervised only by these stations. Vernier learns a residual correction to a physics-based prior that adjusts HRRR for local terrain. A multi-stream encoder combines the forecast, prior and terrain with Earth-observation embeddings, and a surface-anchored decoder adds fine-scale detail. After deterministic training, we finetune Vernier with latent noise and dropout to generate ensembles. At inference, Searchlight uses neighborhood attention to coordinate each member's stochastic variations beyond the training tile, producing seamless fields in one pass per member without retraining. At unseen stations in the held-out year 2026, Vernier's ensembles achieve lower continuous ranked probability score (CRPS) than all compared probabilistic baselines, and their members better reproduce observed differences between nearby stations. Unlike the compared 100 m ensemble baselines, whose members are noisy or speckled, Vernier's members stay coherent. Its ensemble mean reduces HRRR's mean absolute error (MAE) by 59% for wind speed, 26% for temperature and 38% for dew point. Coarsening Vernier's forecasts to the HRRR grid barely changes MAE at stations, but erases much of the wind and temperature structure that lets high-resolution downscaling recover observed local contrasts. Trained on all eligible historical stations, Vernier outperforms all compared operational models in wind-speed and temperature error (MAE and CRPS), while WeatherNext 3 retains a small advantage for dew point. Vernier improves on station-specific calibration in probabilistic forecasts.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": null,
-   "extractor": 24,
+   "affiliations": [
+    "Allen Institute for Artificial Intelligence",
+    "University of California, Berkeley",
+    "Potsdam Institute for Climate Impact Research",
+    "Massachusetts Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0,
+     1
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Allen Institute for Artificial Intelligence",
+    "University of California, Berkeley",
+    "Potsdam Institute for Climate Impact Research",
+    "Massachusetts Institute of Technology"
+   ],
+   "institution_ids": [
+    "05w520734",
+    "01an7q238",
+    "03e8s1d88",
+    "042nb2s44"
+   ],
    "provenance": {
     "affiliations": {
-     "source": "html",
-     "at": "2026-12-02"
+     "source": "openalex",
+     "at": "2027-01-01"
+    },
+    "institutions": {
+     "source": "openalex",
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39922",
@@ -23769,17 +25197,34 @@
    "cross_list_from": "math.OC",
    "html_url": null,
    "abstract": "We consider simple bi-level optimization with a nonconvex composite outer objective and a convex composite inner problem. We propose MABPG, a single-loop proximal gradient method that combines dynamic regularization with accelerated inner steps and requires no linear minimization oracle. Using a normalized Frank-Wolfe gap, we establish simultaneous $O(k^{-1/3})$ bounds for the inner objective gap and outer stationarity without compactness or an error-bound assumption. Under a Hölderian error bound of order p > 1 and coercivity of at least one objective, we further obtain $O(k^{-1})$ for the inner objective gap and $O(k^{-1/(2p)})$ for the outer gradient mapping norm. Under quadratic growth, a projection phase variant of MABPG further improves the inner bound to $O(k^{-3})$ while preserving the outer gradient mapping norm bound $O(k^{-1/4})$. Numerical experiments demonstrate the practical effectiveness of MABPG and its advantages over existing methods.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Technion – Israel Institute of Technology",
+    "Cornell University"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "institutions": [
+    "Technion – Israel Institute of Technology",
+    "Cornell University"
+   ],
+   "institution_ids": [
+    "03qryx823",
+    "05bnh6r87"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39663",
@@ -24271,7 +25716,7 @@
    "provenance": {
     "affiliations": {
      "source": "html",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.39540",
@@ -26464,17 +27909,28 @@
    "cross_list_from": "cs.AI",
    "html_url": null,
    "abstract": "Accelerated discovery of sodium ion battery cathodes requires a screening model that has high accuracy near the stability boundary, economical quantum mechanical labels, and resistance to repeated sampling of closely related structures. We develop a multi objective SchNet active learning framework that combines deep ensemble uncertainty, latent space diversity, and electrochemical utility in a batch acquisition score. The model jointly estimates the formation energy, energy above hull, average extraction voltage and theoretical capacity of 48,600 candidate structures. The final constrained screen has identified 127 candidates, of which 36 are stable after higher-fidelity validation and 11 meet all robustness tests. Active selection reduces the number of required labels by 47% at a fixed ranking fidelity and expands the sampled chemical family coverage from 71% to 93%. The above results provide a reproducible engineering workflow for prioritizing cathode components while maintaining an interpretable relationship between uncertainty, diversity, and screening utility.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "State Grid Tianjin Electric Power Company"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "State Grid Tianjin Electric Power Company"
+   ],
+   "institution_ids": [
+    "04djdz725"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38894",
@@ -26505,7 +27961,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
@@ -26534,17 +27990,28 @@
    "cross_list_from": "cs.AI",
    "html_url": null,
    "abstract": "This paper proposes a GraphCodeBERT adaptation that combines soft data flow alignment with reliability filtered hard negative mining. The alignment component compares variable dependency representations across paired implementations without requiring identical identifiers or graph topology. The mining component excludes known equivalent solutions, retains a mixture of random and challenging candidates, and gradually increases negative difficulty. A reproducible evaluation design separates programming tasks across training, validation, and testing and covers six directed retrieval settings involving Java, Python, and Go. Across the six settings, the joint configuration has mean reciprocal rank 0.814, compared with 0.731 for a matched GraphCodeBERT baseline. Removing alignment reduces this score to 0.786, whereas replacing filtered mining with random negatives reduces it to 0.772. The evaluation framework also addresses retrieval depth, perturbation tolerance, mining contamination, and indexing cost under a fixed candidate protocol. The component comparison separates structural supervision from negative selection and identifies their respective contributions to the ranking profile. The resulting design provides an auditable route for investigating whether language independent dependencies and carefully selected distractors improve cross language code retrieval under realistic annotation and computational constraints. The absolute mean reciprocal rank increase is 0.083, corresponding to approximately 11.4% relative to the baseline; this aggregate comparison does not establish statistical significance.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Moutai Institute"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Moutai Institute"
+   ],
+   "institution_ids": [
+    "050ky1v94"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38868",
@@ -26775,7 +28242,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
@@ -28382,17 +29849,41 @@
    "cross_list_from": "cs.CL",
    "html_url": null,
    "abstract": "We study rationale distillation from large language models (LLMs) for health monitoring of a motor-driven spacecraft deployment hinge. The data are simulated life-test records with four diagnostic labels. We distill 11 LLM teachers into a Qwen2.5-3B-Instruct student with LoRA. Tests use one in-distribution split and three out-of-distribution splits that shift temperature, hardware individuals, or sensor noise. Our question is how to choose the teacher. A teacher's zero-shot score did not predict its student's score (Spearman \\r{ho} = -0.07 over nine teachers, p = 0.88), and neither did the pass rate of our rationale filter. Student scores tracked the number of rationales that passed the filter (\\r{ho} = 0.92). The two students that collapsed in output format came from the two teachers with the longest rationales, a post hoc pattern with two cases. Rationale-only training failed for both teachers tested. A label-only control trained on all 8000 labeled records scored 0.868 macro F1 in distribution, about 9 points above the best student. The students do add an evidence chain that quotes real telemetry values. XGBoost scored highest in distribution (0.904). Under sensor noise, the label-only control, a tuned GRU, and a Transformer were level. In this league, the number and length of usable rationales were more informative for teacher selection than the teacher's own accuracy.",
-   "affiliations": [],
-   "author_affiliations": null,
-   "institutions": [],
+   "affiliations": [
+    "Harbin Institute of Technology"
+   ],
+   "author_affiliations": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    null,
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "institutions": [
+    "Harbin Institute of Technology"
+   ],
+   "institution_ids": [
+    "01yqg2h08"
+   ],
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     }
    },
    "abs_url": "https://arxiv.org/abs/2611.38396",
@@ -29002,7 +30493,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
@@ -30411,7 +31902,7 @@
    "provenance": {
     "affiliations": {
      "source": "openalex",
-     "at": "2026-12-02"
+     "at": "2027-01-01"
     },
     "institutions": {
      "source": "openalex",
